@@ -1,0 +1,1646 @@
+{
+ "C_BaseCombatWeapon": [
+  [
+   "0x10019d44",
+   "0xa08"
+  ]
+ ],
+ "C_BaseGrenade": [
+  [
+   "0x1001e7b4",
+   "0x1130"
+  ]
+ ],
+ "IParticleEffect": [
+  [
+   "0x1001ead4",
+   "0x720"
+  ],
+  [
+   "0x1001eb20",
+   "0x720"
+  ],
+  [
+   "0x100738f0",
+   "0xa48"
+  ],
+  [
+   "0x10073924",
+   "0xa48"
+  ]
+ ],
+ "C_BaseViewModel": [
+  [
+   "0x100234f4",
+   "0xc20"
+  ]
+ ],
+ "C_Beam": [
+  [
+   "0x10024a64",
+   "0x6e0"
+  ]
+ ],
+ "C_AI_BaseNPC": [
+  [
+   "0x1002b204",
+   "0x1130"
+  ]
+ ],
+ "C_BoneFollower": [
+  [
+   "0x1002c264",
+   "0x640"
+  ]
+ ],
+ "IClientModelRenderable": [
+  [
+   "0x1003a8a4",
+   "0x958"
+  ],
+  [
+   "0x101e0386",
+   "0x958"
+  ],
+  [
+   "0x103164f8",
+   "0x958"
+  ],
+  [
+   "0x103166c1",
+   "0x958"
+  ]
+ ],
+ "C_ClientRagdoll": [
+  [
+   "0x1003cfd2",
+   "0xa20"
+  ]
+ ],
+ "IPVSNotify": [
+  [
+   "0x1003d090",
+   "0xa20"
+  ]
+ ],
+ "C_BaseAnimatingOverlay": [
+  [
+   "0x1003efa4",
+   "0xba0"
+  ]
+ ],
+ "CountdownTimer": [
+  [
+   "0x100404b4",
+   "0x1110"
+  ],
+  [
+   "0x10076634",
+   "0xa28"
+  ],
+  [
+   "0x1008ea54",
+   "0x9a0"
+  ],
+  [
+   "0x102262b4",
+   "0x1a80"
+  ],
+  [
+   "0x1025f584",
+   "0x2940"
+  ],
+  [
+   "0x102891b4",
+   "0xcf8"
+  ],
+  [
+   "0x1028b204",
+   "0x658"
+  ],
+  [
+   "0x1028bd64",
+   "0x6b0"
+  ],
+  [
+   "0x1028c904",
+   "0x6a0"
+  ],
+  [
+   "0x1028d5f4",
+   "0x688"
+  ],
+  [
+   "0x1028da24",
+   "0x668"
+  ],
+  [
+   "0x1028e094",
+   "0x668"
+  ],
+  [
+   "0x1028e694",
+   "0x670"
+  ],
+  [
+   "0x1028f234",
+   "0x8d8"
+  ],
+  [
+   "0x10290b54",
+   "0x678"
+  ],
+  [
+   "0x102d5734",
+   "0x1138"
+  ],
+  [
+   "0x102f0e84",
+   "0xd00"
+  ],
+  [
+   "0x102f15b4",
+   "0xcf8"
+  ],
+  [
+   "0x102f7ca4",
+   "0xd90"
+  ],
+  [
+   "0x102fd3e4",
+   "0xcf8"
+  ],
+  [
+   "0x1030a024",
+   "0xd20"
+  ],
+  [
+   "0x1030ce44",
+   "0xd40"
+  ],
+  [
+   "0x1030db74",
+   "0xd40"
+  ],
+  [
+   "0x103120c4",
+   "0xce8"
+  ],
+  [
+   "0x10313593",
+   "0xaf0"
+  ],
+  [
+   "0x10316ac4",
+   "0x12e8"
+  ]
+ ],
+ "C_CombatWeaponClone": [
+  [
+   "0x100412fb",
+   "0x960"
+  ]
+ ],
+ "C_BaseDoor": [
+  [
+   "0x100417f4",
+   "0x640"
+  ]
+ ],
+ "M$00::?$CInterpolatedVarArrayBase": [
+  [
+   "0x10051f04",
+   "0xf20"
+  ]
+ ],
+ "$0A::VVector::?$CInterpolatedVarArrayBase": [
+  [
+   "0x1006a254",
+   "0x1850"
+  ],
+  [
+   "0x101fa4c4",
+   "0xa68"
+  ]
+ ],
+ "C_BaseToggle": [
+  [
+   "0x1006a2e4",
+   "0x638"
+  ]
+ ],
+ "C_BaseButton": [
+  [
+   "0x1006a684",
+   "0x640"
+  ]
+ ],
+ "C_ScriptBaseButton": [
+  [
+   "0x1006a7f4",
+   "0x640"
+  ]
+ ],
+ "C_ButtonTimed": [
+  [
+   "0x1006a864",
+   "0x6c0"
+  ]
+ ],
+ "C_BeamSpotLight": [
+  [
+   "0x1006c734",
+   "0x690"
+  ]
+ ],
+ "C_BreakableProp": [
+  [
+   "0x1006d724",
+   "0x960"
+  ]
+ ],
+ "C_ColorCorrection": [
+  [
+   "0x1006db74",
+   "0x790"
+  ]
+ ],
+ "C_ColorCorrectionVolume": [
+  [
+   "0x1006e434",
+   "0x768"
+  ]
+ ],
+ "C_DynamicLight": [
+  [
+   "0x1006eb24",
+   "0x658"
+  ]
+ ],
+ "IMotionEvent": [
+  [
+   "0x1006fb74",
+   "0x680"
+  ],
+  [
+   "0x1018b344",
+   "0x680"
+  ]
+ ],
+ "C_EntityFlame": [
+  [
+   "0x10071434",
+   "0x650"
+  ],
+  [
+   "0x1018b817",
+   "0x650"
+  ]
+ ],
+ "C_EntityParticleTrail": [
+  [
+   "0x10072744",
+   "0x748"
+  ]
+ ],
+ "C_EnvPhysicsBlocker": [
+  [
+   "0x10072a04",
+   "0x658"
+  ]
+ ],
+ "C_EnvDOFController": [
+  [
+   "0x10072c54",
+   "0x658"
+  ]
+ ],
+ "C_FogController": [
+  [
+   "0x100731a4",
+   "0x690"
+  ]
+ ],
+ "C_EnvProjectedTexture": [
+  [
+   "0x10073e44",
+   "0x770"
+  ]
+ ],
+ "C_EnvScreenOverlay": [
+  [
+   "0x100747b4",
+   "0x1070"
+  ]
+ ],
+ "C_EnvScreenEffect": [
+  [
+   "0x100749a4",
+   "0x640"
+  ]
+ ],
+ "C_EnvTonemapController": [
+  [
+   "0x100751a4",
+   "0x660"
+  ]
+ ],
+ "C_FireSprite": [
+  [
+   "0x10075994",
+   "0x3bb0"
+  ]
+ ],
+ "C_FuncAreaPortalWindow": [
+  [
+   "0x100767a4",
+   "0x648"
+  ]
+ ],
+ "IBrushRenderer": [
+  [
+   "0x10079784",
+   "0xa70"
+  ]
+ ],
+ "C_FuncBrush": [
+  [
+   "0x1007a414",
+   "0x638"
+  ]
+ ],
+ "C_FuncConveyor": [
+  [
+   "0x1007a5c4",
+   "0x640"
+  ]
+ ],
+ "CDustEffect": [
+  [
+   "0x1007b394",
+   "0x770"
+  ]
+ ],
+ "C_FuncElevator": [
+  [
+   "0x1007bfa4",
+   "0x668"
+  ]
+ ],
+ "C_Func_LOD": [
+  [
+   "0x1007c524",
+   "0x640"
+  ]
+ ],
+ "C_FuncMonitor": [
+  [
+   "0x1007c6c4",
+   "0x638"
+  ]
+ ],
+ "C_FuncMoveLinear": [
+  [
+   "0x1007c854",
+   "0x640"
+  ]
+ ],
+ "C_FuncOccluder": [
+  [
+   "0x1007ca74",
+   "0x640"
+  ]
+ ],
+ "C_FuncReflectiveGlass": [
+  [
+   "0x1007cc14",
+   "0x640"
+  ]
+ ],
+ "C_FuncRotating": [
+  [
+   "0x1007cfe4",
+   "0x638"
+  ]
+ ],
+ "IPrototypeAppEffect": [
+  [
+   "0x1007e6a4",
+   "0x8a8"
+  ],
+  [
+   "0x101f6714",
+   "0xe40"
+  ],
+  [
+   "0x101f6cd4",
+   "0x1550"
+  ],
+  [
+   "0x101fef04",
+   "0x758"
+  ],
+  [
+   "0x10200494",
+   "0x798"
+  ],
+  [
+   "0x10200514",
+   "0x7a0"
+  ],
+  [
+   "0x102007e4",
+   "0x7c0"
+  ],
+  [
+   "0x10201d84",
+   "0x828"
+  ],
+  [
+   "0x10202cf4",
+   "0x8c0"
+  ]
+ ],
+ "C_FuncTrackTrain": [
+  [
+   "0x1007ecf4",
+   "0x648"
+  ]
+ ],
+ "C_Guts": [
+  [
+   "0x10082891",
+   "0x958"
+  ],
+  [
+   "0x10317131",
+   "0x958"
+  ],
+  [
+   "0x103172d8",
+   "0x958"
+  ]
+ ],
+ "C_Hairball::CHairballDelegate": [
+  [
+   "0x10083ceb",
+   "0x6d0"
+  ]
+ ],
+ "C_InfoOverlayAccessor": [
+  [
+   "0x10083f84",
+   "0x640"
+  ]
+ ],
+ "C_LightGlowOverlay": [
+  [
+   "0x10084754",
+   "0x720"
+  ]
+ ],
+ "C_MaterialModifyControl": [
+  [
+   "0x10084e14",
+   "0x970"
+  ]
+ ],
+ "C_ParticleSystem": [
+  [
+   "0x10085e35",
+   "0x7c0"
+  ]
+ ],
+ "C_PhysBox": [
+  [
+   "0x10086314",
+   "0x640"
+  ]
+ ],
+ "C_Breakable": [
+  [
+   "0x10086374",
+   "0x638"
+  ]
+ ],
+ "C_PhysicsProp": [
+  [
+   "0x10086674",
+   "0x970"
+  ]
+ ],
+ "C_PhysMagnet": [
+  [
+   "0x10086a64",
+   "0x980"
+  ]
+ ],
+ "C_PlasmaSprite": [
+  [
+   "0x10089fe4",
+   "0x3538"
+  ]
+ ],
+ "IGameResources": [
+  [
+   "0x1008b354",
+   "0xaa0"
+  ]
+ ],
+ "C_PointCommentaryNode": [
+  [
+   "0x1008b964",
+   "0xc80"
+  ]
+ ],
+ "C_PostProcessController": [
+  [
+   "0x1008d4e4",
+   "0x660"
+  ]
+ ],
+ "C_DynamicProp": [
+  [
+   "0x1008e4e4",
+   "0x980"
+  ]
+ ],
+ "CPhysBoxMultiplayer": [
+  [
+   "0x1008e814",
+   "0x650"
+  ]
+ ],
+ "C_PropDoorRotatingCheckpoint": [
+  [
+   "0x1008eaa4",
+   "0xae0"
+  ]
+ ],
+ "C_RagdollManager": [
+  [
+   "0x1008eba4",
+   "0x640"
+  ]
+ ],
+ "C_RopeKeyframe::CPhysicsDelegate": [
+  [
+   "0x10094294",
+   "0x9b0"
+  ],
+  [
+   "0x10094474",
+   "0x9b0"
+  ]
+ ],
+ "IChoreoEventCallback": [
+  [
+   "0x10098c14",
+   "0x688"
+  ],
+  [
+   "0x101de6ba",
+   "0x688"
+  ]
+ ],
+ "C_ShadowControl": [
+  [
+   "0x10099d04",
+   "0x650"
+  ]
+ ],
+ "C_SlideshowDisplay": [
+  [
+   "0x1009a514",
+   "0x788"
+  ]
+ ],
+ "C_SpotlightEnd": [
+  [
+   "0x1009e644",
+   "0x648"
+  ]
+ ],
+ "C_ParticlePerformanceMonitor": [
+  [
+   "0x1009fbc4",
+   "0x640"
+  ]
+ ],
+ "C_Flare": [
+  [
+   "0x100a0824",
+   "0x1240"
+  ]
+ ],
+ "C_Team": [
+  [
+   "0x100a1864",
+   "0x688"
+  ]
+ ],
+ "C_BaseTeamObjectiveResource": [
+  [
+   "0x100a2974",
+   "0x1970"
+  ]
+ ],
+ "C_Test_ProxyToggle_Networkable": [
+  [
+   "0x100a2a94",
+   "0x640"
+  ]
+ ],
+ "C_BaseTrigger": [
+  [
+   "0x100a2ed4",
+   "0x640"
+  ]
+ ],
+ "C_FuncPlayerGhostInfectedClip": [
+  [
+   "0x100a30f4",
+   "0x638"
+  ]
+ ],
+ "C_TriggerPlayerMovement": [
+  [
+   "0x100a3184",
+   "0x648"
+  ]
+ ],
+ "C_FuncPlayerInfectedClip": [
+  [
+   "0x100a3224",
+   "0x638"
+  ]
+ ],
+ "IClientVehicle": [
+  [
+   "0x100a3ce4",
+   "0xa48"
+  ]
+ ],
+ "C_PropJeep": [
+  [
+   "0x100a4214",
+   "0xaa8"
+  ]
+ ],
+ "CGameEventListener": [
+  [
+   "0x100a6444",
+   "0x660"
+  ]
+ ],
+ "C_WaterBullet": [
+  [
+   "0x100a6934",
+   "0x968"
+  ]
+ ],
+ "C_WaterLODControl": [
+  [
+   "0x100a6b84",
+   "0x640"
+  ]
+ ],
+ "C_World": [
+  [
+   "0x100a7171",
+   "0x7b8"
+  ]
+ ],
+ "C_EnvDetailController": [
+  [
+   "0x100eaef1",
+   "0x640"
+  ],
+  [
+   "0x100eaf44",
+   "0x640"
+  ]
+ ],
+ "C_InfoLadderDismount": [
+  [
+   "0x100f08c1",
+   "0x638"
+  ],
+  [
+   "0x100f0904",
+   "0x638"
+  ]
+ ],
+ "C_FuncLadder": [
+  [
+   "0x100f0ea4",
+   "0x678"
+  ]
+ ],
+ "C_FuncSimpleLadder": [
+  [
+   "0x100f1114",
+   "0x648"
+  ]
+ ],
+ "C_GameRulesProxy": [
+  [
+   "0x101056e4",
+   "0x638"
+  ]
+ ],
+ "IMultiplayerPhysics": [
+  [
+   "0x10176a29",
+   "0x9c0"
+  ],
+  [
+   "0x10176b47",
+   "0x9c0"
+  ]
+ ],
+ "C_PoseController": [
+  [
+   "0x10177414",
+   "0x690"
+  ]
+ ],
+ "$0A::VQAngle::?$CInterpolatedVarArrayBase": [
+  [
+   "0x1017a6e4",
+   "0xc68"
+  ]
+ ],
+ "C_ServerRagdollAttached": [
+  [
+   "0x10197b84",
+   "0xca0"
+  ]
+ ],
+ "$00::VVector::?$CInterpolatedVarArrayBase": [
+  [
+   "0x10197ce4",
+   "0xc68"
+  ]
+ ],
+ "C_SpriteRenderer": [
+  [
+   "0x1019d874",
+   "0x698"
+  ]
+ ],
+ "C_SpriteOriented": [
+  [
+   "0x1019dc34",
+   "0x698"
+  ],
+  [
+   "0x1019dca1",
+   "0x698"
+  ]
+ ],
+ "C_SpriteTrail": [
+  [
+   "0x1019f774",
+   "0xd00"
+  ]
+ ],
+ "C_TeamplayRoundBasedRulesProxy": [
+  [
+   "0x101a8664",
+   "0x638"
+  ]
+ ],
+ "C_HandleTest": [
+  [
+   "0x101a8c24",
+   "0x640"
+  ]
+ ],
+ "CViewAngleAnimation": [
+  [
+   "0x101c25c2",
+   "0x668"
+  ]
+ ],
+ "CModelPanelModel": [
+  [
+   "0x101e0209",
+   "0xf20"
+  ]
+ ],
+ "C_EnvWind": [
+  [
+   "0x101ec234",
+   "0x848"
+  ]
+ ],
+ "C_QuadraticBeam": [
+  [
+   "0x101ec374",
+   "0x658"
+  ]
+ ],
+ "CEmberEmitter": [
+  [
+   "0x101eeed4",
+   "0x658"
+  ]
+ ],
+ "CSnowFallManager": [
+  [
+   "0x101efef4",
+   "0x718"
+  ]
+ ],
+ "C_PrecipitationBlocker": [
+  [
+   "0x101efff4",
+   "0x638"
+  ]
+ ],
+ "CClient_Precipitation": [
+  [
+   "0x101f0d1f",
+   "0x760"
+  ],
+  [
+   "0x101f0f94",
+   "0x760"
+  ]
+ ],
+ "C_SporeTrail": [
+  [
+   "0x101ff064",
+   "0x7b8"
+  ]
+ ],
+ "C_FireTrail": [
+  [
+   "0x10200594",
+   "0x770"
+  ]
+ ],
+ "C_TestTraceline": [
+  [
+   "0x10216ab4",
+   "0x640"
+  ]
+ ],
+ "C_BaseCSGrenadeProjectile": [
+  [
+   "0x1021fd34",
+   "0x1140"
+  ]
+ ],
+ "C_CSRagdoll": [
+  [
+   "0x10224e84",
+   "0xbe8"
+  ]
+ ],
+ "C_ShadowWeapon": [
+  [
+   "0x102256cd",
+   "0x970"
+  ]
+ ],
+ "C_CSTeam": [
+  [
+   "0x10227434",
+   "0x688"
+  ]
+ ],
+ "C_PlantedC4": [
+  [
+   "0x102281b4",
+   "0x980"
+  ]
+ ],
+ "C_WeaponCycler": [
+  [
+   "0x10228251",
+   "0xa08"
+  ],
+  [
+   "0x102282c4",
+   "0xa08"
+  ]
+ ],
+ "C_WeaponCubemap": [
+  [
+   "0x102283b1",
+   "0xa08"
+  ],
+  [
+   "0x10228424",
+   "0xa08"
+  ]
+ ],
+ "C_CSGameRulesProxy": [
+  [
+   "0x1022ba44",
+   "0x638"
+  ],
+  [
+   "0x1022bb61",
+   "0x638"
+  ]
+ ],
+ "C_WeaponCSBase": [
+  [
+   "0x10232294",
+   "0xa38"
+  ]
+ ],
+ "C_WeaponCSBaseGun": [
+  [
+   "0x102329d4",
+   "0xcf0"
+  ],
+  [
+   "0x10232a41",
+   "0xcf0"
+  ]
+ ],
+ "C_EnvWeaponFire": [
+  [
+   "0x10241a04",
+   "0x658"
+  ]
+ ],
+ "C_PointScriptUseTarget": [
+  [
+   "0x102489c4",
+   "0x6c0"
+  ]
+ ],
+ "C_SoundMixLayer": [
+  [
+   "0x10248ba4",
+   "0x740"
+  ]
+ ],
+ "C_TeamTrainWatcher": [
+  [
+   "0x10248f94",
+   "0x658"
+  ]
+ ],
+ "C_WeaponSpawn": [
+  [
+   "0x10249604",
+   "0x960"
+  ]
+ ],
+ "C_WeaponAmmoSpawn": [
+  [
+   "0x10249674",
+   "0x960"
+  ]
+ ],
+ "C_WeaponScavengeItemSpawn": [
+  [
+   "0x102496e4",
+   "0x960"
+  ]
+ ],
+ "C_BaseUpgradeItem": [
+  [
+   "0x10249754",
+   "0x968"
+  ]
+ ],
+ "C_SurvivorDeathModel": [
+  [
+   "0x10251184",
+   "0xf28"
+  ]
+ ],
+ "C_SurvivorRescue": [
+  [
+   "0x10251584",
+   "0xf28"
+  ]
+ ],
+ "C_TerrorPlayerResource": [
+  [
+   "0x102622b4",
+   "0x1108"
+  ]
+ ],
+ "C_ClientPath": [
+  [
+   "0x10263214",
+   "0x1640"
+  ]
+ ],
+ "C_FinaleTrigger": [
+  [
+   "0x10263404",
+   "0x968"
+  ]
+ ],
+ "C_PropHealthCabinet": [
+  [
+   "0x10268f64",
+   "0x988"
+  ]
+ ],
+ "CScavengeProgressDisplay": [
+  [
+   "0x10269124",
+   "0x640"
+  ]
+ ],
+ "C_SurvivorPosition": [
+  [
+   "0x1026e774",
+   "0x640"
+  ]
+ ],
+ "CTerrorGameRulesProxy": [
+  [
+   "0x1027c0d4",
+   "0x638"
+  ],
+  [
+   "0x1027cdb1",
+   "0x638"
+  ]
+ ],
+ "C_FuncRagdollFader": [
+  [
+   "0x10285254",
+   "0x640"
+  ],
+  [
+   "0x102852d1",
+   "0x640"
+  ]
+ ],
+ "C_ViewmodelAttachmentModel": [
+  [
+   "0x1028881f",
+   "0x960"
+  ]
+ ],
+ "C_TransitioningPlayer": [
+  [
+   "0x10289ba4",
+   "0x1170"
+  ]
+ ],
+ "C_Inferno": [
+  [
+   "0x102927b4",
+   "0x2748"
+  ]
+ ],
+ "C_InsectSwarm": [
+  [
+   "0x10292a24",
+   "0x2748"
+  ]
+ ],
+ "C_FireCrackerBlast": [
+  [
+   "0x10292a84",
+   "0x2748"
+  ]
+ ],
+ "C_SurvivorBot": [
+  [
+   "0x102d5884",
+   "0x2948"
+  ]
+ ],
+ "C_AssaultRifle": [
+  [
+   "0x102f0521",
+   "0xd40"
+  ],
+  [
+   "0x102f0584",
+   "0xd40"
+  ]
+ ],
+ "C_AutoShotgun": [
+  [
+   "0x102f0781",
+   "0xd60"
+  ],
+  [
+   "0x102f07e4",
+   "0xd60"
+  ]
+ ],
+ "C_BaseAutoShotgun": [
+  [
+   "0x102f09b4",
+   "0xd60"
+  ]
+ ],
+ "C_BaseRifle": [
+  [
+   "0x102f1724",
+   "0xd40"
+  ]
+ ],
+ "C_BaseShotgun": [
+  [
+   "0x102f21b4",
+   "0xd60"
+  ]
+ ],
+ "C_BaseSniperRifle": [
+  [
+   "0x102f2ab4",
+   "0xd40"
+  ]
+ ],
+ "C_BoomerClaw": [
+  [
+   "0x102f2bd4",
+   "0xce8"
+  ],
+  [
+   "0x102f2cc1",
+   "0xce8"
+  ]
+ ],
+ "CPointPropUseTarget": [
+  [
+   "0x102f6774",
+   "0x648"
+  ]
+ ],
+ "C_ChargerClaw": [
+  [
+   "0x102f8584",
+   "0xce8"
+  ],
+  [
+   "0x102f8671",
+   "0xce8"
+  ]
+ ],
+ "C_Claw": [
+  [
+   "0x102f8944",
+   "0xce8"
+  ]
+ ],
+ "C_ColaBottles": [
+  [
+   "0x102fad04",
+   "0xd08"
+  ],
+  [
+   "0x102fad81",
+   "0xd08"
+  ]
+ ],
+ "C_FireworkCrate": [
+  [
+   "0x102fafb4",
+   "0xd08"
+  ],
+  [
+   "0x102fb031",
+   "0xd08"
+  ]
+ ],
+ "C_FirstAidKit": [
+  [
+   "0x102fb264",
+   "0xd00"
+  ],
+  [
+   "0x102fb2d1",
+   "0xd00"
+  ]
+ ],
+ "C_GasCan": [
+  [
+   "0x102fb684",
+   "0xd10"
+  ],
+  [
+   "0x102fb701",
+   "0xd10"
+  ]
+ ],
+ "C_Gnome": [
+  [
+   "0x102fb934",
+   "0xd08"
+  ],
+  [
+   "0x102fb9b1",
+   "0xd08"
+  ]
+ ],
+ "C_GrenadeLauncher": [
+  [
+   "0x102fbcd4",
+   "0xd40"
+  ],
+  [
+   "0x102fbd51",
+   "0xd40"
+  ]
+ ],
+ "C_GrenadeLauncher_Projectile": [
+  [
+   "0x102fc1e4",
+   "0x1150"
+  ],
+  [
+   "0x102fc271",
+   "0x1150"
+  ]
+ ],
+ "C_Item_Adrenaline": [
+  [
+   "0x102fd6f4",
+   "0xcf8"
+  ],
+  [
+   "0x102fd761",
+   "0xcf8"
+  ]
+ ],
+ "C_ItemAmmoPack": [
+  [
+   "0x102fdae4",
+   "0xd00"
+  ]
+ ],
+ "C_ItemBaseUpgradePack": [
+  [
+   "0x102fdce4",
+   "0xd00"
+  ]
+ ],
+ "C_ItemDefibrillator": [
+  [
+   "0x102fe014",
+   "0xd10"
+  ],
+  [
+   "0x102fe081",
+   "0xd10"
+  ]
+ ],
+ "C_ItemUpgradePackExplosive": [
+  [
+   "0x102fe214",
+   "0xd00"
+  ],
+  [
+   "0x102fe281",
+   "0xd00"
+  ]
+ ],
+ "C_ItemUpgradePackIncendiary": [
+  [
+   "0x102fe414",
+   "0xd00"
+  ],
+  [
+   "0x102fe481",
+   "0xd00"
+  ]
+ ],
+ "C_Item_VomitJar": [
+  [
+   "0x102fe544",
+   "0xcf8"
+  ],
+  [
+   "0x102fe631",
+   "0xcf8"
+  ]
+ ],
+ "C_JockeyClaw": [
+  [
+   "0x102fe9a4",
+   "0xce8"
+  ],
+  [
+   "0x102fea91",
+   "0xce8"
+  ]
+ ],
+ "IntervalTimer": [
+  [
+   "0x103020d4",
+   "0xa18"
+  ],
+  [
+   "0x10303ab4",
+   "0xa10"
+  ]
+ ],
+ "C_Molotov": [
+  [
+   "0x10302c34",
+   "0xd08"
+  ]
+ ],
+ "C_MolotovProjectile": [
+  [
+   "0x10302fc4",
+   "0x1150"
+  ]
+ ],
+ "C_BaseMountedWeapon": [
+  [
+   "0x10304084",
+   "0x9a8"
+  ]
+ ],
+ "C_OxygenTank": [
+  [
+   "0x103043f4",
+   "0xd08"
+  ],
+  [
+   "0x10304471",
+   "0xd08"
+  ]
+ ],
+ "C_PainPills": [
+  [
+   "0x10304904",
+   "0xcf8"
+  ],
+  [
+   "0x10304971",
+   "0xcf8"
+  ]
+ ],
+ "C_PipeBomb": [
+  [
+   "0x10304dd4",
+   "0xd08"
+  ]
+ ],
+ "C_PipeBombProjectile": [
+  [
+   "0x103052a4",
+   "0x1158"
+  ]
+ ],
+ "C_Pistol": [
+  [
+   "0x10305be4",
+   "0xd48"
+  ],
+  [
+   "0x10305c61",
+   "0xd48"
+  ]
+ ],
+ "C_MagnumPistol": [
+  [
+   "0x103060f4",
+   "0xd48"
+  ],
+  [
+   "0x10306171",
+   "0xd48"
+  ]
+ ],
+ "C_PropaneTank": [
+  [
+   "0x10306394",
+   "0xd08"
+  ],
+  [
+   "0x10306411",
+   "0xd08"
+  ]
+ ],
+ "C_PumpShotgun": [
+  [
+   "0x103065a1",
+   "0xd60"
+  ],
+  [
+   "0x10306604",
+   "0xd60"
+  ]
+ ],
+ "C_Rifle_AK47": [
+  [
+   "0x10306791",
+   "0xd40"
+  ],
+  [
+   "0x103067f4",
+   "0xd40"
+  ]
+ ],
+ "C_Rifle_Desert": [
+  [
+   "0x10306a81",
+   "0xd50"
+  ],
+  [
+   "0x10306ae4",
+   "0xd50"
+  ]
+ ],
+ "C_Rifle_M60": [
+  [
+   "0x10306e24",
+   "0xd48"
+  ],
+  [
+   "0x10306ea1",
+   "0xd48"
+  ]
+ ],
+ "C_Rifle_SG552": [
+  [
+   "0x10307111",
+   "0xd40"
+  ],
+  [
+   "0x10307174",
+   "0xd40"
+  ]
+ ],
+ "C_Shotgun_Chrome": [
+  [
+   "0x10307311",
+   "0xd60"
+  ],
+  [
+   "0x10307374",
+   "0xd60"
+  ]
+ ],
+ "C_Shotgun_SPAS": [
+  [
+   "0x10307501",
+   "0xd60"
+  ],
+  [
+   "0x10307564",
+   "0xd60"
+  ]
+ ],
+ "C_SMG_MP5": [
+  [
+   "0x10307681",
+   "0xd40"
+  ],
+  [
+   "0x10307884",
+   "0xd40"
+  ]
+ ],
+ "C_SMG_Silenced": [
+  [
+   "0x103079d1",
+   "0xd40"
+  ],
+  [
+   "0x10307b14",
+   "0xd40"
+  ]
+ ],
+ "C_SmokerClaw": [
+  [
+   "0x10307be4",
+   "0xce8"
+  ],
+  [
+   "0x10307cd1",
+   "0xce8"
+  ]
+ ],
+ "C_Sniper_AWP": [
+  [
+   "0x10307f01",
+   "0xd40"
+  ],
+  [
+   "0x10307f64",
+   "0xd40"
+  ]
+ ],
+ "C_Sniper_Military": [
+  [
+   "0x10308191",
+   "0xd40"
+  ],
+  [
+   "0x103081f4",
+   "0xd40"
+  ]
+ ],
+ "C_Sniper_Scout": [
+  [
+   "0x103083d1",
+   "0xd40"
+  ],
+  [
+   "0x10308434",
+   "0xd40"
+  ]
+ ],
+ "C_SniperRifle": [
+  [
+   "0x103085e1",
+   "0xd40"
+  ],
+  [
+   "0x10308644",
+   "0xd40"
+  ]
+ ],
+ "C_SpitterClaw": [
+  [
+   "0x103086e4",
+   "0xce8"
+  ],
+  [
+   "0x103087d1",
+   "0xce8"
+  ]
+ ],
+ "C_SpitterProjectile": [
+  [
+   "0x10308994",
+   "0x1150"
+  ]
+ ],
+ "C_SubMachinegun": [
+  [
+   "0x10308be1",
+   "0xd40"
+  ],
+  [
+   "0x10308d04",
+   "0xd40"
+  ]
+ ],
+ "C_VomitJarProjectile": [
+  [
+   "0x103131f4",
+   "0x1148"
+  ]
+ ],
+ "C_Witch": [
+  [
+   "0x10317c04",
+   "0x1310"
+  ]
+ ],
+ "C_Tank": [
+  [
+   "0x103189d4",
+   "0x2940"
+  ]
+ ],
+ "C_Boomer": [
+  [
+   "0x10318a74",
+   "0x2940"
+  ]
+ ],
+ "C_Smoker": [
+  [
+   "0x10318b14",
+   "0x2940"
+  ]
+ ],
+ "C_Hunter": [
+  [
+   "0x10318bb4",
+   "0x2940"
+  ]
+ ],
+ "C_Charger": [
+  [
+   "0x10318c54",
+   "0x2940"
+  ]
+ ],
+ "C_Spitter": [
+  [
+   "0x10318cf4",
+   "0x2940"
+  ]
+ ],
+ "C_Jockey": [
+  [
+   "0x10318d94",
+   "0x2940"
+  ]
+ ]
+}

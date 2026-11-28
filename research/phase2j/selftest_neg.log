@@ -1,0 +1,11 @@
+[      0 ms] l4d2_4p P1.0 verify-only attach (pid 34520)
+[      0 ms] SELFTEST mode: process and -insecure checks skipped (verify-only build)
+[     16 ms] spec: 3 modules, 628 records
+[     32 ms] engine.dll base 69160000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     47 ms] server.dll base 5e280000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     47 ms]   REF mismatch client.dll+418b2 got 5e034b4c
+[     47 ms]   IMM mismatch client.dll+2974
+[     63 ms] client.dll base 5d910000 via attach: ident ok text BAD (43c2cc819c03d816) imm 72/73 ref 545/546 end 8/8
+[     63 ms] notify loaded: msvcrt.dll at 75FE0000
+[     63 ms] notify loaded: kernel.appcore.dll at 71790000
+[     79 ms] detach

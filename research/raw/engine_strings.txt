@@ -1,0 +1,111 @@
+### engine.dll arch=x86 ts=1782845142 size=4817712
+  003536d4 localPlayer
+  00355d30 Unable to set SetActiveChannel to user in slot %d
+  00356084 leaving splitscreen
+  00356098 ss_disconnect %d
+  00356480 svc_SplitScreen
+  0035a214 DemoFileWriteSplitScreenPlayers
+  003644a0 connect_splitscreen:  can't parse '%s'
+  003644c8 Usage:  connect_splitscreen serverpublic:port serverprivate:port <# of players>
+  00364754 connect_splitscreen
+  00366600 OnEngineSplitscreenClientAdded
+  00366628 RemoveSplitScreenUser
+  00376c17 9ss_disconnect
+  00376c28 ss_connect
+  00377604 ss_voice_hearpartner
+  0037761c Route voice between splitscreen players on same system.
+  003785cc logaddress_list: %i entries
+  003785ec logaddress_list: %i entry
+  00378608 logaddress_list:  no addresses in the list
+  00378634 logaddress_delall:  no addresses in the list
+  00378664 logaddress_delall:  all addresses cleared
+  00378a40 check "sv_logfile", "sv_logecho", and "logaddress_list"
+  00378afc logaddress_del:  unparseable address
+  00378b24 logaddress_del:  unable to resolve %s
+  00378b4c logaddress_del:  address %s not found in the list
+  00378b80 logaddress_del:  %s
+  00378ba0 logaddress_del:  must specify a valid port
+  00378bd4 Usage:  logaddress_del ip:port
+  00378c3c logaddress_add:  unparseable address
+  00378c64 logaddress_add:  unable to resolve %s
+  00378c8c logaddress_add:  %s is already in the list
+  00378cb8 logaddress_add:  %s
+  00378cd0 logaddress_add:  must specify a valid port
+  00378cfc Usage:  logaddress_add ip:port
+  00378eb4 logaddress_add
+  00378ef4 logaddress_delall
+  00378f34 logaddress_del
+  00378f78 logaddress_list
+  00379a30 "max_splitscreen_players" is "%u"
+  00379a54 "max_splitscreen_players" is "%u" (limited by -tools mode)
+  00383270 "ss_added"
+  0038327c SS_ADDED
+  0038744c splitscreenplayer
+  00389eac connect_splitscreen localhost:%d %d
+  0038b648 Store current settings to config.cfg (or specified .cfg file) with first param as splitscreen index.
+  0038bff4 Can't ss_disconnect, no split screen users active
+  0038c028 Can't ss_disconnect, slot %d not active
+  0038c3d4 Can't ss_connect, no more split screen player slots!
+  0038c40c Can't ss_connect, not connected to game.
+  0038c438 Can't ss_connect, game does not support split screen.
+  0038c470 Can't ss_connect, split screen not supported when running -tools mode.
+  0038cdf0 ss_map 
+  0038ceac ss_map
+  0038ceb8 Start playing on specified map with max allowed splitscreen players.
+  0038e2c0 [joy %d]%s is unbound.
+  0038e414 in_forceuser
+  00393394 %s: slot %d
+  0039355c %s: %s slot %d [%d]
+  003936a8 net_SplitScreenUser
+  00397f50 fps_max_splitscreen
+  00397f64 Frame rate limiter, splitscreen
+  00399de4 vprof_cachemiss_on
+  00399e1c vprof_cachemiss_off
+  0039dca4 #LoadingProgress_SignonData
+  0039dcc0 #LoadingProgress_SendClientInfo
+  0039dce0 #LoadingProgress_ProcessServerInfo
+  0039dd04 #LoadingProgress_Connecting
+  0039dd20 #LoadingProgress_BeginConnect
+  0039dd40 #LoadingProgress_Changelevel
+  0039dd60 #LoadingProgress_SignonDataLocal
+  0039dd84 #LoadingProgress_SignonLocal
+  0039dda4 #LoadingProgress_LoadResources
+  0039ddc4 #LoadingProgress_PrecacheWorld
+  0039dde4 #LoadingProgress_LoadMap
+  0039de00 #LoadingProgress_SpawningServer
+  0039de20 PROGRESS_HIGHESTITEM
+  0039de38 PROGRESS_READYTOPLAY
+  0039de50 PROGRESS_PRECACHELIGHTING
+  0039de6c PROGRESS_FULLYCONNECTED
+  0039de84 PROGRESS_CREATEENTITIES
+  0039de9c PROGRESS_SIGNONSPAWN
+  0039deb4 PROGRESS_SENDSIGNONDATA
+  0039decc PROGRESS_SENDCLIENTINFO
+  0039dee4 PROGRESS_SIGNONNEW
+  0039def8 PROGRESS_PROCESSSTRINGTABLE
+  0039df14 PROGRESS_PROCESSSERVERINFO
+  0039df30 PROGRESS_SIGNONCONNECTED
+  0039df4c PROGRESS_SIGNONCONNECT
+  0039df64 PROGRESS_SIGNONCHALLENGE
+  0039df80 PROGRESS_BEGINCONNECT
+  0039df98 PROGRESS_ACTIVATESERVER
+  0039dfb0 PROGRESS_PRECACHE
+  0039dfc4 PROGRESS_LEVELINIT
+  0039dfd8 PROGRESS_CLEARWORLD
+  0039dfec PROGRESS_PRECACHEWORLD
+  0039e004 PROGRESS_CREATENETWORKSTRINGTABLES
+  0039e028 PROGRESS_CRCCLIENTDLL
+  0039e040 PROGRESS_CRCMAP
+  0039e050 PROGRESS_LOADWORLDMODEL
+  0039e068 PROGRESS_SPAWNSERVER
+  0039e080 PROGRESS_CHANGELEVEL
+  0039e098 PROGRESS_NONE
+  0039e0a8 PROGRESS_DEFAULT
+  0039f4f8 progress_enable
+  003eb828  ss_added
+  00422ca8 LOWPASS_4TAP
+  00423a78 .?AVSVC_SplitScreen@@
+  00423ba0 .?AVCSplitScreenAddedConVar@@
+  0042530c .?AVISplitScreen@@
+  00425328 .?AVCSplitScreen@@
+  004310c8 .?AVNET_SplitScreenUser@@

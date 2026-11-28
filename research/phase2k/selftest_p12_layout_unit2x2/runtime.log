@@ -1,0 +1,17 @@
+[      0 ms] l4d2_4p P1.x attach (pid 33376) SELFTEST BUILD
+[      0 ms] spec: 3 modules, 646 verify records, 809 writes, 105 trampolines, 85 stores, 1012 fixups, 86 counters, stage P1.2, sha 21035fb3915696380a6781a509bbdc1888db24efe9ada5618cc70986db2bdb15
+[      0 ms] stage P1.2 cap 3, side pages read/write mask 155
+[     16 ms] engine.dll base 69420000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     16 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[     31 ms] server.dll base 5e750000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     31 ms] server.dll PATCHED: 3 writes, 2 trampolines (01940000, 64 B), 0 stores (0 B)
+[     47 ms] client.dll base 5dde0000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     63 ms] client.dll PATCHED: 805 writes, 103 trampolines (01970000, 6560 B), 85 stores (81040 B)
+[     78 ms] LAYOUT3 2x2 area 0,0 1280x720: slot 0 0,0 640x360  slot 1 640,0 640x360  slot 2 0,360 640x360
+[     78 ms] LAYOUT3 2x2 area 0,0 1920x1080: slot 0 0,0 960x540  slot 1 960,0 960x540  slot 2 0,540 960x540
+[     78 ms] LAYOUT3 2x2 area 0,0 2560x1440: slot 0 0,0 1280x720  slot 1 1280,0 1280x720  slot 2 0,720 1280x720
+[     78 ms] LAYOUT3 2x2 area 0,0 1281x721: slot 0 0,0 640x360  slot 1 640,0 641x360  slot 2 0,360 640x361
+[     78 ms] LAYOUT3 2x2 area 16,9 1600x900: slot 0 16,9 800x450  slot 1 816,9 800x450  slot 2 16,459 800x450
+[     78 ms] notify loaded: msvcrt.dll at 756C0000
+[     94 ms] notify loaded: kernel.appcore.dll at 71C90000
+[     94 ms] detach

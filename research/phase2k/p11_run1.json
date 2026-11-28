@@ -1,0 +1,233 @@
+{
+ "started": "2026-11-26 01:56:48",
+ "mode": "p11",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x71a50000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.1,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.1,
+   "STOP: first-chance exception access violation at client.dll+0x507afe"
+  ]
+ ],
+ "exceptions": [
+  {
+   "code": "0xc0000005",
+   "first_chance": true,
+   "addr": "0x5a967afe",
+   "module": "client.dll",
+   "rva": "0x507afe",
+   "t": 2.1,
+   "access": "0x1dd54000"
+  }
+ ],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "21b6642c92dea89750a68e7020ee02a30bd4f367e597875425ee57b307e2ce70",
+ "spec_sha256": "7ee1fbf08713577bce8ddc7f31c73703f07ca04cc92676da2d021f5b6130ae43",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.02,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.14,
+   true
+  ],
+  [
+   "client.dll",
+   1.89,
+   true
+  ]
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e690000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 11,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 0,
+    "side_arena": "0x15d0000",
+    "spec_sha": "3226f9196cc54a2fb2a41a148ec616ba44af9593e7fcb8065d25a388a69279f1"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.19,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a460000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 11,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 4,
+    "side_arena": "0x15d0000",
+    "spec_sha": "3226f9196cc54a2fb2a41a148ec616ba44af9593e7fcb8065d25a388a69279f1"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.06,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "first-chance exception access violation at client.dll+0x507afe",
+ "duration_s": 2.1,
+ "console_log": null,
+ "runtime_log": [
+  "[    579 ms] notify loaded: steamclient.dll at 5D170000",
+  "[   1016 ms] notify loaded: crashhandler.dll at 5F0E0000",
+  "[   1032 ms] notify loaded: KBDUS.DLL at 71A10000",
+  "[   1032 ms] notify loaded: XInput1_4.dll at 693E0000",
+  "[   1032 ms] notify loaded: CoreMessaging.dll at 5EE30000",
+  "[   1047 ms] notify loaded: inputhost.dll at 5EF20000",
+  "[   1047 ms] notify loaded: DINPUT.DLL at 5FB10000",
+  "[   1047 ms] notify loaded: HID.DLL at 71A10000",
+  "[   1188 ms] notify loaded: stdshader_dbg.dll at 5F590000",
+  "[   1204 ms] notify loaded: stdshader_dx9.dll at 5D0B0000",
+  "[   1219 ms] notify loaded: USP10.dll at 5F820000",
+  "[   1219 ms] notify loaded: WINSPOOL.DRV at 5BB80000",
+  "[   1219 ms] notify loaded: COMDLG32.dll at 77860000",
+  "[   1219 ms] notify loaded: WINHTTP.dll at 72DE0000",
+  "[   1219 ms] notify loaded: USERENV.dll at 73220000",
+  "[   1219 ms] notify loaded: srvcli.dll at 72020000",
+  "[   1235 ms] notify loaded: netutils.dll at 72620000",
+  "[   1235 ms] notify loaded: iertutil.dll at 72050000",
+  "[   1235 ms] notify loaded: urlmon.dll at 72300000",
+  "[   1235 ms] notify loaded: dhcpcsvc.DLL at 71CC0000",
+  "[   1235 ms] notify loaded: MSIMG32.dll at 71740000",
+  "[   1235 ms] notify loaded: libcef.dll at 5BC10000",
+  "[   1235 ms] notify loaded: chromehtml.dll at 5CFB0000",
+  "[   1250 ms] notify loaded: icudt.dll at 16CD0000",
+  "[   1266 ms] notify loaded: GLU32.dll at 5BA10000",
+  "[   1266 ms] notify loaded: opengl32.dll at 5BA90000",
+  "[   1266 ms] notify loaded: NSI.dll at 75A70000",
+  "[   1282 ms] notify loaded: nlansp_c.dll at 71D10000",
+  "[   1313 ms] notify loaded: clbcatq.dll at 77010000",
+  "[   1313 ms] notify loaded: wbemcomn.dll at 5B990000",
+  "[   1313 ms] notify loaded: wbemprox.dll at 5EE10000",
+  "[   1329 ms] notify loaded: wbemsvc.dll at 5B970000",
+  "[   1329 ms] notify loaded: fastprox.dll at 5B890000",
+  "[   1344 ms] notify loaded: amsi.dll at 5B870000",
+  "[   1344 ms] notify loaded: profapi.dll at 71DB0000",
+  "[   1344 ms] notify loaded: MpOav.dll at 5B7E0000",
+  "[   1532 ms] notify loaded: unicode.dll at 5B7C0000",
+  "[   1532 ms] notify loaded: napinsp.dll at 71210000",
+  "[   1547 ms] notify loaded: DSPARSE.dll at 71B40000",
+  "[   1547 ms] notify loaded: DNSAPI.dll at 71B50000",
+  "[   1547 ms] notify loaded: winrnr.dll at 711F0000",
+  "[   1547 ms] notify loaded: wshbth.dll at 711D0000",
+  "[   1547 ms] notify loaded: fwpuclnt.dll at 71590000",
+  "[   1563 ms] notify loaded: rasadhlp.dll at 71A00000",
+  "[   1563 ms] notify loaded: MSCTF.dll at 77A10000",
+  "[   1579 ms] notify loaded: textinputframework.dll at 5B6B0000",
+  "[   1579 ms] notify loaded: wintypes.dll at 6A6E0000",
+  "[   1579 ms] notify loaded: CoreUIComponents.dll at 5B410000",
+  "[   1594 ms] notify loaded: resourcepolicyclient.dll at 5B3F0000",
+  "[   1657 ms] notify loaded: nvspcap.dll at 5B2D0000",
+  "[   1672 ms] notify loaded: ntmarta.dll at 71F70000",
+  "[   1735 ms] notify loaded: gpapi.dll at 71AE0000",
+  "[   1782 ms] notify loaded: nvppe.dll at 5B190000",
+  "[   1829 ms] notify loaded: MMDevApi.dll at 5B100000",
+  "[   1844 ms] notify loaded: AUDIOSES.DLL at 5AF80000",
+  "[   1844 ms] notify loaded: Windows.UI.dll at 5AE60000",
+  "[   1860 ms] notify loaded: matchmaking.dll at 5ADD0000",
+  "[   1875 ms] notify loaded: client.dll at 5A460000",
+  "[   1891 ms] client.dll base 5a460000 via notify: ident ok text ok (43c2cc819c03d816) imm 74/74 ref 559/559 end 8/8",
+  "[   1907 ms] client.dll PATCHED: 747 writes, 84 trampolines (22B80000, 5344 B), 84 stores (15504 B)"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/config/html/index",
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "criteria": {
+  "entry_checks": false,
+  "session_completed": false,
+  "two_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": false,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-26 01:58:46"
+}

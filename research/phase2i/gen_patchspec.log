@@ -1,0 +1,7 @@
+scan: 792 functions analysed in 11.5s
+accesses by class: {'NONLINEAR': 48, 'M1': 304, 'ENTITY': 128, 'GUARD': 141, 'UNKNOWN_OFFSET': 3, 'UNKNOWN': 122, 'COVERED': 29, 'SINGLETON': 127}
+functions with M4-group accesses: 32
+trampoline round trips OK: 172 problems: 0
+entries: {'M4': 70, 'M3S': 4, 'M5': 4, 'M6': 13, 'M7': 15, 'M8': 2, 'M9': 1, 'HUD': 1} m4: {'bias': 67, 'acc': 2, 'loop': 1} merged: {'M1': 82, 'M2': 2, 'M3': 74}
+blockers: 0 open: 0 unknown accesses: 180
+done in 20.4s

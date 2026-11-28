@@ -1,0 +1,1372 @@
+[
+ {
+  "head": "0x10002930",
+  "cmp": "0x10002974",
+  "reg": "esi",
+  "func": "0x100028c0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [
+   "player_death",
+   "achievement_write_failed"
+  ]
+ },
+ {
+  "head": "0x10004640",
+  "cmp": "0x10004812",
+  "reg": "eax",
+  "func": "0x100045b0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x10005f60",
+  "cmp": "0x10006075",
+  "reg": "ebx",
+  "func": "0x10005f30",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100060a5",
+  "cmp": "0x100061f1",
+  "reg": "edi",
+  "func": "0x10005f30",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x1001eff0",
+  "cmp": "0x1001f00f",
+  "reg": "esi",
+  "func": "0x1001efe0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_BasePlayer",
+   "C_Boomer"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x10020862",
+  "cmp": "0x1002088a",
+  "reg": "eax",
+  "func": "0x10020750",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10020bd0",
+  "cmp": "0x10020be9",
+  "reg": "esi",
+  "func": "0x10020b20",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_BasePlayer",
+   "C_Boomer"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x10044395",
+  "cmp": "0x100443ac",
+  "reg": "esi",
+  "func": "0x10044370",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10044ac0",
+  "cmp": "0x10044ad9",
+  "reg": "edi",
+  "func": "0x10044a80",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100501c4",
+  "cmp": "0x1005021f",
+  "reg": "esi",
+  "func": "0x1004ff60",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "right_",
+   "left_"
+  ]
+ },
+ {
+  "head": "0x10067960",
+  "cmp": "0x100679fc",
+  "reg": "eax",
+  "func": "0x10067940",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10069610",
+  "cmp": "0x1006969d",
+  "reg": "ebx",
+  "func": "0x100695a0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1007f1a0",
+  "cmp": "0x1007f215",
+  "reg": "esi",
+  "func": "0x1007f170",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1007f6d0",
+  "cmp": "0x1007f788",
+  "reg": "esi",
+  "func": "0x1007f520",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson"
+  ]
+ },
+ {
+  "head": "0x1007f7d0",
+  "cmp": "0x1007f861",
+  "reg": "esi",
+  "func": "0x1007f520",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson"
+  ]
+ },
+ {
+  "head": "0x1007fec0",
+  "cmp": "0x1007ff12",
+  "reg": "esi",
+  "func": "0x1007fc90",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp"
+  ]
+ },
+ {
+  "head": "0x1007ff50",
+  "cmp": "0x1007ffa2",
+  "reg": "esi",
+  "func": "0x1007fc90",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp"
+  ]
+ },
+ {
+  "head": "0x1007ffe0",
+  "cmp": "0x10080032",
+  "reg": "esi",
+  "func": "0x1007ffc0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp"
+  ]
+ },
+ {
+  "head": "0x100825a0",
+  "cmp": "0x100825ef",
+  "reg": "esi",
+  "func": "0x10082580",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_GameInstructor"
+  ],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp"
+  ]
+ },
+ {
+  "head": "0x1009b870",
+  "cmp": "0x1009b953",
+  "reg": "ebx",
+  "func": "0x1009b7e0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1009b9a2",
+  "cmp": "0x1009ba4e",
+  "reg": "eax",
+  "func": "0x1009b980",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_SoundscapeSystem"
+  ],
+  "strings": [
+   "c_soundscape.cpp"
+  ]
+ },
+ {
+  "head": "0x1009bc60",
+  "cmp": "0x1009bc9b",
+  "reg": "esi",
+  "func": "0x1009bc40",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_SoundscapeSystem"
+  ],
+  "strings": [
+   "c_soundscape.cpp",
+   "scripts/soundscapes_%s.txt"
+  ]
+ },
+ {
+  "head": "0x100a9b40",
+  "cmp": "0x100a9bdf",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100a9bf0",
+  "cmp": "0x100a9d66",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100a9d80",
+  "cmp": "0x100a9f05",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100a9f20",
+  "cmp": "0x100aa0b5",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100aa0f0",
+  "cmp": "0x100aa262",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100aa292",
+  "cmp": "0x100aa368",
+  "reg": "esi",
+  "func": "0x100a9a10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100aa450",
+  "cmp": "0x100aa541",
+  "reg": "esi",
+  "func": "0x100aa430",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100aa7a0",
+  "cmp": "0x100aa891",
+  "reg": "esi",
+  "func": "0x100aa780",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100aa8d0",
+  "cmp": "0x100aa9bc",
+  "reg": "esi",
+  "func": "0x100aa8b0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100aadf0",
+  "cmp": "0x100aae7e",
+  "reg": "esi",
+  "func": "0x100aad90",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)"
+  ]
+ },
+ {
+  "head": "0x100aaf00",
+  "cmp": "0x100aafe6",
+  "reg": "esi",
+  "func": "0x100aad90",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)"
+  ]
+ },
+ {
+  "head": "0x100ab050",
+  "cmp": "0x100ab149",
+  "reg": "esi",
+  "func": "0x100aad90",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)"
+  ]
+ },
+ {
+  "head": "0x100ab1b0",
+  "cmp": "0x100ab29e",
+  "reg": "esi",
+  "func": "0x100ab170",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100b15c4",
+  "cmp": "0x100b15cf",
+  "reg": "esi",
+  "func": "0x100b14e0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100b15e0",
+  "cmp": "0x100b16d1",
+  "reg": "esi",
+  "func": "0x100b14e0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100b16e0",
+  "cmp": "0x100b17ce",
+  "reg": "esi",
+  "func": "0x100b14e0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100b1910",
+  "cmp": "0x100b19f3",
+  "reg": "esi",
+  "func": "0x100b1870",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "OnRenderStart->CViewRender::SetUpView",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100b2400",
+  "cmp": "0x100b2503",
+  "reg": "esi",
+  "func": "0x100b2360",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100b2520",
+  "cmp": "0x100b26a5",
+  "reg": "esi",
+  "func": "0x100b2360",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100b26f1",
+  "cmp": "0x100b2867",
+  "reg": "esi",
+  "func": "0x100b2360",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ]
+ },
+ {
+  "head": "0x100c2bf0",
+  "cmp": "0x100c2c31",
+  "reg": "esi",
+  "func": "0x100c2b90",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "IClientMode"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100d0310",
+  "cmp": "0x100d036c",
+  "reg": "ebx",
+  "func": "0x100d0300",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CClientShadowMgr"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x100dade0",
+  "cmp": "0x100dae8a",
+  "reg": "edx",
+  "func": "0x100da4f0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x100db832",
+  "cmp": "0x100db874",
+  "reg": "esi",
+  "func": "0x100db790",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "colorcorrectionmgr.cpp"
+  ]
+ },
+ {
+  "head": "0x1012fdd0",
+  "cmp": "0x10130031",
+  "reg": "edi",
+  "func": "0x1012fdb0",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_joystick.cpp",
+   "FCVAR_NEVER_AS_STRING"
+  ]
+ },
+ {
+  "head": "0x10134c93",
+  "cmp": "0x10134cb3",
+  "reg": "esi",
+  "func": "0x10134c50",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x10134d40",
+  "cmp": "0x10134d90",
+  "reg": "esi",
+  "func": "0x10134ce0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_mouse.cpp"
+  ]
+ },
+ {
+  "head": "0x10134f00",
+  "cmp": "0x10134f52",
+  "reg": "edi",
+  "func": "0x10134ec0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "-nomouse",
+   "in_mouse.cpp"
+  ]
+ },
+ {
+  "head": "0x10135540",
+  "cmp": "0x10135590",
+  "reg": "esi",
+  "func": "0x10135520",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_mouse.cpp"
+  ]
+ },
+ {
+  "head": "0x10156990",
+  "cmp": "0x101569b0",
+  "reg": "ebx",
+  "func": "0x10156910",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10159842",
+  "cmp": "0x10159859",
+  "reg": "esi",
+  "func": "0x10159810",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1015bae0",
+  "cmp": "0x1015baf9",
+  "reg": "esi",
+  "func": "0x1015bab0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1015db40",
+  "cmp": "0x1015db56",
+  "reg": "esi",
+  "func": "0x1015db30",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [
+   "CParticleSystemQuery"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x1017b961",
+  "cmp": "0x1017b9ac",
+  "reg": "ebx",
+  "func": "0x1017b950",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1017bf8f",
+  "cmp": "0x1017bfcf",
+  "reg": "edx",
+  "func": "0x1017bda0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CCSPrediction",
+   "CPrediction"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x1017de45",
+  "cmp": "0x1017de61",
+  "reg": "esi",
+  "func": "0x1017de30",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1017ff35",
+  "cmp": "0x1017ff49",
+  "reg": "esi",
+  "func": "0x1017ff20",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1017ff80",
+  "cmp": "0x1018006c",
+  "reg": "edi",
+  "func": "0x1017ff60",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10180250",
+  "cmp": "0x1018025d",
+  "reg": "edi",
+  "func": "0x10180190",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10190f11",
+  "cmp": "0x10190f50",
+  "reg": "esi",
+  "func": "0x10190da0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CEntitySaveRestoreBlockHandler"
+  ],
+  "strings": [
+   "..\\..\\game\\shared\\saverestore.cpp"
+  ]
+ },
+ {
+  "head": "0x101b2270",
+  "cmp": "0x101b22ac",
+  "reg": "esi",
+  "func": "0x101b2250",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CViewportClientSystem"
+  ],
+  "strings": [
+   "vgui_game_viewport.cpp"
+  ]
+ },
+ {
+  "head": "0x101b28a0",
+  "cmp": "0x101b28e4",
+  "reg": "esi",
+  "func": "0x101b2860",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp"
+  ]
+ },
+ {
+  "head": "0x101b29b0",
+  "cmp": "0x101b29ed",
+  "reg": "esi",
+  "func": "0x101b2950",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp",
+   "vgui_int.cpp"
+  ]
+ },
+ {
+  "head": "0x101b2a00",
+  "cmp": "0x101b2a58",
+  "reg": "esi",
+  "func": "0x101b2950",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp",
+   "vgui_int.cpp"
+  ]
+ },
+ {
+  "head": "0x101b2c00",
+  "cmp": "0x101b2c1b",
+  "reg": "eax",
+  "func": "0x101b2bf0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x101b3390",
+  "cmp": "0x101b33ab",
+  "reg": "eax",
+  "func": "0x101b3300",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x101b3500",
+  "cmp": "0x101b351b",
+  "reg": "eax",
+  "func": "0x101b3450",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x101b37a7",
+  "cmp": "0x101b37cd",
+  "reg": "esi",
+  "func": "0x101b3710",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter"
+  ]
+ },
+ {
+  "head": "0x101b39d5",
+  "cmp": "0x101b39f0",
+  "reg": "eax",
+  "func": "0x101b3710",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter"
+  ]
+ },
+ {
+  "head": "0x101b3b04",
+  "cmp": "0x101b3b1f",
+  "reg": "eax",
+  "func": "0x101b3710",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter"
+  ]
+ },
+ {
+  "head": "0x101b3be0",
+  "cmp": "0x101b3c1c",
+  "reg": "esi",
+  "func": "0x101b3b50",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "CLIENT"
+  ]
+ },
+ {
+  "head": "0x101b4dd4",
+  "cmp": "0x101b4deb",
+  "reg": "ebx",
+  "func": "0x101b4cf0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x101d8b80",
+  "cmp": "0x101d8bd9",
+  "reg": "esi",
+  "func": "0x101d8b00",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [
+   "CVoiceStatus"
+  ],
+  "strings": [
+   "VGUI textures",
+   "voice/icntlk_pl"
+  ]
+ },
+ {
+  "head": "0x101dd2d0",
+  "cmp": "0x101dd39a",
+  "reg": "ebx",
+  "func": "0x101dce30",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "scripts/%s",
+   "selection"
+  ]
+ },
+ {
+  "head": "0x101efec0",
+  "cmp": "0x101eff86",
+  "reg": "esi",
+  "func": "0x101efea0",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "c_effects.cpp"
+  ]
+ },
+ {
+  "head": "0x101f0454",
+  "cmp": "0x101f052d",
+  "reg": "ecx",
+  "func": "0x101f0270",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x101f4ff0",
+  "cmp": "0x101f5132",
+  "reg": "edi",
+  "func": "0x101f4ea0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "FX_Blood",
+   "Particle/Effect_Rendering"
+  ]
+ },
+ {
+  "head": "0x101f5155",
+  "cmp": "0x101f5240",
+  "reg": "edi",
+  "func": "0x101f4ea0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "FX_Blood",
+   "Particle/Effect_Rendering"
+  ]
+ },
+ {
+  "head": "0x101fa9d0",
+  "cmp": "0x101faa1e",
+  "reg": "edi",
+  "func": "0x101fa990",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "c_recipientfilter.cpp"
+  ]
+ },
+ {
+  "head": "0x1020c580",
+  "cmp": "0x1020c5a9",
+  "reg": "esi",
+  "func": "0x1020c500",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "effects/muzzleflash%d_noz",
+   "effects/muzzleflash%d"
+  ]
+ },
+ {
+  "head": "0x1020c5b6",
+  "cmp": "0x1020c5df",
+  "reg": "esi",
+  "func": "0x1020c500",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "effects/muzzleflash%d_noz",
+   "effects/muzzleflash%d"
+  ]
+ },
+ {
+  "head": "0x10227132",
+  "cmp": "0x10227168",
+  "reg": "edi",
+  "func": "0x102270e0",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "cstrike\\c_cs_player.cpp"
+  ]
+ },
+ {
+  "head": "0x10228520",
+  "cmp": "0x1022855b",
+  "reg": "esi",
+  "func": "0x10228500",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp",
+   "scripts/vgui_screens.txt"
+  ]
+ },
+ {
+  "head": "0x102285b0",
+  "cmp": "0x102285ff",
+  "reg": "esi",
+  "func": "0x10228590",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp"
+  ]
+ },
+ {
+  "head": "0x10228c10",
+  "cmp": "0x10228c5f",
+  "reg": "esi",
+  "func": "0x10228bf0",
+  "guard": true,
+  "indexes_slot_array": true,
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp",
+   "0.25"
+  ]
+ },
+ {
+  "head": "0x10230764",
+  "cmp": "0x102307a0",
+  "reg": "esi",
+  "func": "0x10230760",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "CounterStrike Root Panel",
+   "Fullscreen Root Panel"
+  ]
+ },
+ {
+  "head": "0x1024bfb0",
+  "cmp": "0x1024bff4",
+  "reg": "esi",
+  "func": "0x1024bf90",
+  "guard": true,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "terror\\clientmusic.cpp",
+   "MusicCmd"
+  ]
+ },
+ {
+  "head": "0x1025f668",
+  "cmp": "0x1025f671",
+  "reg": "esi",
+  "func": "0x1025f5d0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "blood_bleedout",
+   "blood_incapacitated"
+  ]
+ },
+ {
+  "head": "0x10261025",
+  "cmp": "0x1026103c",
+  "reg": "edi",
+  "func": "0x10260fa0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "C_Boomer",
+   "C_Charger"
+  ],
+  "strings": [
+   "terror\\clientterrorplayer.cpp",
+   "blood_bleedout"
+  ]
+ },
+ {
+  "head": "0x10263680",
+  "cmp": "0x1026387f",
+  "reg": "eax",
+  "func": "0x102635f0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10280ba7",
+  "cmp": "0x10280c48",
+  "reg": "eax",
+  "func": "0x10280b60",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "CTerrorPlayerAnimState"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x102c7430",
+  "cmp": "0x102c7472",
+  "reg": "edi",
+  "func": "0x102c7410",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": [
+   "#L4D_TargetID_Player_Health",
+   "#L4D_TargetID_Player"
+  ]
+ },
+ {
+  "head": "0x102f7260",
+  "cmp": "0x102f730e",
+  "reg": "edx",
+  "func": "0x102f7220",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x103173f1",
+  "cmp": "0x10317603",
+  "reg": "esi",
+  "func": "0x10317360",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10317742",
+  "cmp": "0x1031779f",
+  "reg": "edi",
+  "func": "0x103176c0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [
+   "C_Infected",
+   "C_Witch"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x10325a0b",
+  "cmp": "0x10325a16",
+  "reg": "eax",
+  "func": "0x10325670",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x1032d7c8",
+  "cmp": "0x1032d818",
+  "reg": "esi",
+  "func": "0x1032d130",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10330a78",
+  "cmp": "0x10330d1b",
+  "reg": "edx",
+  "func": "0x103304a0",
+  "guard": false,
+  "indexes_slot_array": true,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10356644",
+  "cmp": "0x1035689a",
+  "reg": "ebx",
+  "func": "0x10355f70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10359bd0",
+  "cmp": "0x10359c19",
+  "reg": "eax",
+  "func": "0x103594c0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": [
+   "samples_use_time",
+   "defaultcurvetype"
+  ]
+ },
+ {
+  "head": "0x10363c6a",
+  "cmp": "0x10363cc3",
+  "reg": "edx",
+  "func": "0x10363c10",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x104395b0",
+  "cmp": "0x104397d5",
+  "reg": "esi",
+  "func": "0x10439580",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "HTMLPopup::PopupHTML",
+   "vgui::HTML"
+  ],
+  "strings": [
+   "OnSliderMoved"
+  ]
+ },
+ {
+  "head": "0x1047fb8f",
+  "cmp": "0x1047fb96",
+  "reg": "esi",
+  "func": "0x1047fb40",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x10480ebf",
+  "cmp": "0x10480ec6",
+  "reg": "edi",
+  "func": "0x10480e70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [],
+  "strings": []
+ },
+ {
+  "head": "0x104d6eb0",
+  "cmp": "0x104d70da",
+  "reg": "ecx",
+  "func": "0x104d6e70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x104d6eb0",
+  "cmp": "0x104d713f",
+  "reg": "edx",
+  "func": "0x104d6e70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x104d6eb0",
+  "cmp": "0x104d71ae",
+  "reg": "ecx",
+  "func": "0x104d6e70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x104d6eb0",
+  "cmp": "0x104d723d",
+  "reg": "ecx",
+  "func": "0x104d6e70",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x104d73d5",
+  "cmp": "0x104d7510",
+  "reg": "ecx",
+  "func": "0x104d73a0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::MessageOptions"
+  ],
+  "strings": []
+ },
+ {
+  "head": "0x104d76f8",
+  "cmp": "0x104d7951",
+  "reg": "ecx",
+  "func": "0x104d76c0",
+  "guard": false,
+  "indexes_slot_array": false,
+  "classes": [
+   "google::protobuf::FieldOptions"
+  ],
+  "strings": []
+ }
+]

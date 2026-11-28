@@ -1,0 +1,683 @@
+{
+ "E_fade_BaseAnimating": {
+  "total": 283,
+  "tainted": 19,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x1009a0b0",
+    26
+   ],
+   [
+    "0x10277b70",
+    23
+   ],
+   [
+    "0x10278be0",
+    18
+   ],
+   [
+    "0x1027afb0",
+    15
+   ],
+   [
+    "0x1027a8b0",
+    13
+   ],
+   [
+    "0x1006dbc0",
+    12
+   ],
+   [
+    "0x101fd6a0",
+    10
+   ],
+   [
+    "0x101ff960",
+    10
+   ]
+  ],
+  "untainted_sample": [
+   "0x1006d9c4 cmp dword ptr [esi + 0x784], edi",
+   "0x1006da28 mov dword ptr [esi + 0x784], eax",
+   "0x1006dad2 lea ecx, [esi + 0x770]",
+   "0x1006dad8 lea eax, [esi + 0x774]",
+   "0x1006e176 mov eax, dword ptr [esi + 0x764]",
+   "0x1006e3fe mov edx, dword ptr [esi + 0x764]",
+   "0x1006e470 mov dword ptr [esi + 0x764], 0",
+   "0x100743cf mov ecx, dword ptr [esi + 0x76c]",
+   "0x100743db mov eax, dword ptr [esi + 0x768]",
+   "0x1007a0df cmp cl, byte ptr [edx + eax + 0x784]",
+   "0x1007ae26 movss dword ptr [esi + 0x764], xmm0",
+   "0x1007ae31 movss dword ptr [esi + 0x768], xmm0"
+  ],
+  "n_funcs": 69
+ },
+ "E_flashlight_BasePlayer": {
+  "total": 9,
+  "tainted": 7,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10068e10",
+    4
+   ],
+   [
+    "0x10067b00",
+    2
+   ],
+   [
+    "0x100695a0",
+    2
+   ],
+   [
+    "0x10069eb0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x100690b6 mov byte ptr [edx + edi + 0x14d8], 1",
+   "0x1006a1b1 mov word ptr [esi + 0x14d8], dx"
+  ],
+  "n_funcs": 4
+ },
+ "E_1300_block": {
+  "total": 23,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10317cc0",
+    16
+   ],
+   [
+    "0x10317c50",
+    2
+   ],
+   [
+    "0x101cd840",
+    1
+   ],
+   [
+    "0x101d1860",
+    1
+   ],
+   [
+    "0x1026ed20",
+    1
+   ],
+   [
+    "0x10317a10",
+    1
+   ],
+   [
+    "0x10317af0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x101cd88e movss xmm1, dword ptr [edi + 0x1300]",
+   "0x101d1c70 fld dword ptr [ebx + 0x1300]",
+   "0x10317a1d mov dword ptr [esi + 0x1300], eax",
+   "0x10317c56 mov eax, dword ptr [esi + 0x1300]",
+   "0x10317c93 mov dword ptr [esi + 0x1300], 0",
+   "0x10317ce1 mov eax, dword ptr [esi + 0x1300]",
+   "0x10317cf7 mov dword ptr [esi + 0x1300], 0",
+   "0x10317d10 cmp dword ptr [esi + 0x1300], 0",
+   "0x10317d2f mov dword ptr [esi + 0x1300], eax",
+   "0x10317d3f mov ecx, dword ptr [esi + 0x1300]",
+   "0x10317e4f mov eax, dword ptr [esi + 0x1300]",
+   "0x10317f13 mov eax, dword ptr [esi + 0x1300]"
+  ],
+  "n_funcs": 7
+ },
+ "E_ccc_block": {
+  "total": 15,
+  "tainted": 1,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10310570",
+    4
+   ],
+   [
+    "0x1019f050",
+    3
+   ],
+   [
+    "0x1008a0f0",
+    2
+   ],
+   [
+    "0x1019ed80",
+    2
+   ],
+   [
+    "0x10311490",
+    2
+   ],
+   [
+    "0x1019e9c0",
+    1
+   ],
+   [
+    "0x10317bb0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x1008a232 movss xmm1, dword ptr [ebx + 0xcd0]",
+   "0x1008a24a movss dword ptr [ebx + 0xcd0], xmm0",
+   "0x1019eb23 movss xmm1, dword ptr [esi + 0xcd0]",
+   "0x1019ee85 movss xmm0, dword ptr [esi + 0xccc]",
+   "0x1019ef41 movss xmm0, dword ptr [esi + 0xccc]",
+   "0x1019f4c2 movss xmm0, dword ptr [esi + 0xcd0]",
+   "0x1019f4d8 movss xmm0, dword ptr [esi + 0xccc]",
+   "0x1019f4ea movss xmm1, dword ptr [esi + 0xcd0]",
+   "0x10310612 fstp dword ptr [esi + 0xccc]",
+   "0x10310642 fstp dword ptr [esi + 0xcd0]",
+   "0x1031064e movss xmm0, dword ptr [esi + 0xccc]",
+   "0x10310661 movss xmm0, dword ptr [esi + 0xcd0]"
+  ],
+  "n_funcs": 7
+ },
+ "E_1574_CSPlayer": {
+  "total": 1,
+  "tainted": 1,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x102526c0",
+    1
+   ]
+  ],
+  "untainted_sample": [],
+  "n_funcs": 1
+ },
+ "E_1948_CSPlayer": {
+  "total": 10,
+  "tainted": 5,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10222f10",
+    4
+   ],
+   [
+    "0x10223e50",
+    3
+   ],
+   [
+    "0x100a2330",
+    1
+   ],
+   [
+    "0x10224ed0",
+    1
+   ],
+   [
+    "0x1022df00",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x100a2378 mov byte ptr [edi + 0x194c], bl",
+   "0x10223ed8 lea ecx, [ebx + 0x194c]",
+   "0x10223ef8 lea ecx, [ebx + 0x194c]",
+   "0x102252df mov word ptr [esi + 0x194c], cx",
+   "0x1022dfac fstp dword ptr [esi + 0x1948]"
+  ],
+  "n_funcs": 5
+ },
+ "E_19dc_CSPlayer": {
+  "total": 45,
+  "tainted": 5,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x1025ed60",
+    25
+   ],
+   [
+    "0x10224ed0",
+    13
+   ],
+   [
+    "0x10226130",
+    5
+   ],
+   [
+    "0x102270e0",
+    2
+   ]
+  ],
+  "untainted_sample": [
+   "0x102250a3 mov dword ptr [esi + 0x19e0], ebx",
+   "0x102250a9 mov dword ptr [esi + 0x19dc], ebx",
+   "0x102250af mov dword ptr [esi + 0x19e4], ebx",
+   "0x102250b5 mov dword ptr [esi + 0x19ec], ebx",
+   "0x102250bb mov dword ptr [esi + 0x19e8], ebx",
+   "0x102250c1 mov dword ptr [esi + 0x19f0], ebx",
+   "0x102250ca mov dword ptr [esi + 0x19f8], ebx",
+   "0x102250d0 mov dword ptr [esi + 0x19f4], ebx",
+   "0x102250d6 mov dword ptr [esi + 0x19fc], ebx",
+   "0x102250dc mov dword ptr [esi + 0x1a04], ebx",
+   "0x102250e2 mov dword ptr [esi + 0x1a00], ebx",
+   "0x102250e8 mov dword ptr [esi + 0x1a08], ebx"
+  ],
+  "n_funcs": 4
+ },
+ "E_1ba8_TerrorPlayer": {
+  "total": 15,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10269970",
+    2
+   ],
+   [
+    "0x10269a00",
+    2
+   ],
+   [
+    "0x10269a70",
+    2
+   ],
+   [
+    "0x10269b00",
+    2
+   ],
+   [
+    "0x10252690",
+    1
+   ],
+   [
+    "0x10258570",
+    1
+   ],
+   [
+    "0x102692d0",
+    1
+   ],
+   [
+    "0x1026a510",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x102692d0 mov eax, dword ptr [ecx + 0x1ba8]",
+   "0x1026997e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x1026998e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x10269a0b cmp dword ptr [ecx + 0x1ba8], eax",
+   "0x10269a1a cmp dword ptr [ecx + 0x1ba8], eax",
+   "0x10269a7e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x10269a8e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x10269b0e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x10269b1e cmp dword ptr [edi + 0x1ba8], eax",
+   "0x1026a59e cmp dword ptr [esi + 0x1ba8], 0",
+   "0x1026a87e cmp dword ptr [esi + 0x1ba8], 0",
+   "0x1026b52c cmp dword ptr [esi + 0x1ba8], 0xa"
+  ],
+  "n_funcs": 11
+ },
+ "E_2810_TerrorPlayer": {
+  "total": 58,
+  "tainted": 6,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10257ce0",
+    38
+   ],
+   [
+    "0x1025be90",
+    5
+   ],
+   [
+    "0x101d96a0",
+    3
+   ],
+   [
+    "0x101d83e0",
+    2
+   ],
+   [
+    "0x101d8b00",
+    2
+   ],
+   [
+    "0x10257830",
+    2
+   ],
+   [
+    "0x10063820",
+    1
+   ],
+   [
+    "0x101d8cf0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x1006382f mov eax, dword ptr [eax + 0x2834]",
+   "0x101d83e6 mov ecx, dword ptr [esi + 0x2834]",
+   "0x101d841b cmp byte ptr [esi + 0x2838], 0",
+   "0x101d8b30 mov byte ptr [esi + 0x2838], 1",
+   "0x101d8b5b mov dword ptr [esi + 0x2834], eax",
+   "0x101d8e41 cmp dword ptr [ebx + 0x2834], 0",
+   "0x101d974e mov dword ptr [ebx + 0x283c], 0",
+   "0x101d9758 mov byte ptr [ebx + 0x2838], 0",
+   "0x101d97b2 mov dword ptr [ebx + 0x2834], 0",
+   "0x10257f35 movss xmm1, dword ptr [esi + 0x281c]",
+   "0x10257f40 movss dword ptr [esi + 0x2810], xmm0",
+   "0x10257f48 mov byte ptr [esi + 0x2814], 0"
+  ],
+  "n_funcs": 12
+ },
+ "E_28c8_TerrorPlayer": {
+  "total": 98,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10254810",
+    34
+   ],
+   [
+    "0x1025dd80",
+    23
+   ],
+   [
+    "0x1025be90",
+    17
+   ],
+   [
+    "0x10253620",
+    5
+   ],
+   [
+    "0x1025a150",
+    5
+   ],
+   [
+    "0x1025cbf0",
+    4
+   ],
+   [
+    "0x1025f5d0",
+    4
+   ],
+   [
+    "0x10253670",
+    2
+   ]
+  ],
+  "untainted_sample": [
+   "0x1025362a ucomiss xmm0, dword ptr [ecx + 0x2900]",
+   "0x1025363e ucomiss xmm1, dword ptr [ecx + 0x2904]",
+   "0x1025364d movss dword ptr [ecx + 0x2900], xmm0",
+   "0x10253655 fstp dword ptr [ecx + 0x2904]",
+   "0x10253664 fstp dword ptr [ecx + 0x2908]",
+   "0x1025369d fstp dword ptr [ecx + 0x2908]",
+   "0x102536b1 fstp dword ptr [ecx + 0x2908]",
+   "0x1025485e cmp dword ptr [esi + 0x28f8], 0",
+   "0x1025487e mov dword ptr [esi + 0x28f8], eax",
+   "0x1025488d mov ecx, dword ptr [esi + 0x28f8]",
+   "0x10254917 mov eax, dword ptr [esi + 0x28f8]",
+   "0x102549a1 mov ecx, dword ptr [esi + 0x28f8]"
+  ],
+  "n_funcs": 10
+ },
+ "S_ViewRender_userview": {
+  "total": 1251,
+  "tainted": 81,
+  "disp8": 966,
+  "funcs": [
+   [
+    "0x101d6d80",
+    160
+   ],
+   [
+    "0x100a8cb0",
+    119
+   ],
+   [
+    "0x101ba840",
+    109
+   ],
+   [
+    "0x101c81a0",
+    77
+   ],
+   [
+    "0x1022e5a0",
+    65
+   ],
+   [
+    "0x101bb820",
+    63
+   ],
+   [
+    "0x101c8cc0",
+    55
+   ],
+   [
+    "0x101d8cf0",
+    48
+   ]
+  ],
+  "untainted_sample": [
+   "0x100011df mov edx, dword ptr [edx + 4]",
+   "0x100011ff mov edx, dword ptr [edx + 0x14]",
+   "0x10001d88 mov edx, dword ptr [eax + 0x20]",
+   "0x10001d9c mov eax, dword ptr [esi + 0x20]",
+   "0x100340cb mov esi, dword ptr [ecx + 4]",
+   "0x100340e2 lea eax, [ecx + 8]",
+   "0x100413f5 cmp dword ptr [eax + 0x30], 0",
+   "0x10041446 mov edx, dword ptr [esi + 4]",
+   "0x10041449 mov eax, dword ptr [edx + 0x20]",
+   "0x1004144c lea ecx, [esi + 4]",
+   "0x10042cb0 lea eax, [ecx + 0xc4]",
+   "0x10042cee ucomiss xmm0, dword ptr [esi + 0xc4]"
+  ],
+  "n_funcs": 80
+ },
+ "S_ViewRender_41c": {
+  "total": 15,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x101ca070",
+    6
+   ],
+   [
+    "0x101ba080",
+    4
+   ],
+   [
+    "0x101d6d80",
+    4
+   ],
+   [
+    "0x1022e5a0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x101ba0ae mov byte ptr [esi + 0x41c], al",
+   "0x101ba0b4 movss dword ptr [esi + 0x420], xmm0",
+   "0x101ba0e7 mov byte ptr [esi + 0x424], al",
+   "0x101ba0ed movss dword ptr [esi + 0x428], xmm0",
+   "0x101ca0b4 movss xmm0, dword ptr [esi + ecx*8 + 0x420]",
+   "0x101ca0cb movss dword ptr [esi + ecx*8 + 0x420], xmm0",
+   "0x101ca0dd movss dword ptr [esi + ecx*8 + 0x420], xmm1",
+   "0x101ca0e6 mov byte ptr [esi + ecx*8 + 0x41c], 1",
+   "0x101d6fe8 cmp byte ptr [ebx + ecx*8 + 0x41c], 0",
+   "0x101d7005 movss xmm0, dword ptr [ebx + esi*8 + 0x420]",
+   "0x101d772d cmp byte ptr [ebx + ecx*8 + 0x41c], 0",
+   "0x101d778a mov byte ptr [ebx + ecx*8 + 0x41c], 0"
+  ],
+  "n_funcs": 4
+ },
+ "S_ViewRender_444": {
+  "total": 15,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x101ba080",
+    12
+   ],
+   [
+    "0x101d6d80",
+    2
+   ],
+   [
+    "0x101b9e80",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x101b9f6f lea edi, [esi + 0x448]",
+   "0x101ba0bf mov dword ptr [esi + 0x444], ecx",
+   "0x101ba0c5 mov dword ptr [esi + 0x448], ecx",
+   "0x101ba0cb mov byte ptr [esi + 0x44c], al",
+   "0x101ba0d1 movss dword ptr [esi + 0x450], xmm0",
+   "0x101ba0d9 movss dword ptr [esi + 0x454], xmm0",
+   "0x101ba0e1 mov dword ptr [esi + 0x458], eax",
+   "0x101ba0f5 mov dword ptr [esi + 0x45c], ecx",
+   "0x101ba0fb mov dword ptr [esi + 0x460], ecx",
+   "0x101ba108 mov byte ptr [esi + 0x464], al",
+   "0x101ba10e movss dword ptr [esi + 0x468], xmm0",
+   "0x101ba116 movss dword ptr [esi + 0x46c], xmm0"
+  ],
+  "n_funcs": 3
+ },
+ "S_Soundscape": {
+  "total": 47,
+  "tainted": 13,
+  "disp8": 28,
+  "funcs": [
+   [
+    "0x1009c420",
+    13
+   ],
+   [
+    "0x1009b980",
+    10
+   ],
+   [
+    "0x1009c0d0",
+    9
+   ],
+   [
+    "0x1009c6f0",
+    6
+   ],
+   [
+    "0x1009bc40",
+    2
+   ],
+   [
+    "0x1009c230",
+    2
+   ],
+   [
+    "0x1012cff0",
+    2
+   ],
+   [
+    "0x100204f0",
+    1
+   ]
+  ],
+  "untainted_sample": [
+   "0x1002052c mov edx, dword ptr [eax + 0x178]",
+   "0x1009b99f lea edi, [ebx + 0x30]",
+   "0x1009b9cb mov esi, dword ptr [edi + 0x7c]",
+   "0x1009b9e6 mov eax, dword ptr [edi + 0x70]",
+   "0x1009b9eb mov eax, dword ptr [eax + ebx + 0x34]",
+   "0x1009b9ef mov edx, dword ptr [edx + 0x40]",
+   "0x1009ba02 mov dword ptr [edi + 0x7c], eax",
+   "0x1009ba05 lea esi, [edi + 0x6c]",
+   "0x1009ba08 mov dword ptr [edi + 0x90], eax",
+   "0x1009ba21 cmp dword ptr [edi + 0x64], -1",
+   "0x1009ba25 lea esi, [edi + 0x64]",
+   "0x1009bb3f mov edx, dword ptr [eax + 0x12c]"
+  ],
+  "n_funcs": 10
+ },
+ "S_obj_10730218": {
+  "total": 140,
+  "tainted": 4,
+  "disp8": 136,
+  "funcs": [
+   [
+    "0x10095070",
+    38
+   ],
+   [
+    "0x10094520",
+    20
+   ],
+   [
+    "0x100947c0",
+    20
+   ],
+   [
+    "0x10094640",
+    14
+   ],
+   [
+    "0x10094eb0",
+    12
+   ],
+   [
+    "0x10094ac0",
+    9
+   ],
+   [
+    "0x10094b30",
+    9
+   ],
+   [
+    "0x100948e0",
+    8
+   ]
+  ],
+  "untainted_sample": [
+   "0x10094532 movss xmm0, dword ptr [eax + 0x10]",
+   "0x10094537 movss xmm1, dword ptr [eax + 0xc]",
+   "0x1009456d movss dword ptr [ecx + 0x74], xmm0",
+   "0x10094576 comiss xmm0, dword ptr [eax + 0xc]",
+   "0x1009457c movss xmm0, dword ptr [eax + 0x10]",
+   "0x1009458d movss dword ptr [ecx + 0x78], xmm0",
+   "0x10094596 comiss xmm0, dword ptr [eax + 0xc]",
+   "0x1009459c movss xmm0, dword ptr [eax + 0x10]",
+   "0x100945ae movss dword ptr [ecx + 0x7c], xmm0",
+   "0x100945b7 comiss xmm0, dword ptr [eax + 0xc]",
+   "0x100945bd movss xmm0, dword ptr [eax + 0x10]",
+   "0x100945cf movss dword ptr [ecx + 0x80], xmm0"
+  ],
+  "n_funcs": 11
+ },
+ "S_obj_10730218_2d44": {
+  "total": 2,
+  "tainted": 2,
+  "disp8": 0,
+  "funcs": [
+   [
+    "0x10094c80",
+    1
+   ],
+   [
+    "0x10094eb0",
+    1
+   ]
+  ],
+  "untainted_sample": [],
+  "n_funcs": 2
+ }
+}

@@ -1,0 +1,309 @@
+{
+ "0x764": {
+  "name": "BP fade target(b)",
+  "sites": [
+   [
+    "0x1006dbf3",
+    "cmp byte ptr [ecx + esi + 0x764], al"
+   ],
+   [
+    "0x1006dc12",
+    "mov byte ptr [ecx + esi + 0x764], al"
+   ],
+   [
+    "0x1006dd9d",
+    "mov dl, byte ptr [ecx + esi + 0x764]"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20"
+  ]
+ },
+ "0x768": {
+  "name": "BP fade alpha(f)",
+  "sites": [
+   [
+    "0x1006dc19",
+    "movss xmm0, dword ptr [esi + ecx*4 + 0x768]"
+   ],
+   [
+    "0x1006dd05",
+    "movss dword ptr [esi + ecx*4 + 0x768], xmm1"
+   ],
+   [
+    "0x1006de2f",
+    "movss dword ptr [esi + ecx*4 + 0x768], xmm1"
+   ],
+   [
+    "0x1006de52",
+    "movss xmm0, dword ptr [esi + ecx*4 + 0x768]"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20"
+  ]
+ },
+ "0x770": {
+  "name": "BP fading(b)",
+  "sites": [
+   [
+    "0x1006dc0b",
+    "mov byte ptr [ecx + esi + 0x770], al"
+   ],
+   [
+    "0x1006dc46",
+    "mov al, byte ptr [ecx + esi + 0x770]"
+   ],
+   [
+    "0x1006dca4",
+    "cmp byte ptr [ecx + esi + 0x770], 0"
+   ],
+   [
+    "0x1006ddba",
+    "cmp byte ptr [ecx + esi + 0x770], 0"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20"
+  ]
+ },
+ "0x774": {
+  "name": "BP fade start(f)",
+  "sites": [
+   [
+    "0x1006dc22",
+    "movss dword ptr [esi + ecx*4 + 0x774], xmm0"
+   ],
+   [
+    "0x1006dcf0",
+    "movss xmm2, dword ptr [esi + ecx*4 + 0x774]"
+   ],
+   [
+    "0x1006de1a",
+    "movss xmm2, dword ptr [esi + ecx*4 + 0x774]"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20"
+  ]
+ },
+ "0x77c": {
+  "name": "BP fade t0(f)",
+  "sites": [
+   [
+    "0x1006dc8a",
+    "fstp dword ptr [esi + ecx*4 + 0x77c]"
+   ],
+   [
+    "0x1006dcd1",
+    "subss xmm0, dword ptr [esi + ecx*4 + 0x77c]"
+   ],
+   [
+    "0x1006ddfb",
+    "subss xmm0, dword ptr [esi + ecx*4 + 0x77c]"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20"
+  ]
+ },
+ "0x784": {
+  "name": "BP fade dur(f)",
+  "sites": [
+   [
+    "0x1006dc9b",
+    "movss dword ptr [esi + ecx*4 + 0x784], xmm3"
+   ],
+   [
+    "0x1006ddd4",
+    "movss xmm2, dword ptr [esi + ecx*4 + 0x784]"
+   ],
+   [
+    "0x1007a0df",
+    "cmp cl, byte ptr [edx + eax + 0x784]"
+   ]
+  ],
+  "funcs": [
+   "0x1006dbc0",
+   "0x1006dd20",
+   "0x10079e80"
+  ]
+ },
+ "0xccc": {
+  "name": "Witch framestamp2",
+  "sites": [
+   [
+    "0x10317bd8",
+    "mov dword ptr [esi + eax*4 + 0xccc], edx"
+   ]
+  ],
+  "funcs": [
+   "0x10317bb0"
+  ]
+ },
+ "0x1300": {
+  "name": "Witch framestamp",
+  "sites": [
+   [
+    "0x10317b20",
+    "mov dword ptr [esi + eax*4 + 0x1300], edx"
+   ]
+  ],
+  "funcs": [
+   "0x10317af0"
+  ]
+ },
+ "0x1304": {
+  "name": "Inf framestamp",
+  "sites": [
+   [
+    "0x1026ed33",
+    "mov eax, dword ptr [esi + eax*4 + 0x1304]"
+   ]
+  ],
+  "funcs": [
+   "0x1026ed20"
+  ]
+ },
+ "0x14d8": {
+  "name": "BP flashlight(b)",
+  "sites": [
+   [
+    "0x10067b17",
+    "cmp byte ptr [eax + ebx + 0x14d8], 0"
+   ],
+   [
+    "0x10067b74",
+    "mov byte ptr [eax + ebx + 0x14d8], 0"
+   ],
+   [
+    "0x10068e7d",
+    "cmp byte ptr [eax + edi + 0x14d8], 0"
+   ],
+   [
+    "0x10068ed4",
+    "mov byte ptr [ecx + edi + 0x14d8], 0"
+   ],
+   [
+    "0x10069035",
+    "cmp byte ptr [ecx + edi + 0x14d8], 0"
+   ],
+   [
+    "0x100690b6",
+    "mov byte ptr [edx + edi + 0x14d8], 1"
+   ],
+   [
+    "0x1006962e",
+    "cmp byte ptr [esi + ebx + 0x14d8], 0"
+   ],
+   [
+    "0x10069692",
+    "mov byte ptr [esi + ebx + 0x14d8], 0"
+   ]
+  ],
+  "funcs": [
+   "0x10067b00",
+   "0x10068e10",
+   "0x100695a0"
+  ]
+ },
+ "0x1574": {
+  "name": "TP framestamp",
+  "sites": [
+   [
+    "0x102526e8",
+    "mov dword ptr [esi + eax*4 + 0x1574], edx"
+   ]
+  ],
+  "funcs": [
+   "0x102526c0"
+  ]
+ },
+ "0x194c": {
+  "name": "TP near-flag(b)",
+  "sites": [
+   [
+    "0x10222f2a",
+    "mov al, byte ptr [ebx + esi + 0x194c]"
+   ],
+   [
+    "0x10222f36",
+    "mov byte ptr [ebx + esi + 0x194c], 1"
+   ],
+   [
+    "0x10222fae",
+    "mov byte ptr [ebx + esi + 0x194c], 0"
+   ],
+   [
+    "0x10222fb9",
+    "cmp dl, byte ptr [ebx + esi + 0x194c]"
+   ]
+  ],
+  "funcs": [
+   "0x10222f10"
+  ]
+ },
+ "0x1ba8": {
+  "name": "TP framestamp2",
+  "sites": [
+   [
+    "0x102585aa",
+    "mov dword ptr [edi + eax*4 + 0x1ba8], ebx"
+   ]
+  ],
+  "funcs": [
+   "0x10258570"
+  ]
+ },
+ "0x1bac": {
+  "name": "TP framestamp3",
+  "sites": [
+   [
+    "0x102526a3",
+    "mov eax, dword ptr [esi + eax*4 + 0x1bac]"
+   ]
+  ],
+  "funcs": [
+   "0x10252690"
+  ]
+ },
+ "0x2810": {
+  "name": "TP label(0x18)",
+  "sites": [
+   [
+    "0x10257d73",
+    "movss xmm0, dword ptr [edi + ecx*8 + 0x2810]"
+   ],
+   [
+    "0x102c61ab",
+    "mulss xmm0, dword ptr [esi + ecx*8 + 0x2810]"
+   ]
+  ],
+  "funcs": [
+   "0x10257ce0",
+   "0x102c5dd0"
+  ]
+ },
+ "0x2814": {
+  "name": "TP label flag",
+  "sites": [
+   [
+    "0x10252406",
+    "mov al, byte ptr [esi + eax*8 + 0x2814]"
+   ],
+   [
+    "0x10252609",
+    "cmp byte ptr [esi + ecx*8 + 0x2814], 0"
+   ]
+  ],
+  "funcs": [
+   "0x102523f0",
+   "0x102525c0"
+  ]
+ }
+}

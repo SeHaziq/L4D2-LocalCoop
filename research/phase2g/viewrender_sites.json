@@ -1,0 +1,237 @@
+{
+ "0x101ba210": {
+  "cls": [
+   "CCSViewRender::vf12"
+  ],
+  "getactive": 1,
+  "sites": [
+   [
+    "0x101ba22e",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101ba840": {
+  "cls": [],
+  "getactive": 3,
+  "sites": [
+   [
+    "0x101ba887",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101baa17",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101baff0": {
+  "cls": [
+   "CCSViewRender::vf4"
+  ],
+  "getactive": 1,
+  "sites": [
+   [
+    "0x101bb1d7",
+    "imul ecx, ecx, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101bb230": {
+  "cls": [],
+  "getactive": 15,
+  "sites": [
+   [
+    "0x101bb249",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb264",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb27e",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb2d2",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb308",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb338",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb365",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb392",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb3b3",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb3d2",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb405",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb41f",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb439",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb46f",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb489",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101bb520": {
+  "cls": [
+   "CCSViewRender::vf23"
+  ],
+  "getactive": 2,
+  "sites": [
+   [
+    "0x101bb5d8",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb625",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101bb820": {
+  "cls": [
+   "CCSViewRender::vf5"
+  ],
+  "getactive": 3,
+  "sites": [
+   [
+    "0x101bb9ee",
+    "imul eax, eax, 0xd0",
+    "scale"
+   ],
+   [
+    "0x101bb9fa",
+    "imul ebx, ebx, 0xd0",
+    "scale"
+   ]
+  ]
+ },
+ "0x101ca070": {
+  "cls": [
+   "CCSViewRender::vf31"
+  ],
+  "getactive": 1,
+  "sites": [
+   [
+    "0x101ca099",
+    "movss dword ptr [esi + ecx*8 + 0x420], xmm0",
+    "indexed-access"
+   ],
+   [
+    "0x101ca0a2",
+    "mov byte ptr [esi + ecx*8 + 0x41c], 0",
+    "indexed-access"
+   ],
+   [
+    "0x101ca0b4",
+    "movss xmm0, dword ptr [esi + ecx*8 + 0x420]",
+    "indexed-access"
+   ],
+   [
+    "0x101ca0cb",
+    "movss dword ptr [esi + ecx*8 + 0x420], xmm0",
+    "indexed-access"
+   ],
+   [
+    "0x101ca0dd",
+    "movss dword ptr [esi + ecx*8 + 0x420], xmm1",
+    "indexed-access"
+   ],
+   [
+    "0x101ca0e6",
+    "mov byte ptr [esi + ecx*8 + 0x41c], 1",
+    "indexed-access"
+   ]
+  ]
+ },
+ "0x101d6d80": {
+  "cls": [
+   "CCSViewRender::vf6"
+  ],
+  "getactive": 4,
+  "sites": [
+   [
+    "0x101d6fe8",
+    "cmp byte ptr [ebx + ecx*8 + 0x41c], 0",
+    "indexed-access"
+   ],
+   [
+    "0x101d7005",
+    "movss xmm0, dword ptr [ebx + esi*8 + 0x420]",
+    "indexed-access"
+   ],
+   [
+    "0x101d7170",
+    "lea eax, [ebx + eax*8 + 0x444]",
+    "indexed-access"
+   ],
+   [
+    "0x101d7347",
+    "lea edx, [ebx + ecx*8 + 0x444]",
+    "indexed-access"
+   ],
+   [
+    "0x101d772d",
+    "cmp byte ptr [ebx + ecx*8 + 0x41c], 0",
+    "indexed-access"
+   ],
+   [
+    "0x101d778a",
+    "mov byte ptr [ebx + ecx*8 + 0x41c], 0",
+    "indexed-access"
+   ]
+  ]
+ }
+}

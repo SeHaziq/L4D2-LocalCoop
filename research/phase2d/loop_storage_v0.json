@@ -1,0 +1,1752 @@
+[
+ {
+  "bound_insn": "0x10002974",
+  "func": "0x100028c0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10004812",
+  "func": "0x100045b0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x10004640",
+    "cmp byte ptr [ebx + eax + 0x2b6], 0",
+    "MEMBER"
+   ],
+   [
+    "0x1000466a",
+    "mov eax, dword ptr [edi + 4] (step 0x1c, init: lea edi, [ebx + 0x40])",
+    "MEMBER"
+   ],
+   [
+    "0x10004673",
+    "mov eax, dword ptr [ebx + 0x40] (step 0xc, init: lea ebx, [ebx])",
+    "MEMBER"
+   ],
+   [
+    "0x10004697",
+    "mov edx, dword ptr [ebx + 0xc] (step 0xc, init: lea ebx, [ebx])",
+    "MEMBER"
+   ],
+   [
+    "0x100046a8",
+    "mov edi, dword ptr [esi] (step 0x14, init: lea esi, [ebx + 0xd4])",
+    "MEMBER"
+   ],
+   [
+    "0x100046aa",
+    "mov eax, dword ptr [esi - 8] (step 0x14, init: lea esi, [ebx + 0xd4])",
+    "MEMBER"
+   ],
+   [
+    "0x100046ad",
+    "lea ecx, [edi + 1] (step 0x1c, init: lea edi, [ebx + 0x40])",
+    "MEMBER"
+   ],
+   [
+    "0x100046ba",
+    "lea ecx, [esi - 0xc] (step 0x14, init: lea esi, [ebx + 0xd4])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1001f00f",
+  "func": "0x1001efe0",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1002088a",
+  "func": "0x10020750",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10020be9",
+  "func": "0x10020b20",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1005021f",
+  "func": "0x1004ff60",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100679fc",
+  "func": "0x10067940",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1006969d",
+  "func": "0x100695a0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall",
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED",
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x10069610",
+    "mov ecx, dword ptr [ebx*4 + 0x10726bd8]",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x1006961b",
+    "mov dword ptr [ebx*4 + 0x10726bd8], edi",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x1006962e",
+    "cmp byte ptr [esi + ebx + 0x14d8], 0",
+    "MEMBER"
+   ],
+   [
+    "0x10069692",
+    "mov byte ptr [esi + ebx + 0x14d8], 0",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1007f215",
+  "func": "0x1007f170",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1007f788",
+  "func": "0x1007f520",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1007f861",
+  "func": "0x1007f520",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1007ff12",
+  "func": "0x1007fc90",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x1007fec6",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ],
+   [
+    "0x1007feec",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1007ffa2",
+  "func": "0x1007fc90",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x1007ff56",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ],
+   [
+    "0x1007ff7c",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x10080032",
+  "func": "0x1007ffc0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x1007ffe6",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ],
+   [
+    "0x1008000c",
+    "mov eax, dword ptr [ecx] (step 0x1072cec0, init: mov ecx, dword ptr [ebp - 4])",
+    "STACK"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x100825ef",
+  "func": "0x10082580",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "GLOBAL_UNCOVERED"
+  ],
+  "accesses": [
+   [
+    "0x100825a8",
+    "mov edx, dword ptr [eax + 0x1f8] (step 0x1072cec0, init: mov eax, dword ptr [0x1071ac70])",
+    "GLOBAL_UNCOVERED"
+   ],
+   [
+    "0x100825ce",
+    "mov edx, dword ptr [eax + 0x1f8] (step 0x1072cec0, init: mov eax, dword ptr [0x1071ac70])",
+    "GLOBAL_UNCOVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1009b953",
+  "func": "0x1009b7e0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1009b896",
+    "cmp dword ptr [esi + 0x6c], 0 (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b89a",
+    "lea edi, [esi + 0x6c] (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b89f",
+    "mov eax, dword ptr [esi] (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b8ae",
+    "cmp dword ptr [esi + 0x64], -1 (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b8b2",
+    "lea edi, [esi + 0x64] (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b8b7",
+    "mov eax, dword ptr [esi] (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b8c8",
+    "mov dword ptr [esi + 0x7c], ecx (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b8cb",
+    "cmp dword ptr [esi + 0x78], ecx (step 0xa8, init: lea esi, [ecx + 0x30])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1009ba4e",
+  "func": "0x1009b980",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1009b9cb",
+    "mov esi, dword ptr [edi + 0x7c] (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009b9e6",
+    "mov eax, dword ptr [edi + 0x70] (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba02",
+    "mov dword ptr [edi + 0x7c], eax (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba05",
+    "lea esi, [edi + 0x6c] (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba08",
+    "mov dword ptr [edi + 0x90], eax (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba12",
+    "mov eax, dword ptr [edi] (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba21",
+    "cmp dword ptr [edi + 0x64], -1 (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ],
+   [
+    "0x1009ba25",
+    "lea esi, [edi + 0x64] (step 0xa8, init: lea edi, [ebx + 0x30])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1009bc9b",
+  "func": "0x1009bc40",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1009bc89",
+    "mov dword ptr [edi], 0 (step 0xa8, init: mov edi, edi)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x100a9bdf",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100a9d66",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100a9f05",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa0b5",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa262",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa368",
+  "func": "0x100a9a10",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa541",
+  "func": "0x100aa430",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa891",
+  "func": "0x100aa780",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aa9bc",
+  "func": "0x100aa8b0",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aae7e",
+  "func": "0x100aad90",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100aafe6",
+  "func": "0x100aad90",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100ab149",
+  "func": "0x100aad90",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100ab29e",
+  "func": "0x100ab170",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b15cf",
+  "func": "0x100b14e0",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b16d1",
+  "func": "0x100b14e0",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b17ce",
+  "func": "0x100b14e0",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b19f3",
+  "func": "0x100b1870",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b2503",
+  "func": "0x100b2360",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b26a5",
+  "func": "0x100b2360",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100b2867",
+  "func": "0x100b2360",
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100c2c31",
+  "func": "0x100c2b90",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100d036c",
+  "func": "0x100d0300",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x100dae8a",
+  "func": "0x100da4f0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x100dade0",
+    "movss xmm0, dword ptr [ebp + edx*4 - 0x1b8]",
+    "STACK"
+   ],
+   [
+    "0x100dadee",
+    "movss xmm1, dword ptr [ebp + edx*4 - 0x18c]",
+    "STACK"
+   ],
+   [
+    "0x100dae05",
+    "comiss xmm2, dword ptr [ebp + edx*4 - 0x18c]",
+    "STACK"
+   ],
+   [
+    "0x100dae18",
+    "movss xmm3, dword ptr [ebp + edx*4 - 0x18c]",
+    "STACK"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x100db874",
+  "func": "0x100db790",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10130031",
+  "func": "0x1012fdb0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED",
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1012fe03",
+    "mov dword ptr [esi + 0x38], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe06",
+    "mov dword ptr [esi + 0x3c], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe09",
+    "mov dword ptr [esi + 0x44], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe0c",
+    "mov dword ptr [esi + 0x48], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe0f",
+    "mov dword ptr [esi + 0x50], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe12",
+    "mov dword ptr [esi + 0x54], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe15",
+    "mov dword ptr [esi + 0x5c], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1012fe18",
+    "mov dword ptr [esi + 0x60], eax (step 0x70, init: ?)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x10134cb3",
+  "func": "0x10134c50",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10134d90",
+  "func": "0x10134ce0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10134f52",
+  "func": "0x10134ec0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10135590",
+  "func": "0x10135520",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1015db56",
+  "func": "0x1015db30",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x1015db40",
+    "mov eax, dword ptr [esi*8 + 0x106d7fe8]",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1017b9ac",
+  "func": "0x1017b950",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1017de61",
+  "func": "0x1017de30",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1017ff49",
+  "func": "0x1017ff20",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1018006c",
+  "func": "0x1017ff60",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1017ff8f",
+    "mov ecx, dword ptr [ecx + 0xc] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1017ffef",
+    "lea ecx, [ecx + esi*4] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x10180003",
+    "lea eax, [ecx + esi*4] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x10180035",
+    "mov ecx, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x10180037",
+    "mov edx, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x10180059",
+    "mov ecx, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x1018005b",
+    "mov edx, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1018025d",
+  "func": "0x10180190",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10190f50",
+  "func": "0x10190da0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b22ac",
+  "func": "0x101b2250",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b28e4",
+  "func": "0x101b2860",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b29ed",
+  "func": "0x101b2950",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b2a58",
+  "func": "0x101b2950",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b2c1b",
+  "func": "0x101b2bf0",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b33ab",
+  "func": "0x101b3300",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b351b",
+  "func": "0x101b3450",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b37cd",
+  "func": "0x101b3710",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask",
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x101b37aa",
+    "mov ecx, dword ptr [edx + esi*4]",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x101b39f0",
+  "func": "0x101b3710",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b3b1f",
+  "func": "0x101b3710",
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101b3c1c",
+  "func": "0x101b3b50",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101d8bd9",
+  "func": "0x101d8b00",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101dd39a",
+  "func": "0x101dce30",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x101eff86",
+  "func": "0x101efea0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED",
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x101efec0",
+    "cmp dword ptr [esi*4 + 0x107a7a78], 0",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x101efed4",
+    "mov eax, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101eff10",
+    "mov dword ptr [esi*4 + 0x107a7a78], eax",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x101eff25",
+    "mov ecx, dword ptr [esi*4 + 0x107a7a78]",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x101eff31",
+    "mov ecx, dword ptr [esi*4 + 0x107a7a78]",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x101eff38",
+    "mov eax, dword ptr [ecx] (step 0x4, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101eff46",
+    "mov ecx, dword ptr [esi*4 + 0x107a7a78]",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x101eff52",
+    "mov edx, dword ptr [ecx + 4] (step 0x4, init: ?)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x101faa1e",
+  "func": "0x101fa990",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10227168",
+  "func": "0x102270e0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1022855b",
+  "func": "0x10228500",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x1022854e",
+    "mov dword ptr [esi*4 + 0x107b1b8c], eax",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x102285ff",
+  "func": "0x10228590",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10228c5f",
+  "func": "0x10228bf0",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x102307a0",
+  "func": "0x10230760",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x10230798",
+    "mov dword ptr [esi*4 + 0x107b46a0], eax",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1024bff4",
+  "func": "0x1024bf90",
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1025f671",
+  "func": "0x1025f5d0",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x1026103c",
+  "func": "0x10260fa0",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1026102b",
+    "movss dword ptr [ebx - 4], xmm0 (step 0x18, init: lea ebx, [esi + 0x2814])",
+    "MEMBER"
+   ],
+   [
+    "0x10261030",
+    "mov byte ptr [ebx], 0 (step 0x18, init: lea ebx, [esi + 0x2814])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x102c7472",
+  "func": "0x102c7410",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER",
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x102c7430",
+    "mov edx, dword ptr [ebp + edi*4 - 8]",
+    "STACK"
+   ],
+   [
+    "0x102c7434",
+    "mov dword ptr [esi], 0 (step 0x14, init: lea esi, [ecx + 0x1d0])",
+    "MEMBER"
+   ],
+   [
+    "0x102c7440",
+    "mov eax, dword ptr [ecx] (step 0x2, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x102c744e",
+    "lea ebx, [ecx + 2] (step 0x2, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x102c7451",
+    "mov dx, word ptr [ecx] (step 0x2, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x102c7463",
+    "mov ecx, dword ptr [esi] (step 0x14, init: lea esi, [ecx + 0x1d0])",
+    "MEMBER"
+   ],
+   [
+    "0x102c7466",
+    "lea ecx, [esi - 0xc] (step 0x14, init: lea esi, [ecx + 0x1d0])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x102f730e",
+  "func": "0x102f7220",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER",
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x102f7260",
+    "movss xmm2, dword ptr [edi + 8] (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ],
+   [
+    "0x102f7265",
+    "movss xmm1, dword ptr [edi] (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ],
+   [
+    "0x102f727a",
+    "movss xmm0, dword ptr [ebp + edx*4 - 0x14]",
+    "STACK"
+   ],
+   [
+    "0x102f7293",
+    "movss dword ptr [edi], xmm0 (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ],
+   [
+    "0x102f72a5",
+    "movss dword ptr [edi], xmm1 (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ],
+   [
+    "0x102f72ba",
+    "movss xmm0, dword ptr [edi] (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ],
+   [
+    "0x102f72be",
+    "mov ebx, dword ptr [edi + 0x10] (step 0x4, init: mov edi, edi)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1031779f",
+  "func": "0x103176c0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall",
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x10317754",
+    "mov dword ptr [ebx + edi*4 + 0xa28], eax",
+    "MEMBER"
+   ],
+   [
+    "0x10317762",
+    "cmp byte ptr [eax + 0x119c], 0 (step 0x11a0, init: mov eax, dword ptr [edx + 0x24c])",
+    "MEMBER"
+   ],
+   [
+    "0x10317771",
+    "lea edx, [eax + 0x11e0] (step 0x11a0, init: mov eax, dword ptr [edx + 0x24c])",
+    "MEMBER"
+   ],
+   [
+    "0x1031777b",
+    "lea edx, [eax + 0x11c4] (step 0x11a0, init: mov eax, dword ptr [edx + 0x24c])",
+    "MEMBER"
+   ],
+   [
+    "0x10317782",
+    "lea ecx, [eax + 0x11b8] (step 0x11a0, init: mov eax, dword ptr [edx + 0x24c])",
+    "MEMBER"
+   ],
+   [
+    "0x10317789",
+    "lea edx, [eax + 0x11ac] (step 0x11a0, init: mov eax, dword ptr [edx + 0x24c])",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x10325a16",
+  "func": "0x10325670",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "STACK"
+  ],
+  "accesses": [
+   [
+    "0x10325a0b",
+    "mov cl, byte ptr [esp + eax*4 + 0x250]",
+    "STACK"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1032d818",
+  "func": "0x1032d130",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10330d1b",
+  "func": "0x103304a0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x10330b02",
+    "lea eax, [edx*8]",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1035689a",
+  "func": "0x10355f70",
+  "category": "SPLIT_WEAK",
+  "evidence": [
+   "slotcall"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10134008",
+  "func": "0x10133f60",
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x1075affc"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x10133fa5",
+    "mov dword ptr [eax - 0x14], edx (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fa8",
+    "mov dword ptr [eax - 0x10], ebx (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fab",
+    "mov dword ptr [eax - 0xc], ebx (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fae",
+    "movss dword ptr [eax - 8], xmm0 (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fb3",
+    "movss dword ptr [eax - 4], xmm0 (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fb8",
+    "movss dword ptr [eax], xmm0 (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fbc",
+    "movss dword ptr [eax + 4], xmm0 (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10133fc1",
+    "movss dword ptr [eax + 8], xmm0 (step 0x58, init: mov eax, 0x1075affc)",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x101ef889",
+  "func": "0x101ef7e0",
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107a7a78"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x101ef847",
+    "mov edx, dword ptr [eax - 4] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef851",
+    "mov ecx, dword ptr [eax + 4] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef858",
+    "mov edx, dword ptr [eax] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef85c",
+    "mov ecx, dword ptr [eax] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef862",
+    "mov edx, dword ptr [eax + 4] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef872",
+    "mov ecx, dword ptr [eax] (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef881",
+    "mov dword ptr [eax + 4], ebx (step 0xc, init: ?)",
+    "MEMBER"
+   ],
+   [
+    "0x101ef884",
+    "mov dword ptr [eax], ebx (step 0xc, init: ?)",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x1030bc1a",
+  "func": "0x1030bc00",
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "storage": [
+   "MEMBER"
+  ],
+  "accesses": [
+   [
+    "0x1030bc10",
+    "cmp dword ptr [ecx + eax*4 + 0xcf0], 0",
+    "MEMBER"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x104ffb8d",
+  "func": "0x104f2d65",
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x10757740"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ },
+ {
+  "bound_insn": "0x10506f67",
+  "func": "0x104f2d65",
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107a2cec"
+  ],
+  "storage": [
+   "GLOBAL_COVERED"
+  ],
+  "accesses": [
+   [
+    "0x10506f40",
+    "mov dword ptr [eax - 0xc], 0x1058a970 (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f47",
+    "mov dword ptr [eax - 8], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f4a",
+    "mov dword ptr [eax - 4], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f4d",
+    "mov dword ptr [eax], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f4f",
+    "mov dword ptr [eax + 4], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f52",
+    "mov dword ptr [eax + 8], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f55",
+    "mov dword ptr [eax + 0xc], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ],
+   [
+    "0x10506f58",
+    "mov dword ptr [eax + 0x10], ecx (step 0x50, init: mov eax, 0x107a2cec)",
+    "GLOBAL_COVERED"
+   ]
+  ]
+ },
+ {
+  "bound_insn": "0x10512d3d",
+  "func": "0x1050d0b8",
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107c3240"
+  ],
+  "storage": [
+   "NONE"
+  ],
+  "accesses": []
+ }
+]

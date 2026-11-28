@@ -1,0 +1,431 @@
+===== CCSInput::vf0 Init_All 0x10134a20
+  10134a20 push ebp
+  10134a21 mov ebp, esp
+  10134a23 sub esp, 0xc
+  10134a26 push ebx
+  10134a27 push esi
+  10134a28 mov esi, ecx
+  10134a2a lea eax, [esi + 0xf0]
+  10134a30 push edi
+  10134a31 mov dword ptr [ebp - 4], eax
+  10134a34 mov dword ptr [ebp - 8], 2
+  10134a3b xor ebx, ebx
+  10134a3d lea ecx, [ecx]
+  10134a40 push 0x3394
+  10134a45 call 0x100011d0
+  10134a4a add esp, 4
+  10134a4d cmp eax, ebx
+  10134a4f je 0x10134ae1
+  10134a55 xorps xmm0, xmm0
+  10134a58 mov dword ptr [eax], 0x96
+  10134a5e add eax, 4
+  10134a61 mov ecx, eax
+  10134a63 mov dword ptr [ebp - 0xc], eax
+  10134a66 mov edx, 0x95
+  10134a6b lea eax, [ecx + 0x14]
+  10134a6e mov edi, edi
+  10134a70 mov dword ptr [ecx], 0x105480e0
+  10134a76 mov dword ptr [eax - 0x10], ebx
+  10134a79 mov dword ptr [eax - 0xc], ebx
+  10134a7c movss dword ptr [eax - 8], xmm0
+  10134a81 movss dword ptr [eax - 4], xmm0
+  10134a86 movss dword ptr [eax], xmm0
+  10134a8a movss dword ptr [eax + 4], xmm0
+  10134a8f movss dword ptr [eax + 8], xmm0
+  10134a94 movss dword ptr [eax + 0xc], xmm0
+  10134a99 mov dword ptr [eax + 0x10], ebx
+  10134a9c mov byte ptr [eax + 0x14], bl
+  10134a9f mov dword ptr [eax + 0x18], ebx
+  10134aa2 mov dword ptr [eax + 0x1c], ebx
+  10134aa5 mov dword ptr [eax + 0x20], ebx
+  10134aa8 mov byte ptr [eax + 0x28], bl
+  10134aab xor edi, edi
+  10134aad mov word ptr [eax + 0x24], di
+  10134ab1 mov word ptr [eax + 0x26], di
+  10134ab5 movss dword ptr [eax + 0x2c], xmm0
+  10134aba movss dword ptr [eax + 0x30], xmm0
+  10134abf movss dword ptr [eax + 0x34], xmm0
+  10134ac4 movss dword ptr [eax + 0x38], xmm0
+  10134ac9 movss dword ptr [eax + 0x3c], xmm0
+  10134ace movss dword ptr [eax + 0x40], xmm0
+  10134ad3 add ecx, 0x58
+  10134ad6 add eax, 0x58
+  10134ad9 dec edx
+  10134ada jns 0x10134a70
+  10134adc mov eax, dword ptr [ebp - 0xc]
+  10134adf jmp 0x10134ae3
+  10134ae1 xor eax, eax
+  10134ae3 mov ecx, dword ptr [ebp - 4]
+  10134ae6 push 0x35ec
+  10134aeb mov dword ptr [ecx - 4], eax
+  10134aee call 0x100011d0
+  10134af3 add esp, 4
+  10134af6 cmp eax, ebx
+  10134af8 je 0x10134b91
+  10134afe xorps xmm0, xmm0
+  10134b01 mov dword ptr [eax], 0x96
+  10134b07 add eax, 4
+  10134b0a mov ecx, eax
+  10134b0c mov dword ptr [ebp - 0xc], eax
+  10134b0f mov edx, 0x95
+  10134b14 lea eax, [ecx + 0x14]
+  10134b17 jmp 0x10134b20
+  10134b19 lea esp, [esp]
+  10134b20 mov dword ptr [ecx], 0x105480e0
+  10134b26 mov dword ptr [eax - 0x10], ebx
+  10134b29 mov dword ptr [eax - 0xc], ebx
+  10134b2c movss dword ptr [eax - 8], xmm0
+  10134b31 movss dword ptr [eax - 4], xmm0
+  10134b36 movss dword ptr [eax], xmm0
+  10134b3a movss dword ptr [eax + 4], xmm0
+  10134b3f movss dword ptr [eax + 8], xmm0
+  10134b44 movss dword ptr [eax + 0xc], xmm0
+  10134b49 mov dword ptr [eax + 0x10], ebx
+  10134b4c mov byte ptr [eax + 0x14], bl
+  10134b4f mov dword ptr [eax + 0x18], ebx
+  10134b52 mov dword ptr [eax + 0x1c], ebx
+  10134b55 mov dword ptr [eax + 0x20], ebx
+  10134b58 mov byte ptr [eax + 0x28], bl
+  10134b5b xor edi, edi
+  10134b5d mov word ptr [eax + 0x24], di
+  10134b61 mov word ptr [eax + 0x26], di
+  10134b65 movss dword ptr [eax + 0x2c], xmm0
+  10134b6a movss dword ptr [eax + 0x30], xmm0
+  10134b6f movss dword ptr [eax + 0x34], xmm0
+  10134b74 movss dword ptr [eax + 0x38], xmm0
+  10134b79 movss dword ptr [eax + 0x3c], xmm0
+  10134b7e movss dword ptr [eax + 0x40], xmm0
+  10134b83 add ecx, 0x5c
+  10134b86 add eax, 0x5c
+  10134b89 dec edx
+  10134b8a jns 0x10134b20
+  10134b8c mov eax, dword ptr [ebp - 0xc]
+  10134b8f jmp 0x10134b93
+  10134b91 xor eax, eax
+  10134b93 mov ecx, dword ptr [ebp - 4]
+  10134b96 mov dword ptr [ecx], eax
+  10134b98 add ecx, 0xcc
+  10134b9e dec dword ptr [ebp - 8]
+  10134ba1 mov dword ptr [ebp - 4], ecx
+  10134ba4 jne 0x10134a40
+  10134baa push 0xc
+  10134bac lea edx, [esi + 0x14]
+  10134baf push ebx
+  10134bb0 push edx
+  10134bb1 mov byte ptr [esi + 0x10], bl
+  10134bb4 mov word ptr [esi + 5], bx
+  10134bb8 call 0x103d16c0
+  10134bbd push 0xc
+  10134bbf lea edi, [esi + 0x20]
+  10134bc2 push ebx
+  10134bc3 push edi
+  10134bc4 call 0x103d16c0
+  10134bc9 push 3
+  10134bcb lea eax, [esi + 0x2c]
+  10134bce push ebx
+  10134bcf push eax
+  10134bd0 call 0x103d16c0
+  10134bd5 add esp, 0x24
+  10134bd8 mov ecx, esi
+  10134bda mov dword ptr [edi], ebx
+  10134bdc mov dword ptr [esi + 0x24], ebx
+  10134bdf mov dword ptr [esi + 0x28], 1
+  10134be6 mov byte ptr [esi + 0x2f], bl
+  10134be9 mov word ptr [esi + 7], bx
+  10134bed mov dword ptr [esi + 0xc], ebx
+  10134bf0 call 0x10134ec0
+  10134bf5 mov ecx, esi
+  10134bf7 call 0x101310a0
+  10134bfc mov edx, dword ptr [esi]
+  10134bfe mov eax, dword ptr [edx + 0xc8]
+  10134c04 mov ecx, esi
+  10134c06 call eax
+  10134c08 mov ecx, esi
+  10134c0a call 0x10136c70
+  10134c0f pop edi
+  10134c10 pop esi
+  10134c11 pop ebx
+  10134c12 mov esp, ebp
+  10134c14 pop ebp
+  10134c15 ret 
+  10134c16 int3 
+===== CCSInput::vf1 Shutdown_All 0x10134970
+  10134970 push ebx
+  10134971 push esi
+  10134972 mov esi, ecx
+  10134974 mov eax, dword ptr [esi]
+  10134976 mov edx, dword ptr [eax + 0x58]
+  10134979 push edi
+  1013497a call edx
+  1013497c mov eax, dword ptr [esi + 0x30]
+  1013497f test eax, eax
+  10134981 je 0x10134995
+  10134983 mov edi, dword ptr [eax + 0x24]
+  10134986 push eax
+  10134987 call 0x100011f0
+  1013498c add esp, 4
+  1013498f mov eax, edi
+  10134991 test edi, edi
+  10134993 jne 0x10134983
+  10134995 mov ecx, esi
+  10134997 mov dword ptr [esi + 0x30], 0
+  1013499e call 0x10136cb0
+  101349a3 add esi, 0xf0
+  101349a9 mov ebx, 2
+  101349ae mov edi, edi
+  101349b0 mov ecx, dword ptr [esi - 4]
+  101349b3 test ecx, ecx
+  101349b5 je 0x101349d3
+  101349b7 cmp dword ptr [ecx - 4], 0
+  101349bb lea eax, [ecx - 4]
+  101349be je 0x101349ca
+  101349c0 mov eax, dword ptr [ecx]
+  101349c2 mov edx, dword ptr [eax]
+  101349c4 push 3
+  101349c6 call edx
+  101349c8 jmp 0x101349d3
+  101349ca push eax
+  101349cb call 0x100011f0
+  101349d0 add esp, 4
+  101349d3 mov edx, dword ptr [esi]
+  101349d5 mov dword ptr [esi - 4], 0
+  101349dc test edx, edx
+  101349de je 0x10134a05
+  101349e0 mov ecx, dword ptr [edx - 4]
+  101349e3 lea edi, [edx - 4]
+  101349e6 mov eax, ecx
+  101349e8 imul eax, eax, 0x5c
+  101349eb add eax, edx
+  101349ed dec ecx
+  101349ee js 0x101349fc
+  101349f0 sub eax, 0x5c
+  101349f3 dec ecx
+  101349f4 mov dword ptr [eax], 0x105480e0
+  101349fa jns 0x101349f0
+  101349fc push edi
+  101349fd call 0x100011f0
+  10134a02 add esp, 4
+  10134a05 mov dword ptr [esi], 0
+  10134a0b add esi, 0xcc
+  10134a11 dec ebx
+  10134a12 jne 0x101349b0
+  10134a14 pop edi
+  10134a15 pop esi
+  10134a16 pop ebx
+  10134a17 ret 
+  10134a18 int3 
+===== static init g_Input 0x1050d530
+  1050d530 mov ecx, 0x107b23d0
+  1050d535 call 0x10131e90
+  1050d53a push 0x10523d40
+  1050d53f mov dword ptr [0x107b23d0], 0x105a3b74
+  1050d549 call 0x1047f53e
+  1050d54e pop ecx
+  1050d54f ret 
+  1050d550 push 0x105a3c78
+  1050d555 push 0x2000
+  1050d55a push 0x1052fb54
+  1050d55f push 0x105a3c64
+  1050d564 mov ecx, 0x107b25a8
+  1050d569 call 0x103d4270
+  1050d56e push 0x10523d50
+  1050d573 call 0x1047f53e
+  1050d578 pop ecx
+  1050d579 ret 
+  1050d57a int3 
+===== CInput ctor 0x10131060
+  10131060 pop edi
+  10131061 pop esi
+  10131062 pop ebp
+  10131063 ret 4
+  10131066 int3 
+===== CCSModeManager::vf0 0x10228500
+  10228500 push ebp
+  10228501 mov ebp, esp
+  10228503 sub esp, 0x24
+  10228506 mov eax, dword ptr [0x1071ac70]
+  1022850b xor eax, ebp
+  1022850d mov dword ptr [ebp - 4], eax
+  10228510 push esi
+  10228511 xor esi, esi
+  10228513 jmp 0x10228520
+  10228515 lea esp, [esp]
+  1022851c lea esp, [esp]
+  10228520 mov ecx, dword ptr [0x10735e3c]
+  10228526 mov eax, dword ptr [ecx]
+  10228528 mov edx, dword ptr [eax + 0x1f8]
+  1022852e push 0
+  10228530 call edx
+  10228532 push eax
+  10228533 push esi
+  10228534 push 0xd1
+  10228539 push 0x105a1b28
+  1022853e lea ecx, [ebp - 0x24]
+  10228541 call 0x100a97d0
+  10228546 call 0x1026edc0
+  1022854b lea ecx, [ebp - 0x24]
+  1022854e mov dword ptr [esi*4 + 0x107b1b8c], eax
+  10228555 call 0x100a9920
+  1022855a inc esi
+  1022855b cmp esi, 2
+  1022855e jl 0x10228520
+  10228560 call 0x1026ede0
+  10228565 mov dword ptr [0x107b1b88], eax
+  1022856a call 0x1014e7d0
+  1022856f mov edx, dword ptr [eax]
+  10228571 mov ecx, eax
+  10228573 mov eax, dword ptr [edx]
+  10228575 push 0x105a1b0c
+  1022857a call eax
+  1022857c mov ecx, dword ptr [ebp - 4]
+  1022857f xor ecx, ebp
+  10228581 pop esi
+  10228582 call 0x1047f353
+  10228587 mov esp, ebp
+  10228589 pop ebp
+  1022858a ret 
+  1022858b int3 
+===== CCSModeManager::vf1 0x10228bd0
+  10228bd0 ret 8
+  10228bd3 int3 
+===== CCSModeManager::vf2 0x10228bf0
+  10228bf0 push ebp
+  10228bf1 mov ebp, esp
+  10228bf3 sub esp, 0x24
+  10228bf6 mov eax, dword ptr [0x1071ac70]
+  10228bfb xor eax, ebp
+  10228bfd mov dword ptr [ebp - 4], eax
+  10228c00 push ebx
+  10228c01 push esi
+  10228c02 push edi
+  10228c03 mov edi, dword ptr [ebp + 8]
+  10228c06 xor ebx, ebx
+  10228c08 xor esi, esi
+  10228c0a lea ebx, [ebx]
+  10228c10 mov ecx, dword ptr [0x10735e3c]
+  10228c16 mov eax, dword ptr [ecx]
+  10228c18 mov edx, dword ptr [eax + 0x1f8]
+  10228c1e push ebx
+  10228c1f call edx
+  10228c21 push eax
+  10228c22 push esi
+  10228c23 push 0xde
+  10228c28 push 0x105a1b28
+  10228c2d lea ecx, [ebp - 0x24]
+  10228c30 call 0x100a97d0
+  10228c35 mov ecx, dword ptr [0x10735e3c]
+  10228c3b mov eax, dword ptr [ecx]
+  10228c3d mov edx, dword ptr [eax + 0x1f8]
+  10228c43 call edx
+  10228c45 mov eax, dword ptr [eax*4 + 0x107b1b8c]
+  10228c4c mov edx, dword ptr [eax]
+  10228c4e mov ecx, eax
+  10228c50 mov eax, dword ptr [edx + 0x70]
+  10228c53 push edi
+  10228c54 call eax
+  10228c56 lea ecx, [ebp - 0x24]
+  10228c59 call 0x100a9920
+  10228c5e inc esi
+  10228c5f cmp esi, 2
+  10228c62 jl 0x10228c10
+  10228c64 cmp dword ptr [0x10726be0], ebx
+  10228c6a jle 0x10228c72
+  10228c6c mov byte ptr [0x10735d30], bl
+  10228c72 mov ecx, dword ptr [0x1075398c]
+  10228c78 xorps xmm0, xmm0
+  10228c7b mov dword ptr [0x10726be0], ebx
+  10228c81 mov dword ptr [0x10726be4], ebx
+  10228c87 mov dword ptr [0x10726be8], ebx
+  10228c8d movss xmm1, dword ptr [ecx + 0x2c]
+  10228c92 ucomiss xmm1, xmm0
+  10228c95 pop edi
+  10228c96 lahf 
+  10228c97 pop esi
+  10228c98 pop ebx
+  10228c99 test ah, 0x44
+  10228c9c jp 0x10228d15
+  10228c9e mov edx, dword ptr [0x107539d4]
+  10228ca4 movss xmm1, dword ptr [edx + 0x2c]
+  10228ca9 ucomiss xmm1, xmm0
+  10228cac lahf 
+  10228cad test ah, 0x44
+  10228cb0 jp 0x10228d15
+  10228cb2 mov eax, dword ptr [0x10753a1c]
+  10228cb7 movss xmm1, dword ptr [eax + 0x2c]
+  10228cbc ucomiss xmm1, xmm0
+  10228cbf lahf 
+  10228cc0 test ah, 0x44
+  10228cc3 jp 0x10228d15
+  10228cc5 mov ecx, dword ptr [0x10753a64]
+  10228ccb movss xmm1, dword ptr [ecx + 0x2c]
+  10228cd0 ucomiss xmm1, xmm0
+  10228cd3 lahf 
+  10228cd4 test ah, 0x44
+  10228cd7 jp 0x10228d15
+  10228cd9 push 0x105647a4
+  10228cde mov ecx, 0x10753988
+  10228ce3 call 0x103d3fe0
+  10228ce8 push 0x10588adc
+  10228ced mov ecx, 0x107539d0
+  10228cf2 call 0x103d3fe0
+  10228cf7 push 0x105491a0
+  10228cfc mov ecx, 0x10753a18
+  10228d01 call 0x103d3fe0
+  10228d06 push 0x10570b54
+  10228d0b mov ecx, 0x10753a60
+  10228d10 call 0x103d3fe0
+  10228d15 mov ecx, dword ptr [ebp - 4]
+  10228d18 xor ecx, ebp
+  10228d1a call 0x1047f353
+  10228d1f mov esp, ebp
+  10228d21 pop ebp
+  10228d22 ret 4
+  10228d25 int3 
+===== CCSModeManager::vf3 0x10228590
+  10228590 push ebp
+  10228591 mov ebp, esp
+  10228593 sub esp, 0x24
+  10228596 mov eax, dword ptr [0x1071ac70]
+  1022859b xor eax, ebp
+  1022859d mov dword ptr [ebp - 4], eax
+  102285a0 push esi
+  102285a1 xor esi, esi
+  102285a3 jmp 0x102285b0
+  102285a5 lea esp, [esp]
+  102285ac lea esp, [esp]
+  102285b0 mov ecx, dword ptr [0x10735e3c]
+  102285b6 mov eax, dword ptr [ecx]
+  102285b8 mov edx, dword ptr [eax + 0x1f8]
+  102285be push 0
+  102285c0 call edx
+  102285c2 push eax
+  102285c3 push esi
+  102285c4 push 0x104
+  102285c9 push 0x105a1b28
+  102285ce lea ecx, [ebp - 0x24]
+  102285d1 call 0x100a97d0
+  102285d6 mov ecx, dword ptr [0x10735e3c]
+  102285dc mov eax, dword ptr [ecx]
+  102285de mov edx, dword ptr [eax + 0x1f8]
+  102285e4 call edx
+  102285e6 mov eax, dword ptr [eax*4 + 0x107b1b8c]
+  102285ed mov edx, dword ptr [eax]
+  102285ef mov ecx, eax
+  102285f1 mov eax, dword ptr [edx + 0x74]
+  102285f4 call eax
+  102285f6 lea ecx, [ebp - 0x24]
+  102285f9 call 0x100a9920
+  102285fe inc esi
+  102285ff cmp esi, 2
+  10228602 jl 0x102285b0
+  10228604 mov ecx, dword ptr [ebp - 4]
+  10228607 xor ecx, ebp
+  10228609 pop esi
+  1022860a call 0x1047f353
+  1022860f mov esp, ebp
+  10228611 pop ebp
+  10228612 ret 
+  10228613 int3 
+===== CCSModeManager::vf4 0x10228be0
+  10228be0 ret 4
+  10228be3 int3 

@@ -1,0 +1,9359 @@
+{
+ "started": "2026-11-28 23:15:37",
+ "mode": "p12",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x718c0000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.6,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.7,
+   "entry stop server.dll: OK"
+  ],
+  [
+   13.8,
+   "netcon on 172.19.192.1"
+  ],
+  [
+   37.3,
+   "1 player on c1m1_hotel"
+  ],
+  [
+   98.9,
+   "counter 40 = 4 (cap-2 expected)"
+  ],
+  [
+   98.9,
+   "counter 50 = 4 (cap-2 expected)"
+  ],
+  [
+   98.9,
+   "counter 73 = 1 (cap-2 expected)"
+  ],
+  [
+   109.8,
+   "2 local players"
+  ],
+  [
+   171.0,
+   "counter 40 = 5 (cap-2 expected)"
+  ],
+  [
+   171.0,
+   "counter 50 = 5 (cap-2 expected)"
+  ],
+  [
+   251.2,
+   "counter 40 = 10 (cap-2 expected)"
+  ],
+  [
+   251.2,
+   "counter 50 = 10 (cap-2 expected)"
+  ],
+  [
+   251.2,
+   "counter 73 = 2 (cap-2 expected)"
+  ],
+  [
+   263.2,
+   "counter 8 = 220 (cap-2 expected)"
+  ],
+  [
+   263.2,
+   "counter 64 = 220 (cap-2 expected)"
+  ],
+  [
+   263.2,
+   "counter 65 = 220 (cap-2 expected)"
+  ],
+  [
+   263.2,
+   "counter 70 = 220 (cap-2 expected)"
+  ],
+  [
+   263.2,
+   "counter 74 = 220 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 0 = 648 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 1 = 1 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 3 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 4 = 1 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 5 = 76 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 6 = 32 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 8 = 2612 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 9 = 215 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 10 = 215 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 11 = 215 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 30 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 32 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 33 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 35 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 36 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 37 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 39 = 93 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 40 = 226 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 45 = 4678 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 46 = 859 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 47 = 567 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 49 = 1974 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 50 = 869 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 53 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 56 = 642 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 59 = 428 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 60 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 61 = 1 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 64 = 471 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 65 = 471 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 69 = 32 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 70 = 471 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 71 = 1 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 72 = 214 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 74 = 471 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 75 = 215 (cap-2 expected)"
+  ],
+  [
+   265.2,
+   "counter 79 = 215 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 0 = 2283 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 3 = 759 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 5 = 196 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 6 = 92 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 8 = 8607 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 9 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 10 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 11 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 30 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 32 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 33 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 35 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 36 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 37 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 39 = 273 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 40 = 771 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 45 = 16690 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 46 = 3039 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 47 = 2202 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 49 = 7434 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 50 = 3049 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 53 = 759 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 56 = 2277 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 59 = 1518 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 60 = 759 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 64 = 1016 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 65 = 1016 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 69 = 92 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 70 = 1016 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 72 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 74 = 1016 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 75 = 760 (cap-2 expected)"
+  ],
+  [
+   267.2,
+   "counter 79 = 760 (cap-2 expected)"
+  ],
+  [
+   267.7,
+   "3 local players"
+  ],
+  [
+   269.2,
+   "counter 0 = 3861 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 3 = 1285 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 5 = 316 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 6 = 152 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 8 = 14393 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 9 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 10 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 11 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 30 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 32 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 33 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 35 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 36 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 37 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 39 = 453 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 40 = 1297 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 45 = 28262 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 46 = 5143 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 47 = 3780 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 49 = 12694 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 50 = 5153 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 53 = 1285 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 56 = 3855 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 59 = 2570 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 60 = 1285 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 64 = 1542 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 65 = 1542 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 69 = 152 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 70 = 1542 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 72 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 74 = 1542 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 75 = 1286 (cap-2 expected)"
+  ],
+  [
+   269.2,
+   "counter 79 = 1286 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 0 = 5277 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 3 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 5 = 438 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 6 = 213 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 8 = 19585 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 9 = 1758 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 10 = 1758 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 11 = 1758 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 30 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 32 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 33 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 35 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 36 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 37 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 39 = 636 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 40 = 1769 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 45 = 38624 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 46 = 7031 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 47 = 5093 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 49 = 17696 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 50 = 7041 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 53 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 56 = 5271 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 59 = 3514 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 60 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 64 = 2014 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 65 = 2014 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 69 = 213 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 70 = 2014 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 72 = 1757 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 74 = 2014 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 75 = 1758 (cap-2 expected)"
+  ],
+  [
+   271.2,
+   "counter 79 = 1758 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 0 = 6606 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 3 = 2200 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 5 = 558 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 6 = 270 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 8 = 24458 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 9 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 10 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 11 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 30 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 32 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 33 = 2200 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 35 = 2200 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 36 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 37 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 39 = 807 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 40 = 2212 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 45 = 47811 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 46 = 8803 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 47 = 6220 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 49 = 22006 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 50 = 8813 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 53 = 2200 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 56 = 6600 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 59 = 4400 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 60 = 2200 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 64 = 2457 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 65 = 2457 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 69 = 270 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 70 = 2457 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 72 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 74 = 2457 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 75 = 2201 (cap-2 expected)"
+  ],
+  [
+   273.2,
+   "counter 79 = 2201 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 0 = 7998 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 3 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 5 = 678 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 6 = 330 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 8 = 29562 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 9 = 2665 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 10 = 2665 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 11 = 2665 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 30 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 32 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 33 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 35 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 36 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 37 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 39 = 987 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 40 = 2676 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 45 = 54873 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 46 = 10659 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 47 = 6979 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 49 = 25170 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 50 = 10669 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 53 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 56 = 7992 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 59 = 5328 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 60 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 64 = 2921 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 65 = 2921 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 69 = 330 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 70 = 2921 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 72 = 2664 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 74 = 2921 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 75 = 2665 (cap-2 expected)"
+  ],
+  [
+   275.2,
+   "counter 79 = 2665 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 0 = 8961 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 3 = 2985 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 5 = 798 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 6 = 384 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 8 = 33094 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 9 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 10 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 11 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 30 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 32 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 33 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 35 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 36 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 37 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 39 = 1149 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 40 = 2997 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 45 = 58768 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 46 = 11943 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 47 = 7300 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 49 = 26780 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 50 = 11953 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 53 = 2985 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 56 = 8955 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 59 = 5970 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 60 = 2985 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 64 = 3243 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 65 = 3243 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 69 = 384 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 70 = 3243 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 72 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 74 = 3243 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 75 = 2986 (cap-2 expected)"
+  ],
+  [
+   277.2,
+   "counter 79 = 2986 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 0 = 9525 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 3 = 3173 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 5 = 918 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 6 = 436 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 8 = 35161 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 9 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 10 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 11 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 30 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 32 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 33 = 3173 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 35 = 3173 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 36 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 37 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 39 = 1305 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 40 = 3185 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 45 = 61016 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 46 = 12695 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 47 = 7488 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 49 = 27719 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 50 = 12705 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 53 = 3173 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 56 = 9519 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 59 = 6346 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 60 = 3173 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 64 = 3430 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 65 = 3430 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 69 = 436 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 70 = 3430 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 72 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 74 = 3430 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 75 = 3174 (cap-2 expected)"
+  ],
+  [
+   279.2,
+   "counter 79 = 3174 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 0 = 10473 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 3 = 3489 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 5 = 1038 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 6 = 490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 8 = 38638 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 9 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 10 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 11 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 30 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 32 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 33 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 35 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 36 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 37 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 39 = 1467 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 40 = 3501 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 45 = 64816 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 46 = 13959 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 47 = 7804 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 49 = 29300 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 50 = 13969 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 53 = 3489 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 56 = 10467 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 59 = 6978 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 60 = 3489 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 64 = 3747 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 65 = 3747 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 69 = 490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 70 = 3747 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 72 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 74 = 3747 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 75 = 3490 (cap-2 expected)"
+  ],
+  [
+   281.2,
+   "counter 79 = 3490 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 0 = 11799 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 3 = 3931 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 5 = 1158 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 6 = 549 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 8 = 43499 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 9 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 10 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 11 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 30 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 32 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 33 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 35 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 36 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 37 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 39 = 1644 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 40 = 3943 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 45 = 70120 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 46 = 15727 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 47 = 8246 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 49 = 31510 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 50 = 15737 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 53 = 3931 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 56 = 11793 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 59 = 7862 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 60 = 3931 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 64 = 4188 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 65 = 4188 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 69 = 549 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 70 = 4188 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 72 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 74 = 4188 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 75 = 3932 (cap-2 expected)"
+  ],
+  [
+   283.2,
+   "counter 79 = 3932 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 0 = 13182 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 3 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 5 = 1280 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 6 = 610 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 8 = 48570 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 9 = 4393 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 10 = 4393 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 11 = 4393 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 30 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 32 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 33 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 35 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 36 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 37 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 39 = 1827 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 40 = 4404 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 45 = 75834 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 46 = 17571 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 47 = 8707 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 49 = 33810 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 50 = 17581 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 53 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 56 = 13176 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 59 = 8784 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 60 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 64 = 4649 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 65 = 4649 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 69 = 610 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 70 = 4649 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 72 = 4392 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 74 = 4649 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 75 = 4393 (cap-2 expected)"
+  ],
+  [
+   285.2,
+   "counter 79 = 4393 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 0 = 13647 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 3 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 5 = 1400 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 6 = 662 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 8 = 50275 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 9 = 4548 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 10 = 4548 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 11 = 4548 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 30 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 32 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 33 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 35 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 36 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 37 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 39 = 1983 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 40 = 4559 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 45 = 77858 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 46 = 18191 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 47 = 8862 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 49 = 34585 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 50 = 18201 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 53 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 56 = 13641 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 59 = 9094 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 60 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 64 = 4804 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 65 = 4804 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 69 = 662 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 70 = 4804 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 72 = 4547 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 74 = 4804 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 75 = 4548 (cap-2 expected)"
+  ],
+  [
+   287.3,
+   "counter 79 = 4548 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 0 = 15204 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 3 = 5066 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 5 = 1520 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 6 = 722 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 8 = 55985 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 9 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 10 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 11 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 30 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 32 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 33 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 35 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 36 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 37 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 39 = 2163 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 40 = 5078 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 45 = 84618 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 46 = 20267 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 47 = 9381 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 49 = 37185 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 50 = 20277 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 53 = 5066 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 56 = 15198 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 59 = 10132 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 60 = 5066 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 64 = 5324 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 65 = 5324 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 69 = 722 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 70 = 5324 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 72 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 74 = 5324 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 75 = 5067 (cap-2 expected)"
+  ],
+  [
+   289.3,
+   "counter 79 = 5067 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 0 = 16749 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 3 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 5 = 1640 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 6 = 782 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 8 = 61649 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 9 = 5582 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 10 = 5582 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 11 = 5582 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 30 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 32 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 33 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 35 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 36 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 37 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 39 = 2343 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 40 = 5593 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 45 = 91428 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 46 = 22327 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 47 = 9896 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 49 = 39755 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 50 = 22337 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 53 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 56 = 16743 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 59 = 11162 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 60 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 64 = 5838 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 65 = 5838 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 69 = 782 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 70 = 5838 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 72 = 5581 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 74 = 5838 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 75 = 5582 (cap-2 expected)"
+  ],
+  [
+   291.3,
+   "counter 79 = 5582 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 0 = 17940 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 3 = 5978 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 5 = 1758 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 6 = 838 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 8 = 66017 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 9 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 10 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 11 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 30 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 32 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 33 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 35 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 36 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 37 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 39 = 2511 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 40 = 5990 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 45 = 96273 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 46 = 23915 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 47 = 10293 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 49 = 41745 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 50 = 23925 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 53 = 5978 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 56 = 17934 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 59 = 11956 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 60 = 5978 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 64 = 6236 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 65 = 6236 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 69 = 838 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 70 = 6236 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 72 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 74 = 6236 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 75 = 5979 (cap-2 expected)"
+  ],
+  [
+   293.3,
+   "counter 79 = 5979 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 0 = 18309 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 3 = 6101 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 5 = 1880 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 6 = 888 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 8 = 67370 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 9 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 10 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 11 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 30 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 32 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 33 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 35 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 36 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 37 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 39 = 2661 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 40 = 6113 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 45 = 97749 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 46 = 24407 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 47 = 10416 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 49 = 42360 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 50 = 24417 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 53 = 6101 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 56 = 18303 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 59 = 12202 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 60 = 6101 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 64 = 6359 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 65 = 6359 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 69 = 888 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 70 = 6359 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 72 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 74 = 6359 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 75 = 6102 (cap-2 expected)"
+  ],
+  [
+   295.3,
+   "counter 79 = 6102 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 0 = 18801 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 3 = 6265 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 5 = 1998 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 6 = 936 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 8 = 69174 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 9 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 10 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 11 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 30 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 32 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 33 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 35 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 36 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 37 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 39 = 2805 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 40 = 6277 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 45 = 99717 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 46 = 25063 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 47 = 10580 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 49 = 43180 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 50 = 25073 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 53 = 6265 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 56 = 18795 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 59 = 12530 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 60 = 6265 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 64 = 6523 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 65 = 6523 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 69 = 936 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 70 = 6523 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 72 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 74 = 6523 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 75 = 6266 (cap-2 expected)"
+  ],
+  [
+   297.3,
+   "counter 79 = 6266 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 0 = 19164 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 3 = 6386 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 5 = 2120 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 6 = 984 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 8 = 70505 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 9 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 10 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 11 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 30 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 32 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 33 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 35 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 36 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 37 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 39 = 2949 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 40 = 6398 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 45 = 101169 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 46 = 25547 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 47 = 10701 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 49 = 43785 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 50 = 25557 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 53 = 6386 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 56 = 19158 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 59 = 12772 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 60 = 6386 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 64 = 6644 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 65 = 6644 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 69 = 984 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 70 = 6644 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 72 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 74 = 6644 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 75 = 6387 (cap-2 expected)"
+  ],
+  [
+   299.3,
+   "counter 79 = 6387 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 0 = 19701 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 3 = 6565 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 5 = 2240 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 6 = 1041 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 8 = 72473 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 9 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 10 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 11 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 30 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 32 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 33 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 35 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 36 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 37 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 39 = 3120 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 40 = 6577 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 45 = 103317 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 46 = 26263 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 47 = 10880 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 49 = 44680 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 50 = 26273 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 53 = 6565 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 56 = 19695 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 59 = 13130 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 60 = 6565 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 64 = 6822 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 65 = 6822 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 69 = 1041 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 70 = 6822 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 72 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 74 = 6822 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 75 = 6566 (cap-2 expected)"
+  ],
+  [
+   301.3,
+   "counter 79 = 6566 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 0 = 20109 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 3 = 6701 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 5 = 2360 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 6 = 1090 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 8 = 73970 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 9 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 10 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 11 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 30 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 32 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 33 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 35 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 36 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 37 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 39 = 3267 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 40 = 6713 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 45 = 104949 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 46 = 26807 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 47 = 11016 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 49 = 45360 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 50 = 26817 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 53 = 6701 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 56 = 20103 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 59 = 13402 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 60 = 6701 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 64 = 6959 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 65 = 6959 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 69 = 1090 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 70 = 6959 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 72 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 74 = 6959 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 75 = 6702 (cap-2 expected)"
+  ],
+  [
+   303.3,
+   "counter 79 = 6702 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 0 = 20589 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 3 = 6861 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 5 = 2480 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 6 = 1146 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 8 = 75730 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 9 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 10 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 11 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 30 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 32 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 33 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 35 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 36 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 37 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 39 = 3435 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 40 = 6873 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 45 = 106869 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 46 = 27447 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 47 = 11176 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 49 = 46160 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 50 = 27457 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 53 = 6861 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 56 = 20583 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 59 = 13722 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 60 = 6861 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 64 = 7119 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 65 = 7119 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 69 = 1146 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 70 = 7119 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 72 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 74 = 7119 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 75 = 6862 (cap-2 expected)"
+  ],
+  [
+   305.3,
+   "counter 79 = 6862 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 0 = 20787 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 3 = 6927 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 5 = 2602 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 6 = 1187 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 8 = 76456 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 9 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 10 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 11 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 30 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 32 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 33 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 35 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 36 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 37 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 39 = 3558 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 40 = 6939 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 45 = 107661 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 46 = 27711 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 47 = 11242 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 49 = 46490 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 50 = 27721 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 53 = 6927 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 56 = 20781 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 59 = 13854 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 60 = 6927 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 64 = 7185 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 65 = 7185 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 69 = 1187 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 70 = 7185 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 72 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 74 = 7185 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 75 = 6928 (cap-2 expected)"
+  ],
+  [
+   307.3,
+   "counter 79 = 6928 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 0 = 20941 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 1 = 6 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 2 = 1 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 3 = 6970 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 5 = 2720 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 6 = 1225 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 8 = 76939 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 9 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 10 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 11 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 30 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 32 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 33 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 35 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 36 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 37 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 39 = 3677 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 40 = 7000 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 45 = 108255 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 46 = 27913 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 47 = 11285 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 49 = 46720 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 50 = 27923 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 53 = 6970 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 56 = 20930 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 59 = 13947 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 60 = 6970 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 61 = 6 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 64 = 7233 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 65 = 7233 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 69 = 1225 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 70 = 7233 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 71 = 3 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 72 = 6976 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 74 = 7233 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 75 = 6971 (cap-2 expected)"
+  ],
+  [
+   309.3,
+   "counter 79 = 6976 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 0 = 21196 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 1 = 57 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 5 = 2840 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 6 = 1261 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 8 = 77041 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 9 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 10 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 11 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 30 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 32 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 33 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 35 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 36 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 37 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 39 = 3821 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 40 = 7204 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 45 = 109378 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 46 = 28219 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 47 = 11348 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 49 = 46946 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 50 = 28229 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 56 = 21134 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 59 = 13998 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 61 = 57 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 64 = 7284 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 65 = 7284 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 69 = 1261 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 70 = 7284 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 72 = 7027 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 74 = 7284 (cap-2 expected)"
+  ],
+  [
+   311.3,
+   "counter 79 = 7027 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 0 = 21441 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 1 = 106 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 5 = 2960 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 6 = 1300 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 8 = 77139 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 9 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 10 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 11 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 30 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 32 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 33 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 35 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 36 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 37 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 39 = 3977 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 40 = 7400 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 45 = 110777 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 46 = 28513 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 47 = 11481 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 49 = 47278 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 50 = 28523 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 56 = 21330 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 59 = 14047 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 61 = 106 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 64 = 7333 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 65 = 7333 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 69 = 1300 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 70 = 7333 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 72 = 7076 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 74 = 7333 (cap-2 expected)"
+  ],
+  [
+   313.3,
+   "counter 79 = 7076 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 0 = 21691 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 1 = 156 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 5 = 3082 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 6 = 1337 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 8 = 77239 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 9 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 10 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 11 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 30 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 32 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 33 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 35 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 36 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 37 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 39 = 4125 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 40 = 7600 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 45 = 112245 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 46 = 28813 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 47 = 11631 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 49 = 47628 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 50 = 28823 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 56 = 21530 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 59 = 14097 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 61 = 156 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 64 = 7383 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 65 = 7383 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 69 = 1337 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 70 = 7383 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 72 = 7126 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 74 = 7383 (cap-2 expected)"
+  ],
+  [
+   315.3,
+   "counter 79 = 7126 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 0 = 21936 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 1 = 205 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 5 = 3202 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 6 = 1373 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 8 = 77336 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 9 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 10 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 11 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 30 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 32 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 33 = 7174 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 35 = 7174 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 36 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 37 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 39 = 4269 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 40 = 7796 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 45 = 113487 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 46 = 29107 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 47 = 11689 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 49 = 47882 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 50 = 29117 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 56 = 21726 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 59 = 14146 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 61 = 205 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 64 = 7431 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 65 = 7431 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 69 = 1373 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 70 = 7431 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 72 = 7175 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 74 = 7431 (cap-2 expected)"
+  ],
+  [
+   317.3,
+   "counter 79 = 7175 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 0 = 22221 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 1 = 262 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 5 = 3320 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 6 = 1410 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 8 = 77451 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 9 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 10 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 11 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 30 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 32 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 33 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 35 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 36 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 37 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 39 = 4417 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 40 = 8024 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 45 = 114502 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 46 = 29449 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 49 = 48010 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 50 = 29459 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 56 = 21954 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 59 = 14203 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 61 = 262 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 64 = 7489 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 65 = 7489 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 69 = 1410 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 70 = 7489 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 72 = 7232 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 74 = 7489 (cap-2 expected)"
+  ],
+  [
+   319.3,
+   "counter 79 = 7232 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 0 = 22706 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 1 = 359 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 5 = 3442 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 6 = 1454 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 8 = 77645 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 9 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 10 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 11 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 30 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 32 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 33 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 35 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 36 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 37 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 39 = 4593 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 40 = 8412 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 45 = 116054 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 46 = 30031 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 49 = 48204 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 50 = 30041 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 56 = 22342 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 59 = 14300 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 61 = 359 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 64 = 7586 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 65 = 7586 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 69 = 1454 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 70 = 7586 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 72 = 7329 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 74 = 7586 (cap-2 expected)"
+  ],
+  [
+   321.3,
+   "counter 79 = 7329 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 0 = 23151 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 1 = 448 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 5 = 3562 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 6 = 1498 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 8 = 77823 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 9 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 10 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 11 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 30 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 32 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 33 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 35 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 36 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 37 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 39 = 4769 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 40 = 8768 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 41 = 82 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 42 = 156 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 43 = 39 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 45 = 118805 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 46 = 30565 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 47 = 11923 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 49 = 48827 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 50 = 30575 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 56 = 22698 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 59 = 14389 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 61 = 448 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 64 = 7675 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 65 = 7675 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 69 = 1498 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 70 = 7675 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 72 = 7418 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 74 = 7675 (cap-2 expected)"
+  ],
+  [
+   323.3,
+   "counter 79 = 7418 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 0 = 23651 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 1 = 548 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 5 = 3682 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 6 = 1546 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 8 = 78023 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 9 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 10 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 11 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 30 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 32 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 33 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 35 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 36 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 37 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 39 = 4961 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 40 = 9168 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 45 = 121905 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 46 = 31165 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 47 = 12223 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 49 = 49527 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 50 = 31175 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 56 = 23098 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 59 = 14489 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 61 = 548 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 64 = 7775 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 65 = 7775 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 69 = 1546 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 70 = 7775 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 72 = 7518 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 74 = 7775 (cap-2 expected)"
+  ],
+  [
+   325.3,
+   "counter 79 = 7518 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 0 = 24781 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 1 = 774 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 5 = 3802 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 6 = 1598 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 8 = 78475 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 9 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 10 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 11 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 30 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 32 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 33 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 35 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 36 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 37 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 39 = 5169 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 40 = 10072 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 45 = 128911 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 46 = 32521 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 47 = 12901 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 49 = 51109 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 50 = 32531 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 56 = 24002 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 59 = 14715 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 61 = 774 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 64 = 8001 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 65 = 8001 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 69 = 1598 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 70 = 8001 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 72 = 7744 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 74 = 8001 (cap-2 expected)"
+  ],
+  [
+   327.3,
+   "counter 79 = 7744 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 0 = 25496 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 1 = 917 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 5 = 3924 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 6 = 1652 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 8 = 78761 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 9 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 10 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 11 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 30 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 32 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 33 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 35 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 36 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 37 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 39 = 5385 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 40 = 10644 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 45 = 133344 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 46 = 33379 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 47 = 13330 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 49 = 52110 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 50 = 33389 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 56 = 24574 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 59 = 14858 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 61 = 917 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 64 = 8144 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 65 = 8144 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 69 = 1652 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 70 = 8144 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 72 = 7887 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 74 = 8144 (cap-2 expected)"
+  ],
+  [
+   329.3,
+   "counter 79 = 7887 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 0 = 26316 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 1 = 1081 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 5 = 4044 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 6 = 1707 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 8 = 79089 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 9 = 8052 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 10 = 8052 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 11 = 8052 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 30 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 32 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 33 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 35 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 36 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 37 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 39 = 5605 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 40 = 11300 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 45 = 138277 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 46 = 34369 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 47 = 13816 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 49 = 53202 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 50 = 34374 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 56 = 25231 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 59 = 15022 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 61 = 1081 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 64 = 8308 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 65 = 8308 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 69 = 1707 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 70 = 8308 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 72 = 8051 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 74 = 8308 (cap-2 expected)"
+  ],
+  [
+   331.3,
+   "counter 79 = 8052 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 0 = 27066 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 1 = 1231 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 5 = 4164 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 6 = 1759 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 8 = 79389 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 9 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 10 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 11 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 30 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 32 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 33 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 35 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 36 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 37 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 39 = 5813 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 40 = 11900 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 45 = 142340 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 46 = 35263 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 47 = 14131 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 49 = 54102 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 50 = 35273 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 56 = 25830 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 59 = 15172 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 61 = 1231 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 64 = 8458 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 65 = 8458 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 69 = 1759 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 70 = 8458 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 72 = 8201 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 74 = 8458 (cap-2 expected)"
+  ],
+  [
+   333.3,
+   "counter 79 = 8201 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 0 = 27811 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 1 = 1380 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 5 = 4286 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 6 = 1809 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 8 = 79686 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 9 = 8350 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 10 = 8350 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 11 = 8350 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 30 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 32 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 33 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 35 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 36 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 37 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 39 = 6013 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 40 = 12496 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 45 = 146916 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 46 = 36157 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 47 = 14578 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 49 = 55132 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 50 = 36167 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 56 = 26426 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 59 = 15321 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 61 = 1380 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 64 = 8606 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 65 = 8606 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 69 = 1809 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 70 = 8606 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 72 = 8349 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 74 = 8606 (cap-2 expected)"
+  ],
+  [
+   335.3,
+   "counter 79 = 8350 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 0 = 28076 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 1 = 1433 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 5 = 4404 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 6 = 1846 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 8 = 79793 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 9 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 10 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 11 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 30 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 32 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 33 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 35 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 36 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 37 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 39 = 6161 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 40 = 12708 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 45 = 148471 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 46 = 36475 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 47 = 14713 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 49 = 55478 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 50 = 36485 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 56 = 26638 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 59 = 15374 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 61 = 1433 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 64 = 8660 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 65 = 8660 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 69 = 1846 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 70 = 8660 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 72 = 8403 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 74 = 8660 (cap-2 expected)"
+  ],
+  [
+   337.4,
+   "counter 79 = 8403 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 0 = 28331 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 1 = 1484 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 5 = 4524 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 6 = 1885 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 8 = 79895 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 9 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 10 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 11 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 30 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 32 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 33 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 35 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 36 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 37 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 39 = 6317 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 40 = 12912 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 45 = 149898 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 46 = 36781 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 47 = 14852 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 49 = 55784 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 50 = 36791 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 56 = 26842 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 59 = 15425 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 61 = 1484 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 64 = 8711 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 65 = 8711 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 69 = 1885 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 70 = 8711 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 72 = 8454 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 74 = 8711 (cap-2 expected)"
+  ],
+  [
+   339.4,
+   "counter 79 = 8454 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 0 = 28711 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 1 = 1560 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 5 = 4646 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 6 = 1925 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 8 = 80047 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 9 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 10 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 11 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 30 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 32 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 33 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 35 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 36 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 37 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 39 = 6477 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 40 = 13216 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 45 = 152102 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 46 = 37237 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 47 = 15080 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 49 = 56240 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 50 = 37247 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 56 = 27146 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 59 = 15501 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 61 = 1560 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 64 = 8787 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 65 = 8787 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 69 = 1925 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 70 = 8787 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 72 = 8530 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 74 = 8787 (cap-2 expected)"
+  ],
+  [
+   341.4,
+   "counter 79 = 8530 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 0 = 29311 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 1 = 1680 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 5 = 4764 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 6 = 1972 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 8 = 80287 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 9 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 10 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 11 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 30 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 32 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 33 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 35 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 36 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 37 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 39 = 6665 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 40 = 13696 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 45 = 155530 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 46 = 37957 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 47 = 15440 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 49 = 56960 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 50 = 37967 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 56 = 27626 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 59 = 15621 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 61 = 1680 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 64 = 8907 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 65 = 8907 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 69 = 1972 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 70 = 8907 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 72 = 8650 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 74 = 8907 (cap-2 expected)"
+  ],
+  [
+   343.4,
+   "counter 79 = 8650 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 0 = 30106 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 1 = 1839 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 5 = 4886 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 6 = 2026 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 8 = 80605 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 9 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 10 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 11 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 30 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 32 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 33 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 35 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 36 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 37 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 39 = 6881 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 40 = 14332 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 45 = 159840 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 46 = 38911 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 47 = 15817 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 49 = 57914 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 50 = 38921 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 56 = 28262 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 59 = 15780 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 61 = 1839 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 64 = 9066 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 65 = 9066 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 69 = 2026 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 70 = 9066 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 72 = 8809 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 74 = 9066 (cap-2 expected)"
+  ],
+  [
+   345.4,
+   "counter 79 = 8809 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 0 = 30941 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 1 = 2006 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 5 = 5006 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 6 = 2078 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 8 = 80939 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 9 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 10 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 11 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 30 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 32 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 33 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 35 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 36 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 37 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 39 = 7089 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 40 = 15000 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 45 = 164349 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 46 = 39913 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 47 = 16151 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 49 = 58916 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 50 = 39923 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 56 = 28930 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 59 = 15947 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 61 = 2006 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 64 = 9233 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 65 = 9233 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 69 = 2078 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 70 = 9233 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 72 = 8976 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 74 = 9233 (cap-2 expected)"
+  ],
+  [
+   347.4,
+   "counter 79 = 8976 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 0 = 31691 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 1 = 2156 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 5 = 5124 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 6 = 2128 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 8 = 81239 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 9 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 10 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 11 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 30 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 32 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 33 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 35 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 36 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 37 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 39 = 7289 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 40 = 15600 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 45 = 168399 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 46 = 40813 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 47 = 16451 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 49 = 59816 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 50 = 40823 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 56 = 29530 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 59 = 16097 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 61 = 2156 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 64 = 9383 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 65 = 9383 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 69 = 2128 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 70 = 9383 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 72 = 9126 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 74 = 9383 (cap-2 expected)"
+  ],
+  [
+   349.4,
+   "counter 79 = 9126 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 0 = 32126 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 1 = 2243 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 5 = 5246 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 6 = 2175 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 8 = 81413 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 9 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 10 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 11 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 30 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 32 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 33 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 35 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 36 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 37 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 39 = 7477 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 40 = 15948 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 45 = 170788 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 46 = 41335 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 47 = 16668 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 49 = 60338 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 50 = 41345 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 56 = 29878 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 59 = 16184 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 61 = 2243 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 64 = 9470 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 65 = 9470 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 69 = 2175 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 70 = 9470 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 72 = 9213 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 74 = 9470 (cap-2 expected)"
+  ],
+  [
+   351.4,
+   "counter 79 = 9213 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 0 = 32421 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 1 = 2302 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 5 = 5364 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 6 = 2216 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 8 = 81531 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 9 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 10 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 11 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 30 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 32 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 33 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 35 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 36 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 37 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 39 = 7641 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 40 = 16184 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 45 = 172440 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 46 = 41689 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 47 = 16845 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 49 = 60692 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 50 = 41699 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 56 = 30114 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 59 = 16243 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 61 = 2302 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 64 = 9529 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 65 = 9529 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 69 = 2216 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 70 = 9529 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 72 = 9272 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 74 = 9529 (cap-2 expected)"
+  ],
+  [
+   353.4,
+   "counter 79 = 9272 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 0 = 32886 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 1 = 2395 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 5 = 5488 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 6 = 2263 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 8 = 81717 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 9 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 10 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 11 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 30 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 32 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 33 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 35 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 36 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 37 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 39 = 7829 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 40 = 16556 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 45 = 174330 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 46 = 42247 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 47 = 16929 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 49 = 61024 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 50 = 42257 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 56 = 30486 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 59 = 16336 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 61 = 2395 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 64 = 9622 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 65 = 9622 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 69 = 2263 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 70 = 9622 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 72 = 9365 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 74 = 9622 (cap-2 expected)"
+  ],
+  [
+   355.4,
+   "counter 79 = 9365 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 0 = 33631 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 1 = 2544 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 5 = 5608 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 6 = 2313 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 8 = 82015 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 9 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 10 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 11 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 30 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 32 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 33 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 35 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 36 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 37 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 39 = 8029 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 40 = 17152 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 45 = 176838 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 46 = 43141 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 49 = 61322 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 50 = 43151 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 56 = 31082 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 59 = 16485 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 61 = 2544 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 64 = 9771 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 65 = 9771 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 69 = 2313 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 70 = 9771 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 72 = 9514 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 74 = 9771 (cap-2 expected)"
+  ],
+  [
+   357.4,
+   "counter 79 = 9514 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 0 = 34201 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 1 = 2658 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 5 = 5728 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 6 = 2361 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 8 = 82242 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 9 = 9628 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 10 = 9628 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 11 = 9628 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 30 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 32 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 33 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 35 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 36 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 37 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 39 = 8221 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 40 = 17608 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 45 = 178759 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 46 = 43825 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 49 = 61548 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 50 = 43835 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 56 = 31538 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 59 = 16599 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 61 = 2658 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 64 = 9884 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 65 = 9884 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 69 = 2361 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 70 = 9884 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 72 = 9627 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 74 = 9884 (cap-2 expected)"
+  ],
+  [
+   359.4,
+   "counter 79 = 9628 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 0 = 34991 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 1 = 2816 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 5 = 5848 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 6 = 2415 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 8 = 82559 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 9 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 10 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 11 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 30 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 32 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 33 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 35 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 36 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 37 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 39 = 8437 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 40 = 18240 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 45 = 181462 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 46 = 44773 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 49 = 61866 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 50 = 44783 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 56 = 32170 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 59 = 16757 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 61 = 2816 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 64 = 10043 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 65 = 10043 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 69 = 2415 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 70 = 10043 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 72 = 9786 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 74 = 10043 (cap-2 expected)"
+  ],
+  [
+   361.4,
+   "counter 79 = 9786 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 0 = 35856 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 1 = 2989 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 5 = 5968 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 6 = 2471 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 8 = 82904 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 9 = 9959 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 10 = 9959 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 11 = 9959 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 30 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 32 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 33 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 35 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 36 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 37 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 39 = 8661 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 40 = 18932 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 45 = 184346 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 46 = 45811 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 47 = 17040 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 48 = 9 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 49 = 62238 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 50 = 45821 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 56 = 32862 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 59 = 16930 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 61 = 2989 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 64 = 10215 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 65 = 10215 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 69 = 2471 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 70 = 10215 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 72 = 9958 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 74 = 10215 (cap-2 expected)"
+  ],
+  [
+   363.4,
+   "counter 79 = 9959 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 0 = 36261 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 1 = 3070 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 5 = 6088 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 6 = 2512 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 8 = 83067 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 9 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 10 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 11 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 30 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 32 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 33 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 35 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 36 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 37 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 39 = 8825 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 40 = 19256 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 45 = 185658 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 46 = 46297 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 49 = 62402 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 50 = 46307 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 56 = 33186 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 59 = 17011 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 61 = 3070 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 64 = 10297 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 65 = 10297 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 69 = 2512 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 70 = 10297 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 72 = 10040 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 74 = 10297 (cap-2 expected)"
+  ],
+  [
+   365.4,
+   "counter 79 = 10040 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 0 = 36516 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 1 = 3121 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 5 = 6208 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 6 = 2548 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 8 = 83168 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 9 = 10091 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 10 = 10091 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 11 = 10091 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 30 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 32 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 33 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 35 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 36 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 37 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 39 = 8969 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 40 = 19460 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 41 = 92 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 45 = 186826 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 46 = 46603 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 47 = 17120 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 48 = 14 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 49 = 62626 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 50 = 46613 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 56 = 33390 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 59 = 17062 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 61 = 3121 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 64 = 10347 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 65 = 10347 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 69 = 2548 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 70 = 10347 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 72 = 10090 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 74 = 10347 (cap-2 expected)"
+  ],
+  [
+   367.4,
+   "counter 79 = 10091 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 0 = 36761 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 1 = 3170 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 5 = 6326 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 6 = 2585 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 8 = 83267 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 9 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 10 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 11 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 30 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 32 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 33 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 35 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 36 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 37 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 39 = 9117 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 40 = 19656 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 45 = 188176 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 46 = 46897 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 47 = 17218 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 49 = 62926 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 50 = 46907 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 56 = 33586 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 59 = 17111 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 61 = 3170 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 64 = 10397 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 65 = 10397 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 69 = 2585 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 70 = 10397 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 72 = 10140 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 74 = 10397 (cap-2 expected)"
+  ],
+  [
+   369.4,
+   "counter 79 = 10140 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 0 = 37016 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 1 = 3221 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 5 = 6446 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 6 = 2621 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 8 = 83369 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 9 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 10 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 11 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 30 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 32 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 33 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 35 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 36 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 37 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 39 = 9261 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 40 = 19860 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 45 = 189553 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 46 = 47203 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 47 = 17320 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 49 = 63232 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 50 = 47213 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 56 = 33790 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 59 = 17162 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 61 = 3221 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 64 = 10448 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 65 = 10448 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 69 = 2621 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 70 = 10448 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 72 = 10191 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 74 = 10448 (cap-2 expected)"
+  ],
+  [
+   371.4,
+   "counter 79 = 10191 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 0 = 37271 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 1 = 3272 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 5 = 6568 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 6 = 2659 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 8 = 83471 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 9 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 10 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 11 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 30 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 32 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 33 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 35 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 36 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 37 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 39 = 9413 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 40 = 20064 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 45 = 190930 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 46 = 47509 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 47 = 17422 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 49 = 63538 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 50 = 47519 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 56 = 33994 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 59 = 17213 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 61 = 3272 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 64 = 10499 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 65 = 10499 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 69 = 2659 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 70 = 10499 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 72 = 10242 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 74 = 10499 (cap-2 expected)"
+  ],
+  [
+   373.4,
+   "counter 79 = 10242 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 0 = 37526 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 1 = 3323 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 5 = 6688 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 6 = 2693 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 8 = 83573 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 9 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 10 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 11 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 30 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 32 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 33 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 35 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 36 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 37 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 39 = 9549 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 40 = 20268 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 45 = 192307 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 46 = 47815 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 47 = 17524 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 49 = 63844 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 50 = 47825 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 56 = 34198 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 59 = 17264 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 61 = 3323 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 64 = 10550 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 65 = 10550 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 69 = 2693 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 70 = 10550 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 72 = 10293 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 74 = 10550 (cap-2 expected)"
+  ],
+  [
+   375.4,
+   "counter 79 = 10293 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 0 = 37781 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 1 = 3374 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 5 = 6806 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 6 = 2730 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 8 = 83675 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 9 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 10 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 11 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 30 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 32 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 33 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 35 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 36 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 37 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 39 = 9697 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 40 = 20472 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 45 = 193684 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 46 = 48121 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 47 = 17626 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 49 = 64150 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 50 = 48131 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 56 = 34402 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 59 = 17315 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 61 = 3374 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 64 = 10601 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 65 = 10601 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 69 = 2730 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 70 = 10601 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 72 = 10344 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 74 = 10601 (cap-2 expected)"
+  ],
+  [
+   377.4,
+   "counter 79 = 10344 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 0 = 38036 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 1 = 3425 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 5 = 6928 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 6 = 2767 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 8 = 83777 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 9 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 10 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 11 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 30 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 32 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 33 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 35 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 36 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 37 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 39 = 9845 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 40 = 20676 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 45 = 195061 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 46 = 48427 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 47 = 17728 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 49 = 64456 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 50 = 48437 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 56 = 34606 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 59 = 17366 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 61 = 3425 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 64 = 10652 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 65 = 10652 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 69 = 2767 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 70 = 10652 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 72 = 10395 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 74 = 10652 (cap-2 expected)"
+  ],
+  [
+   379.4,
+   "counter 79 = 10395 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 0 = 38301 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 1 = 3478 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 5 = 7050 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 6 = 2806 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 8 = 83883 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 9 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 10 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 11 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 30 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 32 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 33 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 35 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 36 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 37 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 39 = 10001 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 40 = 20888 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 45 = 196492 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 46 = 48745 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 47 = 17834 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 49 = 64774 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 50 = 48755 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 56 = 34818 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 59 = 17419 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 61 = 3478 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 64 = 10705 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 65 = 10705 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 69 = 2806 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 70 = 10705 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 72 = 10448 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 74 = 10705 (cap-2 expected)"
+  ],
+  [
+   381.4,
+   "counter 79 = 10448 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 0 = 38556 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 1 = 3529 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 5 = 7168 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 6 = 2842 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 8 = 83985 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 9 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 10 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 11 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 30 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 32 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 33 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 35 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 36 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 37 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 39 = 10145 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 40 = 21092 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 45 = 197869 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 46 = 49051 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 47 = 17936 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 49 = 65080 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 50 = 49061 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 56 = 35022 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 59 = 17470 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 61 = 3529 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 64 = 10756 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 65 = 10756 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 69 = 2842 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 70 = 10756 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 72 = 10499 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 74 = 10756 (cap-2 expected)"
+  ],
+  [
+   383.4,
+   "counter 79 = 10499 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 0 = 38816 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 1 = 3581 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 5 = 7290 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 6 = 2879 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 8 = 84089 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 9 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 10 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 11 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 30 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 32 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 33 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 35 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 36 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 37 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 39 = 10293 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 40 = 21300 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 45 = 199273 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 46 = 49363 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 47 = 18040 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 49 = 65392 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 50 = 49373 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 56 = 35230 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 59 = 17522 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 61 = 3581 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 64 = 10808 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 65 = 10808 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 69 = 2879 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 70 = 10808 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 72 = 10551 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 74 = 10808 (cap-2 expected)"
+  ],
+  [
+   385.4,
+   "counter 79 = 10551 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 0 = 39071 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 1 = 3632 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 5 = 7408 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 6 = 2918 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 8 = 84191 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 9 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 10 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 11 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 30 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 32 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 33 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 35 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 36 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 37 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 39 = 10449 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 40 = 21504 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 45 = 200650 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 46 = 49669 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 47 = 18142 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 49 = 65698 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 50 = 49679 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 56 = 35434 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 59 = 17573 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 61 = 3632 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 64 = 10859 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 65 = 10859 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 69 = 2918 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 70 = 10859 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 72 = 10602 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 74 = 10859 (cap-2 expected)"
+  ],
+  [
+   387.4,
+   "counter 79 = 10602 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 0 = 39421 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 1 = 3702 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 5 = 7530 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 6 = 2958 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 8 = 84331 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 9 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 10 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 11 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 30 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 32 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 33 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 35 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 36 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 37 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 39 = 10609 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 40 = 21784 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 41 = 183 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 42 = 244 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 43 = 83 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 45 = 202964 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 46 = 50089 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 47 = 18236 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 48 = 63 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 49 = 66260 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 50 = 50099 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 56 = 35714 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 59 = 17643 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 61 = 3702 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 64 = 10929 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 65 = 10929 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 69 = 2958 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 70 = 10929 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 72 = 10672 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 74 = 10929 (cap-2 expected)"
+  ],
+  [
+   389.4,
+   "counter 79 = 10672 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 0 = 40021 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 1 = 3822 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 5 = 7650 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 6 = 3009 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 8 = 84571 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 9 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 10 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 11 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 30 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 32 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 33 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 35 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 36 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 37 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 39 = 10813 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 40 = 22264 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 41 = 423 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 42 = 484 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 43 = 203 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 45 = 206852 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 46 = 50809 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 47 = 18356 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 48 = 183 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 49 = 67164 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 50 = 50819 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 56 = 36194 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 59 = 17763 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 61 = 3822 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 64 = 11049 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 65 = 11049 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 69 = 3009 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 70 = 11049 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 72 = 10792 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 74 = 11049 (cap-2 expected)"
+  ],
+  [
+   391.5,
+   "counter 79 = 10792 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 0 = 40901 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 1 = 3998 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 5 = 7772 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 6 = 3064 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 8 = 84922 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 9 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 10 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 11 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 30 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 32 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 33 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 35 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 36 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 37 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 39 = 11033 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 40 = 22968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 41 = 775 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 42 = 836 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 43 = 379 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 45 = 212319 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 46 = 51865 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 47 = 18532 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 48 = 359 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 49 = 68396 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 50 = 51875 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 56 = 36898 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 59 = 17939 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 61 = 3998 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 64 = 11224 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 65 = 11224 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 69 = 3064 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 70 = 11224 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 72 = 10968 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 74 = 11224 (cap-2 expected)"
+  ],
+  [
+   393.5,
+   "counter 79 = 10968 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 0 = 41261 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 1 = 4070 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 5 = 7892 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 6 = 3104 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 8 = 85067 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 9 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 10 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 11 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 30 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 32 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 33 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 35 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 36 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 37 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 39 = 11193 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 40 = 23256 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 41 = 792 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 42 = 844 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 43 = 383 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 45 = 214333 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 46 = 52297 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 47 = 18669 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 48 = 376 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 49 = 68846 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 50 = 52307 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 56 = 37186 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 59 = 18011 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 61 = 4070 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 64 = 11297 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 65 = 11297 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 69 = 3104 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 70 = 11297 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 72 = 11040 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 74 = 11297 (cap-2 expected)"
+  ],
+  [
+   395.5,
+   "counter 79 = 11040 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 0 = 41536 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 1 = 4125 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 5 = 8012 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 6 = 3143 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 8 = 85177 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 9 = 11096 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 10 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 11 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 30 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 32 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 33 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 35 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 36 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 37 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 39 = 11349 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 40 = 23476 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 45 = 215818 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 46 = 52627 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 47 = 18779 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 49 = 69176 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 50 = 52637 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 56 = 37406 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 59 = 18066 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 61 = 4125 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 64 = 11352 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 65 = 11352 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 69 = 3143 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 70 = 11352 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 72 = 11095 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 74 = 11352 (cap-2 expected)"
+  ],
+  [
+   397.5,
+   "counter 79 = 11095 (cap-2 expected)"
+  ],
+  [
+   407.4,
+   "scenario failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "5b2519d27b1a3e56959b3c8775fe827f469e125b9ccb8a20600610ea54ed2175",
+ "spec_sha256": "469d7cbd36228961ec485892c4a966cb91467648119cc96c39df4fc593590efa",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.04,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.17,
+   true
+  ],
+  [
+   "client.dll",
+   2.36,
+   true
+  ],
+  [
+   "server.dll",
+   2.58,
+   true
+  ]
+ ],
+ "set_active_slot": {
+  "calls": 12548656,
+  "negative": 0,
+  "first_ms": 2890,
+  "max_changes": [
+   [
+    2890,
+    1
+   ],
+   [
+    3344,
+    3
+   ]
+  ]
+ },
+ "heap": {
+  "checks": 39,
+  "bad": 0
+ },
+ "m6_alloc": {
+  "players": 16,
+  "witch": 0
+ },
+ "m8": {
+  "sv_calls": 9040,
+  "sv_found2": 3160,
+  "sv_added2": 3160,
+  "v345_calls": 9040,
+  "v345_found2": 3160,
+  "v345_added2": 3160
+ },
+ "slot_pairs": 180,
+ "counters": {
+  "0": 41536,
+  "1": 4125,
+  "2": 1,
+  "3": 6970,
+  "4": 1,
+  "5": 8012,
+  "6": 3143,
+  "8": 85177,
+  "9": 11096,
+  "10": 11095,
+  "11": 11095,
+  "30": 11095,
+  "32": 11095,
+  "33": 11095,
+  "35": 11095,
+  "36": 11095,
+  "37": 11095,
+  "39": 11349,
+  "40": 23476,
+  "41": 792,
+  "42": 844,
+  "43": 383,
+  "45": 215818,
+  "46": 52627,
+  "47": 18779,
+  "48": 376,
+  "49": 69176,
+  "50": 52637,
+  "53": 6970,
+  "56": 37406,
+  "59": 18066,
+  "60": 6970,
+  "61": 4125,
+  "64": 11352,
+  "65": 11352,
+  "69": 3143,
+  "70": 11352,
+  "71": 3,
+  "72": 11095,
+  "73": 2,
+  "74": 11352,
+  "75": 6971,
+  "79": 11095
+ },
+ "scenario": {
+  "host": "172.19.192.1",
+  "sv_lan": [],
+  "1p": {
+   "humans": 1,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 0, 0, 0 )",
+    "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 32 40 spawning 30000 loopback",
+    "#end"
+   ]
+  },
+  "connect_tries": [
+   {
+    "target": "localhost",
+    "reply": [
+     "Dropped Player1 from server (Disconnect by user.)",
+     "Sending UDP connect to public IP 127.0.0.1:27015",
+     "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background03.bik )",
+     "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+     "RememberIPAddressForLobby: lobby 0 from address loopback",
+     "CSteam3Client::InitiateConnection: loopback",
+     "Processing Split Screen connection packet.",
+     "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+     "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+     "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+     "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+     "",
+     "Left 4 Dead 2",
+     "Map: c1m1_hotel",
+     "Players: 2 (0 bots) / 4 humans",
+     "Build: 10097",
+     "Server Number: 1",
+     "",
+     "CAsyncWavDataCache:  146 .wavs total 0 bytes, 0.00 % of capacity",
+     "Duplicate sequence 3 in sheet file"
+    ]
+   }
+  ],
+  "connect_target": "localhost",
+  "2p": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 518, 5631, 2911 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:07 33 2 spawning 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+    "#end"
+   ]
+  },
+  "3p_reply": [
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+   "Dropped unnamed from server (leaving splitscreen)",
+   "Dropped Player1 from server (Disconnect by user.)",
+   "Sending UDP connect to public IP 127.0.0.1:27015",
+   "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+   "RememberIPAddressForLobby: lobby 0 from address loopback",
+   "CSteam3Client::InitiateConnection: loopback",
+   "S3: Client connected with invalid ticket: UserID: f",
+   "Processing Split Screen connection packet.",
+   "Processing Split Screen connection packet.",
+   "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+   "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+   "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+   "",
+   "Left 4 Dead 2",
+   "Map: c1m1_hotel",
+   "Players: 3 (0 bots) / 4 humans",
+   "Build: 10097",
+   "Server Number: 1",
+   "",
+   "CAsyncWavDataCache:  234 .wavs total 0 bytes, 0.00 % of capacity",
+   "Duplicate sequence 3 in sheet file"
+  ],
+  "3p": {
+   "humans": 3,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 556, 5504, 2910 )",
+    "players : 3 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "# 15 1 \"Player1\" STEAM_1:0:0 00:11 47 0 active 30000 loopback",
+    "# 16 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+    "# 17 3 \"(1)unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+    "#20 \"Rochelle\" BOT active",
+    "#end"
+   ]
+  },
+  "failed": "ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+ },
+ "positions": [
+  {
+   "label": "before changelevel",
+   "t": 267.7,
+   "cmd": "getpos",
+   "reply": [
+    "setpos 556.143005 5504.896484 2910.202881;setang 4.634151 104.246284 -0.000103"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 270.2,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 483.571777 5552.382813 2909.510254;setang -0.000106 172.474045 -0.000104"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 272.7,
+   "cmd": "cmd3 getpos",
+   "reply": [
+    "setpos 584.509460 5542.578613 2909.976563;setang -0.000106 -178.209564 -0.000104"
+   ]
+  },
+  {
+   "label": "after hold",
+   "cmd": "getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd2 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd3 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  }
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0xda0000",
+    "spec_sha": "68dd1cbcc0e3b35ff5788da070ae75f4d5667838fe7cd34fd9364b2376730f1f"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.22,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a090000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0xda0000",
+    "spec_sha": "68dd1cbcc0e3b35ff5788da070ae75f4d5667838fe7cd34fd9364b2376730f1f"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.56,
+   "check_s": 0.2
+  },
+  "server.dll": {
+   "base": "0x59700000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0xda0000",
+    "spec_sha": "68dd1cbcc0e3b35ff5788da070ae75f4d5667838fe7cd34fd9364b2376730f1f"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.74,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0xffffffff",
+ "stop_reason": null,
+ "duration_s": 399.1,
+ "console_log": [
+  "Couldn't find any entities named fire03-sound, which point_template fire03-template is specifying.",
+  "Couldn't find any entities named fire04-sound, which point_template fire04-template is specifying.",
+  "Couldn't find any entities named fire10-sound, which point_template fire10-template is specifying.",
+  "Couldn't find any entities named fire27-sound, which point_template fire27-template is specifying.",
+  "Couldn't find any entities named fire28-sound, which point_template fire28-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_02-sound, which point_template fire_ballroom_02-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_01-sound, which point_template fire_ballroom_01-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_03-sound, which point_template fire_ballroom_03-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_04-sound, which point_template fire_ballroom_04-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_05-sound, which point_template fire_ballroom_05-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_06-sound, which point_template fire_ballroom_06-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-particles, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point1, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point3, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point5, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point6, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-hurt, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-sound, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_08-sound, which point_template fire_ballroom_08-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_09-sound, which point_template fire_ballroom_09-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_10-sound, which point_template fire_ballroom_10-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_11-sound, which point_template fire_ballroom_11-template is specifying.",
+  "Couldn't find any entities named inferno02-sound, which point_template inferno02-template is specifying.",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "Commentary: Loading commentary data from maps/c1m1_hotel_commentary.txt. ",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.524133ms",
+  "Initializing Director's script",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel",
+  "players : 0 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#end",
+  "Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)",
+  "Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)",
+  "VSCRIPT: Running anv_mapfixes.nut",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "   VAC secure mode disabled.",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 0, 0, 0 )",
+  "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 32 40 spawning 30000 loopback",
+  "#end",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 1 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.",
+  "Anniversary Demo Mode: Run \"script_execute z_developer_showupdate\" >> \"script ShowUpdate()\".",
+  "NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)",
+  "Initiating Reserved Wanderers",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background03.bik )",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "Processing Split Screen connection packet.",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 2 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  146 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 518, 5631, 2911 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:07 33 2 spawning 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Player1 is now idle.",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "unnamed is now idle.",
+  "STEAMAUTH: Client Player1 received failure code 1",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Dropped unnamed from server (leaving splitscreen)",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "S3: Client connected with invalid ticket: UserID: f",
+  "Processing Split Screen connection packet.",
+  "Processing Split Screen connection packet.",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 3 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  234 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 503, 6023, 2972 )",
+  "players : 3 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "# 15 1 \"Player1\" STEAM_1:0:0 00:07 33 2 spawning 30000 loopback",
+  "# 16 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "# 17 3 \"(1)unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 556, 5504, 2910 )",
+  "players : 3 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "# 15 1 \"Player1\" STEAM_1:0:0 00:11 47 0 active 30000 loopback",
+  "# 16 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+  "# 17 3 \"(1)unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+  "#20 \"Rochelle\" BOT active",
+  "#end",
+  "setpos 556.143005 5504.896484 2910.202881;setang 4.634151 104.246284 -0.000103",
+  "setpos 483.571777 5552.382813 2909.510254;setang -0.000106 172.474045 -0.000104",
+  "setpos 584.509460 5542.578613 2909.976563;setang -0.000106 -178.209564 -0.000104",
+  "(1)unnamed is now idle.",
+  "unnamed is now idle."
+ ],
+ "runtime_log": [
+  "[ 369219 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 453.7 5945.4 2924.7 lp 4b506480 pred 1 0 0 0 0 s2 view 687.8 6035.8 2924.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 369375 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.0 6058.3 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 370219 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 468.3 5970.8 2926.3 lp 4b506480 pred 1 0 0 0 0 s2 view 688.1 6035.8 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 370375 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 371219 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 470.8 5971.3 2926.3 lp 4b506480 pred 1 0 0 0 0 s2 view 688.1 6035.8 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 371375 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 372234 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 484.5 5974.5 2923.4 lp 4b506480 pred 1 0 0 0 0 s2 view 688.1 6035.8 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 372406 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 373234 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 492.0 6022.0 2912.5 lp 4b506480 pred 1 0 0 0 0 s2 view 709.2 6038.7 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 373406 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 374234 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 491.0 6031.1 2910.7 lp 4b506480 pred 1 0 0 0 0 s2 view 748.1 6030.9 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 374406 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 375234 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6042.9 2907.2 lp 4b506480 pred 1 0 0 0 0 s2 view 760.5 6024.1 2924.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 375453 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 376234 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6043.1 2907.2 lp 4b506480 pred 1 0 0 0 0 s2 view 760.5 6021.5 2924.2 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 376500 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 377250 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6043.2 2907.2 lp 4b506480 pred 1 0 0 0 0 s2 view 760.5 6021.0 2924.0 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 377515 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 378250 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6043.2 2907.2 lp 4b506480 pred 1 0 0 0 0 s2 view 736.4 6035.1 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 378531 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 379250 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6043.2 2907.2 lp 4b506480 pred 1 0 0 0 0 s2 view 698.8 6037.9 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 379562 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 380250 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 486.6 6008.1 2914.3 lp 4b506480 pred 1 0 0 0 0 s2 view 690.4 6036.4 2924.8 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 380609 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 711.0 5946.2 2848.1",
+  "[ 381250 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 481.2 5972.7 2921.0 lp 4b506480 pred 1 0 0 0 0 s2 view 697.9 6036.3 2924.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 381656 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 710.7 5916.4 2848.1",
+  "[ 382265 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 476.8 5971.5 2921.1 lp 4b506480 pred 1 0 0 0 0 s2 view 731.9 5972.2 2925.1 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 382703 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 708.0 5829.5 2848.2",
+  "[ 383265 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 475.9 5971.2 2921.1 lp 4b506480 pred 1 0 0 0 0 s2 view 708.4 5892.3 2924.0 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 383703 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 672.4 5792.2 2847.0",
+  "[ 384265 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 492.0 6019.4 2907.5 lp 4b506480 pred 1 0 0 0 0 s2 view 688.1 5883.5 2923.2 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 384750 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 672.4 5792.2 2847.0",
+  "[ 385265 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 477.3 6052.8 2902.7 lp 4b506480 pred 1 0 0 0 0 s2 view 688.3 5883.5 2923.1 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 385781 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 452.2 6062.2 2848.2 s2 672.4 5792.2 2847.0",
+  "[ 386265 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 478.9 6039.0 2907.4 lp 4b506480 pred 1 0 0 0 0 s2 view 647.5 5881.2 2924.2 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 386812 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 451.0 6100.4 2848.3 s2 672.4 5792.2 2847.0",
+  "[ 387281 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 478.1 6060.0 2918.5 lp 4b506480 pred 1 0 0 0 0 s2 view 628.1 5873.2 2924.4 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 387812 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 672.4 5792.2 2847.0",
+  "[ 388281 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 455.8 6063.6 2927.1 lp 4b506480 pred 1 0 0 0 0 s2 view 616.2 5719.6 2923.6 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 388812 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 389281 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 435.0 6064.9 2927.9 lp 4b506480 pred 1 0 0 0 0 s2 view 693.5 5727.4 2924.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 389828 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 390281 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 431.0 6065.7 2928.0 lp 4b506480 pred 1 0 0 0 0 s2 view 728.5 5742.4 2904.2 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 390828 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 391281 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 430.1 6065.9 2928.1 lp 4b506480 pred 1 0 0 0 0 s2 view 743.9 5758.9 2890.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 391828 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 392297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 429.9 6066.0 2928.1 lp 4b506480 pred 1 0 0 0 0 s2 view 746.6 5763.3 2887.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 392859 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 393297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 474.5 6067.1 2928.1 lp 4b506480 pred 1 0 0 0 0 s2 view 757.7 5783.3 2899.2 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 393859 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 394297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 488.4 6078.7 2926.4 lp 4b506480 pred 1 0 0 0 0 s2 view 669.3 5910.2 2921.1 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 394875 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 395297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 491.0 6081.4 2926.0 lp 4b506480 pred 1 0 0 0 0 s2 view 624.0 5898.1 2925.6 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 395922 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 396297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 491.0 6084.7 2924.5 lp 4b506480 pred 1 0 0 0 0 s2 view 615.7 5892.8 2926.6 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 396953 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 450.1 6156.1 2848.3 s2 667.7 5816.5 2848.8",
+  "[ 397297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 495.3 6195.2 2918.1 lp 4b506480 pred 1 0 0 0 0 s2 view 636.2 5905.3 2918.7 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 397969 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 448.1 6092.4 2848.3 s2 669.4 5788.4 2847.1",
+  "[ 398297 ms] CPOS s0 view 708.3 5710.2 2910.1 lp 5f2dc2b0 pred 1 0 0 0 0 s1 view 444.3 6170.3 2926.3 lp 4b506480 pred 1 0 0 0 0 s2 view 686.8 5872.5 2919.0 lp 4b4fc100 pred 1 0 0 0 0",
+  "[ 399015 ms] POS s0 ent 1 708.3 5710.2 2910.1 s1 449.7 6019.8 2848.0 s2 646.3 5779.2 2847.5"
+ ],
+ "guard_after": {
+  "original_clean": false,
+  "original": [
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 1"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 0 changed 12"
+  ]
+ },
+ "cloud_restore": {
+  "diffs": [
+   "CHANGED userdata550:<steamid>/remotecache.vdf"
+  ],
+  "done": true,
+  "backup": "backup\\steamcloud_after_p12_run10_20261128_233153",
+  "restore_out": [
+   "will restore:",
+   "  userdata550:<steamid>/remotecache.vdf",
+   "cannot restore (not in tar, large files):",
+   "added since snapshot (left in place, listed only):",
+   "restore these files? [y/N] restored userdata550:<steamid>/remotecache.vdf"
+  ],
+  "verify_after": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "clean": true
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "three_local_players": false,
+  "no_stop": true,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": false,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-28 23:32:57"
+}

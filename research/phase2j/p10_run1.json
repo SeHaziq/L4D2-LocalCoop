@@ -1,0 +1,291 @@
+{
+ "started": "2026-11-20 18:04:23",
+ "stage": "P1.0 verify-only",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "Steam running; testbed exe started directly with -insecure; no server joined, no map loaded",
+ "errors": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-20: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": true,
+  "testbed": [
+   "verify testbed_2026-11-20: added 0 removed 0 changed 0"
+  ]
+ },
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.02,
+  "err": 0
+ },
+ "dll_loaded_s": 0.02,
+ "load_order": [
+  [
+   "engine.dll",
+   0.48,
+   true
+  ],
+  [
+   "client.dll",
+   4.14,
+   true
+  ],
+  [
+   "server.dll",
+   4.42,
+   true
+  ]
+ ],
+ "modules": {
+  "engine.dll": {
+   "base": "0x5e4d0000",
+   "entry": "0x5e7e5db8",
+   "seconds": 0.55,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 3460474,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 870003,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 115712,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rsrc",
+     "bytes": 16,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".reloc",
+     "bytes": 346506,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ],
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "seen": 1,
+    "base": "0x5e4d0000",
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_ok": 0,
+    "imm_bad": 0,
+    "ref_ok": 0,
+    "ref_bad": 0,
+    "end_ok": 0,
+    "end_bad": 0
+   },
+   "verified_before_dllmain": true
+  },
+  "client.dll": {
+   "base": "0x59b70000",
+   "entry": "0x59ff305b",
+   "seconds": 4.38,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 5404733,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 1649646,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 408064,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rsrc",
+     "bytes": 16,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".reloc",
+     "bytes": 840868,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ],
+   "python_patchlist_check": {
+    "immediates_ok": 73,
+    "immediates_bad": [],
+    "refs_ok": 546,
+    "refs_bad": [],
+    "end_ok": 8,
+    "end_bad": []
+   },
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "seen": 1,
+    "base": "0x59b70000",
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_ok": 73,
+    "imm_bad": 0,
+    "ref_ok": 546,
+    "ref_bad": 0,
+    "end_ok": 8,
+    "end_bad": 0
+   },
+   "verified_before_dllmain": true
+  },
+  "server.dll": {
+   "base": "0x591e0000",
+   "entry": "0x5974071e",
+   "seconds": 4.73,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 6028506,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 1607822,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 545792,
+     "diff_bytes": 4,
+     "diff_runs": [
+      {
+       "rva": "0x7cdbd8",
+       "len": 4,
+       "file": "4ee640bb",
+       "mem": "08b56c1c"
+      }
+     ]
+    },
+    {
+     "section": ".reloc",
+     "bytes": 923554,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ],
+   "python_patchlist_check": {
+    "immediates_ok": 1,
+    "immediates_bad": [],
+    "refs_ok": 0,
+    "refs_bad": [],
+    "end_ok": 0,
+    "end_bad": []
+   },
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "seen": 1,
+    "base": "0x591e0000",
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_ok": 1,
+    "imm_bad": 0,
+    "ref_ok": 0,
+    "ref_bad": 0,
+    "end_ok": 0,
+    "end_bad": 0
+   },
+   "verified_before_dllmain": true
+  }
+ },
+ "missing": [],
+ "unexpected_breaks": [],
+ "exited_during_debug": null,
+ "alive_25s": true,
+ "runtime_log": [
+  "[   3375 ms] notify loaded: DNSAPI.dll at 71440000",
+  "[   3375 ms] notify loaded: winrnr.dll at 729C0000",
+  "[   3390 ms] notify loaded: wshbth.dll at 729A0000",
+  "[   3390 ms] notify loaded: fwpuclnt.dll at 70DC0000",
+  "[   3390 ms] notify loaded: rasadhlp.dll at 71160000",
+  "[   3406 ms] notify loaded: MSCTF.dll at 76900000",
+  "[   3422 ms] notify loaded: textinputframework.dll at 5ADC0000",
+  "[   3437 ms] notify loaded: wintypes.dll at 69F30000",
+  "[   3437 ms] notify loaded: CoreUIComponents.dll at 5AB20000",
+  "[   3453 ms] notify loaded: resourcepolicyclient.dll at 68110000",
+  "[   3656 ms] notify loaded: nvspcap.dll at 5A9E0000",
+  "[   3672 ms] notify loaded: ntmarta.dll at 717B0000",
+  "[   3765 ms] notify loaded: gpapi.dll at 712C0000",
+  "[   3843 ms] notify loaded: nvppe.dll at 5A8A0000",
+  "[   3968 ms] notify loaded: MMDevApi.dll at 5A810000",
+  "[   3984 ms] notify loaded: AUDIOSES.DLL at 5A690000",
+  "[   4000 ms] notify loaded: Windows.UI.dll at 5A570000",
+  "[   4109 ms] notify loaded: matchmaking.dll at 5A4E0000",
+  "[   4109 ms] notify loaded: client.dll at 59B70000",
+  "[   4125 ms] client.dll base 59b70000 via notify: ident ok text ok (43c2cc819c03d816) imm 73/73 ref 546/546 end 8/8",
+  "[   4390 ms] notify loaded: server.dll at 591E0000",
+  "[   4422 ms] server.dll base 591e0000 via notify: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0",
+  "[   4750 ms] notify loaded: soundemittersystem.dll at 68100000",
+  "[   4781 ms] notify loaded: scenefilecache.dll at 5F040000",
+  "[   5547 ms] notify loaded: gameui.dll at 58F70000",
+  "[   8343 ms] notify loaded: mss32.dll at 22800000",
+  "[   8343 ms] notify loaded: vaudio_miles.dll at 5EDC0000",
+  "[   8375 ms] notify loaded: mssmp3.asi at 22880000",
+  "[   8390 ms] notify loaded: mssdolby.flt at 228A0000",
+  "[   8406 ms] notify loaded: mssds3d.flt at 228B0000",
+  "[   8437 ms] notify loaded: mssdsp.flt at 228C0000",
+  "[   8453 ms] notify loaded: msseax.flt at 228E0000",
+  "[   8484 ms] notify loaded: msssrs.flt at 228F0000",
+  "[   8484 ms] notify loaded: msdmo.dll at 68900000",
+  "[   8484 ms] notify loaded: ResampleDmo.DLL at 58E10000",
+  "[   8484 ms] notify loaded: winmmbase.dll at 58EC0000",
+  "[   8500 ms] notify loaded: dsound.dll at 58EF0000",
+  "[   8515 ms] notify loaded: resourcepolicyclient.dll at 58DF0000",
+  "[   8547 ms] notify loaded: avrt.dll at 680F0000",
+  "[  11343 ms] notify loaded: serverbrowser.dll at 58CF0000"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-20: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "verify testbed_2026-11-20: added 0 removed 0 changed 1"
+  ]
+ },
+ "finished": "2026-11-20 18:30:31"
+}

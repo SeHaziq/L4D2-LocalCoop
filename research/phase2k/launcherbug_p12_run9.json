@@ -1,0 +1,205 @@
+{
+ "started": "2026-11-28 22:16:50",
+ "mode": "p12",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x718c0000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.5,
+   "entry stop client.dll: FAILED"
+  ],
+  [
+   2.5,
+   "STOP: entry check failed for client.dll"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "06c68fa0937fe682a9fee586625a352dcd0221e96005ae4afb3c2475596f3da3",
+ "spec_sha256": "4c21cede44453f99096c49ed8aec3c57cf384020178661c09e472503f5e8f4bf",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.04,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.18,
+   true
+  ],
+  [
+   "client.dll",
+   2.28,
+   true
+  ]
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0x19c0000",
+    "spec_sha": "21035fb3915696380a6781a509bbdc1888db24efe9ada5618cc70986db2bdb15"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.23,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "error": "Traceback (most recent call last):\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\p11_launcher.py\", line 427, in run\n    r, ok = self.entry_check(name, base)\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\p11_launcher.py\", line 141, in entry_check\n    probs = C.check([w for w in self.W if w['mod'] == name], {i: t for i, t in self.T.items() if t['mod'] == name},\n                    self.S, self.M, {name: (base, img)}, self.js, False, log=lambda s: None, stage='P1.2' if self.mode == 'p12' else 'P1.1')\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\check_p11_selftest.py\", line 171, in check\n    want = apply(t['code'], addr, t['fix'], M)\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\check_p11_selftest.py\", line 71, in apply\n    s, sign = term.split('*'); v += int(sign) * sym_value(s, M)\n                                                ~~~~~~~~~^^^^^^\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\check_p11_selftest.py\", line 61, in sym_value\n    return M['S'][int(t[1:])][0]\n           ~~~~~~^^^^^^^^^^^^\nKeyError: 84\n",
+   "seconds": 2.45,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "entry check failed for client.dll",
+ "duration_s": 2.5,
+ "console_log": null,
+ "runtime_log": [
+  "[    609 ms] notify loaded: steamclient.dll at 5D020000",
+  "[   1047 ms] notify loaded: crashhandler.dll at 68920000",
+  "[   1063 ms] notify loaded: KBDUS.DLL at 71730000",
+  "[   1078 ms] notify loaded: XInput1_4.dll at 69380000",
+  "[   1078 ms] notify loaded: CoreMessaging.dll at 5CCF0000",
+  "[   1078 ms] notify loaded: inputhost.dll at 5CDE0000",
+  "[   1094 ms] notify loaded: DINPUT.DLL at 69210000",
+  "[   1109 ms] notify loaded: HID.DLL at 71730000",
+  "[   1313 ms] notify loaded: stdshader_dbg.dll at 691D0000",
+  "[   1313 ms] notify loaded: stdshader_dx9.dll at 5CF60000",
+  "[   1328 ms] notify loaded: USP10.dll at 68DA0000",
+  "[   1328 ms] notify loaded: WINSPOOL.DRV at 5B7C0000",
+  "[   1328 ms] notify loaded: COMDLG32.dll at 75CF0000",
+  "[   1344 ms] notify loaded: WINHTTP.dll at 72B80000",
+  "[   1344 ms] notify loaded: USERENV.dll at 72F30000",
+  "[   1344 ms] notify loaded: srvcli.dll at 71D30000",
+  "[   1344 ms] notify loaded: netutils.dll at 72AD0000",
+  "[   1344 ms] notify loaded: iertutil.dll at 71D60000",
+  "[   1344 ms] notify loaded: urlmon.dll at 72760000",
+  "[   1344 ms] notify loaded: dhcpcsvc.DLL at 71A80000",
+  "[   1344 ms] notify loaded: MSIMG32.dll at 713F0000",
+  "[   1359 ms] notify loaded: libcef.dll at 5B850000",
+  "[   1359 ms] notify loaded: chromehtml.dll at 5CBF0000",
+  "[   1359 ms] notify loaded: icudt.dll at 16CD0000",
+  "[   1375 ms] notify loaded: GLU32.dll at 5B650000",
+  "[   1375 ms] notify loaded: opengl32.dll at 5B6D0000",
+  "[   1391 ms] notify loaded: NSI.dll at 75AC0000",
+  "[   1391 ms] notify loaded: nlansp_c.dll at 71A50000",
+  "[   1422 ms] notify loaded: clbcatq.dll at 76D20000",
+  "[   1422 ms] notify loaded: wbemcomn.dll at 5B5D0000",
+  "[   1422 ms] notify loaded: wbemprox.dll at 68D80000",
+  "[   1438 ms] notify loaded: wbemsvc.dll at 68900000",
+  "[   1453 ms] notify loaded: fastprox.dll at 5B4F0000",
+  "[   1469 ms] notify loaded: amsi.dll at 5F4B0000",
+  "[   1469 ms] notify loaded: profapi.dll at 71AB0000",
+  "[   1469 ms] notify loaded: MpOav.dll at 5B460000",
+  "[   1625 ms] notify loaded: unicode.dll at 5F230000",
+  "[   1641 ms] notify loaded: napinsp.dll at 70D80000",
+  "[   1641 ms] notify loaded: DSPARSE.dll at 71930000",
+  "[   1641 ms] notify loaded: DNSAPI.dll at 71940000",
+  "[   1641 ms] notify loaded: winrnr.dll at 70D60000",
+  "[   1656 ms] notify loaded: wshbth.dll at 70D40000",
+  "[   1656 ms] notify loaded: fwpuclnt.dll at 711D0000",
+  "[   1656 ms] notify loaded: rasadhlp.dll at 71720000",
+  "[   1656 ms] notify loaded: MSCTF.dll at 768A0000",
+  "[   1688 ms] notify loaded: textinputframework.dll at 5B350000",
+  "[   1703 ms] notify loaded: wintypes.dll at 712F0000",
+  "[   1703 ms] notify loaded: CoreUIComponents.dll at 5B0B0000",
+  "[   1719 ms] notify loaded: resourcepolicyclient.dll at 5B090000",
+  "[   1906 ms] notify loaded: nvspcap.dll at 5AF70000",
+  "[   1938 ms] notify loaded: ntmarta.dll at 71CB0000",
+  "[   2016 ms] notify loaded: gpapi.dll at 717C0000",
+  "[   2078 ms] notify loaded: nvppe.dll at 5AE30000",
+  "[   2172 ms] notify loaded: MMDevApi.dll at 69B60000",
+  "[   2188 ms] notify loaded: AUDIOSES.DLL at 5ACB0000",
+  "[   2203 ms] notify loaded: Windows.UI.dll at 5AB90000",
+  "[   2219 ms] notify loaded: matchmaking.dll at 5AB00000",
+  "[   2234 ms] notify loaded: client.dll at 5A190000",
+  "[   2250 ms] client.dll base 5a190000 via notify: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9",
+  "[   2250 ms] client.dll PATCHED: 804 writes, 102 trampolines (22A30000, 6528 B), 85 stores (81040 B)"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/config/html/index",
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "criteria": {
+  "entry_checks": false,
+  "session_completed": false,
+  "two_local_players": false,
+  "three_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-28 22:27:27"
+}

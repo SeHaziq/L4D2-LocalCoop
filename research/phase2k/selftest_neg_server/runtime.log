@@ -1,0 +1,11 @@
+[      0 ms] l4d2_4p P1.1 attach (pid 28044) SELFTEST BUILD
+[      0 ms] spec: 3 modules, 642 verify records, 749 writes, 86 trampolines, 84 stores, 910 fixups, 84 counters, stage P1.1, sha 3226f9196cc54a2fb2a41a148ec616ba44af9593e7fcb8065d25a388a69279f1
+[     15 ms] engine.dll base 5e690000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     31 ms] server.dll base 5dd00000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     31 ms]   W expected mismatch server.dll+f2643
+[     31 ms] server.dll NOT patched: patch precheck failed
+[     47 ms] client.dll base 5d390000 via attach: ident ok text ok (43c2cc819c03d816) imm 74/74 ref 559/559 end 8/8
+[     47 ms] client.dll NOT patched: patching refused earlier
+[     62 ms] notify loaded: msvcrt.dll at 76450000
+[     62 ms] notify loaded: kernel.appcore.dll at 71FA0000
+[     62 ms] detach

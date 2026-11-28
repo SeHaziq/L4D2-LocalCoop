@@ -1,0 +1,4783 @@
+{
+ "status": "PROPOSED - NOT APPLIED",
+ "build": {
+  "patch": "2.2.4.3",
+  "exe_build": 10097,
+  "client_sha256": "c0a8e1e88f7312db11bcfd4b0ec574d224a34b2d9a615d6088b28335eeb4af1f",
+  "server_sha256": "a93ec916a8f26fbea85688c321d2ba8dd346d435fab09a0b926dd950c2e1ea12"
+ },
+ "entries": [
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x0",
+   "hi": "0x10",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x106d7fe8",
+   "hi": "0x106d7ff8",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x1015db43",
+     "target": "0x106d7fe8",
+     "code": true
+    },
+    {
+     "site": "0x1015db66",
+     "target": "0x106d7fec",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10724b54",
+   "hi": "0x10724b8c",
+   "strides": [
+    "0x1c"
+   ],
+   "new_size_bytes": "0x70",
+   "ref_sites": [
+    {
+     "site": "0x104fa056",
+     "target": "0x10724b54",
+     "code": true
+    },
+    {
+     "site": "0x10043d44",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x1004b1a1",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x1004b9d7",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x1004c197",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x104fa0c1",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x1051dbb1",
+     "target": "0x10724b84",
+     "code": true
+    },
+    {
+     "site": "0x1051dd04",
+     "target": "0x10724b84",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": "prediction static pair"
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10726bd8",
+   "hi": "0x10726be0",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x100634fe",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x10063523",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x1006386f",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100638ea",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x1006401a",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100640c3",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100640cc",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x10064315",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100644b6",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100659ea",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x10065a01",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x10065a26",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x1006622a",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x1006770a",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x100687da",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x10069613",
+     "target": "0x10726bd8",
+     "code": true
+    },
+    {
+     "site": "0x1006961e",
+     "target": "0x10726bd8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x1006387b",
+     "insn": "cmp eax, 0x10726be0",
+     "cls": "END_PTR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1072cec0",
+   "hi": "0x1072d0e8",
+   "strides": [
+    "0x114"
+   ],
+   "new_size_bytes": "0x450",
+   "ref_sites": [
+    {
+     "site": "0x1007f0a7",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f1de",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f201",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f749",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f74f",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f770",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f776",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f822",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f828",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f849",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007f84f",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007ff00",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x1007ff90",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x10080020",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x10080b60",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x10082531",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x100825dd",
+     "target": "0x1072cec0",
+     "code": true
+    },
+    {
+     "site": "0x104fb901",
+     "target": "0x1072ced0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x1051e2f1",
+     "insn": "mov ecx, 0x1072d0e8",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10732f5c",
+   "hi": "0x10732f64",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x10094aa0",
+     "target": "0x10732f5c",
+     "code": true
+    },
+    {
+     "site": "0x10094aaf",
+     "target": "0x10732f5c",
+     "code": true
+    },
+    {
+     "site": "0x10094e0f",
+     "target": "0x10732f5c",
+     "code": true
+    },
+    {
+     "site": "0x10094ea0",
+     "target": "0x10732f5c",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107337a8",
+   "hi": "0x1073399c",
+   "strides": [
+    "0xa8"
+   ],
+   "new_size_bytes": "0x3e8",
+   "ref_sites": [
+    {
+     "site": "0x1009b671",
+     "target": "0x107337a8",
+     "code": true
+    },
+    {
+     "site": "0x1009e03c",
+     "target": "0x107337a8",
+     "code": true
+    },
+    {
+     "site": "0x1009e36a",
+     "target": "0x107337a8",
+     "code": true
+    },
+    {
+     "site": "0x1009e46b",
+     "target": "0x107337a8",
+     "code": true
+    },
+    {
+     "site": "0x1009e58f",
+     "target": "0x10733848",
+     "code": true
+    },
+    {
+     "site": "0x1009e597",
+     "target": "0x1073384c",
+     "code": true
+    },
+    {
+     "site": "0x104fcc17",
+     "target": "0x107338f8",
+     "code": true
+    },
+    {
+     "site": "0x1051e8f1",
+     "target": "0x107338f8",
+     "code": true
+    },
+    {
+     "site": "0x104fcc4a",
+     "target": "0x1073391c",
+     "code": true
+    },
+    {
+     "site": "0x1051e901",
+     "target": "0x1073391c",
+     "code": true
+    },
+    {
+     "site": "0x104fcc77",
+     "target": "0x10733940",
+     "code": true
+    },
+    {
+     "site": "0x1051e911",
+     "target": "0x10733940",
+     "code": true
+    },
+    {
+     "site": "0x104fcca4",
+     "target": "0x10733964",
+     "code": true
+    },
+    {
+     "site": "0x1051e921",
+     "target": "0x10733964",
+     "code": true
+    },
+    {
+     "site": "0x104fccd4",
+     "target": "0x10733988",
+     "code": true
+    },
+    {
+     "site": "0x1051e931",
+     "target": "0x10733988",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10757740",
+   "hi": "0x10757890",
+   "strides": [
+    "0xa8"
+   ],
+   "new_size_bytes": "0x2a0",
+   "ref_sites": [
+    {
+     "site": "0x1010cdd2",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1010ce01",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1010ce31",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1010ce61",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1010ce91",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1010d077",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x1011085b",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x10111164",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x10111f82",
+     "target": "0x10757740",
+     "code": true
+    },
+    {
+     "site": "0x104ffb73",
+     "target": "0x10757740",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x104ffbb7",
+     "insn": "mov ecx, 0x10757890",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    },
+    {
+     "site": "0x1051f811",
+     "insn": "mov ecx, 0x10757890",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    },
+    {
+     "site": "0x1051f843",
+     "insn": "mov esi, 0x10757890",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": "HUD-like static objects[2]"
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759cd0",
+   "hi": "0x10759ce0",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x1012fee0",
+     "target": "0x10759cd0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759d54",
+   "hi": "0x10759d64",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x10130415",
+     "target": "0x10759d54",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759d78",
+   "hi": "0x10759db0",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x70",
+   "ref_sites": [
+    {
+     "site": "0x10131ba8",
+     "target": "0x10759d78",
+     "code": true
+    },
+    {
+     "site": "0x10132e42",
+     "target": "0x10759d78",
+     "code": true
+    },
+    {
+     "site": "0x10132e58",
+     "target": "0x10759d78",
+     "code": true
+    },
+    {
+     "site": "0x10132e82",
+     "target": "0x10759d78",
+     "code": true
+    },
+    {
+     "site": "0x10132e98",
+     "target": "0x10759d78",
+     "code": true
+    },
+    {
+     "site": "0x10131ba1",
+     "target": "0x10759d80",
+     "code": true
+    },
+    {
+     "site": "0x10131b58",
+     "target": "0x10759d90",
+     "code": true
+    },
+    {
+     "site": "0x10132dc2",
+     "target": "0x10759d90",
+     "code": true
+    },
+    {
+     "site": "0x10132dd8",
+     "target": "0x10759d90",
+     "code": true
+    },
+    {
+     "site": "0x10132e02",
+     "target": "0x10759d90",
+     "code": true
+    },
+    {
+     "site": "0x10132e18",
+     "target": "0x10759d90",
+     "code": true
+    },
+    {
+     "site": "0x10131b51",
+     "target": "0x10759d98",
+     "code": true
+    },
+    {
+     "site": "0x10132022",
+     "target": "0x10759da8",
+     "code": true
+    },
+    {
+     "site": "0x10132038",
+     "target": "0x10759da8",
+     "code": true
+    },
+    {
+     "site": "0x10132062",
+     "target": "0x10759da8",
+     "code": true
+    },
+    {
+     "site": "0x10132078",
+     "target": "0x10759da8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759dc0",
+   "hi": "0x10759e40",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x100",
+   "ref_sites": [
+    {
+     "site": "0x10131ab8",
+     "target": "0x10759dc0",
+     "code": true
+    },
+    {
+     "site": "0x10132f9a",
+     "target": "0x10759dc0",
+     "code": true
+    },
+    {
+     "site": "0x10132fea",
+     "target": "0x10759dc0",
+     "code": true
+    },
+    {
+     "site": "0x10131ab1",
+     "target": "0x10759dc8",
+     "code": true
+    },
+    {
+     "site": "0x10131a68",
+     "target": "0x10759dd8",
+     "code": true
+    },
+    {
+     "site": "0x10132c42",
+     "target": "0x10759dd8",
+     "code": true
+    },
+    {
+     "site": "0x10132c58",
+     "target": "0x10759dd8",
+     "code": true
+    },
+    {
+     "site": "0x10132c82",
+     "target": "0x10759dd8",
+     "code": true
+    },
+    {
+     "site": "0x10132c98",
+     "target": "0x10759dd8",
+     "code": true
+    },
+    {
+     "site": "0x10131a61",
+     "target": "0x10759de0",
+     "code": true
+    },
+    {
+     "site": "0x10131a18",
+     "target": "0x10759df0",
+     "code": true
+    },
+    {
+     "site": "0x10132bc2",
+     "target": "0x10759df0",
+     "code": true
+    },
+    {
+     "site": "0x10132bd8",
+     "target": "0x10759df0",
+     "code": true
+    },
+    {
+     "site": "0x10132c02",
+     "target": "0x10759df0",
+     "code": true
+    },
+    {
+     "site": "0x10132c18",
+     "target": "0x10759df0",
+     "code": true
+    },
+    {
+     "site": "0x10131a11",
+     "target": "0x10759df8",
+     "code": true
+    },
+    {
+     "site": "0x101319c8",
+     "target": "0x10759e08",
+     "code": true
+    },
+    {
+     "site": "0x10132b42",
+     "target": "0x10759e08",
+     "code": true
+    },
+    {
+     "site": "0x10132b58",
+     "target": "0x10759e08",
+     "code": true
+    },
+    {
+     "site": "0x10132b82",
+     "target": "0x10759e08",
+     "code": true
+    },
+    {
+     "site": "0x10132b98",
+     "target": "0x10759e08",
+     "code": true
+    },
+    {
+     "site": "0x101319c1",
+     "target": "0x10759e10",
+     "code": true
+    },
+    {
+     "site": "0x101316ca",
+     "target": "0x10759e20",
+     "code": true
+    },
+    {
+     "site": "0x10132a4a",
+     "target": "0x10759e20",
+     "code": true
+    },
+    {
+     "site": "0x10132aca",
+     "target": "0x10759e20",
+     "code": true
+    },
+    {
+     "site": "0x101316c3",
+     "target": "0x10759e28",
+     "code": true
+    },
+    {
+     "site": "0x10132222",
+     "target": "0x10759e38",
+     "code": true
+    },
+    {
+     "site": "0x10132238",
+     "target": "0x10759e38",
+     "code": true
+    },
+    {
+     "site": "0x10132262",
+     "target": "0x10759e38",
+     "code": true
+    },
+    {
+     "site": "0x10132278",
+     "target": "0x10759e38",
+     "code": true
+    },
+    {
+     "site": "0x101340ca",
+     "target": "0x10759e38",
+     "code": true
+    },
+    {
+     "site": "0x101343bb",
+     "target": "0x10759e38",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759e68",
+   "hi": "0x10759ea0",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x70",
+   "ref_sites": [
+    {
+     "site": "0x10131714",
+     "target": "0x10759e68",
+     "code": true
+    },
+    {
+     "site": "0x10132922",
+     "target": "0x10759e68",
+     "code": true
+    },
+    {
+     "site": "0x10132938",
+     "target": "0x10759e68",
+     "code": true
+    },
+    {
+     "site": "0x1013296a",
+     "target": "0x10759e68",
+     "code": true
+    },
+    {
+     "site": "0x1013170d",
+     "target": "0x10759e70",
+     "code": true
+    },
+    {
+     "site": "0x101317f2",
+     "target": "0x10759e80",
+     "code": true
+    },
+    {
+     "site": "0x101328a2",
+     "target": "0x10759e80",
+     "code": true
+    },
+    {
+     "site": "0x101328b8",
+     "target": "0x10759e80",
+     "code": true
+    },
+    {
+     "site": "0x101328e2",
+     "target": "0x10759e80",
+     "code": true
+    },
+    {
+     "site": "0x101328f8",
+     "target": "0x10759e80",
+     "code": true
+    },
+    {
+     "site": "0x101317eb",
+     "target": "0x10759e88",
+     "code": true
+    },
+    {
+     "site": "0x10132522",
+     "target": "0x10759e98",
+     "code": true
+    },
+    {
+     "site": "0x10132538",
+     "target": "0x10759e98",
+     "code": true
+    },
+    {
+     "site": "0x10132562",
+     "target": "0x10759e98",
+     "code": true
+    },
+    {
+     "site": "0x10132578",
+     "target": "0x10759e98",
+     "code": true
+    },
+    {
+     "site": "0x10133dbf",
+     "target": "0x10759e98",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759ec8",
+   "hi": "0x10759f00",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x70",
+   "ref_sites": [
+    {
+     "site": "0x10131888",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10132322",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10132338",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10132362",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10132378",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x101331f4",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10133324",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10133499",
+     "target": "0x10759ec8",
+     "code": true
+    },
+    {
+     "site": "0x10131881",
+     "target": "0x10759ed0",
+     "code": true
+    },
+    {
+     "site": "0x1013183c",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x101322a2",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x101322b8",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x101322e2",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x101322f8",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x10133208",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x10133340",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x101334a7",
+     "target": "0x10759ee0",
+     "code": true
+    },
+    {
+     "site": "0x10131835",
+     "target": "0x10759ee8",
+     "code": true
+    },
+    {
+     "site": "0x101320a2",
+     "target": "0x10759ef8",
+     "code": true
+    },
+    {
+     "site": "0x101320b8",
+     "target": "0x10759ef8",
+     "code": true
+    },
+    {
+     "site": "0x101320e2",
+     "target": "0x10759ef8",
+     "code": true
+    },
+    {
+     "site": "0x101320f8",
+     "target": "0x10759ef8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759f00",
+   "hi": "0x10759fa0",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x140",
+   "ref_sites": [
+    {
+     "site": "0x101336be",
+     "target": "0x10759f00",
+     "code": true
+    },
+    {
+     "site": "0x10133d44",
+     "target": "0x10759f00",
+     "code": true
+    },
+    {
+     "site": "0x10131b08",
+     "target": "0x10759f10",
+     "code": true
+    },
+    {
+     "site": "0x10132d42",
+     "target": "0x10759f10",
+     "code": true
+    },
+    {
+     "site": "0x10132d58",
+     "target": "0x10759f10",
+     "code": true
+    },
+    {
+     "site": "0x10132d82",
+     "target": "0x10759f10",
+     "code": true
+    },
+    {
+     "site": "0x10132d98",
+     "target": "0x10759f10",
+     "code": true
+    },
+    {
+     "site": "0x10131b01",
+     "target": "0x10759f18",
+     "code": true
+    },
+    {
+     "site": "0x10131978",
+     "target": "0x10759f28",
+     "code": true
+    },
+    {
+     "site": "0x10132822",
+     "target": "0x10759f28",
+     "code": true
+    },
+    {
+     "site": "0x10132838",
+     "target": "0x10759f28",
+     "code": true
+    },
+    {
+     "site": "0x10132862",
+     "target": "0x10759f28",
+     "code": true
+    },
+    {
+     "site": "0x10132878",
+     "target": "0x10759f28",
+     "code": true
+    },
+    {
+     "site": "0x10131971",
+     "target": "0x10759f30",
+     "code": true
+    },
+    {
+     "site": "0x10131680",
+     "target": "0x10759f40",
+     "code": true
+    },
+    {
+     "site": "0x10132ec2",
+     "target": "0x10759f40",
+     "code": true
+    },
+    {
+     "site": "0x10132ed8",
+     "target": "0x10759f40",
+     "code": true
+    },
+    {
+     "site": "0x10132f0a",
+     "target": "0x10759f40",
+     "code": true
+    },
+    {
+     "site": "0x10131679",
+     "target": "0x10759f48",
+     "code": true
+    },
+    {
+     "site": "0x10131c48",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x101330c2",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x101330d8",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x10133102",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x10133118",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x101363cb",
+     "target": "0x10759f58",
+     "code": true
+    },
+    {
+     "site": "0x10131c41",
+     "target": "0x10759f60",
+     "code": true
+    },
+    {
+     "site": "0x10130be2",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10131bf8",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10133042",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10133058",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10133082",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10133098",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10136430",
+     "target": "0x10759f70",
+     "code": true
+    },
+    {
+     "site": "0x10131bf1",
+     "target": "0x10759f78",
+     "code": true
+    },
+    {
+     "site": "0x1013127c",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x101312a6",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10131c7d",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132982",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x101329ac",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x101329df",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132a08",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132a1e",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132a62",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132a8c",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132ae2",
+     "target": "0x10759f88",
+     "code": true
+    },
+    {
+     "site": "0x10132b0c",
+     "target": "0x10759f88",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x10759fd0",
+   "hi": "0x1075a038",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0xd0",
+   "ref_sites": [
+    {
+     "site": "0x10131928",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10132622",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10132638",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10132662",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10132678",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10133297",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x101333ed",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x101334de",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x1013356b",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10133648",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x101ba41e",
+     "target": "0x10759fd0",
+     "code": true
+    },
+    {
+     "site": "0x10131921",
+     "target": "0x10759fd8",
+     "code": true
+    },
+    {
+     "site": "0x101318d8",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101325a2",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101325b8",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101325e2",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101325f8",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x10133286",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x1013341d",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101334f2",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101335a3",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x10133673",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101ba48a",
+     "target": "0x10759fe8",
+     "code": true
+    },
+    {
+     "site": "0x101318d1",
+     "target": "0x10759ff0",
+     "code": true
+    },
+    {
+     "site": "0x101317a8",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10132422",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10132438",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10132462",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10132478",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x101332bc",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10133406",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10133587",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x1013365f",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x101336e9",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x10133d82",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x101ba3aa",
+     "target": "0x1075a000",
+     "code": true
+    },
+    {
+     "site": "0x101317a1",
+     "target": "0x1075a008",
+     "code": true
+    },
+    {
+     "site": "0x1013175e",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101323a2",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101323b8",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101323e2",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101323f8",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101332a8",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x10133431",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x1013354f",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x1013362f",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101336db",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x10133d6e",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x101ba333",
+     "target": "0x1075a018",
+     "code": true
+    },
+    {
+     "site": "0x10131757",
+     "target": "0x1075a020",
+     "code": true
+    },
+    {
+     "site": "0x10131fa2",
+     "target": "0x1075a030",
+     "code": true
+    },
+    {
+     "site": "0x10131fb8",
+     "target": "0x1075a030",
+     "code": true
+    },
+    {
+     "site": "0x10131fe2",
+     "target": "0x1075a030",
+     "code": true
+    },
+    {
+     "site": "0x10131ff8",
+     "target": "0x1075a030",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075a050",
+   "hi": "0x1075a068",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101331db",
+     "target": "0x1075a050",
+     "code": true
+    },
+    {
+     "site": "0x1013347c",
+     "target": "0x1075a050",
+     "code": true
+    },
+    {
+     "site": "0x10130343",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x101303b7",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x10130c78",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x1013110f",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x10132122",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x10132138",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x10132162",
+     "target": "0x1075a060",
+     "code": true
+    },
+    {
+     "site": "0x10132178",
+     "target": "0x1075a060",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075a078",
+   "hi": "0x1075a0b0",
+   "strides": [
+    "0x4",
+    "0xc"
+   ],
+   "new_size_bytes": "0x70",
+   "ref_sites": [
+    {
+     "site": "0x10131630",
+     "target": "0x1075a078",
+     "code": true
+    },
+    {
+     "site": "0x101326a2",
+     "target": "0x1075a078",
+     "code": true
+    },
+    {
+     "site": "0x101326b8",
+     "target": "0x1075a078",
+     "code": true
+    },
+    {
+     "site": "0x101326e2",
+     "target": "0x1075a078",
+     "code": true
+    },
+    {
+     "site": "0x101326f8",
+     "target": "0x1075a078",
+     "code": true
+    },
+    {
+     "site": "0x10131629",
+     "target": "0x1075a080",
+     "code": true
+    },
+    {
+     "site": "0x101312d6",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x101312dd",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x10131356",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x101315e0",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x10132722",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x10132738",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x10132762",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x10132778",
+     "target": "0x1075a090",
+     "code": true
+    },
+    {
+     "site": "0x101315d9",
+     "target": "0x1075a098",
+     "code": true
+    },
+    {
+     "site": "0x10133cc0",
+     "target": "0x1075a098",
+     "code": true
+    },
+    {
+     "site": "0x10131c9a",
+     "target": "0x1075a0a8",
+     "code": true
+    },
+    {
+     "site": "0x10132f29",
+     "target": "0x1075a0a8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075a0b0",
+   "hi": "0x1075a0b8",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x10132f77",
+     "target": "0x1075a0b0",
+     "code": true
+    },
+    {
+     "site": "0x1013440f",
+     "target": "0x1075a0b0",
+     "code": true
+    },
+    {
+     "site": "0x10134419",
+     "target": "0x1075a0b0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x10520091",
+     "insn": "mov ecx, 0x1075a0b8",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075afc8",
+   "hi": "0x1075afd8",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x10133b7b",
+     "target": "0x1075afc8",
+     "code": true
+    },
+    {
+     "site": "0x10133bce",
+     "target": "0x1075afc8",
+     "code": true
+    },
+    {
+     "site": "0x10133d1b",
+     "target": "0x1075afc8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075afe8",
+   "hi": "0x1075b098",
+   "strides": [
+    "0x58"
+   ],
+   "new_size_bytes": "0x160",
+   "ref_sites": [
+    {
+     "site": "0x10134025",
+     "target": "0x1075afe8",
+     "code": true
+    },
+    {
+     "site": "0x101341d2",
+     "target": "0x1075afe8",
+     "code": true
+    },
+    {
+     "site": "0x10133f9c",
+     "target": "0x1075affc",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x10520631",
+     "insn": "mov eax, 0x1075b098",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075b0a0",
+   "hi": "0x1075b0b0",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x10135623",
+     "target": "0x1075b0a0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075b0c4",
+   "hi": "0x1075b0d4",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x1013576e",
+     "target": "0x1075b0c4",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x1075b0e4",
+   "hi": "0x1075b0f4",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x10135963",
+     "target": "0x1075b0e4",
+     "code": true
+    },
+    {
+     "site": "0x10135a40",
+     "target": "0x1075b0e4",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a1ec0",
+   "hi": "0x107a1ed0",
+   "strides": [
+    "0x8"
+   ],
+   "new_size_bytes": "0x20",
+   "ref_sites": [
+    {
+     "site": "0x101afc33",
+     "target": "0x107a1ec0",
+     "code": true
+    },
+    {
+     "site": "0x10506529",
+     "target": "0x107a1ec0",
+     "code": true
+    },
+    {
+     "site": "0x1050652e",
+     "target": "0x107a1ec4",
+     "code": true
+    },
+    {
+     "site": "0x10506534",
+     "target": "0x107a1ec8",
+     "code": true
+    },
+    {
+     "site": "0x10506539",
+     "target": "0x107a1ecc",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a25d8",
+   "hi": "0x107a25f0",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101b9c0c",
+     "target": "0x107a25d8",
+     "code": true
+    },
+    {
+     "site": "0x101b9f85",
+     "target": "0x107a25d8",
+     "code": true
+    },
+    {
+     "site": "0x101bad6f",
+     "target": "0x107a25d8",
+     "code": true
+    },
+    {
+     "site": "0x101badbc",
+     "target": "0x107a25d8",
+     "code": true
+    },
+    {
+     "site": "0x101bae1f",
+     "target": "0x107a25d8",
+     "code": true
+    },
+    {
+     "site": "0x101b9f8d",
+     "target": "0x107a25dc",
+     "code": true
+    },
+    {
+     "site": "0x101bad7e",
+     "target": "0x107a25dc",
+     "code": true
+    },
+    {
+     "site": "0x101badc5",
+     "target": "0x107a25dc",
+     "code": true
+    },
+    {
+     "site": "0x101bae29",
+     "target": "0x107a25dc",
+     "code": true
+    },
+    {
+     "site": "0x101b9f95",
+     "target": "0x107a25e0",
+     "code": true
+    },
+    {
+     "site": "0x101bad8a",
+     "target": "0x107a25e0",
+     "code": true
+    },
+    {
+     "site": "0x101badcf",
+     "target": "0x107a25e0",
+     "code": true
+    },
+    {
+     "site": "0x101bae32",
+     "target": "0x107a25e0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a25f0",
+   "hi": "0x107a2608",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101b9c2c",
+     "target": "0x107a25f0",
+     "code": true
+    },
+    {
+     "site": "0x101b9f9d",
+     "target": "0x107a25f0",
+     "code": true
+    },
+    {
+     "site": "0x101bad96",
+     "target": "0x107a25f0",
+     "code": true
+    },
+    {
+     "site": "0x101badd7",
+     "target": "0x107a25f0",
+     "code": true
+    },
+    {
+     "site": "0x101bae3b",
+     "target": "0x107a25f0",
+     "code": true
+    },
+    {
+     "site": "0x101b9fa5",
+     "target": "0x107a25f4",
+     "code": true
+    },
+    {
+     "site": "0x101bada2",
+     "target": "0x107a25f4",
+     "code": true
+    },
+    {
+     "site": "0x101bade0",
+     "target": "0x107a25f4",
+     "code": true
+    },
+    {
+     "site": "0x101bae43",
+     "target": "0x107a25f4",
+     "code": true
+    },
+    {
+     "site": "0x101b9fad",
+     "target": "0x107a25f8",
+     "code": true
+    },
+    {
+     "site": "0x101badae",
+     "target": "0x107a25f8",
+     "code": true
+    },
+    {
+     "site": "0x101badea",
+     "target": "0x107a25f8",
+     "code": true
+    },
+    {
+     "site": "0x101bae4c",
+     "target": "0x107a25f8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a2638",
+   "hi": "0x107a2650",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101b9c4c",
+     "target": "0x107a2638",
+     "code": true
+    },
+    {
+     "site": "0x101b9fe5",
+     "target": "0x107a2638",
+     "code": true
+    },
+    {
+     "site": "0x101bab5a",
+     "target": "0x107a2638",
+     "code": true
+    },
+    {
+     "site": "0x101b9fed",
+     "target": "0x107a263c",
+     "code": true
+    },
+    {
+     "site": "0x101b9ff5",
+     "target": "0x107a2640",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a2650",
+   "hi": "0x107a2668",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101b9c6c",
+     "target": "0x107a2650",
+     "code": true
+    },
+    {
+     "site": "0x101b9ffd",
+     "target": "0x107a2650",
+     "code": true
+    },
+    {
+     "site": "0x101bab53",
+     "target": "0x107a2650",
+     "code": true
+    },
+    {
+     "site": "0x101ba005",
+     "target": "0x107a2654",
+     "code": true
+    },
+    {
+     "site": "0x101ba00d",
+     "target": "0x107a2658",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a2668",
+   "hi": "0x107a2680",
+   "strides": [
+    "0xc"
+   ],
+   "new_size_bytes": "0x30",
+   "ref_sites": [
+    {
+     "site": "0x101b9c8c",
+     "target": "0x107a2668",
+     "code": true
+    },
+    {
+     "site": "0x101ba015",
+     "target": "0x107a2668",
+     "code": true
+    },
+    {
+     "site": "0x101bab4c",
+     "target": "0x107a2668",
+     "code": true
+    },
+    {
+     "site": "0x101ba01d",
+     "target": "0x107a266c",
+     "code": true
+    },
+    {
+     "site": "0x101ba025",
+     "target": "0x107a2670",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x101b9f76",
+     "insn": "mov ebx, 0x107a2680",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a2ce0",
+   "hi": "0x107a2d8c",
+   "strides": [
+    "0x50"
+   ],
+   "new_size_bytes": "0x158",
+   "ref_sites": [
+    {
+     "site": "0x101bfe37",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101bfe78",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101bfe81",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c02f9",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c0302",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c0953",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c095c",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c1073",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c107c",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c116c",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x101c1175",
+     "target": "0x107a2ce0",
+     "code": true
+    },
+    {
+     "site": "0x10506f36",
+     "target": "0x107a2cec",
+     "code": true
+    },
+    {
+     "site": "0x10506f92",
+     "target": "0x107a2d80",
+     "code": true
+    },
+    {
+     "site": "0x10521f71",
+     "target": "0x107a2d80",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a3498",
+   "hi": "0x107a349a",
+   "strides": [
+    "0x1"
+   ],
+   "new_size_bytes": "0x4",
+   "ref_sites": [
+    {
+     "site": "0x101c453a",
+     "target": "0x107a3498",
+     "code": true
+    },
+    {
+     "site": "0x101c497d",
+     "target": "0x107a3498",
+     "code": true
+    },
+    {
+     "site": "0x10507a68",
+     "target": "0x107a3498",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a349c",
+   "hi": "0x107a34a4",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c44af",
+     "target": "0x107a349c",
+     "code": true
+    },
+    {
+     "site": "0x101c4931",
+     "target": "0x107a349c",
+     "code": true
+    },
+    {
+     "site": "0x10507a73",
+     "target": "0x107a349c",
+     "code": true
+    },
+    {
+     "site": "0x10507a79",
+     "target": "0x107a34a0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34a4",
+   "hi": "0x107a34ac",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c44a1",
+     "target": "0x107a34a4",
+     "code": true
+    },
+    {
+     "site": "0x101c4916",
+     "target": "0x107a34a4",
+     "code": true
+    },
+    {
+     "site": "0x10507a7f",
+     "target": "0x107a34a4",
+     "code": true
+    },
+    {
+     "site": "0x10507a85",
+     "target": "0x107a34a8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34ac",
+   "hi": "0x107a34b4",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c4493",
+     "target": "0x107a34ac",
+     "code": true
+    },
+    {
+     "site": "0x101c48fb",
+     "target": "0x107a34ac",
+     "code": true
+    },
+    {
+     "site": "0x10507a8d",
+     "target": "0x107a34ac",
+     "code": true
+    },
+    {
+     "site": "0x10507a93",
+     "target": "0x107a34b0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34b4",
+   "hi": "0x107a34bc",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c4485",
+     "target": "0x107a34b4",
+     "code": true
+    },
+    {
+     "site": "0x101c48b3",
+     "target": "0x107a34b4",
+     "code": true
+    },
+    {
+     "site": "0x101c48e0",
+     "target": "0x107a34b4",
+     "code": true
+    },
+    {
+     "site": "0x10507a99",
+     "target": "0x107a34b4",
+     "code": true
+    },
+    {
+     "site": "0x10507a9f",
+     "target": "0x107a34b8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34bc",
+   "hi": "0x107a34c4",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c4477",
+     "target": "0x107a34bc",
+     "code": true
+    },
+    {
+     "site": "0x101c4899",
+     "target": "0x107a34bc",
+     "code": true
+    },
+    {
+     "site": "0x10507aaa",
+     "target": "0x107a34bc",
+     "code": true
+    },
+    {
+     "site": "0x10507ab0",
+     "target": "0x107a34c0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34c4",
+   "hi": "0x107a34cc",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c4469",
+     "target": "0x107a34c4",
+     "code": true
+    },
+    {
+     "site": "0x101c487e",
+     "target": "0x107a34c4",
+     "code": true
+    },
+    {
+     "site": "0x10507abb",
+     "target": "0x107a34c4",
+     "code": true
+    },
+    {
+     "site": "0x10507ac1",
+     "target": "0x107a34c8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34cc",
+   "hi": "0x107a34d4",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c445b",
+     "target": "0x107a34cc",
+     "code": true
+    },
+    {
+     "site": "0x101c4863",
+     "target": "0x107a34cc",
+     "code": true
+    },
+    {
+     "site": "0x10507ace",
+     "target": "0x107a34cc",
+     "code": true
+    },
+    {
+     "site": "0x10507ad4",
+     "target": "0x107a34d0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a34d4",
+   "hi": "0x107a34dc",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101c444d",
+     "target": "0x107a34d4",
+     "code": true
+    },
+    {
+     "site": "0x101c4848",
+     "target": "0x107a34d4",
+     "code": true
+    },
+    {
+     "site": "0x10507ada",
+     "target": "0x107a34d4",
+     "code": true
+    },
+    {
+     "site": "0x10507ae0",
+     "target": "0x107a34d8",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a3d68",
+   "hi": "0x107a3d94",
+   "strides": [
+    "0x10"
+   ],
+   "new_size_bytes": "0x58",
+   "ref_sites": [
+    {
+     "site": "0x101c44f5",
+     "target": "0x107a3d68",
+     "code": true
+    },
+    {
+     "site": "0x101c49bd",
+     "target": "0x107a3d68",
+     "code": true
+    },
+    {
+     "site": "0x10507ac8",
+     "target": "0x107a3d70",
+     "code": true
+    },
+    {
+     "site": "0x101c498d",
+     "target": "0x107a3d74",
+     "code": true
+    },
+    {
+     "site": "0x10507b42",
+     "target": "0x107a3d88",
+     "code": true
+    },
+    {
+     "site": "0x10522431",
+     "target": "0x107a3d88",
+     "code": true
+    },
+    {
+     "site": "0x10507b07",
+     "target": "0x107a3d90",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a51e0",
+   "hi": "0x107a5278",
+   "strides": [
+    "0x4c"
+   ],
+   "new_size_bytes": "0x130",
+   "ref_sites": [
+    {
+     "site": "0x101c82eb",
+     "target": "0x107a51e0",
+     "code": true
+    },
+    {
+     "site": "0x101c8278",
+     "target": "0x107a51f4",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a6750",
+   "hi": "0x107a6758",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101dbe73",
+     "target": "0x107a6750",
+     "code": true
+    },
+    {
+     "site": "0x101dc586",
+     "target": "0x107a6750",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a6b60",
+   "hi": "0x107a6b68",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101e05a3",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e0a9c",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e0c32",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e1006",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e102c",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e1076",
+     "target": "0x107a6b60",
+     "code": true
+    },
+    {
+     "site": "0x101e109c",
+     "target": "0x107a6b60",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a6d38",
+   "hi": "0x107a6d40",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101e79d9",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7a52",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7a81",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7a92",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7ad0",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7af4",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7b4c",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7bb6",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7bdf",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7c2b",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7c4d",
+     "target": "0x107a6d38",
+     "code": true
+    },
+    {
+     "site": "0x101e7ca5",
+     "target": "0x107a6d38",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x10509365",
+     "insn": "mov ecx, 0x107a6d40",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    },
+    {
+     "site": "0x10522c51",
+     "insn": "mov ecx, 0x107a6d40",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107a7a78",
+   "hi": "0x107a7a80",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x101ef81b",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101efec3",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101eff13",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101eff28",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101eff34",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101eff49",
+     "target": "0x107a7a78",
+     "code": true
+    },
+    {
+     "site": "0x101eff7b",
+     "target": "0x107a7a78",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x101ef836",
+     "insn": "cmp esi, 0x107a7a80",
+     "cls": "END_PTR"
+    },
+    {
+     "site": "0x10522d61",
+     "insn": "mov ecx, 0x107a7a80",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107b1b8c",
+   "hi": "0x107b1b94",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x10228223",
+     "target": "0x107b1b8c",
+     "code": true
+    },
+    {
+     "site": "0x10228551",
+     "target": "0x107b1b8c",
+     "code": true
+    },
+    {
+     "site": "0x102285e9",
+     "target": "0x107b1b8c",
+     "code": true
+    },
+    {
+     "site": "0x10228c48",
+     "target": "0x107b1b8c",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": "g_pClientMode[2]"
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107b46a0",
+   "hi": "0x107b46a8",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x1023079b",
+     "target": "0x107b46a0",
+     "code": true
+    },
+    {
+     "site": "0x10230802",
+     "target": "0x107b46a0",
+     "code": true
+    },
+    {
+     "site": "0x10230863",
+     "target": "0x107b46a0",
+     "code": true
+    },
+    {
+     "site": "0x1023089b",
+     "target": "0x107b46a0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x102308f9",
+     "insn": "cmp ebx, 0x107b46a8",
+     "cls": "END_PTR"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107c3240",
+   "hi": "0x107c3550",
+   "strides": [
+    "0x148"
+   ],
+   "new_size_bytes": "0x620",
+   "ref_sites": [
+    {
+     "site": "0x1026edd7",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x1026ee07",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x1026ee1d",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x1026f7f0",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x102722ca",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x1027235f",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x102723a1",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x10512d23",
+     "target": "0x107c3240",
+     "code": true
+    },
+    {
+     "site": "0x10272344",
+     "target": "0x107c32c0",
+     "code": true
+    },
+    {
+     "site": "0x1026ede1",
+     "target": "0x107c34d0",
+     "code": true
+    },
+    {
+     "site": "0x10512d51",
+     "target": "0x107c34d0",
+     "code": true
+    },
+    {
+     "site": "0x10512d61",
+     "target": "0x107c34d0",
+     "code": true
+    },
+    {
+     "site": "0x105254e1",
+     "target": "0x107c34d0",
+     "code": true
+    },
+    {
+     "site": "0x10512d6b",
+     "target": "0x107c34d4",
+     "code": true
+    },
+    {
+     "site": "0x10512d90",
+     "target": "0x107c3500",
+     "code": true
+    },
+    {
+     "site": "0x10525471",
+     "target": "0x107c3500",
+     "code": true
+    },
+    {
+     "site": "0x10270960",
+     "target": "0x107c351c",
+     "code": true
+    },
+    {
+     "site": "0x10512dc0",
+     "target": "0x107c3548",
+     "code": true
+    },
+    {
+     "site": "0x10525481",
+     "target": "0x107c3548",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": "TerrorClientMode objects[2]"
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107c9308",
+   "hi": "0x107c9310",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x102afc93",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b1c98",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b1d34",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b2a93",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b2bbe",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b318b",
+     "target": "0x107c9308",
+     "code": true
+    },
+    {
+     "site": "0x102b3227",
+     "target": "0x107c9308",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107c97ac",
+   "hi": "0x107c97ae",
+   "strides": [
+    "0x1"
+   ],
+   "new_size_bytes": "0x4",
+   "ref_sites": [
+    {
+     "site": "0x102bb0a5",
+     "target": "0x107c97ac",
+     "code": true
+    },
+    {
+     "site": "0x102bb0b1",
+     "target": "0x107c97ac",
+     "code": true
+    },
+    {
+     "site": "0x102bb110",
+     "target": "0x107c97ac",
+     "code": true
+    },
+    {
+     "site": "0x102bb24a",
+     "target": "0x107c97ac",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107c97b0",
+   "hi": "0x107c9830",
+   "strides": [
+    "0x40"
+   ],
+   "new_size_bytes": "0x100",
+   "ref_sites": [
+    {
+     "site": "0x102b934d",
+     "target": "0x107c97b0",
+     "code": true
+    },
+    {
+     "site": "0x102baf54",
+     "target": "0x107c97b0",
+     "code": true
+    },
+    {
+     "site": "0x102bb1c7",
+     "target": "0x107c97b0",
+     "code": true
+    },
+    {
+     "site": "0x102bb1fd",
+     "target": "0x107c97b0",
+     "code": true
+    },
+    {
+     "site": "0x102bb232",
+     "target": "0x107c97b0",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x10526151",
+     "insn": "mov ecx, 0x107c9830",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "redirect_range",
+   "module": "client.dll",
+   "lo": "0x107ca548",
+   "hi": "0x107ca550",
+   "strides": [
+    "0x4"
+   ],
+   "new_size_bytes": "0x10",
+   "ref_sites": [
+    {
+     "site": "0x102d4636",
+     "target": "0x107ca548",
+     "code": true
+    },
+    {
+     "site": "0x102d464d",
+     "target": "0x107ca548",
+     "code": true
+    },
+    {
+     "site": "0x102d4dd7",
+     "target": "0x107ca548",
+     "code": true
+    },
+    {
+     "site": "0x102d4dfd",
+     "target": "0x107ca548",
+     "code": true
+    },
+    {
+     "site": "0x102d4e04",
+     "target": "0x107ca548",
+     "code": true
+    }
+   ],
+   "end_ptr_sites": [
+    {
+     "site": "0x105263c1",
+     "insn": "mov ecx, 0x107ca550",
+     "cls": "AMBIGUOUS_ADDR_LOAD"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "kind": "relocate_object",
+   "module": "client.dll",
+   "name": "g_Input (CCSInput)",
+   "lo": "0x107b23d0",
+   "old_size": "0x1d8",
+   "new_size": "0x370",
+   "ref_sites": [
+    {
+     "site": "0x1050d531",
+     "target": "0x107b23d0",
+     "code": true
+    },
+    {
+     "site": "0x1050d541",
+     "target": "0x107b23d0",
+     "code": true
+    },
+    {
+     "site": "0x10523d41",
+     "target": "0x107b23d0",
+     "code": true
+    },
+    {
+     "site": "0x106e2f04",
+     "target": "0x107b23d0",
+     "code": false
+    }
+   ],
+   "also": "per-user ctor/dtor counts and Init_All/Shutdown_All counters are immediates below"
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x2974",
+   "va": "0x10002974",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10002974",
+   "func": "0x100028c0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x4812",
+   "va": "0x10004812",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10004812",
+   "func": "0x100045b0",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x6969d",
+   "va": "0x1006969d",
+   "expected": "83fb02",
+   "new": "83fb04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1006969d",
+   "func": "0x100695a0",
+   "evidence": [
+    "slotcall",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x7f215",
+   "va": "0x1007f215",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1007f215",
+   "func": "0x1007f170",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x7f788",
+   "va": "0x1007f788",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1007f788",
+   "func": "0x1007f520",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x7f861",
+   "va": "0x1007f861",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1007f861",
+   "func": "0x1007f520",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x7ff12",
+   "va": "0x1007ff12",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1007ff12",
+   "func": "0x1007fc90",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x7ffa2",
+   "va": "0x1007ffa2",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1007ffa2",
+   "func": "0x1007fc90",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x80032",
+   "va": "0x10080032",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10080032",
+   "func": "0x1007ffc0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x825ef",
+   "va": "0x100825ef",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100825ef",
+   "func": "0x10082580",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x9b953",
+   "va": "0x1009b953",
+   "expected": "83fb02",
+   "new": "83fb04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1009b953",
+   "func": "0x1009b7e0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x9ba4e",
+   "va": "0x1009ba4e",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1009ba4e",
+   "func": "0x1009b980",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x9bc9b",
+   "va": "0x1009bc9b",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1009bc9b",
+   "func": "0x1009bc40",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xa9bdf",
+   "va": "0x100a9bdf",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100a9bdf",
+   "func": "0x100a9a10",
+   "evidence": [
+    "guard",
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xa9d66",
+   "va": "0x100a9d66",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100a9d66",
+   "func": "0x100a9a10",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xa9f05",
+   "va": "0x100a9f05",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100a9f05",
+   "func": "0x100a9a10",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa0b5",
+   "va": "0x100aa0b5",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa0b5",
+   "func": "0x100a9a10",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa262",
+   "va": "0x100aa262",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa262",
+   "func": "0x100a9a10",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa368",
+   "va": "0x100aa368",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa368",
+   "func": "0x100a9a10",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa541",
+   "va": "0x100aa541",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa541",
+   "func": "0x100aa430",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa891",
+   "va": "0x100aa891",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa891",
+   "func": "0x100aa780",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaa9bc",
+   "va": "0x100aa9bc",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aa9bc",
+   "func": "0x100aa8b0",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaae7e",
+   "va": "0x100aae7e",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aae7e",
+   "func": "0x100aad90",
+   "evidence": [
+    "guard",
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xaafe6",
+   "va": "0x100aafe6",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100aafe6",
+   "func": "0x100aad90",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xab149",
+   "va": "0x100ab149",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100ab149",
+   "func": "0x100aad90",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xab29e",
+   "va": "0x100ab29e",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100ab29e",
+   "func": "0x100ab170",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb16d1",
+   "va": "0x100b16d1",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b16d1",
+   "func": "0x100b14e0",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb17ce",
+   "va": "0x100b17ce",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b17ce",
+   "func": "0x100b14e0",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb19f3",
+   "va": "0x100b19f3",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b19f3",
+   "func": "0x100b1870",
+   "evidence": [
+    "setactive"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb2503",
+   "va": "0x100b2503",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b2503",
+   "func": "0x100b2360",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb26a5",
+   "va": "0x100b26a5",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b26a5",
+   "func": "0x100b2360",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xb2867",
+   "va": "0x100b2867",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100b2867",
+   "func": "0x100b2360",
+   "evidence": [
+    "setactive",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xc2c31",
+   "va": "0x100c2c31",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100c2c31",
+   "func": "0x100c2b90",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xdae8a",
+   "va": "0x100dae8a",
+   "expected": "83fa02",
+   "new": "83fa04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100dae8a",
+   "func": "0x100da4f0",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0xdb874",
+   "va": "0x100db874",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x100db874",
+   "func": "0x100db790",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x130031",
+   "va": "0x10130031",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10130031",
+   "func": "0x1012fdb0",
+   "evidence": [
+    "guard",
+    "slotcall",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x134d90",
+   "va": "0x10134d90",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10134d90",
+   "func": "0x10134ce0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x134f52",
+   "va": "0x10134f52",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10134f52",
+   "func": "0x10134ec0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x135590",
+   "va": "0x10135590",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10135590",
+   "func": "0x10135520",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x15db56",
+   "va": "0x1015db56",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1015db56",
+   "func": "0x1015db30",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x190f50",
+   "va": "0x10190f50",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10190f50",
+   "func": "0x10190da0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b22ac",
+   "va": "0x101b22ac",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b22ac",
+   "func": "0x101b2250",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b28e4",
+   "va": "0x101b28e4",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b28e4",
+   "func": "0x101b2860",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b29ed",
+   "va": "0x101b29ed",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b29ed",
+   "func": "0x101b2950",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b2a58",
+   "va": "0x101b2a58",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b2a58",
+   "func": "0x101b2950",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b2c1b",
+   "va": "0x101b2c1b",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b2c1b",
+   "func": "0x101b2bf0",
+   "evidence": [
+    "bitmask"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b33ab",
+   "va": "0x101b33ab",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b33ab",
+   "func": "0x101b3300",
+   "evidence": [
+    "bitmask"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b351b",
+   "va": "0x101b351b",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b351b",
+   "func": "0x101b3450",
+   "evidence": [
+    "bitmask"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b37cd",
+   "va": "0x101b37cd",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b37cd",
+   "func": "0x101b3710",
+   "evidence": [
+    "bitmask",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b39f0",
+   "va": "0x101b39f0",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b39f0",
+   "func": "0x101b3710",
+   "evidence": [
+    "bitmask"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b3b1f",
+   "va": "0x101b3b1f",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b3b1f",
+   "func": "0x101b3710",
+   "evidence": [
+    "bitmask"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1b3c1c",
+   "va": "0x101b3c1c",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101b3c1c",
+   "func": "0x101b3b50",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1d8bd9",
+   "va": "0x101d8bd9",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101d8bd9",
+   "func": "0x101d8b00",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1dd39a",
+   "va": "0x101dd39a",
+   "expected": "83fb02",
+   "new": "83fb04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101dd39a",
+   "func": "0x101dce30",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1eff86",
+   "va": "0x101eff86",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101eff86",
+   "func": "0x101efea0",
+   "evidence": [
+    "guard",
+    "slotcall",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1faa1e",
+   "va": "0x101faa1e",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x101faa1e",
+   "func": "0x101fa990",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x227168",
+   "va": "0x10227168",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10227168",
+   "func": "0x102270e0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x22855b",
+   "va": "0x1022855b",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1022855b",
+   "func": "0x10228500",
+   "evidence": [
+    "guard",
+    "slotcall",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x2285ff",
+   "va": "0x102285ff",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x102285ff",
+   "func": "0x10228590",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x228c5f",
+   "va": "0x10228c5f",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10228c5f",
+   "func": "0x10228bf0",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x2307a0",
+   "va": "0x102307a0",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x102307a0",
+   "func": "0x10230760",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x24bff4",
+   "va": "0x1024bff4",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1024bff4",
+   "func": "0x1024bf90",
+   "evidence": [
+    "guard",
+    "slotcall"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x2c7472",
+   "va": "0x102c7472",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x102c7472",
+   "func": "0x102c7410",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x2f730e",
+   "va": "0x102f730e",
+   "expected": "83fa02",
+   "new": "83fa04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x102f730e",
+   "func": "0x102f7220",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x31779f",
+   "va": "0x1031779f",
+   "expected": "83ff02",
+   "new": "83ff04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1031779f",
+   "func": "0x103176c0",
+   "evidence": [
+    "slotcall",
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x325a16",
+   "va": "0x10325a16",
+   "expected": "83f802",
+   "new": "83f804",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10325a16",
+   "func": "0x10325670",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x32d818",
+   "va": "0x1032d818",
+   "expected": "83fe02",
+   "new": "83fe04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x1032d818",
+   "func": "0x1032d130",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x330d1b",
+   "va": "0x10330d1b",
+   "expected": "83fa02",
+   "new": "83fa04",
+   "note": "cmp r,2 -> cmp r,4",
+   "loop": "0x10330d1b",
+   "func": "0x103304a0",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x133f90",
+   "va": "0x10133f90",
+   "expected": "b901000000",
+   "new": "b903000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x10134008",
+   "func": "0x10133f60",
+   "evidence": [
+    "slotrange:0x1075affc"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x1ef842",
+   "va": "0x101ef842",
+   "expected": "be01000000",
+   "new": "be03000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x101ef889",
+   "func": "0x101ef7e0",
+   "evidence": [
+    "slotrange:0x107a7a78"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x30bbde",
+   "va": "0x1030bbde",
+   "expected": "b801000000",
+   "new": "b803000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x1030bc1a",
+   "func": "0x1030bc00",
+   "evidence": [
+    "slotarray"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x4ffb77",
+   "va": "0x104ffb77",
+   "expected": "bf01000000",
+   "new": "bf03000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x104ffb8d",
+   "func": "0x104f2d65",
+   "evidence": [
+    "slotrange:0x10757740"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x506f30",
+   "va": "0x10506f30",
+   "expected": "ba01000000",
+   "new": "ba03000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x10506f67",
+   "func": "0x104f2d65",
+   "evidence": [
+    "slotrange:0x107a2cec"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "client.dll",
+   "rva": "0x512d27",
+   "va": "0x10512d27",
+   "expected": "bf01000000",
+   "new": "bf03000000",
+   "note": "counter 1 -> 3 (dec/jns)",
+   "loop": "0x10512d3d",
+   "func": "0x1050d0b8",
+   "evidence": [
+    "slotrange:0x107c3240"
+   ],
+   "verified_on_disk": true
+  },
+  {
+   "kind": "immediate",
+   "module": "server.dll",
+   "rva": "0xeec40",
+   "va": "0x100eec40",
+   "expected": "b802000000c3",
+   "new": "b804000000c3",
+   "note": "IServerGameClients::GetMaxSplitscreenPlayers 2 -> 4",
+   "verified_on_disk": true
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dbf3",
+   "insn": "cmp byte ptr [ecx + esi + 0x764], al",
+   "item": "entity per-viewer field 0x764 BP fade target(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc12",
+   "insn": "mov byte ptr [ecx + esi + 0x764], al",
+   "item": "entity per-viewer field 0x764 BP fade target(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dd9d",
+   "insn": "mov dl, byte ptr [ecx + esi + 0x764]",
+   "item": "entity per-viewer field 0x764 BP fade target(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc19",
+   "insn": "movss xmm0, dword ptr [esi + ecx*4 + 0x768]",
+   "item": "entity per-viewer field 0x768 BP fade alpha(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dd05",
+   "insn": "movss dword ptr [esi + ecx*4 + 0x768], xmm1",
+   "item": "entity per-viewer field 0x768 BP fade alpha(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006de2f",
+   "insn": "movss dword ptr [esi + ecx*4 + 0x768], xmm1",
+   "item": "entity per-viewer field 0x768 BP fade alpha(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006de52",
+   "insn": "movss xmm0, dword ptr [esi + ecx*4 + 0x768]",
+   "item": "entity per-viewer field 0x768 BP fade alpha(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc0b",
+   "insn": "mov byte ptr [ecx + esi + 0x770], al",
+   "item": "entity per-viewer field 0x770 BP fading(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc46",
+   "insn": "mov al, byte ptr [ecx + esi + 0x770]",
+   "item": "entity per-viewer field 0x770 BP fading(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dca4",
+   "insn": "cmp byte ptr [ecx + esi + 0x770], 0",
+   "item": "entity per-viewer field 0x770 BP fading(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006ddba",
+   "insn": "cmp byte ptr [ecx + esi + 0x770], 0",
+   "item": "entity per-viewer field 0x770 BP fading(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc22",
+   "insn": "movss dword ptr [esi + ecx*4 + 0x774], xmm0",
+   "item": "entity per-viewer field 0x774 BP fade start(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dcf0",
+   "insn": "movss xmm2, dword ptr [esi + ecx*4 + 0x774]",
+   "item": "entity per-viewer field 0x774 BP fade start(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006de1a",
+   "insn": "movss xmm2, dword ptr [esi + ecx*4 + 0x774]",
+   "item": "entity per-viewer field 0x774 BP fade start(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc8a",
+   "insn": "fstp dword ptr [esi + ecx*4 + 0x77c]",
+   "item": "entity per-viewer field 0x77c BP fade t0(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dcd1",
+   "insn": "subss xmm0, dword ptr [esi + ecx*4 + 0x77c]",
+   "item": "entity per-viewer field 0x77c BP fade t0(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006ddfb",
+   "insn": "subss xmm0, dword ptr [esi + ecx*4 + 0x77c]",
+   "item": "entity per-viewer field 0x77c BP fade t0(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006dc9b",
+   "insn": "movss dword ptr [esi + ecx*4 + 0x784], xmm3",
+   "item": "entity per-viewer field 0x784 BP fade dur(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006ddd4",
+   "insn": "movss xmm2, dword ptr [esi + ecx*4 + 0x784]",
+   "item": "entity per-viewer field 0x784 BP fade dur(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1007a0df",
+   "insn": "cmp cl, byte ptr [edx + eax + 0x784]",
+   "item": "entity per-viewer field 0x784 BP fade dur(f)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10317bd8",
+   "insn": "mov dword ptr [esi + eax*4 + 0xccc], edx",
+   "item": "entity per-viewer field 0xccc Witch framestamp2"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10317b20",
+   "insn": "mov dword ptr [esi + eax*4 + 0x1300], edx",
+   "item": "entity per-viewer field 0x1300 Witch framestamp"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1026ed33",
+   "insn": "mov eax, dword ptr [esi + eax*4 + 0x1304]",
+   "item": "entity per-viewer field 0x1304 Inf framestamp"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10067b17",
+   "insn": "cmp byte ptr [eax + ebx + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10067b74",
+   "insn": "mov byte ptr [eax + ebx + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10068e7d",
+   "insn": "cmp byte ptr [eax + edi + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10068ed4",
+   "insn": "mov byte ptr [ecx + edi + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10069035",
+   "insn": "cmp byte ptr [ecx + edi + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x100690b6",
+   "insn": "mov byte ptr [edx + edi + 0x14d8], 1",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x1006962e",
+   "insn": "cmp byte ptr [esi + ebx + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10069692",
+   "insn": "mov byte ptr [esi + ebx + 0x14d8], 0",
+   "item": "entity per-viewer field 0x14d8 BP flashlight(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x102526e8",
+   "insn": "mov dword ptr [esi + eax*4 + 0x1574], edx",
+   "item": "entity per-viewer field 0x1574 TP framestamp"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10222f2a",
+   "insn": "mov al, byte ptr [ebx + esi + 0x194c]",
+   "item": "entity per-viewer field 0x194c TP near-flag(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10222f36",
+   "insn": "mov byte ptr [ebx + esi + 0x194c], 1",
+   "item": "entity per-viewer field 0x194c TP near-flag(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10222fae",
+   "insn": "mov byte ptr [ebx + esi + 0x194c], 0",
+   "item": "entity per-viewer field 0x194c TP near-flag(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10222fb9",
+   "insn": "cmp dl, byte ptr [ebx + esi + 0x194c]",
+   "item": "entity per-viewer field 0x194c TP near-flag(b)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x102585aa",
+   "insn": "mov dword ptr [edi + eax*4 + 0x1ba8], ebx",
+   "item": "entity per-viewer field 0x1ba8 TP framestamp2"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x102526a3",
+   "insn": "mov eax, dword ptr [esi + eax*4 + 0x1bac]",
+   "item": "entity per-viewer field 0x1bac TP framestamp3"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10257d73",
+   "insn": "movss xmm0, dword ptr [edi + ecx*8 + 0x2810]",
+   "item": "entity per-viewer field 0x2810 TP label(0x18)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x102c61ab",
+   "insn": "mulss xmm0, dword ptr [esi + ecx*8 + 0x2810]",
+   "item": "entity per-viewer field 0x2810 TP label(0x18)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10252406",
+   "insn": "mov al, byte ptr [esi + eax*8 + 0x2814]",
+   "item": "entity per-viewer field 0x2814 TP label flag"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x10252609",
+   "insn": "cmp byte ptr [esi + ecx*8 + 0x2814], 0",
+   "item": "entity per-viewer field 0x2814 TP label flag"
+  },
+  {
+   "kind": "code_site",
+   "module": "server.dll",
+   "va": "0x100f264b",
+   "insn": "push 1 (slot) -> GetSplitScreenPlayerForEdict",
+   "item": "server split-user visibility/transmit for slots 1..3 (unrolled loop)"
+  },
+  {
+   "kind": "code_site",
+   "module": "server.dll",
+   "va": "0x1016b3e3",
+   "insn": "push 1 (slot) -> GetSplitScreenPlayerForEdict",
+   "item": "server split-user visibility/transmit for slots 1..3 (unrolled loop)"
+  },
+  {
+   "kind": "code_site",
+   "module": "client.dll",
+   "va": "0x101e1680",
+   "insn": "HUD if_split_screen_* conditions (slot==0 test)",
+   "item": "quadrant HUD conditions"
+  }
+ ]
+}

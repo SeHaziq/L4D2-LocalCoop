@@ -1,0 +1,3507 @@
+[
+ {
+  "form": "loop<2",
+  "head": "0x10002930",
+  "bound_insn": "0x10002974",
+  "func": "0x100028c0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [
+   "player_death",
+   "achievement_write_failed",
+   "..\\..\\game\\shared\\achievementmgr.cpp"
+  ],
+  "proposed_patch": [
+   "0x10002974",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10004640",
+  "bound_insn": "0x10004812",
+  "func": "0x100045b0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ebx+0x2b6",
+    "0x1"
+   ]
+  ],
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x10004812",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10005f60",
+  "bound_insn": "0x10006075",
+  "func": "0x10005f30",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100060a5",
+  "bound_insn": "0x100061f1",
+  "func": "0x10005f30",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1001eff0",
+  "bound_insn": "0x1001f00f",
+  "func": "0x1001efe0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_BasePlayer",
+   "C_Boomer",
+   "C_CSPlayer"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x1001f00f",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10020862",
+  "bound_insn": "0x1002088a",
+  "func": "0x10020750",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1002088a",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10020bd0",
+  "bound_insn": "0x10020be9",
+  "func": "0x10020b20",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_BasePlayer",
+   "C_Boomer",
+   "C_CSPlayer"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x10020be9",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10044395",
+  "bound_insn": "0x100443ac",
+  "func": "0x10044370",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10044ac0",
+  "bound_insn": "0x10044ad9",
+  "func": "0x10044a80",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100501c4",
+  "bound_insn": "0x1005021f",
+  "func": "0x1004ff60",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "right_",
+   "left_"
+  ],
+  "proposed_patch": [
+   "0x1005021f",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10067960",
+  "bound_insn": "0x100679fc",
+  "func": "0x10067940",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100679fc",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10069610",
+  "bound_insn": "0x1006969d",
+  "func": "0x100695a0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x10726bd8",
+    "0x4"
+   ],
+   [
+    "M esi+0x14d8",
+    "0x1"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1006969d",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007f1a0",
+  "bound_insn": "0x1007f215",
+  "func": "0x1007f170",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1007f215",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007f6d0",
+  "bound_insn": "0x1007f788",
+  "func": "0x1007f520",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson",
+   "GameInstructor"
+  ],
+  "proposed_patch": [
+   "0x1007f788",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007f7d0",
+  "bound_insn": "0x1007f861",
+  "func": "0x1007f520",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson",
+   "GameInstructor"
+  ],
+  "proposed_patch": [
+   "0x1007f861",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007fec0",
+  "bound_insn": "0x1007ff12",
+  "func": "0x1007fc90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson"
+  ],
+  "proposed_patch": [
+   "0x1007ff12",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007ff50",
+  "bound_insn": "0x1007ffa2",
+  "func": "0x1007fc90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp",
+   "C_GameInstructor::UpdateInactiveLesson"
+  ],
+  "proposed_patch": [
+   "0x1007ffa2",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1007ffe0",
+  "bound_insn": "0x10080032",
+  "func": "0x1007ffc0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_gameinstructor.cpp"
+  ],
+  "proposed_patch": [
+   "0x10080032",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100825a0",
+  "bound_insn": "0x100825ef",
+  "func": "0x10082580",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_GameInstructor"
+  ],
+  "strings": [
+   "c_gameinstructor.cpp",
+   "c_gameinstructor.cpp",
+   "GAME INSTRUCTOR: "
+  ],
+  "proposed_patch": [
+   "0x100825ef",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1009b870",
+  "bound_insn": "0x1009b953",
+  "func": "0x1009b7e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1009b953",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1009b9a2",
+  "bound_insn": "0x1009ba4e",
+  "func": "0x1009b980",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_SoundscapeSystem"
+  ],
+  "strings": [
+   "c_soundscape.cpp"
+  ],
+  "proposed_patch": [
+   "0x1009ba4e",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1009bc60",
+  "bound_insn": "0x1009bc9b",
+  "func": "0x1009bc40",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_SoundscapeSystem"
+  ],
+  "strings": [
+   "c_soundscape.cpp",
+   "scripts/soundscapes_%s.txt",
+   "scripts/soundscapes_manifest.txt"
+  ],
+  "proposed_patch": [
+   "0x1009bc9b",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100a9b40",
+  "bound_insn": "0x100a9bdf",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100a9bdf",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100a9bf0",
+  "bound_insn": "0x100a9d66",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100a9d66",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100a9d80",
+  "bound_insn": "0x100a9f05",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100a9f05",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100a9f20",
+  "bound_insn": "0x100aa0b5",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100aa0b5",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aa0f0",
+  "bound_insn": "0x100aa262",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100aa262",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aa292",
+  "bound_insn": "0x100aa368",
+  "func": "0x100a9a10",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100aa368",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aa450",
+  "bound_insn": "0x100aa541",
+  "func": "0x100aa430",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100aa541",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aa7a0",
+  "bound_insn": "0x100aa891",
+  "func": "0x100aa780",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100aa891",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aa8d0",
+  "bound_insn": "0x100aa9bc",
+  "func": "0x100aa8b0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100aa9bc",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aadf0",
+  "bound_insn": "0x100aae7e",
+  "func": "0x100aad90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100aae7e",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100aaf00",
+  "bound_insn": "0x100aafe6",
+  "func": "0x100aad90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100aafe6",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100ab050",
+  "bound_insn": "0x100ab149",
+  "func": "0x100aad90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "(mapname)",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100ab149",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100ab1b0",
+  "bound_insn": "0x100ab29e",
+  "func": "0x100ab170",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100ab29e",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b15c4",
+  "bound_insn": "0x100b15cf",
+  "func": "0x100b14e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x100b15cf",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b15e0",
+  "bound_insn": "0x100b16d1",
+  "func": "0x100b14e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x100b16d1",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b16e0",
+  "bound_insn": "0x100b17ce",
+  "func": "0x100b14e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x100b17ce",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b1910",
+  "bound_insn": "0x100b19f3",
+  "func": "0x100b1870",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "OnRenderStart->CViewRender::SetUpView",
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100b19f3",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b2400",
+  "bound_insn": "0x100b2503",
+  "func": "0x100b2360",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100b2503",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b2520",
+  "bound_insn": "0x100b26a5",
+  "func": "0x100b2360",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100b26a5",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100b26f1",
+  "bound_insn": "0x100b2867",
+  "func": "0x100b2360",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "setactive",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CHLClient"
+  ],
+  "strings": [
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp",
+   "cdll_client_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x100b2867",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100c2bf0",
+  "bound_insn": "0x100c2c31",
+  "func": "0x100c2b90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "IClientMode"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x100c2c31",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100d0310",
+  "bound_insn": "0x100d036c",
+  "func": "0x100d0300",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CClientShadowMgr"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x100d036c",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100dade0",
+  "bound_insn": "0x100dae8a",
+  "func": "0x100da4f0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ebp+0xfffffe48",
+    "0x4"
+   ],
+   [
+    "M ebp+0xfffffe74",
+    "0x4"
+   ],
+   [
+    "M edi+0x0",
+    "0x1"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x100dae8a",
+   "83fa02",
+   "83fa04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x100db832",
+  "bound_insn": "0x100db874",
+  "func": "0x100db790",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "colorcorrectionmgr.cpp"
+  ],
+  "proposed_patch": [
+   "0x100db874",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1012fdd0",
+  "bound_insn": "0x10130031",
+  "func": "0x1012fdb0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x10759cd0",
+    "0x8"
+   ]
+  ],
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_joystick.cpp",
+   "FCVAR_NEVER_AS_STRING",
+   "joystick"
+  ],
+  "proposed_patch": [
+   "0x10130031",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10134c93",
+  "bound_insn": "0x10134cb3",
+  "func": "0x10134c50",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x10134cb3",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10134d40",
+  "bound_insn": "0x10134d90",
+  "func": "0x10134ce0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_mouse.cpp"
+  ],
+  "proposed_patch": [
+   "0x10134d90",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10134f00",
+  "bound_insn": "0x10134f52",
+  "func": "0x10134ec0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "-nomouse",
+   "in_mouse.cpp",
+   "-useforcedmparms"
+  ],
+  "proposed_patch": [
+   "0x10134f52",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10135540",
+  "bound_insn": "0x10135590",
+  "func": "0x10135520",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [
+   "in_mouse.cpp"
+  ],
+  "proposed_patch": [
+   "0x10135590",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10156990",
+  "bound_insn": "0x101569b0",
+  "func": "0x10156910",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10159842",
+  "bound_insn": "0x10159859",
+  "func": "0x10159810",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1015bae0",
+  "bound_insn": "0x1015baf9",
+  "func": "0x1015bab0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1015db40",
+  "bound_insn": "0x1015db56",
+  "func": "0x1015db30",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x106d7fe8",
+    "0x8"
+   ]
+  ],
+  "classes": [
+   "CParticleSystemQuery"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x1015db56",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1017b961",
+  "bound_insn": "0x1017b9ac",
+  "func": "0x1017b950",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1017b9ac",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1017bf8f",
+  "bound_insn": "0x1017bfcf",
+  "func": "0x1017bda0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CCSPrediction",
+   "CPrediction"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1017de45",
+  "bound_insn": "0x1017de61",
+  "func": "0x1017de30",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1017de61",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1017ff35",
+  "bound_insn": "0x1017ff49",
+  "func": "0x1017ff20",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1017ff49",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1017ff80",
+  "bound_insn": "0x1018006c",
+  "func": "0x1017ff60",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1018006c",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10180250",
+  "bound_insn": "0x1018025d",
+  "func": "0x10180190",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1018025d",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10190f11",
+  "bound_insn": "0x10190f50",
+  "func": "0x10190da0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CEntitySaveRestoreBlockHandler"
+  ],
+  "strings": [
+   "..\\..\\game\\shared\\saverestore.cpp"
+  ],
+  "proposed_patch": [
+   "0x10190f50",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b2270",
+  "bound_insn": "0x101b22ac",
+  "func": "0x101b2250",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CViewportClientSystem"
+  ],
+  "strings": [
+   "vgui_game_viewport.cpp"
+  ],
+  "proposed_patch": [
+   "0x101b22ac",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b28a0",
+  "bound_insn": "0x101b28e4",
+  "func": "0x101b2860",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x101b28e4",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b29b0",
+  "bound_insn": "0x101b29ed",
+  "func": "0x101b2950",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp",
+   "vgui_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x101b29ed",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b2a00",
+  "bound_insn": "0x101b2a58",
+  "func": "0x101b2950",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "vgui_int.cpp",
+   "vgui_int.cpp"
+  ],
+  "proposed_patch": [
+   "0x101b2a58",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b2c00",
+  "bound_insn": "0x101b2c1b",
+  "func": "0x101b2bf0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x101b2c1b",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b3390",
+  "bound_insn": "0x101b33ab",
+  "func": "0x101b3300",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x101b33ab",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b3500",
+  "bound_insn": "0x101b351b",
+  "func": "0x101b3450",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x101b351b",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b37a7",
+  "bound_insn": "0x101b37cd",
+  "func": "0x101b3710",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M edx+0x0",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter",
+   "cl_viewmodelfovtank"
+  ],
+  "proposed_patch": [
+   "0x101b37cd",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b39d5",
+  "bound_insn": "0x101b39f0",
+  "func": "0x101b3710",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter",
+   "cl_viewmodelfovtank"
+  ],
+  "proposed_patch": [
+   "0x101b39f0",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b3b04",
+  "bound_insn": "0x101b3b1f",
+  "func": "0x101b3710",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "bitmask"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "cl_fov",
+   "cl_viewmodelfovhunter",
+   "cl_viewmodelfovtank"
+  ],
+  "proposed_patch": [
+   "0x101b3b1f",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b3be0",
+  "bound_insn": "0x101b3c1c",
+  "func": "0x101b3b50",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CLIENT"
+  ],
+  "proposed_patch": [
+   "0x101b3c1c",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101b4dd4",
+  "bound_insn": "0x101b4deb",
+  "func": "0x101b4cf0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101d8b80",
+  "bound_insn": "0x101d8bd9",
+  "func": "0x101d8b00",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CVoiceStatus"
+  ],
+  "strings": [
+   "VGUI textures",
+   "voice/icntlk_pl",
+   "..\\..\\game\\shared\\voice_status.cpp"
+  ],
+  "proposed_patch": [
+   "0x101d8bd9",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101dd2d0",
+  "bound_insn": "0x101dd39a",
+  "func": "0x101dce30",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "scripts/%s",
+   "selection",
+   "selection"
+  ],
+  "proposed_patch": [
+   "0x101dd39a",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101efec0",
+  "bound_insn": "0x101eff86",
+  "func": "0x101efea0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x107a7a78",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [
+   "c_effects.cpp"
+  ],
+  "proposed_patch": [
+   "0x101eff86",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101f0454",
+  "bound_insn": "0x101f052d",
+  "func": "0x101f0270",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101f4ff0",
+  "bound_insn": "0x101f5132",
+  "func": "0x101f4ea0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "FX_Blood",
+   "Particle/Effect_Rendering",
+   "(%s)%s"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101f5155",
+  "bound_insn": "0x101f5240",
+  "func": "0x101f4ea0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "FX_Blood",
+   "Particle/Effect_Rendering",
+   "(%s)%s"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x101fa9d0",
+  "bound_insn": "0x101faa1e",
+  "func": "0x101fa990",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "c_recipientfilter.cpp"
+  ],
+  "proposed_patch": [
+   "0x101faa1e",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1020c580",
+  "bound_insn": "0x1020c5a9",
+  "func": "0x1020c500",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "effects/muzzleflash%d_noz",
+   "effects/muzzleflash%d",
+   "effects/combinemuzzle%d_noz"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1020c5b6",
+  "bound_insn": "0x1020c5df",
+  "func": "0x1020c500",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "effects/muzzleflash%d_noz",
+   "effects/muzzleflash%d",
+   "effects/combinemuzzle%d_noz"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10227132",
+  "bound_insn": "0x10227168",
+  "func": "0x102270e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "cstrike\\c_cs_player.cpp"
+  ],
+  "proposed_patch": [
+   "0x10227168",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10228520",
+  "bound_insn": "0x1022855b",
+  "func": "0x10228500",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x107b1b8c",
+    "0x4"
+   ]
+  ],
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp",
+   "scripts/vgui_screens.txt"
+  ],
+  "proposed_patch": [
+   "0x1022855b",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x102285b0",
+  "bound_insn": "0x102285ff",
+  "func": "0x10228590",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp"
+  ],
+  "proposed_patch": [
+   "0x102285ff",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10228c10",
+  "bound_insn": "0x10228c5f",
+  "func": "0x10228bf0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSModeManager"
+  ],
+  "strings": [
+   "cstrike\\clientmode_csnormal.cpp",
+   "0.25"
+  ],
+  "proposed_patch": [
+   "0x10228c5f",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10230764",
+  "bound_insn": "0x102307a0",
+  "func": "0x10230760",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x107b46a0",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [
+   "CounterStrike Root Panel",
+   "Fullscreen Root Panel"
+  ],
+  "proposed_patch": [
+   "0x102307a0",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1024bfb0",
+  "bound_insn": "0x1024bff4",
+  "func": "0x1024bf90",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "guard",
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "terror\\clientmusic.cpp",
+   "MusicCmd"
+  ],
+  "proposed_patch": [
+   "0x1024bff4",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1025f668",
+  "bound_insn": "0x1025f671",
+  "func": "0x1025f5d0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "blood_bleedout",
+   "blood_incapacitated",
+   "speech_voice"
+  ],
+  "proposed_patch": [
+   "0x1025f671",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10261025",
+  "bound_insn": "0x1026103c",
+  "func": "0x10260fa0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [
+   "C_Boomer",
+   "C_Charger",
+   "C_Hunter"
+  ],
+  "strings": [
+   "terror\\clientterrorplayer.cpp",
+   "blood_bleedout",
+   "blood_incapacitated"
+  ],
+  "proposed_patch": [
+   "0x1026103c",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10263680",
+  "bound_insn": "0x1026387f",
+  "func": "0x102635f0",
+  "static_init": false,
+  "category": "NOT_SPLIT",
+  "evidence": [],
+  "arrays": [
+   [
+    "M eax+0x0",
+    "0x2"
+   ],
+   [
+    "M eax+0x6",
+    "0x2"
+   ],
+   [
+    "M eax+0xc",
+    "0x2"
+   ],
+   [
+    "M edx+0x0",
+    "0xc"
+   ],
+   [
+    "M edx+0x80",
+    "0x8"
+   ],
+   [
+    "M edx+0x84",
+    "0x8"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10280ba7",
+  "bound_insn": "0x10280c48",
+  "func": "0x10280b60",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CTerrorPlayerAnimState"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x102c7430",
+  "bound_insn": "0x102c7472",
+  "func": "0x102c7410",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ebp+0xfffffff8",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [
+   "#L4D_TargetID_Player_Health",
+   "#L4D_TargetID_Player"
+  ],
+  "proposed_patch": [
+   "0x102c7472",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x102f7260",
+  "bound_insn": "0x102f730e",
+  "func": "0x102f7220",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ebp+0xffffffec",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x102f730e",
+   "83fa02",
+   "83fa04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x103173f1",
+  "bound_insn": "0x10317603",
+  "func": "0x10317360",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [
+   [
+    "M ebx+0x0",
+    "0xc"
+   ],
+   [
+    "M ebx+0x80",
+    "0x8"
+   ],
+   [
+    "M ebx+0x84",
+    "0x8"
+   ],
+   [
+    "M edi+0x0",
+    "0x4c"
+   ],
+   [
+    "M esi+0x0",
+    "0x2"
+   ],
+   [
+    "M esi+0x6",
+    "0x2"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x10317603",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10317742",
+  "bound_insn": "0x1031779f",
+  "func": "0x103176c0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall",
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ebx+0xa28",
+    "0x4"
+   ],
+   [
+    "M esi+0x0",
+    "0x4c"
+   ]
+  ],
+  "classes": [
+   "C_Infected",
+   "C_Witch"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x1031779f",
+   "83ff02",
+   "83ff04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10325a0b",
+  "bound_insn": "0x10325a16",
+  "func": "0x10325670",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M esp+0x250",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x10325a16",
+   "83f802",
+   "83f804",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1032d7c8",
+  "bound_insn": "0x1032d818",
+  "func": "0x1032d130",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M edx+0x0",
+    "0x1"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1032d818",
+   "83fe02",
+   "83fe04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10330a78",
+  "bound_insn": "0x10330d1b",
+  "func": "0x103304a0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "G 0x0",
+    "0x8"
+   ],
+   [
+    "M esi+0xffffffff",
+    "0x1"
+   ],
+   [
+    "M esp+0x90",
+    "0x4"
+   ]
+  ],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x10330d1b",
+   "83fa02",
+   "83fa04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10356644",
+  "bound_insn": "0x1035689a",
+  "func": "0x10355f70",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotcall"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x1035689a",
+   "83fb02",
+   "83fb04",
+   "cmp r,2 -> cmp r,4"
+  ]
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10359bd0",
+  "bound_insn": "0x10359c19",
+  "func": "0x103594c0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "samples_use_time",
+   "defaultcurvetype",
+   "disabled"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10363c6a",
+  "bound_insn": "0x10363cc3",
+  "func": "0x10363c10",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104395b0",
+  "bound_insn": "0x104397d5",
+  "func": "0x10439580",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "HTMLPopup::PopupHTML",
+   "vgui::HTML"
+  ],
+  "strings": [
+   "OnSliderMoved"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x1047fb8f",
+  "bound_insn": "0x1047fb96",
+  "func": "0x1047fb40",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x10480ebf",
+  "bound_insn": "0x10480ec6",
+  "func": "0x10480e70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d6eb0",
+  "bound_insn": "0x104d70da",
+  "func": "0x104d6e70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d6eb0",
+  "bound_insn": "0x104d713f",
+  "func": "0x104d6e70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d6eb0",
+  "bound_insn": "0x104d71ae",
+  "func": "0x104d6e70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d6eb0",
+  "bound_insn": "0x104d723d",
+  "func": "0x104d6e70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::FileOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d73d5",
+  "bound_insn": "0x104d7510",
+  "func": "0x104d73a0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::MessageOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "loop<2",
+  "head": "0x104d76f8",
+  "bound_insn": "0x104d7951",
+  "func": "0x104d76c0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "google::protobuf::FieldOptions"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "cmp1_jle",
+  "head": "0x10376a13",
+  "bound_insn": "0x10376a79",
+  "func": "0x103768d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "cmp1_jle",
+  "head": "0x10376a10",
+  "bound_insn": "0x10376a82",
+  "func": "0x103768d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "cmp1_jle",
+  "head": "0x10376b00",
+  "bound_insn": "0x10376b66",
+  "func": "0x103768d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "cmp1_jle",
+  "head": "0x10376af6",
+  "bound_insn": "0x10376b6f",
+  "func": "0x103768d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005890",
+  "bound_insn": "0x100058a1",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x100058b0",
+  "bound_insn": "0x100058c1",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x100058d0",
+  "bound_insn": "0x100058e1",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x100058f0",
+  "bound_insn": "0x10005901",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005910",
+  "bound_insn": "0x10005921",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005930",
+  "bound_insn": "0x10005941",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005950",
+  "bound_insn": "0x10005961",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005970",
+  "bound_insn": "0x10005981",
+  "func": "0x100057b0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "CAchievementMgr"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005b40",
+  "bound_insn": "0x10005b89",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005ba0",
+  "bound_insn": "0x10005be9",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005c00",
+  "bound_insn": "0x10005c49",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005c60",
+  "bound_insn": "0x10005ca9",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005cc0",
+  "bound_insn": "0x10005d09",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005d20",
+  "bound_insn": "0x10005d69",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005d80",
+  "bound_insn": "0x10005dc9",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005de0",
+  "bound_insn": "0x10005e29",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10005e40",
+  "bound_insn": "0x10005ea0",
+  "func": "0x10005ac0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x100cfcd0",
+  "bound_insn": "0x100cfd1f",
+  "func": "0x100cfca0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x100ee545",
+  "bound_insn": "0x100ee5b4",
+  "func": "0x100ee520",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10133fa5",
+  "bound_insn": "0x10134008",
+  "func": "0x10133f60",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x1075affc"
+  ],
+  "arrays": [],
+  "classes": [
+   "CCSInput",
+   "CInput"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x10133f90",
+   "b901000000",
+   "b903000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1017e510",
+  "bound_insn": "0x1017e530",
+  "func": "0x1017e500",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ac010",
+  "bound_insn": "0x101ac059",
+  "func": "0x101ac000",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ac550",
+  "bound_insn": "0x101ac561",
+  "func": "0x101ac500",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101c5c90",
+  "bound_insn": "0x101c5c9d",
+  "func": "0x101c5c70",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101d2970",
+  "bound_insn": "0x101d29c2",
+  "func": "0x101d2960",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ef847",
+  "bound_insn": "0x101ef889",
+  "func": "0x101ef7e0",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107a7a78"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x101ef842",
+   "be01000000",
+   "be03000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ef897",
+  "bound_insn": "0x101ef8d9",
+  "func": "0x101ef7e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ef8e7",
+  "bound_insn": "0x101ef929",
+  "func": "0x101ef7e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x101ef937",
+  "bound_insn": "0x101ef946",
+  "func": "0x101ef7e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10227202",
+  "bound_insn": "0x10227244",
+  "func": "0x102270e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "cstrike\\c_cs_player.cpp"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10227252",
+  "bound_insn": "0x10227294",
+  "func": "0x102270e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "cstrike\\c_cs_player.cpp"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1025f777",
+  "bound_insn": "0x1025f7bd",
+  "func": "0x1025f5d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "blood_bleedout",
+   "blood_incapacitated",
+   "speech_voice"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1025f7d0",
+  "bound_insn": "0x1025f812",
+  "func": "0x1025f5d0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "blood_bleedout",
+   "blood_incapacitated",
+   "speech_voice"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x102861d0",
+  "bound_insn": "0x102861da",
+  "func": "0x10286180",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CTerrorRenderTargets"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x102861e5",
+  "bound_insn": "0x102861ef",
+  "func": "0x10286180",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CTerrorRenderTargets"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10286280",
+  "bound_insn": "0x1028628a",
+  "func": "0x10286230",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10286295",
+  "bound_insn": "0x1028629f",
+  "func": "0x10286230",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x102c79b5",
+  "bound_insn": "0x102c79c6",
+  "func": "0x102c78e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "PlayerLabel",
+   "CPlayerLabel",
+   "vgui::EditablePanel"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x102c7ab7",
+  "bound_insn": "0x102c7b00",
+  "func": "0x102c7aa0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1030bc10",
+  "bound_insn": "0x1030bc1a",
+  "func": "0x1030bc00",
+  "static_init": false,
+  "category": "SPLIT",
+  "evidence": [
+   "slotarray"
+  ],
+  "arrays": [
+   [
+    "M ecx+0xcf0",
+    "0x4"
+   ]
+  ],
+  "classes": [
+   "C_AssaultRifle",
+   "C_AutoShotgun",
+   "C_BaseAutoShotgun"
+  ],
+  "strings": [],
+  "proposed_patch": [
+   "0x1030bbde",
+   "b801000000",
+   "b803000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x103548f6",
+  "bound_insn": "0x10354907",
+  "func": "0x103548e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x103549c0",
+  "bound_insn": "0x10354a09",
+  "func": "0x10354960",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10359890",
+  "bound_insn": "0x103598a1",
+  "func": "0x103594c0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "samples_use_time",
+   "defaultcurvetype",
+   "disabled"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x104fa060",
+  "bound_insn": "0x104fa077",
+  "func": "0x104f2d65",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x104ffb80",
+  "bound_insn": "0x104ffb8d",
+  "func": "0x104f2d65",
+  "static_init": true,
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x10757740"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x104ffb77",
+   "bf01000000",
+   "bf03000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10506f40",
+  "bound_insn": "0x10506f67",
+  "func": "0x104f2d65",
+  "static_init": true,
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107a2cec"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x10506f30",
+   "ba01000000",
+   "ba03000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10508970",
+  "bound_insn": "0x1050897d",
+  "func": "0x104f2d65",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10512d30",
+  "bound_insn": "0x10512d3d",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "SPLIT",
+  "evidence": [
+   "slotrange:0x107c3240"
+  ],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": [
+   "0x10512d27",
+   "bf01000000",
+   "bf03000000",
+   "counter 1 -> 3 (dec/jns)"
+  ]
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1051dd10",
+  "bound_insn": "0x1051dd59",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x1051f850",
+  "bound_insn": "0x1051f85d",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10520e30",
+  "bound_insn": "0x10520e3f",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10520e60",
+  "bound_insn": "0x10520e6f",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10520e90",
+  "bound_insn": "0x10520e9f",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "dec_jns_from1",
+  "head": "0x10520ec0",
+  "bound_insn": "0x10520ecf",
+  "func": "0x1050d0b8",
+  "static_init": true,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x10004503",
+  "bound_insn": "0x10004575",
+  "func": "0x100044e0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "CAchievementMgr"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x101f3cc0",
+  "bound_insn": "0x101f3f30",
+  "func": "0x101f3b50",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "FX_DebrisFlecks",
+   "Particle/Effect_Rendering",
+   "(%s)%s"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x10207160",
+  "bound_insn": "0x102072aa",
+  "func": "0x10206e20",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [
+   "TEBloodStream",
+   "333?freezecam_started",
+   "333?freezecam_started"
+  ],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x10263c63",
+  "bound_insn": "0x10263cc2",
+  "func": "0x10263c10",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "C_InfectedRagdoll"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x103177c0",
+  "bound_insn": "0x103177e2",
+  "func": "0x103176c0",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "C_Infected",
+   "C_Witch"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x10354987",
+  "bound_insn": "0x103549b2",
+  "func": "0x10354960",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x1042aeb1",
+  "bound_insn": "0x1042aeed",
+  "func": "0x1042ae90",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "vgui::ScrollBar"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ },
+ {
+  "form": "memctr_from2",
+  "head": "0x104342a0",
+  "bound_insn": "0x1043443b",
+  "func": "0x10434180",
+  "static_init": false,
+  "category": "UNKNOWN",
+  "evidence": [],
+  "arrays": [],
+  "classes": [
+   "vgui::CSectionHeader"
+  ],
+  "strings": [],
+  "proposed_patch": null
+ }
+]

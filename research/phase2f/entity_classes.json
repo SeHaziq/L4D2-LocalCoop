@@ -1,0 +1,8219 @@
+{
+ "C_BaseCombatWeapon": {
+  "vtable": "0x1053e0ac",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa08",
+    5
+   ]
+  ],
+  "ctors": [
+   "0x10019360",
+   "0x10019cf0",
+   "0x10019d90"
+  ]
+ },
+ "C_BaseGrenade": {
+  "vtable": "0x1053ec0c",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1150",
+    4
+   ],
+   [
+    "0x1130",
+    1
+   ],
+   [
+    "0x1140",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1001df20",
+   "0x1001dfb0",
+   "0x1001e6d0"
+  ]
+ },
+ "C_BaseParticleEntity": {
+  "vtable": "0x1053f224",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x720",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x1001e9b0"
+  ]
+ },
+ "C_BaseViewModel": {
+  "vtable": "0x1053fadc",
+  "bases": [
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xc20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10023230",
+   "0x10023390",
+   "0x10023470"
+  ]
+ },
+ "C_Beam": {
+  "vtable": "0x105401a4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6e0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10024530"
+  ]
+ },
+ "C_AI_BaseNPC": {
+  "vtable": "0x10540764",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1002b150"
+  ]
+ },
+ "C_BoneFollower": {
+  "vtable": "0x10540dcc",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1002c250"
+  ]
+ },
+ "C_BaseAnimatingGameSystem": {
+  "vtable": "0x105412f4",
+  "bases": [
+   "CAutoGameSystem",
+   "CBaseGameSystem",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x104f2d65"
+  ]
+ },
+ "C_BaseAnimating": {
+  "vtable": "0x10541a34",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x958",
+    6
+   ],
+   [
+    "0x960",
+    4
+   ],
+   [
+    "0x968",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x100392d0",
+   "0x1003bab0"
+  ]
+ },
+ "C_ClientRagdoll": {
+  "vtable": "0x10542184",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IPVSNotify"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1003cd90",
+   "0x1003cf70"
+  ]
+ },
+ "C_ClientRagdoll2": {
+  "vtable": "0x10542604",
+  "bases": [
+   "C_ClientRagdoll",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IPVSNotify"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1003ce90"
+  ]
+ },
+ "C_BaseAnimatingOverlay": {
+  "vtable": "0x1054317c",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xba0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1003ef20"
+  ]
+ },
+ "C_BaseCombatCharacter": {
+  "vtable": "0x10543794",
+  "bases": [
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1130",
+    1
+   ],
+   [
+    "0x1110",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100402e0",
+   "0x10040410"
+  ]
+ },
+ "C_BaseToggle": {
+  "vtable": "0x10543d24",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1006a2d0"
+  ]
+ },
+ "C_BaseDoor": {
+  "vtable": "0x105440f4",
+  "bases": [
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100417e0",
+   "0x10041860"
+  ]
+ },
+ "C_BaseEntity::NetworkVar_m_Collision": {
+  "vtable": "0x10544584",
+  "bases": [
+   "CCollisionProperty",
+   "ICollideable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x640",
+    7
+   ],
+   [
+    "0x638",
+    3
+   ],
+   [
+    "0x768",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1004e500"
+  ]
+ },
+ "C_BaseEntity::NetworkVar_m_Glow": {
+  "vtable": "0x105445ec",
+  "bases": [
+   "CGlowProperty"
+  ],
+  "alloc_sizes": [
+   [
+    "0x640",
+    7
+   ],
+   [
+    "0x638",
+    3
+   ],
+   [
+    "0x768",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1004e500"
+  ]
+ },
+ "C_BaseEntity::NetworkVar_m_Particles": {
+  "vtable": "0x105445fc",
+  "bases": [
+   "CParticleProperty"
+  ],
+  "alloc_sizes": [
+   [
+    "0x640",
+    7
+   ],
+   [
+    "0x638",
+    3
+   ],
+   [
+    "0x768",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1004e500"
+  ]
+ },
+ "C_BaseEntity": {
+  "vtable": "0x10544f6c",
+  "bases": [
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x640",
+    7
+   ],
+   [
+    "0x638",
+    3
+   ],
+   [
+    "0x768",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1004db30",
+   "0x1004e500"
+  ]
+ },
+ "C_BaseFlex": {
+  "vtable": "0x10545a14",
+  "bases": [
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xf20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10051670",
+   "0x10051970"
+  ]
+ },
+ "C_BasePlayer": {
+  "vtable": "0x1054894c",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1850",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100695a0",
+   "0x10069eb0"
+  ]
+ },
+ "C_BasePlayer::NetworkVar_m_Local": {
+  "vtable": "0x10548f10",
+  "bases": [
+   "CPlayerLocalData"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1850",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10069eb0"
+  ]
+ },
+ "C_BaseButton": {
+  "vtable": "0x105494b4",
+  "bases": [
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1006a650"
+  ]
+ },
+ "C_ScriptBaseButton": {
+  "vtable": "0x1054986c",
+  "bases": [
+   "C_BaseButton",
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1006a7c0"
+  ]
+ },
+ "C_ButtonTimed": {
+  "vtable": "0x10549c24",
+  "bases": [
+   "C_BaseButton",
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6c0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1006a760"
+  ]
+ },
+ "C_BeamSpotLight": {
+  "vtable": "0x1054a27c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x690",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1006c5a0",
+   "0x1006c5f0"
+  ]
+ },
+ "C_BreakableProp": {
+  "vtable": "0x1054a6fc",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x980",
+    1
+   ],
+   [
+    "0x968",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1006d640",
+   "0x1006d6e0"
+  ]
+ },
+ "C_ColorCorrection": {
+  "vtable": "0x1054ac4c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x790",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1006da50",
+   "0x1006db10"
+  ]
+ },
+ "C_BaseTrigger": {
+  "vtable": "0x1054b144",
+  "bases": [
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a2ec0"
+  ]
+ },
+ "C_ColorCorrectionVolume": {
+  "vtable": "0x1054b4fc",
+  "bases": [
+   "C_BaseTrigger",
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1006e170",
+   "0x1006e290"
+  ]
+ },
+ "C_CombatWeaponClone": {
+  "vtable": "0x1054b8d4",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x960",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1006e4a0",
+   "0x1006e580"
+  ]
+ },
+ "C_DynamicLight": {
+  "vtable": "0x1054bdb4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1006ead0"
+  ]
+ },
+ "C_EntityDissolve": {
+  "vtable": "0x1054c2e4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IMotionEvent"
+  ],
+  "alloc_sizes": [
+   [
+    "0x680",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x1006fa90"
+  ]
+ },
+ "C_EntityFlame": {
+  "vtable": "0x1054c734",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x650",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x100713d0",
+   "0x10071880"
+  ]
+ },
+ "C_EntityParticleTrail": {
+  "vtable": "0x1054cbb4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x748",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100719d0",
+   "0x10071f90"
+  ]
+ },
+ "C_EnvPhysicsBlocker": {
+  "vtable": "0x1054cfcc",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100729d0"
+  ]
+ },
+ "C_EnvDOFController": {
+  "vtable": "0x1054d434",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10072bc0",
+   "0x10072ca0"
+  ]
+ },
+ "C_FogController": {
+  "vtable": "0x1054d984",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x690",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100730b0"
+  ]
+ },
+ "C_EnvParticleScript": {
+  "vtable": "0x1054ddb4",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IParticleEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa48",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x100733c0"
+  ]
+ },
+ "C_EnvProjectedTexture": {
+  "vtable": "0x1054e374",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10073d00",
+   "0x10073eb0"
+  ]
+ },
+ "C_EnvScreenOverlay": {
+  "vtable": "0x1054e744",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10074710"
+  ]
+ },
+ "C_EnvScreenEffect": {
+  "vtable": "0x1054eb84",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10074960"
+  ]
+ },
+ "C_EnvTonemapController": {
+  "vtable": "0x1054f17c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x660",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100750e0",
+   "0x100751f0"
+  ]
+ },
+ "C_FireSprite": {
+  "vtable": "0x1054f5dc",
+  "bases": [
+   "C_Sprite",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x3bb0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100758a0"
+  ]
+ },
+ "C_FireFromAboveSprite": {
+  "vtable": "0x1054f9a4",
+  "bases": [
+   "C_Sprite",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x3bb0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100758a0"
+  ]
+ },
+ "C_FireSmoke": {
+  "vtable": "0x1054fdac",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x3bb0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100758a0",
+   "0x100759e0"
+  ]
+ },
+ "C_Fish": {
+  "vtable": "0x10550254",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa28",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10075ee0"
+  ]
+ },
+ "C_FuncAreaPortalWindow": {
+  "vtable": "0x1055071c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10076790"
+  ]
+ },
+ "C_Breakable": {
+  "vtable": "0x10550bf4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100862f0"
+  ]
+ },
+ "C_BreakableSurface": {
+  "vtable": "0x105510ac",
+  "bases": [
+   "C_Breakable",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IBrushRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa70",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100793c0",
+   "0x10079520"
+  ]
+ },
+ "C_FuncBrush": {
+  "vtable": "0x1055181c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007a3e0"
+  ]
+ },
+ "C_FuncConveyor": {
+  "vtable": "0x10551c14",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007a5a0"
+  ]
+ },
+ "C_Func_Dust": {
+  "vtable": "0x105520e4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x770",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1007ade0",
+   "0x1007ae60"
+  ]
+ },
+ "C_TEDust": {
+  "vtable": "0x10552404",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007b170",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_Func_LOD": {
+  "vtable": "0x105526e4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007c480"
+  ]
+ },
+ "C_FuncMonitor": {
+  "vtable": "0x10552aa4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007c6b0"
+  ]
+ },
+ "C_FuncMoveLinear": {
+  "vtable": "0x10552e94",
+  "bases": [
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007c840"
+  ]
+ },
+ "C_FuncOccluder": {
+  "vtable": "0x1055326c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007ca60"
+  ]
+ },
+ "C_FuncReflectiveGlass": {
+  "vtable": "0x10553684",
+  "bases": [
+   "C_FuncBrush",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007cbb0"
+  ]
+ },
+ "C_FuncRotating": {
+  "vtable": "0x10553a74",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007cfc0"
+  ]
+ },
+ "C_FuncSmokeVolume": {
+  "vtable": "0x10553fac",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007d3d0",
+   "0x1007d950"
+  ]
+ },
+ "C_FuncTrackTrain": {
+  "vtable": "0x1055437c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1007ec80"
+  ]
+ },
+ "C_GameInstructor": {
+  "vtable": "0x10554934",
+  "bases": [
+   "CAutoGameSystemPerFrame",
+   "CBaseGameSystemPerFrame",
+   "IGameSystemPerFrame",
+   "IGameSystem",
+   "CGameEventListener",
+   "IGameEventListener2"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x104f2d65"
+  ]
+ },
+ "C_Guts": {
+  "vtable": "0x1055525c",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x958",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10082850"
+  ]
+ },
+ "C_Hairball::CHairballDelegate": {
+  "vtable": "0x105555e0",
+  "bases": [
+   "CSimplePhysics::IHelper"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6d0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10083a50"
+  ]
+ },
+ "C_Hairball": {
+  "vtable": "0x10555714",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6d0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10083a50"
+  ]
+ },
+ "C_InfoOverlayAccessor": {
+  "vtable": "0x10555b04",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10083f40"
+  ]
+ },
+ "C_LightGlowOverlay": {
+  "vtable": "0x10555e50",
+  "bases": [
+   "CGlowOverlay"
+  ],
+  "alloc_sizes": [
+   [
+    "0x720",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100844b0"
+  ]
+ },
+ "C_LightGlow": {
+  "vtable": "0x10555f6c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x720",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100844b0"
+  ]
+ },
+ "C_MaterialModifyControl": {
+  "vtable": "0x10556444",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10084d80"
+  ]
+ },
+ "C_ParticleSystem": {
+  "vtable": "0x10556a34",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100858a0"
+  ]
+ },
+ "C_PhysBox": {
+  "vtable": "0x10556ec4",
+  "bases": [
+   "C_Breakable",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x650",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100862c0",
+   "0x100862f0",
+   "0x100863d0"
+  ]
+ },
+ "C_PhysicsProp": {
+  "vtable": "0x105572d4",
+  "bases": [
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x970",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100865d0",
+   "0x10086620"
+  ]
+ },
+ "C_PhysMagnet": {
+  "vtable": "0x105577bc",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x980",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100869f0",
+   "0x10086ab0"
+  ]
+ },
+ "C_PlasmaSprite": {
+  "vtable": "0x10557fb4",
+  "bases": [
+   "C_Sprite",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10089e60"
+  ]
+ },
+ "C_Plasma": {
+  "vtable": "0x10558374",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10089ca0",
+   "0x10089e60"
+  ]
+ },
+ "C_PlayerResource": {
+  "vtable": "0x105588c4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IGameResources"
+  ],
+  "alloc_sizes": [
+   [
+    "0xaa0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1008aff0",
+   "0x1008b110",
+   "0x1008b300"
+  ]
+ },
+ "C_PointCommentaryNode": {
+  "vtable": "0x10558df4",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1008b8d0",
+   "0x104dfaa0"
+  ]
+ },
+ "C_PostProcessController": {
+  "vtable": "0x10559a84",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x660",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1008d410",
+   "0x1008d530"
+  ]
+ },
+ "C_DynamicProp": {
+  "vtable": "0x10559e8c",
+  "bases": [
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x988",
+    1
+   ],
+   [
+    "0x9a8",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1008d630",
+   "0x1008dbe0",
+   "0x1008dc20",
+   "0x1008e4b0"
+  ]
+ },
+ "C_BasePropDoor": {
+  "vtable": "0x1055a7c4",
+  "bases": [
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x9a0",
+    1
+   ],
+   [
+    "0xae0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1008e880"
+  ]
+ },
+ "C_PropDoorRotatingCheckpoint": {
+  "vtable": "0x1055ac44",
+  "bases": [
+   "C_BasePropDoor",
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1008ea00"
+  ]
+ },
+ "C_RagdollManager": {
+  "vtable": "0x1055b13c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1008eb40"
+  ]
+ },
+ "C_RopeKeyframe::CPhysicsDelegate": {
+  "vtable": "0x1055b540",
+  "bases": [
+   "CSimplePhysics::IHelper"
+  ],
+  "alloc_sizes": [
+   [
+    "0x9b0",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10094110"
+  ]
+ },
+ "C_RopeKeyframe": {
+  "vtable": "0x1055b834",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x9b0",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10094110",
+   "0x100944c0"
+  ]
+ },
+ "C_SceneEntity": {
+  "vtable": "0x1055c304",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IChoreoEventCallback"
+  ],
+  "alloc_sizes": [
+   [
+    "0x688",
+    3
+   ]
+  ],
+  "ctors": [
+   "0x10098580",
+   "0x10099140"
+  ]
+ },
+ "C_ShadowControl": {
+  "vtable": "0x1055c994",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10099cd0"
+  ]
+ },
+ "C_SlideshowDisplay": {
+  "vtable": "0x1055cdfc",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x788",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1009a400",
+   "0x1009a4b0"
+  ]
+ },
+ "C_SoundscapeSystem": {
+  "vtable": "0x1055d3b4",
+  "bases": [
+   "CBaseGameSystemPerFrame",
+   "IGameSystemPerFrame",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1009c1b0",
+   "0x1009c310"
+  ]
+ },
+ "C_SpotlightEnd": {
+  "vtable": "0x1055d8fc",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1009e630"
+  ]
+ },
+ "C_ParticlePerformanceMonitor": {
+  "vtable": "0x1055ddf4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1009fb40",
+   "0x1009fc30"
+  ]
+ },
+ "C_SunGlowOverlay": {
+  "vtable": "0x1055e12c",
+  "bases": [
+   "CGlowOverlay"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1009fe40"
+  ]
+ },
+ "C_Sun": {
+  "vtable": "0x1055e244",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1009fe40",
+   "0x1009ffb0"
+  ]
+ },
+ "C_Flare": {
+  "vtable": "0x1055e6ec",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "CSimpleEmitter",
+   "CParticleEffect",
+   "IParticleEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1240",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100a0680"
+  ]
+ },
+ "C_Team": {
+  "vtable": "0x1055ec7c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x688",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x100a16a0",
+   "0x100a1700",
+   "0x100a1800"
+  ]
+ },
+ "C_BaseTeamObjectiveResource": {
+  "vtable": "0x1055f084",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1970",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100a2330",
+   "0x100a2470"
+  ]
+ },
+ "C_Test_ProxyToggle_Networkable": {
+  "vtable": "0x1055f89c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a29c0",
+   "0x100a2a80"
+  ]
+ },
+ "C_FuncPlayerGhostInfectedClip": {
+  "vtable": "0x1055fe0c",
+  "bases": [
+   "C_FuncBrush",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a30c0"
+  ]
+ },
+ "C_TriggerPlayerMovement": {
+  "vtable": "0x105601e4",
+  "bases": [
+   "C_BaseTrigger",
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a2f30",
+   "0x100a3150"
+  ]
+ },
+ "C_FuncPlayerInfectedClip": {
+  "vtable": "0x1056059c",
+  "bases": [
+   "C_FuncBrush",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a31f0"
+  ]
+ },
+ "C_PropVehicleChoreoGeneric": {
+  "vtable": "0x10560bfc",
+  "bases": [
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IClientVehicle",
+   "IVehicle"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa48",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100a39a0"
+  ]
+ },
+ "C_PropJeep": {
+  "vtable": "0x10561114",
+  "bases": [
+   "C_PropVehicleDriveable",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IClientVehicle",
+   "IVehicle"
+  ],
+  "alloc_sizes": [
+   [
+    "0xaa8",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100a3f20",
+   "0x100a3fb0"
+  ]
+ },
+ "C_VGuiScreen": {
+  "vtable": "0x105616f4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a4e60",
+   "0x100a4fb0"
+  ]
+ },
+ "C_VoteController": {
+  "vtable": "0x10561ffc",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "CGameEventListener",
+   "IGameEventListener2"
+  ],
+  "alloc_sizes": [
+   [
+    "0x660",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100a6210",
+   "0x100a62d0"
+  ]
+ },
+ "C_WaterBullet": {
+  "vtable": "0x10562414",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a68d0"
+  ]
+ },
+ "C_WaterLODControl": {
+  "vtable": "0x105628c4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a6b70"
+  ]
+ },
+ "C_World": {
+  "vtable": "0x10562dd4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a7130",
+   "0x100a7170"
+  ]
+ },
+ "C_BaseEntityClassList": {
+  "vtable": "0x105638cc",
+  "bases": [],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100a84d0"
+  ]
+ },
+ "C_EnvDetailController": {
+  "vtable": "0x10568f6c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100eaea0"
+  ]
+ },
+ "C_TEFoundryHelpers": {
+  "vtable": "0x10569f34",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x104f2d65"
+  ]
+ },
+ "C_FuncElevator": {
+  "vtable": "0x1056a0ec",
+  "bases": [
+   "C_BaseToggle",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x668",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100f0600",
+   "0x100f0690"
+  ]
+ },
+ "C_InfoLadderDismount": {
+  "vtable": "0x1056a52c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100f0850"
+  ]
+ },
+ "C_FuncLadder": {
+  "vtable": "0x1056a92c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x678",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100f0d00",
+   "0x100f0dc0"
+  ]
+ },
+ "C_FuncSimpleLadder": {
+  "vtable": "0x1056ad4c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100f10d0"
+  ]
+ },
+ "C_BaseExplosionEffect": {
+  "vtable": "0x1056b218",
+  "bases": [],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1050d0b8"
+  ]
+ },
+ "C_WaterExplosionEffect": {
+  "vtable": "0x1056b400",
+  "bases": [
+   "C_BaseExplosionEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_MegaBombExplosionEffect": {
+  "vtable": "0x1056b41c",
+  "bases": [
+   "C_BaseExplosionEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x100f3d90"
+  ]
+ },
+ "C_ParticleTrail": {
+  "vtable": "0x1056be2c",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x770",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x100fa910",
+   "0x100fa9a0"
+  ]
+ },
+ "C_GameRulesProxy": {
+  "vtable": "0x1056c8f4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x638",
+    5
+   ]
+  ],
+  "ctors": [
+   "0x101055b0",
+   "0x101055e0",
+   "0x101056d0",
+   "0x10105740"
+  ]
+ },
+ "C_GameRules": {
+  "vtable": "0x1056cbac",
+  "bases": [
+   "CMemZeroOnNew",
+   "CAutoGameSystemPerFrame",
+   "CBaseGameSystemPerFrame",
+   "IGameSystemPerFrame",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101058a0",
+   "0x10105980",
+   "0x101059a0"
+  ]
+ },
+ "C_HLTVCamera": {
+  "vtable": "0x1056d9fc",
+  "bases": [
+   "CGameEventListener",
+   "IGameEventListener2"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1010b510"
+  ]
+ },
+ "C_MultiplayRules": {
+  "vtable": "0x1057886c",
+  "bases": [
+   "C_GameRules",
+   "CMemZeroOnNew",
+   "CAutoGameSystemPerFrame",
+   "CBaseGameSystemPerFrame",
+   "IGameSystemPerFrame",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [
+   [
+    "0x44",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10145e00",
+   "0x10145e30",
+   "0x1022be80",
+   "0x1027da20"
+  ]
+ },
+ "C_PhysPropClientside": {
+  "vtable": "0x1057c164",
+  "bases": [
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IBreakableWithPropData",
+   "IMultiplayerPhysics"
+  ],
+  "alloc_sizes": [
+   [
+    "0x9c0",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10175650",
+   "0x101756f0"
+  ]
+ },
+ "C_PoseController": {
+  "vtable": "0x1057c99c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x690",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10177090"
+  ]
+ },
+ "C_PredictedViewModel": {
+  "vtable": "0x1057d1dc",
+  "bases": [
+   "C_BaseViewModel",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1017a500",
+   "0x1017a5b0"
+  ]
+ },
+ "C_ServerRagdoll": {
+  "vtable": "0x10580c5c",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xca0",
+    1
+   ],
+   [
+    "0xc68",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10197540"
+  ]
+ },
+ "C_ServerRagdollAttached": {
+  "vtable": "0x105810d4",
+  "bases": [
+   "C_ServerRagdoll",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10197b50"
+  ]
+ },
+ "C_SpriteRenderer": {
+  "vtable": "0x1058228c",
+  "bases": [],
+  "alloc_sizes": [
+   [
+    "0x698",
+    3
+   ]
+  ],
+  "ctors": [
+   "0x1019d6c0",
+   "0x1020c6a0"
+  ]
+ },
+ "C_Sprite": {
+  "vtable": "0x10582444",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x698",
+    3
+   ]
+  ],
+  "ctors": [
+   "0x1019d6c0"
+  ]
+ },
+ "C_SpriteOriented": {
+  "vtable": "0x1058281c",
+  "bases": [
+   "C_Sprite",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x50",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1019db80"
+  ]
+ },
+ "C_SpriteTrail": {
+  "vtable": "0x10582e14",
+  "bases": [
+   "C_Sprite",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd00",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1019f640"
+  ]
+ },
+ "C_TeamplayRoundBasedRulesProxy": {
+  "vtable": "0x10584104",
+  "bases": [
+   "C_GameRulesProxy",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101a8650"
+  ]
+ },
+ "C_HandleTest": {
+  "vtable": "0x10584a64",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101a8bf0"
+  ]
+ },
+ "C_BaseTempEntity": {
+  "vtable": "0x10592844",
+  "bases": [
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x4c",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101eb030",
+   "0x101eb060"
+  ]
+ },
+ "C_EnvWind": {
+  "vtable": "0x10592c34",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101ec160"
+  ]
+ },
+ "C_QuadraticBeam": {
+  "vtable": "0x10593074",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101ec340"
+  ]
+ },
+ "C_Embers": {
+  "vtable": "0x10593564",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101ee430",
+   "0x101ee4f0"
+  ]
+ },
+ "C_PrecipitationBlocker": {
+  "vtable": "0x105939ec",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x638",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101ef6f0",
+   "0x101ef780"
+  ]
+ },
+ "C_TEGaussExplosion": {
+  "vtable": "0x10594b3c",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101f37b0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_MovieExplosion": {
+  "vtable": "0x10594e9c",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0xe40",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101f6030",
+   "0x101f6500"
+  ]
+ },
+ "C_ParticleFire": {
+  "vtable": "0x105952ec",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1550",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101f6840",
+   "0x101f6a20"
+  ]
+ },
+ "C_ParticleSmokeGrenade": {
+  "vtable": "0x10595714",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101f7960",
+   "0x101f85f0"
+  ]
+ },
+ "C_PropVehicleDriveable": {
+  "vtable": "0x10596054",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IClientVehicle",
+   "IVehicle"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa68",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fa2a0",
+   "0x101fa370"
+  ]
+ },
+ "C_RecipientFilter": {
+  "vtable": "0x10596430",
+  "bases": [
+   "IRecipientFilter"
+  ],
+  "alloc_sizes": [
+   [
+    "0xff",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fa5f0",
+   "0x101fa620",
+   "0x101fa7d0",
+   "0x101faa40"
+  ]
+ },
+ "C_SporeExplosion": {
+  "vtable": "0x105968d4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x758",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fc480",
+   "0x101fc560"
+  ]
+ },
+ "C_SporeTrail": {
+  "vtable": "0x10596cd4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x7b8",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fcbe0",
+   "0x101fcd00"
+  ]
+ },
+ "C_SmokeTrail": {
+  "vtable": "0x105970d4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x798",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fd6a0",
+   "0x101fd840"
+  ]
+ },
+ "C_RocketTrail": {
+  "vtable": "0x105976b4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x7a0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x101fe1b0",
+   "0x101fe340"
+  ]
+ },
+ "C_FireTrail": {
+  "vtable": "0x10597b24",
+  "bases": [
+   "C_ParticleTrail",
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101ff300",
+   "0x10200560"
+  ]
+ },
+ "C_DustTrail": {
+  "vtable": "0x10597f34",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x101ff960",
+   "0x101ffb40"
+  ]
+ },
+ "C_SmokeStack": {
+  "vtable": "0x10598584",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x828",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10200b80",
+   "0x10201bc0"
+  ]
+ },
+ "C_SteamJet": {
+  "vtable": "0x105989c4",
+  "bases": [
+   "C_BaseParticleEntity",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IParticleEffect",
+   "IPrototypeAppEffect"
+  ],
+  "alloc_sizes": [
+   [
+    "0x8c0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10202060",
+   "0x102020f0"
+  ]
+ },
+ "C_TempEntsSystem": {
+  "vtable": "0x10598d04",
+  "bases": [
+   "ITempEntsSystem",
+   "IPredictionSystem"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_TEMetalSparks": {
+  "vtable": "0x10598e64",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10204ea0",
+   "0x10204ed0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEArmorRicochet": {
+  "vtable": "0x10598f54",
+  "bases": [
+   "C_TEMetalSparks",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x104f2d65"
+  ]
+ },
+ "C_TEBaseBeam": {
+  "vtable": "0x10598ff4",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10204f00",
+   "0x10204f60",
+   "0x10204fb0",
+   "0x10205210"
+  ]
+ },
+ "C_TEBeamEntPoint": {
+  "vtable": "0x105990c4",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102054c0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamEnts": {
+  "vtable": "0x105991a4",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10205720",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamFollow": {
+  "vtable": "0x1059923c",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102058f0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamLaser": {
+  "vtable": "0x105992e4",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10205b50",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamPoints": {
+  "vtable": "0x10599384",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10205db0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamRing": {
+  "vtable": "0x10599424",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10206010",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamRingPoint": {
+  "vtable": "0x105994bc",
+  "bases": [
+   "C_TEBaseBeam",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102062b0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBeamSpline": {
+  "vtable": "0x1059958c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102063f0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBloodSprite": {
+  "vtable": "0x105996d4",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10206580",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBloodStream": {
+  "vtable": "0x105997ac",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10206c90",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBreakModel": {
+  "vtable": "0x1059986c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10207930",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBSPDecal": {
+  "vtable": "0x1059998c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10207c70",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBubbles": {
+  "vtable": "0x10599a54",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10207f80",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEBubbleTrail": {
+  "vtable": "0x10599afc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10208160",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEClientProjectile": {
+  "vtable": "0x10599bac",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102082e0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEDecal": {
+  "vtable": "0x10599c84",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102085f0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEDynamicLight": {
+  "vtable": "0x10599d64",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10208a20",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEEffectDispatch": {
+  "vtable": "0x10599e14",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10209180",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEEnergySplash": {
+  "vtable": "0x1059a004",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10209a00",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEExplosion": {
+  "vtable": "0x1059a0fc",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10209d50",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEFizz": {
+  "vtable": "0x1059a1bc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020a710",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEFootprintDecal": {
+  "vtable": "0x1059a26c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020a8b0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEShatterSurface": {
+  "vtable": "0x1059a3b4",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020ac50",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEGlowSprite": {
+  "vtable": "0x1059a574",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020bbf0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEImpact": {
+  "vtable": "0x1059a61c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020be50",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEKillPlayerAttachments": {
+  "vtable": "0x1059a6cc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020bf70",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TELargeFunnel": {
+  "vtable": "0x1059a78c",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020c090",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_LocalTempEntity": {
+  "vtable": "0x1059a9fc",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "C_SpriteRenderer"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1020c6a0"
+  ]
+ },
+ "C_TEMuzzleFlash": {
+  "vtable": "0x1059b1f4",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10213660",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEParticleSystem": {
+  "vtable": "0x1059b33c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102137c0",
+   "0x10213850"
+  ]
+ },
+ "C_TEPhysicsProp": {
+  "vtable": "0x1059b3dc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10214170",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEPlayerDecal": {
+  "vtable": "0x1059b9ac",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10214cc0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEProjectedDecal": {
+  "vtable": "0x1059bafc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10215240",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEShowLine": {
+  "vtable": "0x1059bbac",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10215590",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TESmoke": {
+  "vtable": "0x1059bc5c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10215a40",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TESparks": {
+  "vtable": "0x1059bcfc",
+  "bases": [
+   "C_TEParticleSystem",
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10215d20",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TESprite": {
+  "vtable": "0x1059bdbc",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10216070",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TESpriteSpray": {
+  "vtable": "0x1059be74",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10216560",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TEWorldDecal": {
+  "vtable": "0x1059bf3c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102168b0",
+   "0x104f2d65",
+   "0x1050d0b8"
+  ]
+ },
+ "C_TestTraceline": {
+  "vtable": "0x1059c0a4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10216aa0",
+   "0x10216c30"
+  ]
+ },
+ "C_BaseCSGrenadeProjectile": {
+  "vtable": "0x1059dd24",
+  "bases": [
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1021fd00"
+  ]
+ },
+ "C_TEPlayerAnimEvent": {
+  "vtable": "0x1059e99c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x104f2d65"
+  ]
+ },
+ "C_CSRagdoll": {
+  "vtable": "0x1059ee3c",
+  "bases": [
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10224b20",
+   "0x10224e20"
+  ]
+ },
+ "C_ShadowWeapon": {
+  "vtable": "0x1059f2bc",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10224db0"
+  ]
+ },
+ "C_CSPlayer": {
+  "vtable": "0x1059f754",
+  "bases": [
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1a80",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10224ed0",
+   "0x102270e0"
+  ]
+ },
+ "C_CSTeam": {
+  "vtable": "0x105a013c",
+  "bases": [
+   "C_Team",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102273c0",
+   "0x10227490"
+  ]
+ },
+ "C_CSRootPanel": {
+  "vtable": "0x105a0434",
+  "bases": [
+   "vgui::Panel",
+   "vgui::IClientPanel"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10227650",
+   "0x10227710"
+  ]
+ },
+ "C_PlantedC4": {
+  "vtable": "0x105a08fc",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x980",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10227a00",
+   "0x10227af0"
+  ]
+ },
+ "C_WeaponCycler": {
+  "vtable": "0x105a0e24",
+  "bases": [
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10228240",
+   "0x102282b0"
+  ]
+ },
+ "C_WeaponCubemap": {
+  "vtable": "0x105a151c",
+  "bases": [
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102283a0",
+   "0x10228410"
+  ]
+ },
+ "C_CSGameRulesProxy": {
+  "vtable": "0x105a256c",
+  "bases": [
+   "C_GameRulesProxy",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1022ba30",
+   "0x1022bb50"
+  ]
+ },
+ "C_CSGameRules": {
+  "vtable": "0x105a2874",
+  "bases": [
+   "C_TeamplayRules",
+   "C_MultiplayRules",
+   "C_GameRules",
+   "CMemZeroOnNew",
+   "CAutoGameSystemPerFrame",
+   "CBaseGameSystemPerFrame",
+   "IGameSystemPerFrame",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [
+   [
+    "0xac4",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1022be20",
+   "0x1022be80"
+  ]
+ },
+ "C_BaseCSGrenade": {
+  "vtable": "0x105a4f0c",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10230b20"
+  ]
+ },
+ "C_WeaponCSBase": {
+  "vtable": "0x105a6114",
+  "bases": [
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa38",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10231680",
+   "0x10231c70",
+   "0x102321a0"
+  ]
+ },
+ "C_WeaponCSBaseGun": {
+  "vtable": "0x105a694c",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10232940"
+  ]
+ },
+ "C_AddonProp": {
+  "vtable": "0x105afb94",
+  "bases": [
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10241150"
+  ]
+ },
+ "C_EnvWeaponFire": {
+  "vtable": "0x105b01b4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10241900"
+  ]
+ },
+ "C_CL4DGameStats": {
+  "vtable": "0x105b093c",
+  "bases": [
+   "CBaseGameStats",
+   "CGameEventListener",
+   "IGameEventListener2",
+   "CAutoGameSystem",
+   "CBaseGameSystem",
+   "IGameSystem"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102432c0",
+   "0x10243a60"
+  ]
+ },
+ "C_PointScriptUseTarget": {
+  "vtable": "0x105b1654",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6c0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10248960"
+  ]
+ },
+ "C_SoundMixLayer": {
+  "vtable": "0x105b1a5c",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10248b80"
+  ]
+ },
+ "C_TeamTrainWatcher": {
+  "vtable": "0x105b1eac",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10248d20",
+   "0x10248f10"
+  ]
+ },
+ "C_WeaponSpawn": {
+  "vtable": "0x105b2354",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102495d0"
+  ]
+ },
+ "C_WeaponAmmoSpawn": {
+  "vtable": "0x105b27d4",
+  "bases": [
+   "C_WeaponSpawn",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102495d0"
+  ]
+ },
+ "C_WeaponScavengeItemSpawn": {
+  "vtable": "0x105b2c54",
+  "bases": [
+   "C_WeaponSpawn",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102495d0"
+  ]
+ },
+ "C_BaseUpgradeItem": {
+  "vtable": "0x105b30d4",
+  "bases": [
+   "C_WeaponSpawn",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102495d0"
+  ]
+ },
+ "C_SurvivorDeathModel": {
+  "vtable": "0x105b44a4",
+  "bases": [
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xf28",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10251080",
+   "0x10251120"
+  ]
+ },
+ "C_SurvivorRescue": {
+  "vtable": "0x105b4974",
+  "bases": [
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xf28",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10251470",
+   "0x10251520"
+  ]
+ },
+ "C_PerfCrawlListener": {
+  "vtable": "0x105b50d4",
+  "bases": [
+   "CGameEventListener",
+   "IGameEventListener2"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_TerrorPlayer::NetworkVar_m_autoCrouchTimer": {
+  "vtable": "0x105b514c",
+  "bases": [
+   "IntervalTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer::NetworkVar_m_hangTimer": {
+  "vtable": "0x105b515c",
+  "bases": [
+   "IntervalTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer::NetworkVar_m_knockdownTimer": {
+  "vtable": "0x105b516c",
+  "bases": [
+   "IntervalTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer::NetworkVar_m_vocalizationSubjectTimer": {
+  "vtable": "0x105b5200",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer::NetworkVar_m_staggerTimer": {
+  "vtable": "0x105b5210",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer::NetworkVar_m_tugTimer": {
+  "vtable": "0x105b5220",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90"
+  ]
+ },
+ "C_TerrorPlayer": {
+  "vtable": "0x105b6494",
+  "bases": [
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2940",
+    7
+   ],
+   [
+    "0x2948",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1025be90",
+   "0x1025f5d0"
+  ]
+ },
+ "C_TerrorPlayerResource": {
+  "vtable": "0x105b8b2c",
+  "bases": [
+   "C_PlayerResource",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IGameResources"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1108",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10261ce0",
+   "0x10262300"
+  ]
+ },
+ "C_ClientPath": {
+  "vtable": "0x105b8fc4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1640",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10263100",
+   "0x102631b0"
+  ]
+ },
+ "C_FinaleTrigger": {
+  "vtable": "0x105b950c",
+  "bases": [
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102633d0"
+  ]
+ },
+ "C_InfectedRagdoll": {
+  "vtable": "0x105b99c4",
+  "bases": [
+   "C_ClientRagdoll2",
+   "C_ClientRagdoll",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IPVSNotify"
+  ],
+  "alloc_sizes": [
+   [
+    "0xaf0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10263a50"
+  ]
+ },
+ "C_PropHealthCabinet": {
+  "vtable": "0x105bb2fc",
+  "bases": [
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10268ee0"
+  ]
+ },
+ "C_SurvivorPosition": {
+  "vtable": "0x105bc4f4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1026e6e0"
+  ]
+ },
+ "C_FuncRagdollFader": {
+  "vtable": "0x105bf9a4",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102847b0",
+   "0x102851e0"
+  ]
+ },
+ "C_ViewmodelAttachmentModel": {
+  "vtable": "0x105c0b44",
+  "bases": [
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10287ed0"
+  ]
+ },
+ "C_TerrorViewModel": {
+  "vtable": "0x105c1054",
+  "bases": [
+   "C_PredictedViewModel",
+   "C_BaseViewModel",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf8",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10289060",
+   "0x10289110"
+  ]
+ },
+ "CTerrorViewRender": {
+  "vtable": "0x105c1424",
+  "bases": [
+   "CCSViewRender",
+   "CViewRender",
+   "IViewRender"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1050d0b8"
+  ]
+ },
+ "C_TransitioningPlayer": {
+  "vtable": "0x105c16cc",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1170",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10289a00",
+   "0x10289b00"
+  ]
+ },
+ "C_TutorLesson": {
+  "vtable": "0x105c246c",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1050d0b8"
+  ]
+ },
+ "C_BaseAbility": {
+  "vtable": "0x105c2634",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028aa70",
+   "0x1028abb0",
+   "0x1028b0d0"
+  ]
+ },
+ "C_BaseAbility::NetworkVar_m_activationSupressedTimer": {
+  "vtable": "0x105c2984",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028b0d0"
+  ]
+ },
+ "C_BaseAbility::NetworkVar_m_nextActivationTimer": {
+  "vtable": "0x105c2994",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x658",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028b0d0"
+  ]
+ },
+ "C_Charge": {
+  "vtable": "0x105c2af4",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6b0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028b380",
+   "0x1028b6d0"
+  ]
+ },
+ "C_Leap": {
+  "vtable": "0x105c307c",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6a0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028bf30",
+   "0x1028c1b0"
+  ]
+ },
+ "C_Leap::NetworkVar_m_leapAgainTimer": {
+  "vtable": "0x105c33a8",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x6a0",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028c1b0"
+  ]
+ },
+ "C_Lunge": {
+  "vtable": "0x105c35ec",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x688",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028cae0",
+   "0x1028cef0"
+  ]
+ },
+ "C_Lunge::NetworkVar_m_lungeAgainTimer": {
+  "vtable": "0x105c3914",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x688",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028cef0"
+  ]
+ },
+ "C_SelfDestruct": {
+  "vtable": "0x105c3b0c",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1028d7b0",
+   "0x1028d870"
+  ]
+ },
+ "C_SpitAbility": {
+  "vtable": "0x105c3f5c",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x668",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028dbb0",
+   "0x1028de10"
+  ]
+ },
+ "C_Throw": {
+  "vtable": "0x105c442c",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x670",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x1028e210",
+   "0x1028e2e0"
+  ]
+ },
+ "C_Tongue": {
+  "vtable": "0x105c4cf4",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1028f030",
+   "0x1028f710"
+  ]
+ },
+ "C_Vomit": {
+  "vtable": "0x105c51f4",
+  "bases": [
+   "C_BaseAbility",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x678",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10290550",
+   "0x10290760"
+  ]
+ },
+ "C_Vomit::NetworkVar_m_attackDuration": {
+  "vtable": "0x105c5578",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x678",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10290760"
+  ]
+ },
+ "C_Vomit::NetworkVar_m_nextSpray": {
+  "vtable": "0x105c5588",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0x678",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10290760"
+  ]
+ },
+ "C_Inferno": {
+  "vtable": "0x105c5a44",
+  "bases": [
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x2748",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10292280",
+   "0x10292300"
+  ]
+ },
+ "C_InsectSwarm": {
+  "vtable": "0x105c5dfc",
+  "bases": [
+   "C_Inferno",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10292800"
+  ]
+ },
+ "C_FireCrackerBlast": {
+  "vtable": "0x105c61b4",
+  "bases": [
+   "C_Inferno",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10292800"
+  ]
+ },
+ "C_NextBotCombatCharacter": {
+  "vtable": "0x105d841c",
+  "bases": [
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1138",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x102d5560",
+   "0x102d56a0"
+  ]
+ },
+ "C_SurvivorBot": {
+  "vtable": "0x105d8994",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10196ad0",
+   "0x102d5870",
+   "0x102d58f0"
+  ]
+ },
+ "C_BaseRifle": {
+  "vtable": "0x105ea034",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f1710"
+  ]
+ },
+ "C_AssaultRifle": {
+  "vtable": "0x105ea86c",
+  "bases": [
+   "C_BaseRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f04f0"
+  ]
+ },
+ "C_BaseAutoShotgun": {
+  "vtable": "0x105eb0d4",
+  "bases": [
+   "C_BaseShotgun",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f0970"
+  ]
+ },
+ "C_AutoShotgun": {
+  "vtable": "0x105eb8fc",
+  "bases": [
+   "C_BaseAutoShotgun",
+   "C_BaseShotgun",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f0750"
+  ]
+ },
+ "C_BaseBackpackItem": {
+  "vtable": "0x105ec1ac",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd08",
+    10
+   ],
+   [
+    "0xd00",
+    9
+   ],
+   [
+    "0xd10",
+    4
+   ]
+  ],
+  "ctors": [
+   "0x102f0d60"
+  ]
+ },
+ "C_BaseBeltItem::NetworkVar_m_UseTimer": {
+  "vtable": "0x105ec950",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf8",
+    4
+   ]
+  ],
+  "ctors": [
+   "0x102f14a0"
+  ]
+ },
+ "C_BaseBeltItem": {
+  "vtable": "0x105eca74",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf8",
+    4
+   ]
+  ],
+  "ctors": [
+   "0x102f14a0"
+  ]
+ },
+ "C_BaseShotgun": {
+  "vtable": "0x105ed38c",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd60",
+    9
+   ]
+  ],
+  "ctors": [
+   "0x102f1c20"
+  ]
+ },
+ "C_BaseSniperRifle": {
+  "vtable": "0x105edc44",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f2a90"
+  ]
+ },
+ "C_BoomerClaw": {
+  "vtable": "0x105ee494",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f2bc0",
+   "0x102f2cb0"
+  ]
+ },
+ "C_TEBullets": {
+  "vtable": "0x105ef064",
+  "bases": [
+   "C_BaseTempEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientNetworkable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1050d0b8"
+  ]
+ },
+ "C_ChainsawPrecache::CResourcePrecacher": {
+  "vtable": "0x105ef67c",
+  "bases": [
+   "CBaseResourcePrecacher",
+   "IResourcePrecacher"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_Chainsaw": {
+  "vtable": "0x105ef8cc",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd90",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x102f79c0",
+   "0x102f7d10"
+  ]
+ },
+ "C_ChargerClaw": {
+  "vtable": "0x105f010c",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102f8570",
+   "0x102f8660"
+  ]
+ },
+ "C_Claw": {
+  "vtable": "0x105f09a4",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xce8",
+    8
+   ]
+  ],
+  "ctors": [
+   "0x102f87d0",
+   "0x102f8910"
+  ]
+ },
+ "C_ColaBottles": {
+  "vtable": "0x105f166c",
+  "bases": [
+   "CCarriedPropWeapon",
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102facd0"
+  ]
+ },
+ "C_FireworkCrate": {
+  "vtable": "0x105f1f0c",
+  "bases": [
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102faf80"
+  ]
+ },
+ "C_FirstAidKit": {
+  "vtable": "0x105f2754",
+  "bases": [
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fb230"
+  ]
+ },
+ "C_GasCan": {
+  "vtable": "0x105f2fd4",
+  "bases": [
+   "CCarriedPropWeapon",
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fb650"
+  ]
+ },
+ "C_Gnome": {
+  "vtable": "0x105f38a4",
+  "bases": [
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fb900"
+  ]
+ },
+ "C_GrenadeLauncher": {
+  "vtable": "0x105f40dc",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fbca0"
+  ]
+ },
+ "C_GrenadeLauncher_Projectile": {
+  "vtable": "0x105f49b4",
+  "bases": [
+   "C_BaseCSGrenadeProjectile",
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fc150"
+  ]
+ },
+ "C_HunterClaw": {
+  "vtable": "0x105f4fbc",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf8",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x102fd320"
+  ]
+ },
+ "C_Item_Adrenaline": {
+  "vtable": "0x105f5844",
+  "bases": [
+   "C_BaseBeltItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fd6c0"
+  ]
+ },
+ "C_ItemAmmoPack": {
+  "vtable": "0x105f60ac",
+  "bases": [
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fdab0"
+  ]
+ },
+ "C_ItemBaseUpgradePack": {
+  "vtable": "0x105f68fc",
+  "bases": [
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fdcb0"
+  ]
+ },
+ "C_ItemDefibrillator": {
+  "vtable": "0x105f7234",
+  "bases": [
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fdfe0"
+  ]
+ },
+ "C_ItemUpgradePackExplosive": {
+  "vtable": "0x105f7aac",
+  "bases": [
+   "C_ItemBaseUpgradePack",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fe1e0"
+  ]
+ },
+ "C_ItemUpgradePackIncendiary": {
+  "vtable": "0x105f832c",
+  "bases": [
+   "C_ItemBaseUpgradePack",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fe3e0"
+  ]
+ },
+ "C_Item_VomitJar": {
+  "vtable": "0x105f8b64",
+  "bases": [
+   "C_BaseCSGrenade",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fe530",
+   "0x102fe620"
+  ]
+ },
+ "C_JockeyClaw": {
+  "vtable": "0x105f93a4",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x102fe990",
+   "0x102fea80"
+  ]
+ },
+ "C_BaseMountedWeapon": {
+  "vtable": "0x105fa05c",
+  "bases": [
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10303f30"
+  ]
+ },
+ "C_PropMinigun": {
+  "vtable": "0x105fa55c",
+  "bases": [
+   "C_BaseMountedWeapon",
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa18",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x103017f0",
+   "0x103018f0"
+  ]
+ },
+ "C_MolotovPrecache::CResourcePrecacher": {
+  "vtable": "0x105faa7c",
+  "bases": [
+   "CBaseResourcePrecacher",
+   "IResourcePrecacher"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_Molotov": {
+  "vtable": "0x105fabb4",
+  "bases": [
+   "C_BaseCSGrenade",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10302ae0",
+   "0x10302b70"
+  ]
+ },
+ "C_MolotovProjectile": {
+  "vtable": "0x105fb3e4",
+  "bases": [
+   "C_BaseCSGrenadeProjectile",
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10302f50"
+  ]
+ },
+ "C_PropMountedGun": {
+  "vtable": "0x105fb94c",
+  "bases": [
+   "C_BaseMountedWeapon",
+   "C_DynamicProp",
+   "C_BreakableProp",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0xa10",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10303700",
+   "0x10303800"
+  ]
+ },
+ "C_OxygenTank": {
+  "vtable": "0x105fbeec",
+  "bases": [
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103043c0"
+  ]
+ },
+ "C_PainPills": {
+  "vtable": "0x105fc754",
+  "bases": [
+   "C_BaseBeltItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103048d0"
+  ]
+ },
+ "C_PipeBombPrecache::CResourcePrecacher": {
+  "vtable": "0x105fcf14",
+  "bases": [
+   "CBaseResourcePrecacher",
+   "IResourcePrecacher"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_PipeBomb": {
+  "vtable": "0x105fd04c",
+  "bases": [
+   "C_BaseCSGrenade",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd08",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10304d60"
+  ]
+ },
+ "C_PipeBombProjectile": {
+  "vtable": "0x105fd894",
+  "bases": [
+   "C_BaseCSGrenadeProjectile",
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1158",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10305240"
+  ]
+ },
+ "C_Pistol": {
+  "vtable": "0x105fde04",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10305b80"
+  ]
+ },
+ "C_MagnumPistol": {
+  "vtable": "0x105fe66c",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103060c0"
+  ]
+ },
+ "C_PropaneTank": {
+  "vtable": "0x105feed4",
+  "bases": [
+   "C_CarriedProp",
+   "C_BaseBackpackItem",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10306360"
+  ]
+ },
+ "C_PumpShotgun": {
+  "vtable": "0x105ff6fc",
+  "bases": [
+   "C_BaseShotgun",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10306570"
+  ]
+ },
+ "C_Rifle_AK47": {
+  "vtable": "0x105fff64",
+  "bases": [
+   "C_BaseRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10306760"
+  ]
+ },
+ "C_Rifle_Desert": {
+  "vtable": "0x106007fc",
+  "bases": [
+   "C_BaseRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10306a50"
+  ]
+ },
+ "C_Rifle_M60": {
+  "vtable": "0x1060105c",
+  "bases": [
+   "C_BaseRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10306e00"
+  ]
+ },
+ "C_Rifle_SG552": {
+  "vtable": "0x106018c4",
+  "bases": [
+   "C_BaseSniperRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103070e0"
+  ]
+ },
+ "C_Shotgun_Chrome": {
+  "vtable": "0x1060212c",
+  "bases": [
+   "C_BaseShotgun",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103072e0"
+  ]
+ },
+ "C_Shotgun_SPAS": {
+  "vtable": "0x10602994",
+  "bases": [
+   "C_BaseAutoShotgun",
+   "C_BaseShotgun",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103074d0"
+  ]
+ },
+ "C_SMG_MP5": {
+  "vtable": "0x106031e4",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10307670",
+   "0x10307860"
+  ]
+ },
+ "C_SMG_Silenced": {
+  "vtable": "0x10603a44",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103079c0",
+   "0x10307af0"
+  ]
+ },
+ "C_SmokerClaw": {
+  "vtable": "0x106042a4",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10307bd0",
+   "0x10307cc0"
+  ]
+ },
+ "C_Sniper_AWP": {
+  "vtable": "0x10604b34",
+  "bases": [
+   "C_BaseSniperRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10307ed0"
+  ]
+ },
+ "C_Sniper_Military": {
+  "vtable": "0x106053a4",
+  "bases": [
+   "C_BaseSniperRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10308160"
+  ]
+ },
+ "C_Sniper_Scout": {
+  "vtable": "0x10605c0c",
+  "bases": [
+   "C_BaseSniperRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103083a0"
+  ]
+ },
+ "C_SniperRifle": {
+  "vtable": "0x10606474",
+  "bases": [
+   "C_BaseSniperRifle",
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103085b0"
+  ]
+ },
+ "C_SpitterClaw": {
+  "vtable": "0x10606ccc",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103086d0",
+   "0x103087c0"
+  ]
+ },
+ "C_SpitterProjectile": {
+  "vtable": "0x1060756c",
+  "bases": [
+   "C_BaseCSGrenadeProjectile",
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10308920"
+  ]
+ },
+ "C_SubMachinegun": {
+  "vtable": "0x10607ac4",
+  "bases": [
+   "C_TerrorGun",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10308bd0",
+   "0x10308cf0"
+  ]
+ },
+ "C_TankClaw::NetworkVar_m_lowAttackDurationTimer": {
+  "vtable": "0x10608294",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x103095c0"
+  ]
+ },
+ "C_TankClaw": {
+  "vtable": "0x106083b4",
+  "bases": [
+   "C_Claw",
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd20",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x103095c0"
+  ]
+ },
+ "C_TerrorGun": {
+  "vtable": "0x10609034",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xd40",
+    18
+   ],
+   [
+    "0xd48",
+    6
+   ],
+   [
+    "0xd50",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x1030c380",
+   "0x1030c460"
+  ]
+ },
+ "C_TerrorMeleeWeapon::NetworkVar_m_meleeSwingTimer": {
+  "vtable": "0x10609adc",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1030d7e0"
+  ]
+ },
+ "C_TerrorMeleeWeapon": {
+  "vtable": "0x10609bfc",
+  "bases": [
+   "C_TerrorWeapon",
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1030d7e0"
+  ]
+ },
+ "C_TerrorWeapon::NetworkVar_m_helpingHandTimer": {
+  "vtable": "0x1060a5cc",
+  "bases": [
+   "IntervalTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_TerrorWeapon::NetworkVar_m_helpingHandSuppressionTimer": {
+  "vtable": "0x1060a5dc",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_TerrorWeapon::NetworkVar_m_helpingHandTargetTimer": {
+  "vtable": "0x1060a5ec",
+  "bases": [
+   "IntervalTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_TerrorWeapon::NetworkVar_m_attackTimer": {
+  "vtable": "0x1060a5fc",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_TerrorWeapon::NetworkVar_m_swingTimer": {
+  "vtable": "0x1060a60c",
+  "bases": [
+   "CountdownTimer"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_TerrorWeapon": {
+  "vtable": "0x1060a72c",
+  "bases": [
+   "C_WeaponCSBase",
+   "C_BaseCombatWeapon",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable",
+   "IResponseRulesWeaponSource"
+  ],
+  "alloc_sizes": [
+   [
+    "0xcf0",
+    2
+   ],
+   [
+    "0xce8",
+    2
+   ]
+  ],
+  "ctors": [
+   "0x10311220"
+  ]
+ },
+ "C_VomitJarProjectile": {
+  "vtable": "0x1060b51c",
+  "bases": [
+   "C_BaseCSGrenadeProjectile",
+   "C_BaseGrenade",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103131c0"
+  ]
+ },
+ "C_InfectedAnimationLayer": {
+  "vtable": "0x1060b9b0",
+  "bases": [],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10315500"
+  ]
+ },
+ "C_InfectedPrecache::CResourcePrecacher": {
+  "vtable": "0x1060ba08",
+  "bases": [
+   "CBaseResourcePrecacher",
+   "IResourcePrecacher"
+  ],
+  "alloc_sizes": [],
+  "ctors": []
+ },
+ "C_Infected": {
+  "vtable": "0x1060bc24",
+  "bases": [
+   "C_NextBotCombatCharacter",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10315890",
+   "0x103167e0"
+  ]
+ },
+ "C_Witch": {
+  "vtable": "0x1060c61c",
+  "bases": [
+   "C_Infected",
+   "C_NextBotCombatCharacter",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [
+   [
+    "0x1310",
+    1
+   ]
+  ],
+  "ctors": [
+   "0x10317a10",
+   "0x10317c50"
+  ]
+ },
+ "C_Tank": {
+  "vtable": "0x1060cd8c",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318960"
+  ]
+ },
+ "C_Boomer": {
+  "vtable": "0x1060d454",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318a40"
+  ]
+ },
+ "C_Smoker": {
+  "vtable": "0x1060db24",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318ae0"
+  ]
+ },
+ "C_Hunter": {
+  "vtable": "0x1060e1f4",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318b80"
+  ]
+ },
+ "C_Charger": {
+  "vtable": "0x1060e8c4",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318c20"
+  ]
+ },
+ "C_Spitter": {
+  "vtable": "0x1060ef94",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318cc0"
+  ]
+ },
+ "C_Jockey": {
+  "vtable": "0x1060f664",
+  "bases": [
+   "C_TerrorPlayer",
+   "C_CSPlayer",
+   "C_BasePlayer",
+   "C_BaseCombatCharacter",
+   "C_BaseFlex",
+   "C_BaseAnimatingOverlay",
+   "C_BaseAnimating",
+   "C_BaseEntity",
+   "IClientEntity",
+   "IClientUnknown",
+   "IHandleEntity",
+   "IClientRenderable",
+   "IClientNetworkable",
+   "IClientThinkable",
+   "IClientModelRenderable"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10318d60"
+  ]
+ },
+ "C_OP_ConstrainDistance": {
+  "vtable": "0x10653bec",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10378730",
+   "0x10378770"
+  ]
+ },
+ "C_OP_ConstrainDistanceToPath": {
+  "vtable": "0x10653c74",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103787a0",
+   "0x103787e0"
+  ]
+ },
+ "C_OP_PlanarConstraint": {
+  "vtable": "0x10653cfc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10378810",
+   "0x10378850"
+  ]
+ },
+ "C_OP_WorldCollideConstraint": {
+  "vtable": "0x10653d84",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10378880",
+   "0x103788c0"
+  ]
+ },
+ "C_OP_WorldTraceConstraint": {
+  "vtable": "0x10653e0c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103788f0",
+   "0x10378930"
+  ]
+ },
+ "C_OP_BoxConstraint": {
+  "vtable": "0x10653e94",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10378970",
+   "0x103789b0"
+  ]
+ },
+ "C_OP_RandomForce": {
+  "vtable": "0x106542dc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e3c0",
+   "0x1037e400"
+  ]
+ },
+ "C_OP_ParentVortices": {
+  "vtable": "0x10654364",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e430",
+   "0x1037e470"
+  ]
+ },
+ "C_OP_TwistAroundAxis": {
+  "vtable": "0x106543ec",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e4a0",
+   "0x1037e4e0"
+  ]
+ },
+ "C_OP_AttractToControlPoint": {
+  "vtable": "0x10654474",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e510",
+   "0x1037e550"
+  ]
+ },
+ "C_OP_ForceBasedOnDistanceToPlane": {
+  "vtable": "0x106544fc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e580",
+   "0x1037e5c0"
+  ]
+ },
+ "C_OP_TimeVaryingForce": {
+  "vtable": "0x10654584",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e600",
+   "0x1037e640"
+  ]
+ },
+ "C_OP_TurbulenceForce": {
+  "vtable": "0x1065460c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1037e670",
+   "0x1037e6b0"
+  ]
+ },
+ "C_OP_InstantaneousEmitter": {
+  "vtable": "0x1065495c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10380e70",
+   "0x10380eb0"
+  ]
+ },
+ "C_OP_ContinuousEmitter": {
+  "vtable": "0x106549e4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10380ee0",
+   "0x10380f20"
+  ]
+ },
+ "C_OP_NoiseEmitter": {
+  "vtable": "0x10654a6c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x10380f50",
+   "0x10380f90"
+  ]
+ },
+ "C_INIT_RingWave": {
+  "vtable": "0x10655f94",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fc00",
+   "0x1039fc40"
+  ]
+ },
+ "C_INIT_CreateOnModel": {
+  "vtable": "0x1065601c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fc70",
+   "0x1039fcb0"
+  ]
+ },
+ "C_INIT_CreateWithinSphere": {
+  "vtable": "0x106560a4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fce0",
+   "0x1039fd20"
+  ]
+ },
+ "C_INIT_CreateWithinBox": {
+  "vtable": "0x1065612c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fd60",
+   "0x1039fda0"
+  ]
+ },
+ "C_INIT_PositionOffset": {
+  "vtable": "0x106561b4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fdd0",
+   "0x1039fe10"
+  ]
+ },
+ "C_INIT_PositionPlaceOnGround": {
+  "vtable": "0x1065623c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fe40",
+   "0x1039fe80"
+  ]
+ },
+ "C_INIT_VelocityRandom": {
+  "vtable": "0x106562c4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039fec0",
+   "0x1039ff00"
+  ]
+ },
+ "C_INIT_InitialVelocityNoise": {
+  "vtable": "0x1065634c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039ff30",
+   "0x1039ff70"
+  ]
+ },
+ "C_INIT_RandomLifeTime": {
+  "vtable": "0x106563d4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x1039ffb0",
+   "0x1039fff0"
+  ]
+ },
+ "C_INIT_RandomRadius": {
+  "vtable": "0x1065645c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0020",
+   "0x103a0060"
+  ]
+ },
+ "C_INIT_RandomAlpha": {
+  "vtable": "0x106564e4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0090",
+   "0x103a00d0"
+  ]
+ },
+ "C_INIT_RandomRotation": {
+  "vtable": "0x1065656c",
+  "bases": [
+   "CGeneralRandomRotation",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0100",
+   "0x103a0140"
+  ]
+ },
+ "C_INIT_RandomRotationSpeed": {
+  "vtable": "0x106565f4",
+  "bases": [
+   "CAddGeneralRandomRotation",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0170",
+   "0x103a01b0"
+  ]
+ },
+ "C_INIT_RandomYaw": {
+  "vtable": "0x1065667c",
+  "bases": [
+   "CGeneralRandomRotation",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a01e0",
+   "0x103a0220"
+  ]
+ },
+ "C_INIT_RandomColor": {
+  "vtable": "0x10656704",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0250",
+   "0x103a02a0"
+  ]
+ },
+ "C_INIT_ColorLitPerParticle": {
+  "vtable": "0x1065678c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a02f0",
+   "0x103a0340"
+  ]
+ },
+ "C_INIT_RandomTrailLength": {
+  "vtable": "0x10656814",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0390",
+   "0x103a03d0"
+  ]
+ },
+ "C_INIT_RandomSequence": {
+  "vtable": "0x1065689c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0400",
+   "0x103a0440"
+  ]
+ },
+ "C_INIT_PositionWarp": {
+  "vtable": "0x10656924",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0470",
+   "0x103a04b0"
+  ]
+ },
+ "C_INIT_CreationNoise": {
+  "vtable": "0x106569ac",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a04e0"
+  ]
+ },
+ "C_INIT_CreateAlongPath": {
+  "vtable": "0x10656a34",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0530",
+   "0x103a0570"
+  ]
+ },
+ "C_INIT_MoveBetweenPoints": {
+  "vtable": "0x10656abc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a05a0",
+   "0x103a05e0"
+  ]
+ },
+ "C_INIT_RemapScalar": {
+  "vtable": "0x10656b44",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0610"
+  ]
+ },
+ "C_INIT_InheritVelocity": {
+  "vtable": "0x10656bcc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0660",
+   "0x103a06a0"
+  ]
+ },
+ "C_INIT_VelocityFromCP": {
+  "vtable": "0x10656c54",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a06d0",
+   "0x103a0710"
+  ]
+ },
+ "C_INIT_AgeNoise": {
+  "vtable": "0x10656cdc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0740",
+   "0x103a0780"
+  ]
+ },
+ "C_INIT_SequenceLifeTime": {
+  "vtable": "0x10656d64",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a07b0",
+   "0x103a07f0"
+  ]
+ },
+ "C_INIT_CreateInHierarchy": {
+  "vtable": "0x10656dec",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0820",
+   "0x103a0860"
+  ]
+ },
+ "C_INIT_RemapScalarToVector": {
+  "vtable": "0x10656e74",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a08a0"
+  ]
+ },
+ "C_INIT_CreateSequentialPath": {
+  "vtable": "0x10656efc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a08f0",
+   "0x103a0930"
+  ]
+ },
+ "C_INIT_InitialRepulsionVelocity": {
+  "vtable": "0x10656f84",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0960",
+   "0x103a09a0"
+  ]
+ },
+ "C_INIT_RandomYawFlip": {
+  "vtable": "0x1065700c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a09e0",
+   "0x103a0a20"
+  ]
+ },
+ "C_INIT_RandomSecondSequence": {
+  "vtable": "0x10657094",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0a50",
+   "0x103a0a90"
+  ]
+ },
+ "C_INIT_RemapCPtoScalar": {
+  "vtable": "0x1065711c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0ac0"
+  ]
+ },
+ "C_INIT_RemapCPtoVector": {
+  "vtable": "0x106571a4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0b10"
+  ]
+ },
+ "C_INIT_ChaoticAttractor": {
+  "vtable": "0x1065722c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0b60",
+   "0x103a0ba0"
+  ]
+ },
+ "C_INIT_CreateFromParentParticles": {
+  "vtable": "0x106572b4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0bd0",
+   "0x103a0c10"
+  ]
+ },
+ "C_INIT_DistanceToCPInit": {
+  "vtable": "0x1065733c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0c40"
+  ]
+ },
+ "C_INIT_LifespanFromVelocity": {
+  "vtable": "0x106573c4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0c90",
+   "0x103a0cd0"
+  ]
+ },
+ "C_INIT_CreateFromPlaneCache": {
+  "vtable": "0x1065744c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0d10",
+   "0x103a0d50"
+  ]
+ },
+ "C_INIT_ModelCull": {
+  "vtable": "0x106574d4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0d80",
+   "0x103a0dc0"
+  ]
+ },
+ "C_INIT_RtEnvCull": {
+  "vtable": "0x1065755c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0df0",
+   "0x103a0e30"
+  ]
+ },
+ "C_INIT_NormalAlignToCP": {
+  "vtable": "0x106575e4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0e70",
+   "0x103a0eb0"
+  ]
+ },
+ "C_INIT_NormalOffset": {
+  "vtable": "0x1065766c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0ee0",
+   "0x103a0f20"
+  ]
+ },
+ "C_INIT_RemapSpeedToScalar": {
+  "vtable": "0x106576f4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103a0f50"
+  ]
+ },
+ "C_OP_BasicMovement": {
+  "vtable": "0x10658cd4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd030",
+   "0x103bd070"
+  ]
+ },
+ "C_OP_FadeAndKill": {
+  "vtable": "0x10658d5c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd0a0"
+  ]
+ },
+ "C_OP_FadeIn": {
+  "vtable": "0x10658de4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd0f0",
+   "0x103bd130"
+  ]
+ },
+ "C_OP_FadeOut": {
+  "vtable": "0x10658e6c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd160",
+   "0x103bd1a0"
+  ]
+ },
+ "C_OP_OscillateScalar": {
+  "vtable": "0x10658ef4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd1f0"
+  ]
+ },
+ "C_OP_OscillateVector": {
+  "vtable": "0x10658f7c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd240"
+  ]
+ },
+ "C_OP_RemapScalar": {
+  "vtable": "0x10659004",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd290"
+  ]
+ },
+ "C_OP_RemapSpeed": {
+  "vtable": "0x1065908c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd2e0"
+  ]
+ },
+ "C_OP_RemapSpeedtoCP": {
+  "vtable": "0x10659114",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd330"
+  ]
+ },
+ "C_OP_Noise": {
+  "vtable": "0x1065919c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd380"
+  ]
+ },
+ "C_OP_VectorNoise": {
+  "vtable": "0x10659224",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd3d0"
+  ]
+ },
+ "C_OP_Decay": {
+  "vtable": "0x106592ac",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd420"
+  ]
+ },
+ "C_OP_VelocityDecay": {
+  "vtable": "0x10659334",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd470"
+  ]
+ },
+ "C_OP_Cull": {
+  "vtable": "0x106593bc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd4c0"
+  ]
+ },
+ "C_OP_Spin": {
+  "vtable": "0x10659444",
+  "bases": [
+   "CGeneralSpin",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd510",
+   "0x103bd550"
+  ]
+ },
+ "C_OP_SpinUpdate": {
+  "vtable": "0x106594cc",
+  "bases": [
+   "CSpinUpdateBase",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd580"
+  ]
+ },
+ "C_OP_SpinYaw": {
+  "vtable": "0x1065955c",
+  "bases": [
+   "CGeneralSpin",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd5d0",
+   "0x103bd610"
+  ]
+ },
+ "C_OP_InterpolateRadius": {
+  "vtable": "0x106595e4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd640",
+   "0x103bd680"
+  ]
+ },
+ "C_OP_ColorInterpolate": {
+  "vtable": "0x1065966c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd6d0",
+   "0x103bd710"
+  ]
+ },
+ "C_OP_PositionLock": {
+  "vtable": "0x106596f4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd750",
+   "0x103bd790"
+  ]
+ },
+ "C_OP_ControlpointLight": {
+  "vtable": "0x1065977c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd7d0",
+   "0x103bd830"
+  ]
+ },
+ "C_OP_SetChildControlPoints": {
+  "vtable": "0x10659804",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd880"
+  ]
+ },
+ "C_OP_SetControlPointPositions": {
+  "vtable": "0x1065988c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd8d0"
+  ]
+ },
+ "C_OP_DampenToCP": {
+  "vtable": "0x10659914",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd920",
+   "0x103bd960"
+  ]
+ },
+ "C_OP_DistanceBetweenCPs": {
+  "vtable": "0x1065999c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd990"
+  ]
+ },
+ "C_OP_DistanceToCP": {
+  "vtable": "0x10659a24",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bd9e0"
+  ]
+ },
+ "C_OP_SetControlPointToPlayer": {
+  "vtable": "0x10659aac",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bda30"
+  ]
+ },
+ "C_OP_PerParticleEmitter": {
+  "vtable": "0x10659b34",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bda80",
+   "0x103bdac0"
+  ]
+ },
+ "C_OP_LockToBone": {
+  "vtable": "0x10659bbc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdaf0",
+   "0x103bdb30"
+  ]
+ },
+ "C_OP_PlaneCull": {
+  "vtable": "0x10659c44",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdb60"
+  ]
+ },
+ "C_OP_ModelCull": {
+  "vtable": "0x10659ccc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdbb0"
+  ]
+ },
+ "C_OP_SetControlPointToCenter": {
+  "vtable": "0x10659d54",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdc00"
+  ]
+ },
+ "C_OP_RemapBoundstoCP": {
+  "vtable": "0x10659ddc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdc50"
+  ]
+ },
+ "C_OP_VelocityMatchingForce": {
+  "vtable": "0x10659e64",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdca0",
+   "0x103bdce0"
+  ]
+ },
+ "C_OP_OrientTo2dDirection": {
+  "vtable": "0x10659eec",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdd10",
+   "0x103bdd50"
+  ]
+ },
+ "C_OP_MaxVelocity": {
+  "vtable": "0x10659f74",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdd80",
+   "0x103bddc0"
+  ]
+ },
+ "C_OP_MaintainSequentialPath": {
+  "vtable": "0x10659ffc",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bddf0",
+   "0x103bde30"
+  ]
+ },
+ "C_OP_RemapDotProductToScalar": {
+  "vtable": "0x1065a084",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bde60"
+  ]
+ },
+ "C_OP_RemapCPtoScalar": {
+  "vtable": "0x1065a10c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdeb0"
+  ]
+ },
+ "C_OP_NormalLock": {
+  "vtable": "0x1065a194",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdf00",
+   "0x103bdf40"
+  ]
+ },
+ "C_OP_SetControlPointToImpactPoint": {
+  "vtable": "0x1065a21c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdf70",
+   "0x103bdfb0"
+  ]
+ },
+ "C_OP_RemapCPtoVector": {
+  "vtable": "0x1065a2a4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103bdff0",
+   "0x103be030"
+  ]
+ },
+ "C_OP_RemapVelocityToVector": {
+  "vtable": "0x1065a32c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103be070",
+   "0x103be0b0"
+  ]
+ },
+ "C_OP_RemapControlPointDirectionToVector": {
+  "vtable": "0x1065a3b4",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103be0e0",
+   "0x103be120"
+  ]
+ },
+ "C_OP_RenderRope": {
+  "vtable": "0x1065a99c",
+  "bases": [
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103c8d60",
+   "0x103c8da0"
+  ]
+ },
+ "C_OP_RenderPoints": {
+  "vtable": "0x1065aa94",
+  "bases": [
+   "CParticleRenderOperatorInstance",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103ca020",
+   "0x103ca060"
+  ]
+ },
+ "C_OP_RenderSprites": {
+  "vtable": "0x1065ab1c",
+  "bases": [
+   "C_OP_RenderPoints",
+   "CParticleRenderOperatorInstance",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103ca0a0",
+   "0x103ca0e0"
+  ]
+ },
+ "C_OP_RenderSpritesTrail": {
+  "vtable": "0x1065aba4",
+  "bases": [
+   "CParticleRenderOperatorInstance",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103ca120",
+   "0x103ca160"
+  ]
+ },
+ "C_OP_RenderScreenVelocityRotate": {
+  "vtable": "0x1065ac2c",
+  "bases": [
+   "CParticleRenderOperatorInstance",
+   "CParticleOperatorInstance"
+  ],
+  "alloc_sizes": [],
+  "ctors": [
+   "0x103ca1a0",
+   "0x103ca1e0"
+  ]
+ }
+}

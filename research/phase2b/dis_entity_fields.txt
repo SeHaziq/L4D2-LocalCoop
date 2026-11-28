@@ -1,0 +1,2256 @@
+########## G1 BasePlayer 0x764-0x784
+== 0x1006dbc0 cls=[] callers=3 callercls=['TerrorClientMode::vf29', 'TerrorClientMode::vf42'] strings=[]
+   1006dbc0 push ebp
+   1006dbc1 mov ebp, esp
+   1006dbc3 push esi
+   1006dbc4 mov esi, ecx
+   1006dbc6 cmp byte ptr [esi + 0x762], 0
+   1006dbcd jne 0x1006dbde
+   1006dbcf mov eax, dword ptr [0x107294bc]
+   1006dbd4 cmp dword ptr [eax + 0x30], 0
+   1006dbd8 je 0x1006dd0e
+   1006dbde mov ecx, dword ptr [0x10735e3c]
+   1006dbe4 mov edx, dword ptr [ecx]
+   1006dbe6 mov eax, dword ptr [edx + 0x1f8]
+   1006dbec call eax
+   1006dbee mov ecx, eax
+   1006dbf0 mov al, byte ptr [ebp + 8]
+   1006dbf3 cmp byte ptr [ecx + esi + 0x764], al  <== SLOT
+   1006dbfa je 0x1006dd0e
+   1006dc00 xorps xmm2, xmm2
+   1006dc03 movss xmm4, dword ptr [0x1052fa4c]
+   1006dc0b mov byte ptr [ecx + esi + 0x770], al  <== SLOT
+   1006dc12 mov byte ptr [ecx + esi + 0x764], al  <== SLOT
+   1006dc19 movss xmm0, dword ptr [esi + ecx*4 + 0x768]  <== SLOT
+   1006dc22 movss dword ptr [esi + ecx*4 + 0x774], xmm0  <== SLOT
+   1006dc2b movss xmm3, dword ptr [esi + 0x654]
+   1006dc33 ucomiss xmm3, xmm2
+   1006dc36 lahf 
+   1006dc37 movaps xmm1, xmm4
+   1006dc3a test ah, 0x44
+   1006dc3d jnp 0x1006dc46
+   1006dc3f divss xmm0, xmm3
+   1006dc43 movaps xmm1, xmm0
+   1006dc46 mov al, byte ptr [ecx + esi + 0x770]  <== SLOT
+   1006dc4d test al, al
+   1006dc4f je 0x1006dc5b
+   1006dc51 movaps xmm0, xmm4
+   1006dc54 subss xmm0, xmm1
+   1006dc58 movaps xmm1, xmm0
+   1006dc5b cmp byte ptr [ebp + 0xc], 0
+   1006dc5f je 0x1006dc64
+   1006dc61 movaps xmm1, xmm2
+   1006dc64 test al, al
+   1006dc66 je 0x1006dc72
+   1006dc68 movss xmm0, dword ptr [esi + 0x64c]
+   1006dc70 jmp 0x1006dc7a
+   1006dc72 movss xmm0, dword ptr [esi + 0x650]
+   1006dc7a mov edx, dword ptr [0x106c49a8]
+   1006dc80 fld dword ptr [edx + 0xc]
+   1006dc83 mulss xmm0, xmm1
+   1006dc87 comiss xmm0, xmm2
+   1006dc8a fstp dword ptr [esi + ecx*4 + 0x77c]  <== SLOT
+   1006dc91 jbe 0x1006dc98
+   1006dc93 movaps xmm3, xmm0
+   1006dc96 jmp 0x1006dc9b
+   1006dc98 movaps xmm3, xmm2
+   1006dc9b movss dword ptr [esi + ecx*4 + 0x784], xmm3  <== SLOT
+   1006dca4 cmp byte ptr [ecx + esi + 0x770], 0  <== SLOT
+   1006dcac je 0x1006dcb8
+   1006dcae movss xmm1, dword ptr [esi + 0x654]
+   1006dcb6 jmp 0x1006dcbb
+   1006dcb8 movaps xmm1, xmm2
+   1006dcbb ucomiss xmm3, xmm2
+   1006dcbe lahf 
+   1006dcbf movaps xmm0, xmm4
+   1006dcc2 test ah, 0x44
+   1006dcc5 jnp 0x1006dcf0
+   1006dcc7 mov eax, dword ptr [0x106c49a8]
+   1006dccc movss xmm0, dword ptr [eax + 0xc]
+   1006dcd1 subss xmm0, dword ptr [esi + ecx*4 + 0x77c]  <== SLOT
+   1006dcda divss xmm0, xmm3
+   1006dcde comiss xmm0, xmm4
+   1006dce1 jbe 0x1006dce8
+   1006dce3 movaps xmm0, xmm4
+   1006dce6 jmp 0x1006dcf0
+   1006dce8 comiss xmm2, xmm0
+   1006dceb jbe 0x1006dcf0
+   1006dced movaps xmm0, xmm2
+   1006dcf0 movss xmm2, dword ptr [esi + ecx*4 + 0x774]  <== SLOT
+   1006dcf9 subss xmm1, xmm2
+   1006dcfd mulss xmm1, xmm0
+   1006dd01 addss xmm1, xmm2
+   1006dd05 movss dword ptr [esi + ecx*4 + 0x768], xmm1  <== SLOT
+   1006dd0e pop esi
+   1006dd0f pop ebp
+   1006dd10 ret 8
+== 0x1006dd20 cls=[] callers=1 callercls=[] strings=[]
+   1006dd20 push ebx
+   1006dd21 mov ebx, esp
+   1006dd23 sub esp, 8
+   1006dd26 and esp, 0xfffffff0
+   1006dd29 add esp, 4
+   1006dd2c push ebp
+   1006dd2d mov ebp, dword ptr [ebx + 4]
+   1006dd30 mov dword ptr [esp + 4], ebp
+   1006dd34 mov ebp, esp
+   1006dd36 sub esp, 0x38
+   1006dd39 xor eax, eax
+   1006dd3b push esi
+   1006dd3c push edi
+   1006dd3d mov dword ptr [ebp - 8], eax
+   1006dd40 cmp dword ptr [ebx + 0x14], eax
+   1006dd43 jle 0x1006dfa9
+   1006dd49 mov edx, dword ptr [0x10729474]
+   1006dd4f cmp dword ptr [edx + 0x30], 0
+   1006dd53 mov ecx, dword ptr [ebx + 0x10]
+   1006dd56 mov esi, dword ptr [ecx + eax*4]
+   1006dd59 je 0x1006dd75
+   1006dd5b movzx eax, byte ptr [esi + 0x763]
+   1006dd62 fldz 
+   1006dd64 push eax
+   1006dd65 push ecx
+   1006dd66 mov ecx, dword ptr [esi + 0x78c]
+   1006dd6c fstp dword ptr [esp]
+   1006dd6f push ecx
+   1006dd70 jmp 0x1006df8e
+   1006dd75 mov ecx, dword ptr [0x10735e3c]
+   1006dd7b mov edx, dword ptr [ecx]
+   1006dd7d mov eax, dword ptr [edx + 0x1f8]
+   1006dd83 call eax
+   1006dd85 mov edi, dword ptr [0x107294bc]
+   1006dd8b mov ecx, eax
+   1006dd8d mov al, byte ptr [esi + 0x762]
+   1006dd93 test al, al
+   1006dd95 jne 0x1006dd9d
+   1006dd97 cmp dword ptr [edi + 0x30], 0
+   1006dd9b je 0x1006dda6
+   1006dd9d mov dl, byte ptr [ecx + esi + 0x764]  <== SLOT
+   1006dda4 jmp 0x1006ddac
+   1006dda6 mov dl, byte ptr [esi + 0x760]
+   1006ddac test al, al
+   1006ddae jne 0x1006ddba
+   1006ddb0 cmp dword ptr [edi + 0x30], 0
+   1006ddb4 je 0x1006de40
+   1006ddba cmp byte ptr [ecx + esi + 0x770], 0  <== SLOT
+   1006ddc2 xorps xmm4, xmm4
+   1006ddc5 je 0x1006ddd1
+   1006ddc7 movss xmm1, dword ptr [esi + 0x654]
+   1006ddcf jmp 0x1006ddd4
+   1006ddd1 movaps xmm1, xmm4
+   1006ddd4 movss xmm2, dword ptr [esi + ecx*4 + 0x784]  <== SLOT
+   1006dddd movss xmm3, dword ptr [0x1052fa4c]
+   1006dde5 ucomiss xmm2, xmm4
+   1006dde8 lahf 
+   1006dde9 movaps xmm0, xmm3
+   1006ddec test ah, 0x44
+   1006ddef jnp 0x1006de1a
+   1006ddf1 mov eax, dword ptr [0x106c49a8]
+   1006ddf6 movss xmm0, dword ptr [eax + 0xc]
+   1006ddfb subss xmm0, dword ptr [esi + ecx*4 + 0x77c]  <== SLOT
+   1006de04 divss xmm0, xmm2
+   1006de08 comiss xmm0, xmm3
+   1006de0b jbe 0x1006de12
+   1006de0d movaps xmm0, xmm3
+   1006de10 jmp 0x1006de1a
+   1006de12 comiss xmm4, xmm0
+   1006de15 jbe 0x1006de1a
+   1006de17 movaps xmm0, xmm4
+   1006de1a movss xmm2, dword ptr [esi + ecx*4 + 0x774]  <== SLOT
+   1006de23 subss xmm1, xmm2
+   1006de27 mulss xmm1, xmm0
+   1006de2b addss xmm1, xmm2
+   1006de2f movss dword ptr [esi + ecx*4 + 0x768], xmm1  <== SLOT
+   1006de38 mov edi, dword ptr [0x107294bc]
+   1006de3e jmp 0x1006de43
+   1006de40 xorps xmm4, xmm4
+   1006de43 cmp byte ptr [esi + 0x762], 0
+   1006de4a jne 0x1006de52
+   1006de4c cmp dword ptr [edi + 0x30], 0
+   1006de50 je 0x1006de5d
+   1006de52 movss xmm0, dword ptr [esi + ecx*4 + 0x768]  <== SLOT
+   1006de5b jmp 0x1006de65
+   1006de5d movss xmm0, dword ptr [esi + 0x658]
+   1006de65 movss dword ptr [ebp - 4], xmm0
+   1006de6a test dl, dl
+   1006de6c jne 0x1006de8a
+   1006de6e ucomiss xmm0, xmm4
+   1006de71 lahf 
+   1006de72 test ah, 0x44
+   1006de75 jp 0x1006de8a
+   1006de77 movzx ecx, byte ptr [esi + 0x763]
+   1006de7e fldz 
+   1006de80 push ecx
+   1006de81 push ecx
+   1006de82 fstp dword ptr [esp]
+   1006de85 jmp 0x1006df87
+   1006de8a mov ecx, dword ptr [ebx + 8]
+   1006de8d mov eax, dword ptr [ecx]
+   1006de8f mov edx, dword ptr [eax + 0x2c]
+   1006de92 call edx
+   1006de94 mov ecx, dword ptr [eax]
+   1006de96 mov edx, dword ptr [eax + 4]
+   1006de99 mov eax, dword ptr [eax + 8]
+   1006de9c movss xmm1, dword ptr [esi + 0x644]
+   1006dea4 movss xmm2, dword ptr [0x1053d150]
+   1006deac xorps xmm4, xmm4
+   1006deaf ucomiss xmm1, xmm2
+   1006deb2 mov dword ptr [ebp - 0xc], eax
+   1006deb5 lahf 
+   1006deb6 mov dword ptr [ebp - 0x14], ecx
+   1006deb9 mov dword ptr [ebp - 0x10], edx
+   1006debc movaps xmm0, xmm4
+   1006debf test ah, 0x44
+   1006dec2 jnp 0x1006df63
+   1006dec8 movss xmm3, dword ptr [esi + 0x648]
+   1006ded0 ucomiss xmm3, xmm2
+   1006ded3 lahf 
+   1006ded4 test ah, 0x44
+   1006ded7 jnp 0x1006df63
+   1006dedd ucomiss xmm1, xmm3
+   1006dee0 lahf 
+   1006dee1 test ah, 0x44
+   1006dee4 jnp 0x1006df63
+   1006dee6 movss xmm0, dword ptr [ebp - 0x14]
+   1006deeb subss xmm0, dword ptr [esi + 0x638]
+   1006def3 movss xmm1, dword ptr [ebp - 0x10]
+   1006def8 subss xmm1, dword ptr [esi + 0x63c]
+   1006df00 movss xmm2, dword ptr [ebp - 0xc]
+   1006df05 subss xmm2, dword ptr [esi + 0x640]
+   1006df0d mulss xmm0, xmm0
+   1006df11 mulss xmm1, xmm1
+   1006df15 mulss xmm2, xmm2
+   1006df19 addss xmm1, xmm2
+   1006df1d addss xmm1, xmm0
+   1006df21 xorps xmm0, xmm0
+   1006df24 movss xmm0, xmm1
+   1006df28 movss xmm1, dword ptr [esi + 0x644]
+   1006df30 sqrtss xmm0, xmm0
+   1006df34 movaps xmmword ptr [ebp - 0x30], xmm0
+   1006df38 movss xmm0, dword ptr [ebp - 0x30]
+   1006df3d subss xmm0, xmm1
+   1006df41 subss xmm3, xmm1
+   1006df45 divss xmm0, xmm3
+   1006df49 comiss xmm4, xmm0
+   1006df4c jbe 0x1006df53
+   1006df4e movaps xmm0, xmm4
+   1006df51 jmp 0x1006df63
+   1006df53 movss xmm1, dword ptr [0x1052fa4c]
+   1006df5b comiss xmm0, xmm1
+   1006df5e jbe 0x1006df63
+   1006df60 movaps xmm0, xmm1
+   1006df63 movzx ecx, byte ptr [esi + 0x763]
+   1006df6a movss xmm1, dword ptr [0x1052fa4c]
+   1006df72 push ecx
+   1006df73 subss xmm1, xmm0
+   1006df77 mulss xmm1, dword ptr [ebp - 4]
+   1006df7c mulss xmm1, dword ptr [ebx + 0xc]
+   1006df81 push ecx
+   1006df82 movss dword ptr [esp], xmm1
+   1006df87 mov edx, dword ptr [esi + 0x78c]
+   1006df8d push edx
+   1006df8e mov ecx, dword ptr [0x106d2a70]
+   1006df94 call 0x100dba50
+   1006df99 mov eax, dword ptr [ebp - 8]
+   1006df9c inc eax
+   1006df9d mov dword ptr [ebp - 8], eax
+   1006dfa0 cmp eax, dword ptr [ebx + 0x14]
+   1006dfa3 jl 0x1006dd49
+   1006dfa9 pop edi
+   1006dfaa pop esi
+   1006dfab mov esp, ebp
+   1006dfad pop ebp
+   1006dfae mov esp, ebx
+   1006dfb0 pop ebx
+   1006dfb1 ret 
+########## G2 0x14d8
+== 0x10067b00 cls=[] callers=4 callercls=['C_Boomer::vf52', 'C_Charger::vf52', 'C_Hunter::vf52', 'C_Jockey::vf52'] strings=[]
+   10067b00 push ebp
+   10067b01 mov ebp, esp
+   10067b03 push ecx
+   10067b04 push ebx
+   10067b05 mov ebx, ecx
+   10067b07 mov ecx, dword ptr [0x10735e3c]
+   10067b0d mov eax, dword ptr [ecx]
+   10067b0f mov edx, dword ptr [eax + 0x1f8]
+   10067b15 call edx
+   10067b17 cmp byte ptr [eax + ebx + 0x14d8], 0  <== SLOT
+   10067b1f mov dword ptr [ebp - 4], eax
+   10067b22 je 0x10067b7d
+   10067b24 push esi
+   10067b25 push -1
+   10067b27 call 0x100ee520
+   10067b2c mov esi, eax
+   10067b2e add esp, 4
+   10067b31 cmp byte ptr [esi + 0x34], 0
+   10067b35 mov dword ptr [esi + 4], 0
+   10067b3c mov byte ptr [esi + 0x2c], 0
+   10067b40 jne 0x10067b71
+   10067b42 cmp dword ptr [esi + 0x18], 0
+   10067b46 jne 0x10067b71
+   10067b48 push edi
+   10067b49 lea ecx, [esi + 0x1c]
+   10067b4c call 0x101ac7a0
+   10067b51 fld dword ptr [esi + 0x24]
+   10067b54 fxch st(1)
+   10067b56 pop edi
+   10067b57 fcompi st(1)
+   10067b59 fstp st(0)
+   10067b5b jb 0x10067b71
+   10067b5d mov ecx, dword ptr [esi]
+   10067b5f test ecx, ecx
+   10067b61 je 0x10067b6b
+   10067b63 mov eax, dword ptr [ecx]
+   10067b65 mov edx, dword ptr [eax]
+   10067b67 push 1
+   10067b69 call edx
+   10067b6b mov dword ptr [esi], 0
+   10067b71 mov eax, dword ptr [ebp - 4]
+   10067b74 mov byte ptr [eax + ebx + 0x14d8], 0  <== SLOT
+   10067b7c pop esi
+   10067b7d pop ebx
+   10067b7e mov esp, ebp
+   10067b80 pop ebp
+   10067b81 ret 
+== 0x10068e10 cls=[] callers=1 callercls=['C_BasePlayer::vf93'] strings=[]
+   10068e10 push ebp
+   10068e11 mov ebp, esp
+   10068e13 sub esp, 0x38
+   10068e16 push ebx
+   10068e17 push esi
+   10068e18 push edi
+   10068e19 mov edi, ecx
+   10068e1b mov ecx, dword ptr [0x10735e3c]
+   10068e21 mov eax, dword ptr [ecx]
+   10068e23 mov edx, dword ptr [eax + 0x1f8]
+   10068e29 call edx
+   10068e2b cmp byte ptr [edi + 0x147], 0
+   10068e32 mov dword ptr [ebp - 8], eax
+   10068e35 mov esi, edi
+   10068e37 je 0x10068fe1
+   10068e3d mov eax, dword ptr [edi]
+   10068e3f mov edx, dword ptr [eax + 0x428]
+   10068e45 mov ecx, edi
+   10068e47 call edx
+   10068e49 cmp eax, 4
+   10068e4c jne 0x10068fe1
+   10068e52 mov eax, dword ptr [edi]
+   10068e54 mov edx, dword ptr [eax + 0x42c]
+   10068e5a mov ecx, edi
+   10068e5c call edx
+   10068e5e mov esi, eax
+   10068e60 test esi, esi
+   10068e62 je 0x10068e78
+   10068e64 mov eax, dword ptr [esi]
+   10068e66 mov edx, dword ptr [eax + 0x23c]
+   10068e6c mov ecx, esi
+   10068e6e call edx
+   10068e70 test al, al
+   10068e72 jne 0x10068fe1
+   10068e78 xor esi, esi
+   10068e7a mov eax, dword ptr [ebp - 8]
+   10068e7d cmp byte ptr [eax + edi + 0x14d8], 0  <== SLOT
+   10068e85 je 0x10068edc
+   10068e87 push -1
+   10068e89 call 0x100ee520
+   10068e8e mov ebx, eax
+   10068e90 add esp, 4
+   10068e93 cmp byte ptr [ebx + 0x34], 0
+   10068e97 mov dword ptr [ebx + 4], 0
+   10068e9e mov byte ptr [ebx + 0x2c], 0
+   10068ea2 jne 0x10068ed1
+   10068ea4 cmp dword ptr [ebx + 0x18], 0
+   10068ea8 jne 0x10068ed1
+   10068eaa lea ecx, [ebx + 0x1c]
+   10068ead call 0x101ac7a0
+   10068eb2 fld dword ptr [ebx + 0x24]
+   10068eb5 fxch st(1)
+   10068eb7 fcompi st(1)
+   10068eb9 fstp st(0)
+   10068ebb jb 0x10068ed1
+   10068ebd mov ecx, dword ptr [ebx]
+   10068ebf test ecx, ecx
+   10068ec1 je 0x10068ecb
+   10068ec3 mov edx, dword ptr [ecx]
+   10068ec5 mov eax, dword ptr [edx]
+   10068ec7 push 1
+   10068ec9 call eax
+   10068ecb mov dword ptr [ebx], 0
+   10068ed1 mov ecx, dword ptr [ebp - 8]
+   10068ed4 mov byte ptr [ecx + edi + 0x14d8], 0  <== SLOT
+   10068edc test esi, esi
+   10068ede je 0x10069184
+   10068ee4 movss xmm0, dword ptr [esi + 0x1110]
+   10068eec movss xmm1, dword ptr [0x107dd09c]
+   10068ef4 ucomiss xmm1, xmm0
+   10068ef7 lahf 
+   10068ef8 movss dword ptr [ebp - 8], xmm0
+   10068efd test ah, 0x44
+   10068f00 jp 0x10068f30
+   10068f02 movss xmm0, dword ptr [0x107dd0a0]
+   10068f0a ucomiss xmm0, dword ptr [esi + 0x1114]
+   10068f11 lahf 
+   10068f12 test ah, 0x44
+   10068f15 jp 0x10068f30
+   10068f17 movss xmm0, dword ptr [0x107dd0a4]
+   10068f1f ucomiss xmm0, dword ptr [esi + 0x1118]
+   10068f26 lahf 
+   10068f27 test ah, 0x44
+   10068f2a jnp 0x100690c3
+   10068f30 lea ecx, [esi + 0x1110]
+   10068f36 call 0x1001a370
+   10068f3b test al, al
+   10068f3d je 0x100690c3
+   10068f43 movss xmm0, dword ptr [ebp - 8]
+   10068f48 movss dword ptr [ebp - 0x14], xmm0
+   10068f4d movss xmm0, dword ptr [esi + 0x1114]
+   10068f55 movss dword ptr [ebp - 0x10], xmm0
+   10068f5a movss xmm0, dword ptr [esi + 0x1118]
+   10068f62 movss dword ptr [ebp - 0xc], xmm0
+   10068f67 movss xmm0, dword ptr [esi + 0x111c]
+   10068f6f movss dword ptr [ebp - 0x38], xmm0
+   10068f74 movss xmm0, dword ptr [esi + 0x1120]
+   10068f7c movss dword ptr [ebp - 0x34], xmm0
+   10068f81 movss xmm0, dword ptr [esi + 0x1124]
+   10068f89 movss dword ptr [ebp - 0x30], xmm0
+   10068f8e movss xmm0, dword ptr [esi + 0x1134]
+   10068f96 movss dword ptr [ebp - 0x2c], xmm0
+   10068f9b movss xmm0, dword ptr [esi + 0x1138]
+   10068fa3 movss dword ptr [ebp - 0x28], xmm0
+   10068fa8 movss xmm0, dword ptr [esi + 0x113c]
+   10068fb0 movss dword ptr [ebp - 0x24], xmm0
+   10068fb5 movss xmm0, dword ptr [esi + 0x1128]
+   10068fbd movss dword ptr [ebp - 0x20], xmm0
+   10068fc2 movss xmm0, dword ptr [esi + 0x112c]
+   10068fca movss dword ptr [ebp - 0x1c], xmm0
+   10068fcf movss xmm0, dword ptr [esi + 0x1130]
+   10068fd7 movss dword ptr [ebp - 0x18], xmm0
+   10068fdc jmp 0x10069116
+   10068fe1 test esi, esi
+   10068fe3 je 0x10068e7a
+   10068fe9 mov ebx, dword ptr [esi + 0x58]
+   10068fec push -1
+   10068fee call 0x100ee520
+   10068ff3 add esp, 4
+   10068ff6 mov dword ptr [eax + 8], ebx
+   10068ff9 cmp byte ptr [esi + 0x147], 0
+   10069000 jne 0x10068e7a
+   10069006 mov eax, dword ptr [esi + 0xe0]
+   1006900c shr eax, 2
+   1006900f test al, 1
+   10069011 je 0x10068e7a
+   10069017 mov ecx, esi
+   10069019 call 0x10064ee0
+   1006901e test eax, eax
+   10069020 jne 0x10068e7a
+   10069026 mov edx, dword ptr [esi]
+   10069028 mov eax, dword ptr [edx + 0x43c]
+   1006902e mov ecx, esi
+   10069030 call eax
+   10069032 mov ecx, dword ptr [ebp - 8]
+   10069035 cmp byte ptr [ecx + edi + 0x14d8], 0  <== SLOT
+   1006903d mov ebx, eax
+   1006903f jne 0x10068edc
+   10069045 lea edx, [ebp - 1]
+   10069048 push edx
+   10069049 call 0x10068ce0
+   1006904e add esp, 4
+   10069051 test ebx, ebx
+   10069053 je 0x1006908c
+   10069055 mov eax, dword ptr [esi]
+   10069057 mov edx, dword ptr [eax + 0x448]
+   1006905d mov ecx, esi
+   1006905f call edx
+   10069061 mov eax, dword ptr [esi]
+   10069063 mov edx, dword ptr [eax + 0x444]
+   10069069 push ecx
+   1006906a mov ecx, esi
+   1006906c fstp dword ptr [esp]
+   1006906f call edx
+   10069071 mov eax, dword ptr [esi]
+   10069073 mov edx, dword ptr [eax + 0x440]
+   10069079 push ecx
+   1006907a mov ecx, esi
+   1006907c fstp dword ptr [esp]
+   1006907f call edx
+   10069081 mov eax, dword ptr [esi + 0x58]
+   10069084 push ecx
+   10069085 fstp dword ptr [esp]
+   10069088 push ebx
+   10069089 push eax
+   1006908a jmp 0x100690a2
+   1006908c fldz 
+   1006908e mov ecx, dword ptr [esi + 0x58]
+   10069091 sub esp, 0xc
+   10069094 fst dword ptr [esp + 8]
+   10069098 fst dword ptr [esp + 4]
+   1006909c fstp dword ptr [esp]
+   1006909f push 0
+   100690a1 push ecx
+   100690a2 push -1
+   100690a4 call 0x100ee520
+   100690a9 add esp, 4
+   100690ac mov ecx, eax
+   100690ae call 0x10063160
+   100690b3 mov edx, dword ptr [ebp - 8]
+   100690b6 mov byte ptr [edx + edi + 0x14d8], 1
+   100690be jmp 0x10068edc
+   100690c3 lea edx, [ebp - 0x20]
+   100690c6 push edx
+   100690c7 lea eax, [ebp - 0x2c]
+   100690ca push eax
+   100690cb lea ecx, [ebp - 0x38]
+   100690ce push ecx
+   100690cf mov ecx, edi
+   100690d1 call 0x10020450
+   100690d6 mov edx, dword ptr [edi + 4]
+   100690d9 mov eax, dword ptr [edx + 4]
+   100690dc lea ecx, [edi + 4]
+   100690df call eax
+   100690e1 movss xmm0, dword ptr [eax]
+   100690e5 movss xmm1, dword ptr [edi + 0xf8]
+   100690ed addss xmm1, dword ptr [eax + 4]
+   100690f2 movss xmm2, dword ptr [edi + 0xfc]
+   100690fa addss xmm2, dword ptr [eax + 8]
+   100690ff addss xmm0, dword ptr [edi + 0xf4]
+   10069107 movss dword ptr [ebp - 0x14], xmm0
+   1006910c movss dword ptr [ebp - 0x10], xmm1
+   10069111 movss dword ptr [ebp - 0xc], xmm2
+   10069116 mov edx, dword ptr [esi]
+   10069118 mov eax, dword ptr [edx + 0x43c]
+   1006911e mov ecx, esi
+   10069120 call eax
+   10069122 mov edx, dword ptr [esi]
+   10069124 push eax
+   10069125 mov eax, dword ptr [edx + 0x448]
+   1006912b mov ecx, esi
+   1006912d call eax
+   1006912f mov edx, dword ptr [esi]
+   10069131 mov eax, dword ptr [edx + 0x444]
+   10069137 push ecx
+   10069138 mov ecx, esi
+   1006913a fstp dword ptr [esp]
+   1006913d call eax
+   1006913f mov edx, dword ptr [esi]
+   10069141 mov eax, dword ptr [edx + 0x44c]
+   10069147 push ecx
+   10069148 mov ecx, esi
+   1006914a fstp dword ptr [esp]
+   1006914d call eax
+   1006914f mov edx, dword ptr [esi]
+   10069151 movzx ecx, al
+   10069154 mov eax, dword ptr [edx + 0x440]
+   1006915a push ecx
+   1006915b mov ecx, esi
+   1006915d call eax
+   1006915f push ecx
+   10069160 lea ecx, [ebp - 0x20]
+   10069163 fstp dword ptr [esp]
+   10069166 push ecx
+   10069167 lea edx, [ebp - 0x2c]
+   1006916a push edx
+   1006916b lea eax, [ebp - 0x38]
+   1006916e push eax
+   1006916f lea ecx, [ebp - 0x14]
+   10069172 push ecx
+   10069173 push -1
+   10069175 call 0x100ee520
+   1006917a add esp, 4
+   1006917d mov ecx, eax
+   1006917f call 0x10064f20
+   10069184 pop edi
+   10069185 pop esi
+   10069186 pop ebx
+   10069187 mov esp, ebp
+   10069189 pop ebp
+   1006918a ret 
+== 0x100695a0 cls=[] callers=2 callercls=['C_BasePlayer::vf0'] strings=[]
+   100695a0 push esi
+   100695a1 mov esi, ecx
+   100695a3 mov dword ptr [esi], 0x1054894c
+   100695a9 mov dword ptr [esi + 4], 0x10548894
+   100695b0 mov dword ptr [esi + 8], 0x1054885c
+   100695b7 mov dword ptr [esi + 0xc], 0x10548848
+   100695be mov dword ptr [esi + 0x638], 0x10548840
+   100695c8 mov eax, dword ptr [esi + 0x14d4]
+   100695ce push edi
+   100695cf cmp eax, -1
+   100695d2 jne 0x100695da
+   100695d4 xor edi, edi
+   100695d6 xor ecx, ecx
+   100695d8 jmp 0x10069602
+   100695da mov edx, dword ptr [0x106c50a8]
+   100695e0 mov ecx, eax
+   100695e2 and ecx, 0xfff
+   100695e8 add ecx, ecx
+   100695ea lea ecx, [edx + ecx*8 + 4]
+   100695ee test ecx, ecx
+   100695f0 je 0x100695fe
+   100695f2 shr eax, 0xc
+   100695f5 cmp dword ptr [ecx + 4], eax
+   100695f8 jne 0x100695fe
+   100695fa mov ecx, dword ptr [ecx]
+   100695fc jmp 0x10069600
+   100695fe xor ecx, ecx
+   10069600 xor edi, edi
+   10069602 push ebx
+   10069603 push ecx
+   10069604 call 0x100a4860
+   10069609 add esp, 4
+   1006960c xor ebx, ebx
+   1006960e mov edi, edi
+   10069610 mov ecx, dword ptr [ebx*4 + 0x10726bd8]  <== SLOT
+   10069617 cmp esi, ecx
+   10069619 jne 0x10069624
+   1006961b mov dword ptr [ebx*4 + 0x10726bd8], edi  <== SLOT
+   10069622 jmp 0x1006962e
+   10069624 cmp ecx, edi
+   10069626 je 0x1006962e
+   10069628 push esi
+   10069629 call 0x10021f50
+   1006962e cmp byte ptr [esi + ebx + 0x14d8], 0  <== SLOT
+   10069636 je 0x1006969c
+   10069638 push ebx
+   10069639 call 0x100ee520
+   1006963e mov edi, eax
+   10069640 xor eax, eax
+   10069642 mov dword ptr [edi + 4], eax
+   10069645 mov dword ptr [edi + 0x18], eax
+   10069648 lea edx, [edi + 0x24]
+   1006964b add esp, 4
+   1006964e mov byte ptr [edi + 0x2c], al
+   10069651 mov byte ptr [edi + 0x34], al
+   10069654 movss xmm0, dword ptr [edx]
+   10069658 ucomiss xmm0, dword ptr [0x1053d150]
+   1006965f lahf 
+   10069660 test ah, 0x44
+   10069663 jnp 0x1006967e
+   10069665 mov eax, dword ptr [edx - 8]
+   10069668 lea ecx, [edx - 8]
+   1006966b push edx
+   1006966c mov edx, dword ptr [eax + 4]
+   1006966f call edx
+   10069671 movss xmm0, dword ptr [0x1053d150]
+   10069679 movss dword ptr [edi + 0x24], xmm0
+   1006967e mov ecx, dword ptr [edi]
+   10069680 test ecx, ecx
+   10069682 je 0x1006968c
+   10069684 mov eax, dword ptr [ecx]
+   10069686 mov edx, dword ptr [eax]
+   10069688 push 1
+   1006968a call edx
+   1006968c mov dword ptr [edi], 0
+   10069692 mov byte ptr [esi + ebx + 0x14d8], 0  <== SLOT
+   1006969a xor edi, edi
+   1006969c inc ebx
+   1006969d cmp ebx, 2
+   100696a0 jl 0x10069610
+   100696a6 mov dword ptr [esi + 0x1678], edi
+   100696ac pop ebx
+   100696ad cmp dword ptr [esi + 0x1674], edi
+   100696b3 jl 0x100696db
+   100696b5 mov eax, dword ptr [esi + 0x166c]
+   100696bb cmp eax, edi
+   100696bd je 0x100696d5
+   100696bf mov ecx, dword ptr [0x105292b4]
+   100696c5 mov ecx, dword ptr [ecx]
+   100696c7 mov edx, dword ptr [ecx]
+   100696c9 push eax
+   100696ca mov eax, dword ptr [edx + 0x14]
+   100696cd call eax
+   100696cf mov dword ptr [esi + 0x166c], edi
+   100696d5 mov dword ptr [esi + 0x1670], edi
+   100696db mov eax, dword ptr [esi + 0x166c]
+   100696e1 mov dword ptr [esi + 0x167c], eax
+   100696e7 cmp dword ptr [esi + 0x1674], edi
+   100696ed jl 0x1006970f
+   100696ef cmp eax, edi
+   100696f1 je 0x10069709
+   100696f3 mov ecx, dword ptr [0x105292b4]
+   100696f9 mov ecx, dword ptr [ecx]
+   100696fb mov edx, dword ptr [ecx]
+   100696fd push eax
+   100696fe mov eax, dword ptr [edx + 0x14]
+   10069701 call eax
+   10069703 mov dword ptr [esi + 0x166c], edi
+   10069709 mov dword ptr [esi + 0x1670], edi
+   1006970f mov ecx, dword ptr [esi + 0x1608]
+   10069715 cmp ecx, edi
+   10069717 je 0x1006971e
+   10069719 call 0x1015d4f0
+   1006971e mov dword ptr [esi + 0x159c], 0x105480e0
+   10069728 mov dword ptr [esi + 0x14e8], edi
+   1006972e cmp dword ptr [esi + 0x14e4], edi
+   10069734 jl 0x1006975c
+   10069736 mov eax, dword ptr [esi + 0x14dc]
+   1006973c cmp eax, edi
+   1006973e je 0x10069756
+   10069740 mov ecx, dword ptr [0x105292b4]
+   10069746 mov ecx, dword ptr [ecx]
+   10069748 mov edx, dword ptr [ecx]
+   1006974a push eax
+   1006974b mov eax, dword ptr [edx + 0x14]
+   1006974e call eax
+   10069750 mov dword ptr [esi + 0x14dc], edi
+   10069756 mov dword ptr [esi + 0x14e0], edi
+   1006975c mov eax, dword ptr [esi + 0x14dc]
+   10069762 mov dword ptr [esi + 0x14ec], eax
+   10069768 cmp dword ptr [esi + 0x14e4], edi
+   1006976e jl 0x10069790
+   10069770 cmp eax, edi
+   10069772 je 0x1006978a
+   10069774 mov ecx, dword ptr [0x105292b4]
+   1006977a mov ecx, dword ptr [ecx]
+   1006977c mov edx, dword ptr [ecx]
+   1006977e push eax
+   1006977f mov eax, dword ptr [edx + 0x14]
+   10069782 call eax
+   10069784 mov dword ptr [esi + 0x14dc], edi
+   1006978a mov dword ptr [esi + 0x14e0], edi
+   10069790 xor ecx, ecx
+   10069792 mov dword ptr [esi + 0x1484], 0x10544a80
+   1006979c mov dword ptr [esi + 0x1492], ecx
+   100697a2 mov eax, dword ptr [esi + 0x14a4]
+   100697a8 push eax
+   100697a9 call 0x100011f0
+   100697ae mov ecx, dword ptr [esi + 0x1498]
+   100697b4 push ecx
+   100697b5 call 0x100011f0
+   100697ba mov eax, dword ptr [esi + 0x148c]
+   100697c0 add esp, 8
+   100697c3 cmp eax, edi
+   100697c5 je 0x100697d3
+   100697c7 add eax, -4
+   100697ca push eax
+   100697cb call 0x100011f0
+   100697d0 add esp, 4
+   100697d3 mov dword ptr [esi + 0x148c], edi
+   100697d9 mov dword ptr [esi + 0x1484], 0x105410e8
+   100697e3 lea ecx, [esi + 0x11a4]
+   100697e9 mov dword ptr [esi + 0x137c], 0x105480cc
+   100697f3 call 0x10068d50
+   100697f8 pop edi
+   100697f9 mov ecx, esi
+   100697fb pop esi
+   100697fc jmp 0x10040410
+   10069801 int3 
+   10069802 int3 
+   10069803 int3 
+   10069804 int3 
+   10069805 int3 
+   10069806 int3 
+   10069807 int3 
+   10069808 int3 
+   10069809 int3 
+   1006980a int3 
+   1006980b int3 
+   1006980c int3 
+   1006980d int3 
+   1006980e int3 
+   1006980f int3 
+   10069810 ret 
+########## G3 Terror 0x1948/0x194c
+== 0x10222f10 cls=[] callers=1 callercls=['C_Boomer::vf28', 'C_CSPlayer::vf28', 'C_Charger::vf28', 'C_Hunter::vf28'] strings=[]
+   10222f10 push ebp
+   10222f11 mov ebp, esp
+   10222f13 push ecx
+   10222f14 push ebx
+   10222f15 push esi
+   10222f16 mov esi, ecx
+   10222f18 mov ecx, dword ptr [0x10735e3c]
+   10222f1e mov eax, dword ptr [ecx]
+   10222f20 mov edx, dword ptr [eax + 0x1f8]
+   10222f26 call edx
+   10222f28 mov ebx, eax
+   10222f2a mov al, byte ptr [ebx + esi + 0x194c]  <== SLOT
+   10222f31 push -1
+   10222f33 mov byte ptr [ebp - 1], al
+   10222f36 mov byte ptr [ebx + esi + 0x194c], 1  <== SLOT
+   10222f3e call 0x100634e0
+   10222f43 add esp, 4
+   10222f46 test eax, eax
+   10222f48 je 0x10222fb6
+   10222f4a push edi
+   10222f4b push -1
+   10222f4d call 0x100634e0
+   10222f52 mov edx, dword ptr [eax]
+   10222f54 mov ecx, eax
+   10222f56 mov eax, dword ptr [edx + 0x2c]
+   10222f59 add esp, 4
+   10222f5c call eax
+   10222f5e mov edx, dword ptr [esi]
+   10222f60 mov edi, eax
+   10222f62 mov eax, dword ptr [edx + 0x2c]
+   10222f65 mov ecx, esi
+   10222f67 call eax
+   10222f69 movss xmm0, dword ptr [eax]
+   10222f6d subss xmm0, dword ptr [edi]
+   10222f71 movss xmm1, dword ptr [eax + 4]
+   10222f76 subss xmm1, dword ptr [edi + 4]
+   10222f7b movss xmm2, dword ptr [eax + 8]
+   10222f80 subss xmm2, dword ptr [edi + 8]
+   10222f85 mov ecx, dword ptr [0x107b160c]
+   10222f8b movss xmm3, dword ptr [ecx + 0x2c]
+   10222f90 mulss xmm0, xmm0
+   10222f94 mulss xmm1, xmm1
+   10222f98 addss xmm0, xmm1
+   10222f9c mulss xmm2, xmm2
+   10222fa0 addss xmm0, xmm2
+   10222fa4 mulss xmm3, xmm3
+   10222fa8 comiss xmm0, xmm3
+   10222fab pop edi
+   10222fac ja 0x10222fb6
+   10222fae mov byte ptr [ebx + esi + 0x194c], 0  <== SLOT
+   10222fb6 mov dl, byte ptr [ebp - 1]
+   10222fb9 cmp dl, byte ptr [ebx + esi + 0x194c]  <== SLOT
+   10222fc0 je 0x10222fc9
+   10222fc2 mov ecx, esi
+   10222fc4 call 0x10042ba0
+   10222fc9 pop esi
+   10222fca pop ebx
+   10222fcb mov esp, ebp
+   10222fcd pop ebp
+   10222fce ret 
+== 0x10223e50 cls=['C_Boomer::vf28', 'C_CSPlayer::vf28', 'C_Charger::vf28'] callers=0 callercls=[] strings=[]
+   10223e50 push ebx
+   10223e51 mov ebx, ecx
+   10223e53 mov eax, 0xffff
+   10223e58 push esi
+   10223e59 cmp ax, word ptr [ebx + 0x15a]
+   10223e60 je 0x10223f32
+   10223e66 mov ecx, dword ptr [0x10735e3c]
+   10223e6c mov edx, dword ptr [ecx]
+   10223e6e mov eax, dword ptr [edx + 0x1f8]
+   10223e74 call eax
+   10223e76 mov ecx, eax
+   10223e78 and ecx, 0x1f
+   10223e7b mov edx, 1
+   10223e80 shl edx, cl
+   10223e82 sar eax, 5
+   10223e85 test dword ptr [ebx + eax*4 + 0x15c], edx
+   10223e8c setne al
+   10223e8f test al, al
+   10223e91 je 0x10223f32
+   10223e97 mov eax, dword ptr [ebx - 4]
+   10223e9a mov edx, dword ptr [eax + 0x3c0]
+   10223ea0 lea ecx, [ebx - 4]
+   10223ea3 call edx
+   10223ea5 cmp al, 1
+   10223ea7 je 0x10223f32
+   10223ead push edi
+   10223eae lea edi, [ebx - 4]
+   10223eb1 call 0x10222250
+   10223eb6 cmp eax, edi
+   10223eb8 jne 0x10223eca
+   10223eba lea ecx, [ebx - 4]
+   10223ebd call 0x10064ee0
+   10223ec2 test eax, eax
+   10223ec4 jne 0x10223eca
+   10223ec6 pop edi
+   10223ec7 pop esi
+   10223ec8 pop ebx
+   10223ec9 ret 
+########## G4 0x1574/0x1ba8
+== 0x102526c0 cls=['C_Boomer::vf0', 'C_Charger::vf0', 'C_Hunter::vf0'] callers=0 callercls=[] strings=[]
+   102526c0 push ebp
+   102526c1 mov ebp, esp
+   102526c3 push esi
+   102526c4 push edi
+   102526c5 mov edi, dword ptr [ebp + 0xc]
+   102526c8 mov esi, ecx
+   102526ca cmp edi, 1
+   102526cd jne 0x102526ef
+   102526cf mov ecx, dword ptr [0x10735e3c]
+   102526d5 mov eax, dword ptr [ecx]
+   102526d7 mov edx, dword ptr [eax + 0x1f8]
+   102526dd call edx
+   102526df mov ecx, dword ptr [0x106c49a8]
+   102526e5 mov edx, dword ptr [ecx + 4]
+   102526e8 mov dword ptr [esi + eax*4 + 0x1574], edx  <== SLOT
+   102526ef mov eax, dword ptr [ebp + 8]
+   102526f2 push edi
+   102526f3 push eax
+   102526f4 mov ecx, esi
+   102526f6 call 0x1002bec0
+   102526fb pop edi
+   102526fc pop esi
+   102526fd pop ebp
+   102526fe ret 8
+== 0x10252690 cls=[] callers=1 callercls=[] strings=[]
+   10252690 push esi
+   10252691 mov esi, ecx
+   10252693 mov ecx, dword ptr [0x10735e3c]
+   10252699 mov eax, dword ptr [ecx]
+   1025269b mov edx, dword ptr [eax + 0x1f8]
+   102526a1 call edx
+   102526a3 mov eax, dword ptr [esi + eax*4 + 0x1bac]  <== SLOT
+   102526aa mov edx, dword ptr [0x106c49a8]
+   102526b0 xor ecx, ecx
+   102526b2 cmp eax, dword ptr [edx + 4]
+   102526b5 pop esi
+   102526b6 sete al
+   102526b9 ret 
+   102526ba int3 
+   102526bb int3 
+   102526bc int3 
+   102526bd int3 
+   102526be int3 
+   102526bf int3 
+   102526c0 push ebp
+   102526c1 mov ebp, esp
+   102526c3 push esi
+   102526c4 push edi
+   102526c5 mov edi, dword ptr [ebp + 0xc]
+   102526c8 mov esi, ecx
+   102526ca cmp edi, 1
+   102526cd jne 0x102526ef
+   102526cf mov ecx, dword ptr [0x10735e3c]
+   102526d5 mov eax, dword ptr [ecx]
+   102526d7 mov edx, dword ptr [eax + 0x1f8]
+   102526dd call edx
+   102526df mov ecx, dword ptr [0x106c49a8]
+   102526e5 mov edx, dword ptr [ecx + 4]
+   102526e8 mov dword ptr [esi + eax*4 + 0x1574], edx  <== SLOT
+   102526ef mov eax, dword ptr [ebp + 8]
+   102526f2 push edi
+   102526f3 push eax
+   102526f4 mov ecx, esi
+   102526f6 call 0x1002bec0
+   102526fb pop edi
+   102526fc pop esi
+   102526fd pop ebp
+   102526fe ret 8
+== 0x10258570 cls=['C_Boomer::vf9', 'C_Charger::vf9', 'C_Hunter::vf9'] callers=0 callercls=[] strings=[]
+   10258570 push ebp
+   10258571 mov ebp, esp
+   10258573 sub esp, 0x20
+   10258576 push ebx
+   10258577 push esi
+   10258578 push edi
+   10258579 mov edi, ecx
+   1025857b mov ecx, dword ptr [0x10735e3c]
+   10258581 mov eax, dword ptr [ecx]
+   10258583 mov edx, dword ptr [eax + 0x1f8]
+   10258589 call edx
+   1025858b mov esi, dword ptr [ebp + 8]
+   1025858e mov ecx, esi
+   10258590 mov edx, 1
+   10258595 and ecx, edx
+   10258597 je 0x102585c4
+   10258599 test esi, 0x40000000
+   1025859f jne 0x102585c4
+   102585a1 mov ebx, dword ptr [0x106c49a8]
+   102585a7 mov ebx, dword ptr [ebx + 4]
+   102585aa mov dword ptr [edi + eax*4 + 0x1ba8], ebx  <== SLOT
+   102585b1 mov eax, dword ptr [ebp + 0xc]
+   102585b4 cmp byte ptr [eax], 0
+   102585b7 jne 0x102585c4
+   102585b9 pop edi
+   102585ba pop esi
+   102585bb xor eax, eax
+   102585bd pop ebx
+   102585be mov esp, ebp
+   102585c0 pop ebp
+   102585c1 ret 8
+########## G5 0x2810 st0x18
+== 0x102523f0 cls=[] callers=2 callercls=[] strings=[]
+   102523f0 push esi
+   102523f1 mov esi, ecx
+   102523f3 mov ecx, dword ptr [0x10735e3c]
+   102523f9 mov eax, dword ptr [ecx]
+   102523fb mov edx, dword ptr [eax + 0x1f8]
+   10252401 call edx
+   10252403 lea eax, [eax + eax*2]  <== SLOT
+   10252406 mov al, byte ptr [esi + eax*8 + 0x2814]  <== SLOT
+   1025240d pop esi
+   1025240e ret 
+   1025240f int3 
+   10252410 push ebp
+   10252411 mov ebp, esp
+   10252413 mov eax, dword ptr [ebp + 8]
+   10252416 sub eax, 0
+   10252419 je 0x10252551
+   1025241f dec eax
+   10252420 je 0x102524ee
+   10252426 dec eax
+   10252427 je 0x1025248b
+   10252429 mov eax, dword ptr [0x107ccbec]
+   1025242e cmp dword ptr [eax + 0x30], 2
+   10252432 mov edx, dword ptr [ebp + 0xc]
+   10252435 jne 0x10252461
+   10252437 mov ecx, dword ptr [0x107bb2a4]
+   1025243d fld dword ptr [ecx + 0x2c]
+   10252440 mov ecx, dword ptr [ebp + 0x10]
+   10252443 fstp dword ptr [edx]
+   10252445 mov eax, dword ptr [0x107bb2ec]
+   1025244a fld dword ptr [eax + 0x2c]
+   1025244d mov eax, dword ptr [ebp + 0x14]
+   10252450 fstp dword ptr [ecx]
+   10252452 mov edx, dword ptr [0x107bb334]
+   10252458 fld dword ptr [edx + 0x2c]
+   1025245b fstp dword ptr [eax]
+   1025245d pop ebp
+   1025245e ret 0x10
+== 0x102525c0 cls=['C_Boomer::vf217', 'C_Charger::vf217', 'C_Hunter::vf217'] callers=0 callercls=[] strings=[]
+   102525c0 push ebp
+   102525c1 mov ebp, esp
+   102525c3 sub esp, 0x10
+   102525c6 push esi
+   102525c7 mov esi, ecx
+   102525c9 mov ecx, dword ptr [0x10735e3c]
+   102525cf mov eax, dword ptr [ecx]
+   102525d1 mov edx, dword ptr [eax + 0x1f8]
+   102525d7 push edi
+   102525d8 call edx
+   102525da lea ecx, [ebp - 4]
+   102525dd push ecx
+   102525de lea edx, [ebp - 8]
+   102525e1 push edx
+   102525e2 mov edi, eax
+   102525e4 mov eax, dword ptr [esi]
+   102525e6 mov eax, dword ptr [eax + 0x3bc]
+   102525ec lea ecx, [ebp - 0xc]
+   102525ef push ecx
+   102525f0 lea edx, [ebp - 0x10]
+   102525f3 push edx
+   102525f4 mov ecx, esi
+   102525f6 call eax
+   102525f8 movss xmm0, dword ptr [ebp - 4]
+   102525fd comiss xmm0, dword ptr [0x1052f328]
+   10252604 jbe 0x10252676
+   10252606 lea ecx, [edi + edi*2]  <== SLOT
+   10252609 cmp byte ptr [esi + ecx*8 + 0x2814], 0  <== SLOT
+   10252611 jne 0x10252660
+   10252613 mov edx, dword ptr [esi]
+   10252615 mov eax, dword ptr [edx + 0x13c]
+   1025261b mov ecx, esi
+   1025261d call eax
+   1025261f push eax
+   10252620 call 0x102862b0
+   10252625 add esp, 4
+   10252628 test al, al
+   1025262a je 0x10252660
+   1025262c mov eax, 8
+   10252631 mov ecx, dword ptr [ebp + 8]
+   10252634 mov dword ptr [ecx + 0x1c], eax
+   10252637 mov dword ptr [ecx + 0x14], eax
+   1025263a mov eax, 3
+   1025263f pop edi
+   10252640 mov dword ptr [ecx + 0xc], eax
+   10252643 mov dword ptr [ecx + 8], eax
+   10252646 mov byte ptr [ecx], 1
+   10252649 mov dword ptr [ecx + 0x10], 8
+   10252650 mov dword ptr [ecx + 4], 1
+   10252657 mov al, 1
+   10252659 pop esi
+   1025265a mov esp, ebp
+   1025265c pop ebp
+   1025265d ret 4
+== 0x10257ce0 cls=[] callers=1 callercls=['C_Boomer::vf1', 'C_Charger::vf1', 'C_Hunter::vf1', 'C_Jockey::vf1'] strings=[]
+   10257ce0 push ebx
+   10257ce1 mov ebx, esp
+   10257ce3 sub esp, 8
+   10257ce6 and esp, 0xfffffff0
+   10257ce9 add esp, 4
+   10257cec push ebp
+   10257ced mov ebp, dword ptr [ebx + 4]
+   10257cf0 mov dword ptr [esp + 4], ebp
+   10257cf4 mov ebp, esp
+   10257cf6 sub esp, 0x58
+   10257cf9 push esi
+   10257cfa push edi
+   10257cfb mov edi, ecx
+   10257cfd mov ecx, dword ptr [0x10735e3c]
+   10257d03 mov eax, dword ptr [ecx]
+   10257d05 mov edx, dword ptr [eax + 0x1f8]
+   10257d0b call edx
+   10257d0d push -1
+   10257d0f mov dword ptr [ebp - 8], eax
+   10257d12 call 0x100634e0
+   10257d17 mov esi, eax
+   10257d19 add esp, 4
+   10257d1c mov dword ptr [ebp - 4], esi
+   10257d1f call 0x1027c640
+   10257d24 test al, al
+   10257d26 je 0x10257d5d
+   10257d28 test esi, esi
+   10257d2a je 0x10257d3d
+   10257d2c mov eax, dword ptr [esi]
+   10257d2e mov edx, dword ptr [eax + 0x13c]
+   10257d34 mov ecx, esi
+   10257d36 call edx
+   10257d38 cmp eax, 1
+   10257d3b je 0x10257d5d
+   10257d3d mov eax, dword ptr [0x107bb7fc]
+   10257d42 cmp dword ptr [eax + 0x30], 0
+   10257d46 je 0x10257d5d
+   10257d48 test esi, esi
+   10257d4a je 0x10257d6a
+   10257d4c mov edx, dword ptr [esi]
+   10257d4e mov eax, dword ptr [edx + 0x428]
+   10257d54 mov ecx, esi
+   10257d56 call eax
+   10257d58 cmp eax, 1
+   10257d5b jne 0x10257d6a
+   10257d5d push -1
+   10257d5f call 0x10251bb0
+   10257d64 add esp, 4
+   10257d67 mov dword ptr [ebp - 4], eax
+   10257d6a mov eax, dword ptr [ebp - 8]
+   10257d6d lea ecx, [eax + eax*2]  <== SLOT
+   10257d70 mov eax, dword ptr [ebp - 4]
+   10257d73 movss xmm0, dword ptr [edi + ecx*8 + 0x2810]  <== SLOT
+   10257d7c lea esi, [edi + ecx*8]  <== SLOT
+   10257d7f movss dword ptr [ebp - 0x10], xmm0
+   10257d84 test eax, eax
+   10257d86 je 0x102584ea
+   10257d8c cmp eax, edi
+   10257d8e je 0x102584ea
+   10257d94 mov edx, dword ptr [edi + 0xe0]
+   10257d9a shr edx, 3
+   10257d9d test dl, 1
+   10257da0 jne 0x10258496
+   10257da6 mov ecx, edi
+   10257da8 call 0x10046400
+   10257dad test al, al
+   10257daf jne 0x10258496
+   10257db5 mov eax, dword ptr [ebp - 4]
+   10257db8 cmp byte ptr [eax + 0x147], 0
+   10257dbf je 0x10257e08
+   10257dc1 mov ecx, dword ptr [0x107bb7fc]
+   10257dc7 cmp dword ptr [ecx + 0x30], 0
+   10257dcb je 0x10257dde
+   10257dcd mov ecx, eax
+   10257dcf mov edx, dword ptr [ecx]
+   10257dd1 mov eax, dword ptr [edx + 0x428]
+   10257dd7 call eax
+   10257dd9 cmp eax, 1
+   10257ddc jne 0x10257e08
+   10257dde push -1
+   10257de0 call 0x100634e0
+   10257de5 add esp, 4
+   10257de8 push 2
+   10257dea mov ecx, eax
+   10257dec call 0x10253560
+   10257df1 test al, al
+   10257df3 je 0x102584ea
+   10257df9 mov ecx, edi
+   10257dfb call 0x1002efd0
+   10257e00 test al, al
+   10257e02 je 0x102584ea
+   10257e08 mov edx, dword ptr [edi + 8]
+   10257e0b mov eax, dword ptr [edx + 0x1c]
+   10257e0e lea ecx, [edi + 8]
+   10257e11 call eax
+   10257e13 test al, al
+   10257e15 jne 0x102584ea
+   10257e1b mov ecx, edi
+   10257e1d call 0x102540f0
+   10257e22 mov dword ptr [ebp - 0xc], eax
+   10257e25 test eax, eax
+   10257e27 jne 0x10257e2c
+   10257e29 mov dword ptr [ebp - 0xc], edi
+   10257e2c cmp byte ptr [edi + 0x147], 0
+   10257e33 je 0x10257e4a
+   10257e35 mov ecx, dword ptr [ebp - 0xc]
+   10257e38 mov edx, dword ptr [ecx]
+   10257e3a mov eax, dword ptr [edx + 0x23c]
+   10257e40 call eax
+   10257e42 test al, al
+   10257e44 jne 0x102584ea
+   10257e4a push -1
+   10257e4c call 0x100634e0
+   10257e51 mov edx, dword ptr [eax]
+   10257e53 mov ecx, eax
+   10257e55 mov eax, dword ptr [edx + 0x13c]
+   10257e5b add esp, 4
+   10257e5e call eax
+   10257e60 cmp eax, 3
+   10257e63 jne 0x10257e7d
+   10257e65 mov ecx, edi
+   10257e67 call 0x1002efd0
+   10257e6c test al, al
+   10257e6e je 0x10257e7d
+   10257e70 movss xmm0, dword ptr [0x1052fa4c]
+   10257e78 jmp 0x102584ed
+   10257e7d mov ecx, dword ptr [ebp - 8]
+   10257e80 push ecx
+   10257e81 call 0x101b9c00
+   10257e86 mov edx, dword ptr [eax]
+   10257e88 mov ecx, dword ptr [eax + 4]
+   10257e8b mov dword ptr [ebp - 0x2c], edx
+   10257e8e mov edx, dword ptr [eax + 8]
+   10257e91 mov eax, dword ptr [ebp - 8]
+   10257e94 push eax
+   10257e95 mov dword ptr [ebp - 0x28], ecx
+   10257e98 mov dword ptr [ebp - 0x24], edx
+   10257e9b call 0x101b9c40
+   10257ea0 mov ecx, dword ptr [eax]
+   10257ea2 mov edx, dword ptr [eax + 4]
+   10257ea5 mov eax, dword ptr [eax + 8]
+   10257ea8 mov dword ptr [ebp - 0x38], ecx
+   10257eab mov ecx, dword ptr [ebp - 0xc]
+   10257eae mov dword ptr [ebp - 0x34], edx
+   10257eb1 mov edx, dword ptr [ecx]
+   10257eb3 mov edx, dword ptr [edx + 0x26c]
+   10257eb9 mov dword ptr [ebp - 0x30], eax
+   10257ebc add esp, 8
+   10257ebf lea eax, [ebp - 0x4c]
+   10257ec2 push eax
+   10257ec3 call edx
+   10257ec5 movss xmm0, dword ptr [eax]
+   10257ec9 subss xmm0, dword ptr [ebp - 0x2c]
+   10257ece movss dword ptr [ebp - 0x20], xmm0
+   10257ed3 movss xmm0, dword ptr [eax + 4]
+   10257ed8 subss xmm0, dword ptr [ebp - 0x28]
+   10257edd movss dword ptr [ebp - 0x1c], xmm0
+   10257ee2 movss xmm0, dword ptr [eax + 8]
+   10257ee7 subss xmm0, dword ptr [ebp - 0x24]
+   10257eec lea eax, [ebp - 0x20]
+   10257eef push eax
+   10257ef0 movss dword ptr [ebp - 0x18], xmm0
+   10257ef5 call 0x1035f4c0
+   10257efa fstp st(0)
+   10257efc movss xmm0, dword ptr [ebp - 0x34]
+   10257f01 mulss xmm0, dword ptr [ebp - 0x1c]
+   10257f06 movss xmm1, dword ptr [ebp - 0x20]
+   10257f0b mulss xmm1, dword ptr [ebp - 0x38]
+   10257f10 addss xmm0, xmm1
+   10257f14 movss xmm1, dword ptr [ebp - 0x30]
+   10257f19 mulss xmm1, dword ptr [ebp - 0x18]
+   10257f1e addss xmm0, xmm1
+   10257f22 movss xmm1, dword ptr [0x105a3c50]
+   10257f2a add esp, 4
+   10257f2d comiss xmm1, xmm0
+   10257f30 jbe 0x10257f69
+   10257f32 xorps xmm0, xmm0
+   10257f35 movss xmm1, dword ptr [esi + 0x281c]
+   10257f3d comiss xmm1, xmm0
+   10257f40 movss dword ptr [esi + 0x2810], xmm0
+   10257f48 mov byte ptr [esi + 0x2814], 0
+   10257f4f ja 0x102584fc
+   10257f55 lea ecx, [esi + 0x2818]
+   10257f5b call 0x1022de20
+   10257f60 pop edi
+   10257f61 pop esi
+   10257f62 mov esp, ebp
+   10257f64 pop ebp
+   10257f65 mov esp, ebx
+   10257f67 pop ebx
+   10257f68 ret 
+== 0x102c5dd0 cls=[] callers=2 callercls=['CPlayerLabel::vf128'] strings=['333?freezecam_started', 'UUU@', 'L4D_Scoreboard_Idle']
+   102c5dd0 push ebp
+   102c5dd1 mov ebp, esp
+   102c5dd3 sub esp, 0x38c
+   102c5dd9 mov eax, dword ptr [0x1071ac70]
+   102c5dde xor eax, ebp
+   102c5de0 mov dword ptr [ebp - 4], eax
+   102c5de3 push ebx
+   102c5de4 push esi
+   102c5de5 mov esi, dword ptr [ebp + 8]
+   102c5de8 push edi
+   102c5de9 push -1
+   102c5deb mov dword ptr [ebp - 0x350], ecx
+   102c5df1 call 0x100634e0
+   102c5df6 mov ebx, eax
+   102c5df8 add esp, 4
+   102c5dfb mov dword ptr [ebp - 0x37c], ebx
+   102c5e01 test ebx, ebx
+   102c5e03 je 0x102c6763
+   102c5e09 lea ecx, [ebx + 0x1fcc]
+   102c5e0f call 0x101ac7a0
+   102c5e14 fld dword ptr [ebx + 0x1fd4]
+   102c5e1a xorps xmm3, xmm3
+   102c5e1d fxch st(1)
+   102c5e1f movss xmm2, dword ptr [0x1052fa4c]
+   102c5e27 fcompi st(1)
+   102c5e29 fstp st(0)
+   102c5e2b jae 0x102c5f20
+   102c5e31 movss xmm0, dword ptr [ebx + 0x1fd4]
+   102c5e39 comiss xmm0, xmm3
+   102c5e3c jbe 0x102c5e7f
+   102c5e3e lea ecx, [ebx + 0x1fcc]
+   102c5e44 call 0x101ac7a0
+   102c5e49 fsubr dword ptr [ebx + 0x1fd4]
+   102c5e4f xorps xmm3, xmm3
+   102c5e52 movss xmm2, dword ptr [0x1052fa4c]
+   102c5e5a fstp dword ptr [ebp - 0x354]
+   102c5e60 movss xmm1, dword ptr [ebp - 0x354]
+   102c5e68 divss xmm1, dword ptr [ebx + 0x1fd0]
+   102c5e70 comiss xmm3, xmm1
+   102c5e73 ja 0x102c5e7f
+   102c5e75 comiss xmm1, xmm2
+   102c5e78 jbe 0x102c5e82
+   102c5e7a movaps xmm1, xmm2
+   102c5e7d jmp 0x102c5e82
+   102c5e7f movaps xmm1, xmm3
+   102c5e82 movss xmm0, dword ptr [0x1053d16c]
+   102c5e8a comiss xmm0, xmm1
+   102c5e8d jbe 0x102c5eca
+   102c5e8f mov eax, dword ptr [0x107c2dac]
+   102c5e94 subss xmm1, dword ptr [eax + 0x2c]
+   102c5e99 comiss xmm3, xmm1
+   102c5e9c jbe 0x102c5eca
+   102c5e9e movaps xmm1, xmm3
+   102c5ea1 movaps xmm0, xmm2
+   102c5ea4 subss xmm0, xmm1
+   102c5ea8 subss xmm0, dword ptr [0x105485a4]
+   102c5eb0 mulss xmm0, dword ptr [0x1059ade4]
+   102c5eb8 mulss xmm0, dword ptr [0x1053f058]
+   102c5ec0 comiss xmm0, xmm2
+   102c5ec3 jbe 0x102c5efb
+   102c5ec5 movaps xmm0, xmm2
+   102c5ec8 jmp 0x102c5f0d
+   102c5eca movss xmm0, dword ptr [0x1053e68c]
+   102c5ed2 comiss xmm1, xmm0
+   102c5ed5 jbe 0x102c5ea1
+   102c5ed7 subss xmm1, xmm0
+   102c5edb mulss xmm1, dword ptr [0x1053f078]
+   102c5ee3 comiss xmm1, xmm2
+   102c5ee6 jbe 0x102c5eed
+   102c5ee8 movaps xmm0, xmm2
+   102c5eeb jmp 0x102c5f0d
+   102c5eed comiss xmm3, xmm1
+   102c5ef0 ja 0x102c6763
+   102c5ef6 movaps xmm0, xmm1
+   102c5ef9 jmp 0x102c5f04
+   102c5efb comiss xmm3, xmm0
+   102c5efe ja 0x102c6763
+   102c5f04 comiss xmm3, xmm0
+   102c5f07 jae 0x102c6763
+   102c5f0d xorps xmm1, xmm1
+   102c5f10 cvtsi2ss xmm1, dword ptr [ebp + 0xc]
+   102c5f15 mulss xmm1, xmm0
+   102c5f19 cvttss2si ecx, xmm1
+   102c5f1d mov dword ptr [ebp + 0xc], ecx
+   102c5f20 mov edx, dword ptr [esi + 8]
+   102c5f23 mov eax, dword ptr [edx + 0x20]
+   102c5f26 lea ecx, [esi + 8]
+   102c5f29 call eax
+   102c5f2b push eax
+   102c5f2c lea ecx, [ebp - 0x364]
+   102c5f32 push ecx
+   102c5f33 call 0x1022c240
+   102c5f38 mov dl, byte ptr [ebp + 0xc]
+   102c5f3b mov eax, dword ptr [0x1088b900]
+   102c5f40 add esp, 8
+   102c5f43 push 0x40
+   102c5f45 lea ecx, [ebp - 0x44]
+   102c5f48 push ecx
+   102c5f49 mov byte ptr [ebp - 0x361], dl
+   102c5f4f mov edi, dword ptr [eax]
+   102c5f51 mov ecx, esi
+   102c5f53 call 0x10063430
+   102c5f58 mov ecx, dword ptr [0x1088b900]
+   102c5f5e mov edx, dword ptr [edi + 0x10]
+   102c5f61 push eax
+   102c5f62 call edx
+   102c5f64 mov eax, dword ptr [esi]
+   102c5f66 mov edx, dword ptr [eax + 0x430]
+   102c5f6c mov ecx, esi
+   102c5f6e call edx
+   102c5f70 test al, al
+   102c5f72 je 0x102c5fce
+   102c5f74 push 0
+   102c5f76 push 0x106c0bb8
+   102c5f7b push 0x106e6f2c
+   102c5f80 push 0
+   102c5f82 push esi
+   102c5f83 call 0x1047f943
+   102c5f88 add esp, 0x14
+   102c5f8b test eax, eax
+   102c5f8d je 0x102c5fce
+   102c5f8f cmp dword ptr [eax + 0x2940], 0
+   102c5f96 jg 0x102c5fce
+   102c5f98 mov eax, dword ptr [esi + 0x1c8c]
+   102c5f9e mov ecx, dword ptr [0x1088b900]
+   102c5fa4 mov edi, dword ptr [ecx]
+   102c5fa6 push eax
+   102c5fa7 call 0x10286580
+   102c5fac mov ecx, dword ptr [0x1088b900]
+   102c5fb2 mov edx, dword ptr [edi + 8]
+   102c5fb5 add esp, 4
+   102c5fb8 push eax
+   102c5fb9 call edx
+   102c5fbb test eax, eax
+   102c5fbd je 0x102c5fce
+   102c5fbf push 0x20
+   102c5fc1 push eax
+   102c5fc2 lea eax, [ebp - 0x44]
+   102c5fc5 push eax
+   102c5fc6 call 0x10480a35
+   102c5fcb add esp, 0xc
+   102c5fce mov edx, dword ptr [esi]
+   102c5fd0 mov eax, dword ptr [edx + 0x430]
+   102c5fd6 lea ecx, [ebp - 0x44]
+   102c5fd9 mov dword ptr [ebp - 0x354], ecx
+   102c5fdf mov ecx, esi
+   102c5fe1 call eax
+   102c5fe3 test al, al
+   102c5fe5 je 0x102c604a
+   102c5fe7 mov edx, dword ptr [esi]
+   102c5fe9 mov eax, dword ptr [edx + 0x13c]
+   102c5fef mov ecx, esi
+   102c5ff1 call eax
+   102c5ff3 cmp eax, 2
+   102c5ff6 jne 0x102c604a
+   102c5ff8 mov edx, dword ptr [esi]
+   102c5ffa mov eax, dword ptr [edx + 0x23c]
+   102c6000 mov ecx, esi
+   102c6002 call eax
+   102c6004 test al, al
+   102c6006 je 0x102c604a
+   102c6008 cmp dword ptr [esi + 0x2940], 0
+   102c600f jle 0x102c604a
+   102c6011 lea ecx, [ebp - 0x44]
+   102c6014 push ecx
+   102c6015 mov ecx, dword ptr [0x1088b900]
+   102c601b mov edx, dword ptr [ecx]
+   102c601d mov eax, dword ptr [edx + 0xc]
+   102c6020 push 0x105d2b90
+   102c6025 call eax
+   102c6027 push eax
+   102c6028 push 0x105d2b80
+   102c602d lea ecx, [ebp - 0x34c]
+   102c6033 push 0x64
+   102c6035 push ecx
+   102c6036 call 0x10480d0d
+   102c603b lea edx, [ebp - 0x34c]
+   102c6041 add esp, 0x14
+   102c6044 mov dword ptr [ebp - 0x354], edx
+   102c604a mov eax, dword ptr [esi]
+   102c604c mov edx, dword ptr [eax + 0x148]
+   102c6052 push ebx
+   102c6053 mov ecx, esi
+   102c6055 call edx
+   102c6057 cmp byte ptr [ebp + 0x10], 0
+   102c605b jne 0x102c608b
+   102c605d test al, al
+   102c605f jne 0x102c608b
+   102c6061 mov eax, dword ptr [ebx]
+   102c6063 mov edx, dword ptr [eax + 0x13c]
+   102c6069 mov ecx, ebx
+   102c606b call edx
+   102c606d cmp eax, 2
+   102c6070 je 0x102c6763
+   102c6076 mov eax, dword ptr [ebx]
+   102c6078 mov edx, dword ptr [eax + 0x13c]
+   102c607e mov ecx, ebx
+   102c6080 call edx
+   102c6082 cmp eax, 3
+   102c6085 je 0x102c6763
+   102c608b mov eax, dword ptr [esi + 4]
+   102c608e mov edx, dword ptr [eax + 4]
+   102c6091 lea ecx, [esi + 4]
+   102c6094 call edx
+   102c6096 mov edx, dword ptr [eax + 4]
+   102c6099 mov ecx, dword ptr [eax]
+   102c609b mov eax, dword ptr [eax + 8]
+   102c609e movss xmm0, dword ptr [esi + 0x1bec]
+   102c60a6 mov dword ptr [ebp - 0x370], edx
+   102c60ac mov edx, dword ptr [esi]
+   102c60ae mov dword ptr [ebp - 0x36c], eax
+   102c60b4 addss xmm0, dword ptr [ebp - 0x36c]
+   102c60bc mov eax, dword ptr [edx + 0x13c]
+   102c60c2 mov dword ptr [ebp - 0x374], ecx
+   102c60c8 mov ecx, esi
+   102c60ca movss dword ptr [ebp - 0x36c], xmm0
+   102c60d2 call eax
+   102c60d4 cmp eax, 3
+   102c60d7 jne 0x102c6167
+   102c60dd mov edx, dword ptr [esi]
+   102c60df mov eax, dword ptr [edx + 0x3b8]
+   102c60e5 mov ecx, esi
+   102c60e7 call eax
+   102c60e9 dec eax
+   102c60ea cmp eax, 7
+   102c60ed ja 0x102c6152
+   102c60ef jmp dword ptr [eax*4 + 0x102c6778]
+   102c60f6 mov ecx, dword ptr [0x107c9f04]
+   102c60fc movss xmm0, dword ptr [ecx + 0x2c]
+   102c6101 movss dword ptr [ebp - 0x358], xmm0
+   102c6109 jmp 0x102c61be
+   102c610e mov edx, dword ptr [0x107c9f04]
+   102c6114 movss xmm0, dword ptr [edx + 0x2c]
+   102c6119 movss dword ptr [ebp - 0x358], xmm0
+   102c6121 jmp 0x102c61be
+   102c6126 mov eax, dword ptr [0x107c9f94]
+   102c612b movss xmm0, dword ptr [eax + 0x2c]
+   102c6130 movss dword ptr [ebp - 0x358], xmm0
+   102c6138 jmp 0x102c61be
+   102c613d mov ecx, dword ptr [0x107c9f4c]
+   102c6143 movss xmm0, dword ptr [ecx + 0x2c]
+   102c6148 movss dword ptr [ebp - 0x358], xmm0
+   102c6150 jmp 0x102c61be
+   102c6152 mov edx, dword ptr [0x107c9ebc]
+   102c6158 movss xmm0, dword ptr [edx + 0x2c]
+   102c615d movss dword ptr [ebp - 0x358], xmm0
+   102c6165 jmp 0x102c61be
+   102c6167 mov eax, dword ptr [0x107c9ebc]
+   102c616c movss xmm0, dword ptr [eax + 0x2c]
+   102c6171 mov edx, dword ptr [ebx]
+   102c6173 mov eax, dword ptr [edx + 0x13c]
+   102c6179 mov ecx, ebx
+   102c617b movss dword ptr [ebp - 0x358], xmm0
+   102c6183 call eax
+   102c6185 cmp eax, 3
+   102c6188 jne 0x102c61be
+   102c618a mov ecx, dword ptr [0x10735e3c]
+   102c6190 mov edx, dword ptr [ecx]
+   102c6192 mov eax, dword ptr [edx + 0x1f8]
+   102c6198 call eax
+   102c619a movzx edx, byte ptr [ebp - 0x361]
+   102c61a1 lea ecx, [eax + eax*2]  <== SLOT
+   102c61a4 xorps xmm0, xmm0
+   102c61a7 cvtsi2ss xmm0, edx
+   102c61ab mulss xmm0, dword ptr [esi + ecx*8 + 0x2810]  <== SLOT
+   102c61b4 cvttss2si eax, xmm0
+   102c61b8 mov byte ptr [ebp - 0x361], al
+   102c61be call 0x101c9d50
+   102c61c3 movss xmm3, dword ptr [ebp - 0x358]
+   102c61cb movss xmm0, dword ptr [eax]
+   102c61cf movss xmm2, dword ptr [eax + 4]
+   102c61d4 movss xmm1, dword ptr [eax + 8]
+   102c61d9 push 0
+   102c61db lea ecx, [ebp - 0x380]
+   102c61e1 push ecx
+   102c61e2 lea edx, [ebp - 0x388]
+   102c61e8 mulss xmm0, xmm3
+   102c61ec addss xmm0, dword ptr [ebp - 0x374]
+   102c61f4 push edx
+   102c61f5 mulss xmm1, xmm3
+   102c61f9 addss xmm1, dword ptr [ebp - 0x36c]
+   102c6201 mulss xmm2, xmm3
+   102c6205 movss xmm3, dword ptr [ebp - 0x370]
+   102c620d sub esp, 0xc
+   102c6210 mov eax, esp
+   102c6212 movss dword ptr [ebp - 0x374], xmm0
+   102c621a mov ecx, dword ptr [ebp - 0x374]
+   102c6220 addss xmm3, xmm2
+   102c6224 mov dword ptr [eax], ecx
+   102c6226 movss dword ptr [ebp - 0x370], xmm3
+   102c622e mov edx, dword ptr [ebp - 0x370]
+   102c6234 movss dword ptr [ebp - 0x36c], xmm1
+   102c623c mov ecx, dword ptr [ebp - 0x36c]
+   102c6242 mov dword ptr [eax + 4], edx
+   102c6245 mov dword ptr [eax + 8], ecx
+   102c6248 call 0x100b4620
+   102c624d add esp, 0x18
+   102c6250 test al, al
+   102c6252 je 0x102c6763
+   102c6258 mov eax, dword ptr [0x107c9de4]
+   102c625d xor edx, edx
+   102c625f mov word ptr [ebp - 0x284], dx
+   102c6266 cmp dword ptr [eax + 0x30], edx
+   102c6269 je 0x102c62dd
+   102c626b mov ecx, dword ptr [0x1088b900]
+   102c6271 mov eax, dword ptr [esi]
+   102c6273 mov edi, dword ptr [ecx]
+   102c6275 push 0x40
+   102c6277 lea edx, [ebp - 0x84]
+   102c627d push edx
+   102c627e mov edx, dword ptr [eax + 0x1d0]
+   102c6284 mov ecx, esi
+   102c6286 call edx
+   102c6288 push eax
+   102c6289 push 0x1053e7ec
+   102c628e call 0x100b4310
+   102c6293 mov ecx, dword ptr [0x1088b900]
+   102c6299 add esp, 8
+   102c629c push eax
+   102c629d mov eax, dword ptr [edi + 0x10]
+   102c62a0 call eax
+   102c62a2 mov eax, dword ptr [0x1088b900]
+   102c62a7 mov ecx, dword ptr [eax]
+   102c62a9 lea edx, [ebp - 0x84]
+   102c62af push edx
+   102c62b0 mov edx, dword ptr [ebp - 0x354]
+   102c62b6 push edx
+   102c62b7 mov edx, dword ptr [ebp - 0x350]
+   102c62bd mov edx, dword ptr [edx + 0x1c4]
+   102c62c3 push 2
+   102c62c5 push edx
+   102c62c6 push 0x200
+########## G6 Infected 0xa28/wound
+== 0x10263520 cls=[] callers=1 callercls=['C_Infected::vf192', 'C_Witch::vf192'] strings=[]
+   10263520 push ebp
+   10263521 mov ebp, esp
+   10263523 mov edx, dword ptr [ebp + 0xc]
+   10263526 push esi
+   10263527 mov esi, dword ptr [ebp + 8]
+   1026352a mov eax, esi
+   1026352c imul eax, eax, 0x4c
+   1026352f mov byte ptr [eax + ecx + 0xa30], 1  <== SLOT
+   10263537 add eax, ecx
+   10263539 fld dword ptr [edx]
+   1026353b fstp dword ptr [eax + 0xa34]  <== SLOT
+   10263541 fld dword ptr [edx + 4]
+   10263544 fstp dword ptr [eax + 0xa38]  <== SLOT
+   1026354a fld dword ptr [edx + 8]
+   1026354d mov edx, dword ptr [ebp + 0x10]
+   10263550 fstp dword ptr [eax + 0xa3c]  <== SLOT
+   10263556 fld dword ptr [edx]
+   10263558 fstp dword ptr [eax + 0xa40]  <== SLOT
+   1026355e fld dword ptr [edx + 4]
+   10263561 fstp dword ptr [eax + 0xa44]  <== SLOT
+   10263567 fld dword ptr [edx + 8]
+   1026356a mov edx, dword ptr [ebp + 0x14]
+   1026356d fstp dword ptr [eax + 0xa48]  <== SLOT
+   10263573 fld dword ptr [edx]
+   10263575 fstp dword ptr [eax + 0xa4c]  <== SLOT
+   1026357b fld dword ptr [edx + 4]
+   1026357e fstp dword ptr [eax + 0xa50]  <== SLOT
+   10263584 fld dword ptr [edx + 8]
+   10263587 mov edx, dword ptr [ebp + 0x18]
+   1026358a fstp dword ptr [eax + 0xa54]  <== SLOT
+   10263590 fld dword ptr [edx]
+   10263592 fstp dword ptr [eax + 0xa58]  <== SLOT
+   10263598 fld dword ptr [edx + 4]
+   1026359b fstp dword ptr [eax + 0xa5c]  <== SLOT
+   102635a1 fld dword ptr [edx + 8]
+   102635a4 lea edx, [esi + 0x23]
+   102635a7 imul edx, edx, 0x4c
+   102635aa fstp dword ptr [eax + 0xa60]  <== SLOT
+   102635b0 add edx, ecx
+   102635b2 mov ecx, dword ptr [ebp + 0x1c]
+   102635b5 pop esi
+   102635b6 fld dword ptr [ecx]
+   102635b8 fstp dword ptr [edx]
+   102635ba fld dword ptr [ecx + 4]
+   102635bd fstp dword ptr [edx + 4]
+   102635c0 fld dword ptr [ecx + 8]
+   102635c3 fstp dword ptr [edx + 8]
+   102635c6 fld dword ptr [ecx + 0xc]
+   102635c9 mov ecx, dword ptr [ebp + 0x20]
+   102635cc fstp dword ptr [edx + 0xc]
+   102635cf fld dword ptr [ecx]
+   102635d1 fstp dword ptr [eax + 0xa74]  <== SLOT
+   102635d7 fld dword ptr [ecx + 4]
+   102635da fstp dword ptr [eax + 0xa78]  <== SLOT
+   102635e0 pop ebp
+   102635e1 ret 0x1c
+== 0x102635f0 cls=[] callers=2 callercls=['C_InfectedRagdoll::vf0', 'C_InfectedRagdoll::vf98'] strings=[]
+   102635f0 push ebp
+   102635f1 mov ebp, esp
+   102635f3 sub esp, 0x18
+   102635f6 push esi
+   102635f7 mov esi, ecx
+   102635f9 call 0x101ad240
+   102635fe test al, al
+   10263600 jne 0x10263893
+   10263606 mov eax, dword ptr [0x107c5ecc]
+   1026360b cmp dword ptr [eax + 0x30], 0
+   1026360f je 0x10263893
+   10263615 cmp byte ptr [esi + 0xa30], 0
+   1026361c jne 0x1026362b
+   1026361e cmp byte ptr [esi + 0xa7c], 0
+   10263625 je 0x10263893
+   1026362b mov ecx, dword ptr [0x107d196c]
+   10263631 cmp dword ptr [ecx + 0x30], 0
+   10263635 je 0x1026363e
+   10263637 mov eax, 0x106f4b04
+   1026363c jmp 0x10263653
+   1026363e xorps xmm0, xmm0
+   10263641 movss dword ptr [ebp - 0x18], xmm0
+   10263646 movss dword ptr [ebp - 0x14], xmm0
+   1026364b movss dword ptr [ebp - 0x10], xmm0
+   10263650 lea eax, [ebp - 0x18]
+   10263653 mov edx, dword ptr [eax]
+   10263655 mov ecx, dword ptr [eax + 4]
+   10263658 mov dword ptr [ebp - 0xc], edx
+   1026365b mov edx, dword ptr [eax + 8]
+   1026365e movss xmm5, dword ptr [ebp - 0xc]
+   10263663 mov dword ptr [ebp - 4], edx
+   10263666 mov edx, dword ptr [ebp + 8]
+   10263669 movss xmm3, dword ptr [ebp - 4]
+   1026366e push ebx
+   1026366f mov dword ptr [ebp - 8], ecx
+   10263672 movss xmm4, dword ptr [ebp - 8]
+   10263677 xor eax, eax
+   10263679 push edi
+   1026367a lea ebx, [ebx]
+   10263680 mov ecx, eax
+   10263682 imul ecx, ecx, 0x4c
+   10263685 add ecx, esi
+   10263687 cmp byte ptr [ecx + 0xa30], 0  <== SLOT
+   1026368e je 0x10263791
+   10263694 movss xmm0, dword ptr [ecx + 0xa34]  <== SLOT
+   1026369c movss xmm1, dword ptr [ecx + 0xa38]  <== SLOT
+   102636a4 movss xmm2, dword ptr [ecx + 0xa3c]  <== SLOT
+   102636ac lea edi, [eax + eax*2]  <== SLOT
+   102636af lea edi, [edx + edi*4]  <== SLOT
+   102636b2 subss xmm0, xmm5
+   102636b6 movss dword ptr [edi], xmm0  <== SLOT
+   102636ba subss xmm1, xmm4
+   102636be movss dword ptr [edi + 4], xmm1  <== SLOT
+   102636c3 subss xmm2, xmm3
+   102636c7 movss dword ptr [edi + 8], xmm2  <== SLOT
+   102636cc fld dword ptr [ecx + 0xa40]  <== SLOT
+   102636d2 lea edi, [eax + eax*2 + 6]  <== SLOT
+   102636d6 fstp dword ptr [edx + edi*4]
+   102636d9 lea edi, [edx + edi*4]
+   102636dc fld dword ptr [ecx + 0xa44]  <== SLOT
+   102636e2 lea ebx, [eax + 6]
+   102636e5 fstp dword ptr [edi + 4]
+   102636e8 fld dword ptr [ecx + 0xa48]  <== SLOT
+   102636ee fstp dword ptr [edi + 8]
+   102636f1 lea edi, [eax + eax*2 + 0xc]  <== SLOT
+   102636f5 fld dword ptr [ecx + 0xa4c]  <== SLOT
+   102636fb lea edi, [edx + edi*4]
+   102636fe fstp dword ptr [edi]
+   10263700 fld dword ptr [ecx + 0xa50]  <== SLOT
+   10263706 fstp dword ptr [edi + 4]
+   10263709 fld dword ptr [ecx + 0xa54]  <== SLOT
+   1026370f fstp dword ptr [edi + 8]
+   10263712 lea edi, [ebx + ebx*2]  <== SLOT
+   10263715 fld dword ptr [ecx + 0xa58]  <== SLOT
+   1026371b lea edi, [edx + edi*4]
+   1026371e fstp dword ptr [edi]
+   10263720 shl ebx, 4
+   10263723 fld dword ptr [ecx + 0xa5c]  <== SLOT
+   10263729 add ebx, edx
+   1026372b fstp dword ptr [edi + 4]
+   1026372e fld dword ptr [ecx + 0xa60]  <== SLOT
+   10263734 fstp dword ptr [edi + 8]
+   10263737 lea edi, [eax + 0x23]
+   1026373a imul edi, edi, 0x4c
+   1026373d fld dword ptr [edi + esi]
+   10263740 fstp dword ptr [ebx]
+   10263742 fld dword ptr [edi + esi + 4]
+   10263746 fstp dword ptr [ebx + 4]
+   10263749 fld dword ptr [edi + esi + 8]
+   1026374d fstp dword ptr [ebx + 8]
+   10263750 fld dword ptr [edi + esi + 0xc]
+   10263754 add edi, esi
+   10263756 fstp dword ptr [ebx + 0xc]
+   10263759 fld dword ptr [ecx + 0xa74]  <== SLOT
+   1026375f fstp dword ptr [edx + eax*8 + 0x80]  <== SLOT
+   10263766 fld dword ptr [ecx + 0xa78]  <== SLOT
+   1026376c fstp dword ptr [edx + eax*8 + 0x84]  <== SLOT
+   10263773 cmp eax, 1
+   10263776 jne 0x1026387e
+   1026377c cmp dword ptr [esi + 0xa2c], -1
+   10263783 sete cl
+   10263786 mov byte ptr [edx + 0x90], cl
+   1026378c jmp 0x1026387e
+   10263791 movss xmm0, dword ptr [esi + 0xa34]
+   10263799 movss xmm1, dword ptr [esi + 0xa38]
+   102637a1 movss xmm2, dword ptr [esi + 0xa3c]
+   102637a9 lea ecx, [eax + eax*2]  <== SLOT
+   102637ac lea ecx, [edx + ecx*4]  <== SLOT
+   102637af subss xmm0, xmm5
+   102637b3 movss dword ptr [ecx], xmm0  <== SLOT
+   102637b7 subss xmm1, xmm4
+   102637bb movss dword ptr [ecx + 4], xmm1  <== SLOT
+   102637c0 subss xmm2, xmm3
+   102637c4 movss dword ptr [ecx + 8], xmm2  <== SLOT
+   102637c9 fld dword ptr [esi + 0xa40]
+   102637cf lea ecx, [eax + eax*2 + 6]  <== SLOT
+   102637d3 fstp dword ptr [edx + ecx*4]
+   102637d6 lea ecx, [edx + ecx*4]
+   102637d9 fld dword ptr [esi + 0xa44]
+   102637df fstp dword ptr [ecx + 4]
+   102637e2 fld dword ptr [esi + 0xa48]
+   102637e8 fstp dword ptr [ecx + 8]
+   102637eb lea ecx, [eax + eax*2 + 0xc]  <== SLOT
+   102637ef fld dword ptr [esi + 0xa4c]
+   102637f5 lea ecx, [edx + ecx*4]
+   102637f8 fstp dword ptr [ecx]
+   102637fa fld dword ptr [esi + 0xa50]
+   10263800 fstp dword ptr [ecx + 4]
+   10263803 fld dword ptr [esi + 0xa54]
+   10263809 fstp dword ptr [ecx + 8]
+   1026380c lea ecx, [eax + 6]
+   1026380f fld dword ptr [esi + 0xa58]
+   10263815 lea edi, [ecx + ecx*2]  <== SLOT
+   10263818 fstp dword ptr [edx + edi*4]
+   1026381b lea edi, [edx + edi*4]
+   1026381e fld dword ptr [esi + 0xa5c]
+   10263824 shl ecx, 4
+   10263827 fstp dword ptr [edi + 4]
+   1026382a add ecx, edx
+   1026382c fld dword ptr [esi + 0xa60]
+   10263832 fstp dword ptr [edi + 8]
+   10263835 fld dword ptr [esi + 0xa64]
+   1026383b fstp dword ptr [ecx]
+   1026383d fld dword ptr [esi + 0xa68]
+   10263843 fstp dword ptr [ecx + 4]
+   10263846 fld dword ptr [esi + 0xa6c]
+   1026384c fstp dword ptr [ecx + 8]
+   1026384f fld dword ptr [esi + 0xa70]
+   10263855 fstp dword ptr [ecx + 0xc]
+   10263858 fld dword ptr [esi + 0xa74]
+   1026385e fstp dword ptr [edx + eax*8 + 0x80]  <== SLOT
+   10263865 fld dword ptr [esi + 0xa78]
+   1026386b fstp dword ptr [edx + eax*8 + 0x84]  <== SLOT
+   10263872 cmp eax, 1
+   10263875 jne 0x1026387e
+   10263877 mov byte ptr [edx + 0x90], 0
+   1026387e inc eax
+   1026387f cmp eax, 2
+   10263882 jl 0x10263680
+   10263888 pop edi
+   10263889 pop ebx
+   1026388a mov al, 1
+   1026388c pop esi
+   1026388d mov esp, ebp
+   1026388f pop ebp
+   10263890 ret 4
+== 0x10317360 cls=[] callers=2 callercls=['C_Infected::vf0', 'C_Infected::vf98', 'C_Witch::vf98'] strings=[]
+   10317360 push ebp
+   10317361 mov ebp, esp
+   10317363 sub esp, 0x18
+   10317366 push edi
+   10317367 mov edi, ecx
+   10317369 call 0x101ad240
+   1031736e test al, al
+   10317370 jne 0x10317617
+   10317376 mov eax, dword ptr [0x107c5ecc]
+   1031737b cmp dword ptr [eax + 0x30], 0
+   1031737f je 0x10317617
+   10317385 mov ecx, edi
+   10317387 call 0x10316ed0
+   1031738c cmp byte ptr [edi + 0x119c], 0
+   10317393 jne 0x103173a2
+   10317395 cmp byte ptr [edi + 0x11e8], 0
+   1031739c je 0x10317617
+   103173a2 mov ecx, dword ptr [0x107d196c]
+   103173a8 cmp dword ptr [ecx + 0x30], 0
+   103173ac je 0x103173b5
+   103173ae mov eax, 0x106f4b04
+   103173b3 jmp 0x103173ca
+   103173b5 xorps xmm0, xmm0
+   103173b8 movss dword ptr [ebp - 0x18], xmm0
+   103173bd movss dword ptr [ebp - 0x14], xmm0
+   103173c2 movss dword ptr [ebp - 0x10], xmm0
+   103173c7 lea eax, [ebp - 0x18]
+   103173ca mov edx, dword ptr [eax]
+   103173cc mov ecx, dword ptr [eax + 4]
+   103173cf mov dword ptr [ebp - 0xc], edx
+   103173d2 mov edx, dword ptr [eax + 8]
+   103173d5 movss xmm5, dword ptr [ebp - 0xc]
+   103173da push ebx
+   103173db mov ebx, dword ptr [ebp + 8]
+   103173de push esi
+   103173df mov dword ptr [ebp - 8], ecx
+   103173e2 movss xmm4, dword ptr [ebp - 8]
+   103173e7 mov dword ptr [ebp - 4], edx
+   103173ea movss xmm3, dword ptr [ebp - 4]
+   103173ef xor esi, esi
+   103173f1 mov eax, esi
+   103173f3 imul eax, eax, 0x4c
+   103173f6 add eax, edi
+   103173f8 cmp byte ptr [eax + 0x119c], 0  <== SLOT
+   103173ff je 0x10317515
+   10317405 movss xmm0, dword ptr [eax + 0x11a0]  <== SLOT
+   1031740d movss xmm1, dword ptr [eax + 0x11a4]  <== SLOT
+   10317415 movss xmm2, dword ptr [eax + 0x11a8]  <== SLOT
+   1031741d lea ecx, [esi + esi*2]  <== SLOT
+   10317420 lea ecx, [ebx + ecx*4]  <== SLOT
+   10317423 lea edx, [esi + esi*2 + 6]  <== SLOT
+   10317427 subss xmm0, xmm5
+   1031742b movss dword ptr [ecx], xmm0  <== SLOT
+   1031742f subss xmm1, xmm4
+   10317433 movss dword ptr [ecx + 4], xmm1  <== SLOT
+   10317438 subss xmm2, xmm3
+   1031743c movss dword ptr [ecx + 8], xmm2  <== SLOT
+   10317441 fld dword ptr [eax + 0x11ac]  <== SLOT
+   10317447 fstp dword ptr [ebx + edx*4]
+   1031744a lea ecx, [ebx + edx*4]
+   1031744d fld dword ptr [eax + 0x11b0]  <== SLOT
+   10317453 lea edx, [esi + 6]
+   10317456 fstp dword ptr [ecx + 4]
+   10317459 fld dword ptr [eax + 0x11b4]  <== SLOT
+   1031745f fstp dword ptr [ecx + 8]
+   10317462 lea ecx, [esi + esi*2 + 0xc]  <== SLOT
+   10317466 fld dword ptr [eax + 0x11b8]  <== SLOT
+   1031746c lea ecx, [ebx + ecx*4]
+   1031746f fstp dword ptr [ecx]
+   10317471 fld dword ptr [eax + 0x11bc]  <== SLOT
+   10317477 fstp dword ptr [ecx + 4]
+   1031747a fld dword ptr [eax + 0x11c0]  <== SLOT
+   10317480 fstp dword ptr [ecx + 8]
+   10317483 lea ecx, [edx + edx*2]  <== SLOT
+   10317486 fld dword ptr [eax + 0x11c4]  <== SLOT
+   1031748c lea ecx, [ebx + ecx*4]
+   1031748f fstp dword ptr [ecx]
+   10317491 shl edx, 4
+   10317494 fld dword ptr [eax + 0x11c8]  <== SLOT
+   1031749a add edx, ebx
+   1031749c fstp dword ptr [ecx + 4]
+   1031749f fld dword ptr [eax + 0x11cc]  <== SLOT
+   103174a5 fstp dword ptr [ecx + 8]
+   103174a8 lea ecx, [esi + 0x3c]
+   103174ab imul ecx, ecx, 0x4c
+   103174ae fld dword ptr [ecx + edi]
+   103174b1 fstp dword ptr [edx]
+   103174b3 fld dword ptr [ecx + edi + 4]
+   103174b7 fstp dword ptr [edx + 4]
+   103174ba fld dword ptr [ecx + edi + 8]
+   103174be fstp dword ptr [edx + 8]
+   103174c1 fld dword ptr [ecx + edi + 0xc]
+   103174c5 add ecx, edi
+   103174c7 fstp dword ptr [edx + 0xc]
+   103174ca fld dword ptr [eax + 0x11e0]  <== SLOT
+   103174d0 fstp dword ptr [ebx + esi*8 + 0x80]  <== SLOT
+   103174d7 fld dword ptr [eax + 0x11e4]  <== SLOT
+   103174dd fstp dword ptr [ebx + esi*8 + 0x84]  <== SLOT
+   103174e4 cmp esi, 1
+   103174e7 jne 0x10317602
+   103174ed push esi
+   103174ee mov ecx, edi
+   103174f0 call 0x10187bf0
+   103174f5 movss xmm3, dword ptr [ebp - 4]
+   103174fa movss xmm4, dword ptr [ebp - 8]
+   103174ff movss xmm5, dword ptr [ebp - 0xc]
+   10317504 cmp eax, -1
+   10317507 sete dl
+   1031750a mov byte ptr [ebx + 0x90], dl
+   10317510 jmp 0x10317602
+   10317515 movss xmm0, dword ptr [edi + 0x11a0]
+   1031751d movss xmm1, dword ptr [edi + 0x11a4]
+   10317525 movss xmm2, dword ptr [edi + 0x11a8]
+   1031752d lea eax, [esi + esi*2]  <== SLOT
+   10317530 lea eax, [ebx + eax*4]  <== SLOT
+   10317533 lea ecx, [esi + esi*2 + 6]  <== SLOT
+   10317537 subss xmm0, xmm5
+   1031753b movss dword ptr [eax], xmm0  <== SLOT
+   1031753f subss xmm1, xmm4
+   10317543 movss dword ptr [eax + 4], xmm1  <== SLOT
+   10317548 subss xmm2, xmm3
+   1031754c movss dword ptr [eax + 8], xmm2  <== SLOT
+   10317551 fld dword ptr [edi + 0x11ac]
+   10317557 fstp dword ptr [ebx + ecx*4]
+   1031755a lea eax, [ebx + ecx*4]
+   1031755d fld dword ptr [edi + 0x11b0]
+   10317563 lea edx, [esi + esi*2 + 0xc]  <== SLOT
+   10317567 fstp dword ptr [eax + 4]
+   1031756a fld dword ptr [edi + 0x11b4]
+   10317570 fstp dword ptr [eax + 8]
+   10317573 lea eax, [ebx + edx*4]
+   10317576 fld dword ptr [edi + 0x11b8]
+   1031757c fstp dword ptr [eax]
+   1031757e fld dword ptr [edi + 0x11bc]
+   10317584 fstp dword ptr [eax + 4]
+   10317587 fld dword ptr [edi + 0x11c0]
+   1031758d fstp dword ptr [eax + 8]
+   10317590 lea eax, [esi + 6]
+   10317593 fld dword ptr [edi + 0x11c4]
+   10317599 lea ecx, [eax + eax*2]  <== SLOT
+   1031759c fstp dword ptr [ebx + ecx*4]
+   1031759f lea ecx, [ebx + ecx*4]
+   103175a2 fld dword ptr [edi + 0x11c8]
+   103175a8 shl eax, 4
+   103175ab fstp dword ptr [ecx + 4]
+   103175ae add eax, ebx
+   103175b0 fld dword ptr [edi + 0x11cc]
+   103175b6 fstp dword ptr [ecx + 8]
+   103175b9 fld dword ptr [edi + 0x11d0]
+   103175bf fstp dword ptr [eax]
+   103175c1 fld dword ptr [edi + 0x11d4]
+   103175c7 fstp dword ptr [eax + 4]
+   103175ca fld dword ptr [edi + 0x11d8]
+   103175d0 fstp dword ptr [eax + 8]
+   103175d3 fld dword ptr [edi + 0x11dc]
+   103175d9 fstp dword ptr [eax + 0xc]
+   103175dc fld dword ptr [edi + 0x11e0]
+   103175e2 fstp dword ptr [ebx + esi*8 + 0x80]  <== SLOT
+   103175e9 fld dword ptr [edi + 0x11e4]
+   103175ef fstp dword ptr [ebx + esi*8 + 0x84]  <== SLOT
+   103175f6 cmp esi, 1
+   103175f9 jne 0x10317602
+   103175fb mov byte ptr [ebx + 0x90], 0
+   10317602 inc esi
+   10317603 cmp esi, 2
+   10317606 jl 0x103173f1
+   1031760c pop esi
+   1031760d pop ebx
+   1031760e mov al, 1
+   10317610 pop edi
+   10317611 mov esp, ebp
+   10317613 pop ebp
+   10317614 ret 4
+########## G7 Witch 0x1300/0xccc/0x1304
+== 0x10317af0 cls=['C_Witch::vf9'] callers=0 callercls=[] strings=[]
+   10317af0 push ebp
+   10317af1 mov ebp, esp
+   10317af3 push ebx
+   10317af4 mov ebx, dword ptr [ebp + 8]
+   10317af7 push esi
+   10317af8 mov esi, ecx
+   10317afa test bl, 1
+   10317afd je 0x10317b27
+   10317aff test ebx, 0x40000000
+   10317b05 jne 0x10317b27
+   10317b07 mov ecx, dword ptr [0x10735e3c]
+   10317b0d mov eax, dword ptr [ecx]
+   10317b0f mov edx, dword ptr [eax + 0x1f8]
+   10317b15 call edx
+   10317b17 mov ecx, dword ptr [0x106c49a8]
+   10317b1d mov edx, dword ptr [ecx + 4]
+   10317b20 mov dword ptr [esi + eax*4 + 0x1300], edx  <== SLOT
+   10317b27 mov eax, dword ptr [ebp + 0xc]
+   10317b2a push eax
+   10317b2b push ebx
+   10317b2c mov ecx, esi
+   10317b2e call 0x10315260
+   10317b33 pop esi
+   10317b34 pop ebx
+   10317b35 pop ebp
+   10317b36 ret 8
+== 0x10317bb0 cls=['C_Witch::vf0'] callers=0 callercls=[] strings=[]
+   10317bb0 push ebp
+   10317bb1 mov ebp, esp
+   10317bb3 push esi
+   10317bb4 push edi
+   10317bb5 mov edi, dword ptr [ebp + 0xc]
+   10317bb8 mov esi, ecx
+   10317bba cmp edi, 1
+   10317bbd jne 0x10317bdf
+   10317bbf mov ecx, dword ptr [0x10735e3c]
+   10317bc5 mov eax, dword ptr [ecx]
+   10317bc7 mov edx, dword ptr [eax + 0x1f8]
+   10317bcd call edx
+   10317bcf mov ecx, dword ptr [0x106c49a8]
+   10317bd5 mov edx, dword ptr [ecx + 4]
+   10317bd8 mov dword ptr [esi + eax*4 + 0xccc], edx  <== SLOT
+   10317bdf mov eax, dword ptr [ebp + 8]
+   10317be2 push edi
+   10317be3 push eax
+   10317be4 mov ecx, esi
+   10317be6 call 0x10317680
+   10317beb pop edi
+   10317bec pop esi
+   10317bed pop ebp
+   10317bee ret 8
+== 0x1026ed20 cls=[] callers=1 callercls=[] strings=[]
+   1026ed20 push esi
+   1026ed21 mov esi, ecx
+   1026ed23 mov ecx, dword ptr [0x10735e3c]
+   1026ed29 mov eax, dword ptr [ecx]
+   1026ed2b mov edx, dword ptr [eax + 0x1f8]
+   1026ed31 call edx
+   1026ed33 mov eax, dword ptr [esi + eax*4 + 0x1304]  <== SLOT
+   1026ed3a mov edx, dword ptr [0x106c49a8]
+   1026ed40 xor ecx, ecx
+   1026ed42 cmp eax, dword ptr [edx + 4]
+   1026ed45 pop esi
+   1026ed46 sete al
+   1026ed49 ret 
+   1026ed4a int3 
+   1026ed4b int3 
+   1026ed4c int3 
+   1026ed4d int3 
+   1026ed4e int3 
+   1026ed4f int3 
+   1026ed50 push ebp
+   1026ed51 mov ebp, esp
+   1026ed53 mov eax, dword ptr [ebp + 8]
+   1026ed56 test eax, eax
+   1026ed58 je 0x1026ed5f
+   1026ed5a add eax, -0x18
+   1026ed5d jmp 0x1026ed61
+   1026ed5f xor eax, eax
+   1026ed61 mov eax, dword ptr [eax + 0x1c]
+   1026ed64 fld dword ptr [eax + 0x2c]
+   1026ed67 sub esp, 0x10
+   1026ed6a fstp qword ptr [esp + 8]
+   1026ed6e fld dword ptr [ebp + 0x10]
+   1026ed71 fstp qword ptr [esp]
+   1026ed74 push 0x105bcbd4
+   1026ed79 call dword ptr [0x10529280]
+   1026ed7f add esp, 0x14
+   1026ed82 pop ebp
+   1026ed83 ret 
+########## G8 0x2d44
+== 0x10094c80 cls=[] callers=1 callercls=[] strings=[]
+   10094c80 push ebp
+   10094c81 mov ebp, esp
+   10094c83 sub esp, 0x10
+   10094c86 mov eax, dword ptr [ebp + 8]
+   10094c89 xorps xmm0, xmm0
+   10094c8c push ebx
+   10094c8d mov ebx, ecx
+   10094c8f mov ecx, eax
+   10094c91 push esi
+   10094c92 shl ecx, 4
+   10094c95 sub ecx, eax
+   10094c97 push edi
+   10094c98 movaps xmm3, xmm0
+   10094c9b movaps xmm4, xmm0
+   10094c9e movss dword ptr [ebp - 8], xmm3
+   10094ca3 movss dword ptr [ebp - 4], xmm4
+   10094ca8 lea esi, [ebx + ecx*4]
+   10094cab mov edi, 3
+   10094cb0 cmp byte ptr [esi + 0xc], 0
+   10094cb4 je 0x10094cee
+   10094cb6 fld dword ptr [ebp + 0xc]
+   10094cb9 lea edx, [ebp - 0x10]
+   10094cbc push edx
+   10094cbd lea eax, [ebp - 0xc]
+   10094cc0 push eax
+   10094cc1 push ecx
+   10094cc2 fstp dword ptr [esp]
+   10094cc5 push esi
+   10094cc6 mov ecx, ebx
+   10094cc8 call 0x10094b30
+   10094ccd movss xmm3, dword ptr [ebp - 0xc]
+   10094cd2 movss xmm4, dword ptr [ebp - 0x10]
+   10094cd7 addss xmm3, dword ptr [ebp - 8]
+   10094cdc addss xmm4, dword ptr [ebp - 4]
+   10094ce1 xorps xmm0, xmm0
+   10094ce4 movss dword ptr [ebp - 8], xmm3
+   10094ce9 movss dword ptr [ebp - 4], xmm4
+   10094cee add esi, 0x14
+   10094cf1 dec edi
+   10094cf2 jne 0x10094cb0
+   10094cf4 mov ecx, dword ptr [ebp + 8]
+   10094cf7 movss xmm2, dword ptr [ebx + ecx*4 + 0x2d44]  <== SLOT
+   10094d00 ucomiss xmm2, xmm0
+   10094d03 lahf 
+   10094d04 movaps xmm1, xmm0
+   10094d07 movss dword ptr [ebp + 0xc], xmm2
+   10094d0c test ah, 0x44
+   10094d0f jnp 0x10094d28
+   10094d11 comiss xmm0, xmm2
+   10094d14 jbe 0x10094d25
+   10094d16 fld dword ptr [ebp + 0xc]
+   10094d19 fabs 
+   10094d1b fstp dword ptr [ebp + 0xc]
+   10094d1e movss xmm1, dword ptr [ebp + 0xc]
+   10094d23 jmp 0x10094d28
+   10094d25 movaps xmm0, xmm2
+   10094d28 mov edx, dword ptr [0x107301a4]
+   10094d2e mov ecx, dword ptr [0x10735e3c]
+   10094d34 mov eax, dword ptr [ecx]
+   10094d36 addss xmm1, xmm3
+   10094d3a mulss xmm1, dword ptr [edx + 0x2c]
+   10094d3f addss xmm0, xmm4
+   10094d43 mulss xmm0, dword ptr [edx + 0x2c]
+   10094d48 mov edx, dword ptr [eax + 0x15c]
+   10094d4e movss dword ptr [ebp - 8], xmm1
+   10094d53 movss dword ptr [ebp - 4], xmm0
+   10094d58 call edx
+   10094d5a test al, al
+   10094d5c jne 0x10094d69
+   10094d5e mov eax, dword ptr [0x1073015c]
+   10094d63 cmp dword ptr [eax + 0x30], 0
+   10094d67 jne 0x10094d76
+   10094d69 xorps xmm0, xmm0
+   10094d6c movss dword ptr [ebp - 8], xmm0
+   10094d71 movss dword ptr [ebp - 4], xmm0
+   10094d76 mov ecx, dword ptr [0x10735e90]
+   10094d7c mov esi, dword ptr [ecx]
+   10094d7e mov ecx, dword ptr [0x10735e3c]
+   10094d84 mov edx, dword ptr [ecx]
+   10094d86 mov eax, dword ptr [edx + 0x20c]
+   10094d8c call eax
+   10094d8e fld dword ptr [ebp - 4]
+   10094d91 mov edx, dword ptr [ebp + 8]
+   10094d94 movzx ecx, al
+   10094d97 mov eax, dword ptr [esi + 0x5c]
+   10094d9a push ecx
+   10094d9b mov ecx, dword ptr [0x10735e90]
+   10094da1 push edx
+   10094da2 sub esp, 8
+   10094da5 fstp dword ptr [esp + 4]
+   10094da9 fld dword ptr [ebp - 8]
+   10094dac fstp dword ptr [esp]
+   10094daf call eax
+   10094db1 pop edi
+   10094db2 pop esi
+   10094db3 pop ebx
+   10094db4 mov esp, ebp
+   10094db6 pop ebp
+   10094db7 ret 8
+== 0x10094eb0 cls=[] callers=1 callercls=[] strings=[]
+   10094eb0 push ebp
+   10094eb1 mov ebp, esp
+   10094eb3 mov al, byte ptr [ebp + 0xc]
+   10094eb6 push esi
+   10094eb7 push edi
+   10094eb8 mov edi, ecx
+   10094eba test al, al
+   10094ebc jne 0x10094f03
+   10094ebe mov eax, dword ptr [0x107301ec]
+   10094ec3 cmp dword ptr [eax + 0x30], 0
+   10094ec7 mov esi, dword ptr [ebp + 8]
+   10094eca je 0x10094edb
+   10094ecc push esi
+   10094ecd push 0x1055beac
+   10094ed2 call dword ptr [0x105292a0]
+   10094ed8 add esp, 8
+   10094edb xorps xmm0, xmm0
+   10094ede mov ecx, esi
+   10094ee0 shl ecx, 4
+   10094ee3 sub ecx, esi
+   10094ee5 lea eax, [edi + ecx*4]
+   10094ee8 mov byte ptr [eax + 0xc], 0
+   10094eec mov byte ptr [eax + 0x20], 0
+   10094ef0 mov byte ptr [eax + 0x34], 0
+   10094ef4 movss dword ptr [edi + esi*4 + 0x2d44], xmm0  <== SLOT
+   10094efd pop edi
+   10094efe pop esi
+   10094eff pop ebp
+   10094f00 ret 0x10
+########## G9 0x1410
+== 0x10067330 cls=[] callers=38 callercls=['C_AssaultRifle::vf239', 'C_AssaultRifle::vf241', 'C_AssaultRifle::vf254', 'C_AssaultRifle::vf255'] strings=[]
+   10067330 push ebp
+   10067331 mov ebp, esp
+   10067333 mov eax, dword ptr [ebp + 8]
+   10067336 push ebx
+   10067337 push edi
+   10067338 mov edi, ecx
+   1006733a mov eax, dword ptr [edi + eax*4 + 0x1410]  <== SLOT
+   10067341 cmp eax, -1
+   10067344 je 0x1006736a
+   10067346 mov edx, dword ptr [0x106c50a8]
+   1006734c mov ecx, eax
+   1006734e and ecx, 0xfff
+   10067354 add ecx, ecx
+   10067356 lea ecx, [edx + ecx*8 + 4]
+   1006735a test ecx, ecx
+   1006735c je 0x1006736a
+   1006735e shr eax, 0xc
+   10067361 cmp dword ptr [ecx + 4], eax
+   10067364 jne 0x1006736a
+   10067366 mov ebx, dword ptr [ecx]
+   10067368 jmp 0x1006736c
+   1006736a xor ebx, ebx
+   1006736c mov eax, dword ptr [edi]
+   1006736e mov edx, dword ptr [eax + 0x428]
+   10067374 mov ecx, edi
+   10067376 call edx
+   10067378 cmp eax, 4
+   1006737b jne 0x100673c6
+   1006737d mov eax, dword ptr [edi]
+   1006737f mov edx, dword ptr [eax + 0x42c]
+   10067385 push esi
+   10067386 mov ecx, edi
+   10067388 call edx
+   1006738a mov esi, eax
+   1006738c test esi, esi
+   1006738e je 0x100673ce
+   10067390 mov eax, dword ptr [esi]
+   10067392 mov edx, dword ptr [eax + 0x23c]
+   10067398 mov ecx, esi
+   1006739a call edx
+   1006739c test al, al
+   1006739e je 0x100673ce
+   100673a0 cmp esi, edi
+   100673a2 je 0x100673ce
+   100673a4 mov eax, dword ptr [esi]
+   100673a6 mov edx, dword ptr [eax + 0x428]
+   100673ac mov ecx, esi
+   100673ae call edx
+   100673b0 test eax, eax
+   100673b2 jne 0x100673ce
+   100673b4 mov eax, dword ptr [ebp + 8]
+   100673b7 push eax
+   100673b8 mov ecx, esi
+   100673ba call 0x10067330
+   100673bf pop esi
+   100673c0 pop edi
+   100673c1 pop ebx
+   100673c2 pop ebp
+   100673c3 ret 4

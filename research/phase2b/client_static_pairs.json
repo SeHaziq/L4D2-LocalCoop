@@ -1,0 +1,434 @@
+[
+ {
+  "loop": "0x100058a1",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x100058c1",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x100058e1",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005901",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005921",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005941",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005961",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005981",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005b89",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005be9",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005c49",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005ca9",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005d09",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005d69",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005dc9",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005e29",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10005ea0",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x10003b10",
+  "cls": null
+ },
+ {
+  "loop": "0x100cfd1f",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x100ce3c0",
+  "cls": null
+ },
+ {
+  "loop": "0x100ee5b4",
+  "static_init": false,
+  "base": "0x1075473c",
+  "elem_size": "0x38",
+  "ctor": null,
+  "cls": "CountdownTimer"
+ },
+ {
+  "loop": "0x10134008",
+  "static_init": false,
+  "base": "0x105480e0",
+  "elem_size": "0x58",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x1017e530",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x30",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ac059",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ac561",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101c5c9d",
+  "static_init": false,
+  "base": "0x107a4690",
+  "elem_size": "0x598",
+  "ctor": "0x101c5900",
+  "cls": null
+ },
+ {
+  "loop": "0x101d29c2",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ef889",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ef8d9",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ef929",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x101ef946",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x1015d4f0",
+  "cls": null
+ },
+ {
+  "loop": "0x10227244",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10227294",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x1025f7bd",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x1025f812",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x102861da",
+  "static_init": false,
+  "base": "0x107c5e78",
+  "elem_size": null,
+  "ctor": "0x103e0d40",
+  "cls": null
+ },
+ {
+  "loop": "0x102861ef",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x103e0d40",
+  "cls": null
+ },
+ {
+  "loop": "0x1028628a",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x103e0bf0",
+  "cls": null
+ },
+ {
+  "loop": "0x1028629f",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": "0x103e0bf0",
+  "cls": null
+ },
+ {
+  "loop": "0x102c79c6",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x102c7b00",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x1030bc1a",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10354907",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x10354a09",
+  "static_init": false,
+  "base": null,
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x103598a1",
+  "static_init": false,
+  "base": null,
+  "elem_size": "0x14",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x104fa077",
+  "static_init": true,
+  "base": "0x10724b54",
+  "elem_size": "0x1c",
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x104ffb8d",
+  "static_init": true,
+  "base": "0x10757740",
+  "elem_size": "0xa8",
+  "ctor": "0x10111190",
+  "cls": null
+ },
+ {
+  "loop": "0x10506f67",
+  "static_init": true,
+  "base": "0x107a2cec",
+  "elem_size": "0x50",
+  "ctor": null,
+  "cls": "CViewEffects"
+ },
+ {
+  "loop": "0x1050897d",
+  "static_init": true,
+  "base": "0x107a5f20",
+  "elem_size": "0x140",
+  "ctor": "0x10363bf0",
+  "cls": null
+ },
+ {
+  "loop": "0x10512d3d",
+  "static_init": true,
+  "base": "0x107c3240",
+  "elem_size": "0x148",
+  "ctor": "0x10273dd0",
+  "cls": "TerrorClientMode"
+ },
+ {
+  "loop": "0x1051dd59",
+  "static_init": true,
+  "base": "0x10724b84",
+  "elem_size": null,
+  "ctor": null,
+  "cls": null
+ },
+ {
+  "loop": "0x1051f85d",
+  "static_init": true,
+  "base": "0x10757890",
+  "elem_size": null,
+  "ctor": "0x10111390",
+  "cls": null
+ },
+ {
+  "loop": "0x10520e3f",
+  "static_init": true,
+  "base": "0x10781520",
+  "elem_size": null,
+  "ctor": "0x1015d4f0",
+  "cls": null
+ },
+ {
+  "loop": "0x10520e6f",
+  "static_init": true,
+  "base": "0x10781528",
+  "elem_size": null,
+  "ctor": "0x1015d4f0",
+  "cls": null
+ },
+ {
+  "loop": "0x10520e9f",
+  "static_init": true,
+  "base": "0x10781530",
+  "elem_size": null,
+  "ctor": "0x1015d4f0",
+  "cls": null
+ },
+ {
+  "loop": "0x10520ecf",
+  "static_init": true,
+  "base": "0x10781538",
+  "elem_size": null,
+  "ctor": "0x1015d4f0",
+  "cls": null
+ }
+]

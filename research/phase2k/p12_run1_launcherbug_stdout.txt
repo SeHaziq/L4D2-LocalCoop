@@ -1,0 +1,16 @@
+[   0.0] runtime DLL loaded at 0x71910000
+[   0.2] entry stop engine.dll: FAILED
+[   0.2] STOP: entry check failed for engine.dll
+entry_checks                   False
+session_completed              False
+two_local_players              False
+three_local_players            False
+no_stop                        False
+no_unlisted_fatal_exception    True
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p12); report research/phase2k/p12_run1.json
+testbed changes: ['CHANGED install/left4dead2/demoheader.tmp', 'CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 81 removed 1 changed 11']

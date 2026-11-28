@@ -1,0 +1,12 @@
+[      0 ms] l4d2_4p P1.x attach (pid 32304) SELFTEST BUILD
+[      0 ms] spec: 3 modules, 646 verify records, 792 writes, 92 trampolines, 84 stores, 956 fixups, 86 counters, stage P1.2, sha 896d37d314f2315b733a75d2bdb08660a8ce734f1ebc4dee34386750f32fda8b
+[      0 ms] stage P1.2 cap 3, side pages read/write mask 155
+[     16 ms] engine.dll base 69840000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     16 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[     32 ms] server.dll base 5e9e0000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     47 ms] server.dll PATCHED: 3 writes, 2 trampolines (00F30000, 64 B), 0 stores (0 B)
+[     63 ms] client.dll base 5e070000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     63 ms] client.dll PATCHED: 788 writes, 90 trampolines (01270000, 5648 B), 84 stores (15504 B)
+[     79 ms] SetActiveSplitScreenPlayerSlot: engine max now 1 (call 1)
+[     79 ms] TRIPWIRE SetActiveSplitScreenPlayerSlot(1) with max 1 (the engine would run it as slot 0) caller 008c1860 client rva 0
+[     79 ms] FATAL tripwire - terminating process (code dead4005)

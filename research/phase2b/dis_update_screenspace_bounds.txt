@@ -1,0 +1,240 @@
+  101b3450 push ebp
+  101b3451 mov ebp, esp
+  101b3453 sub esp, 0x14
+  101b3456 mov eax, dword ptr [ebp + 0x10]
+  101b3459 mov ecx, dword ptr [ebp + 0x18]
+  101b345c push ebx
+  101b345d mov ebx, dword ptr [ebp + 0xc]
+  101b3460 push esi
+  101b3461 xor esi, esi
+  101b3463 mov dword ptr [0x107a2074], eax
+  101b3468 xor eax, eax
+  101b346a push edi
+  101b346b mov edi, dword ptr [ebp + 0x14]
+  101b346e mov dword ptr [0x107a207c], ecx
+  101b3474 xor ecx, ecx
+  101b3476 mov dword ptr [0x107a2070], ebx
+  101b347c mov dword ptr [0x107a2078], edi
+  101b3482 mov dword ptr [ebp - 0x14], esi
+  101b3485 mov dword ptr [ebp - 0x10], eax
+  101b3488 mov dword ptr [ebp - 0xc], esi
+  101b348b mov dword ptr [ebp - 8], ecx
+  101b348e mov dword ptr [ebp - 4], esi
+  101b3491 mov dword ptr [ebp + 0xc], esi
+  101b3494 jmp 0x101b349c
+  101b3496 mov eax, dword ptr [ebp - 0x10]
+  101b3499 mov ecx, dword ptr [ebp - 8]
+  101b349c lea edx, [ecx + 1]
+  101b349f mov dword ptr [ebp + 0x14], ecx
+  101b34a2 cmp edx, eax
+  101b34a4 jle 0x101b34bb
+  101b34a6 mov ecx, dword ptr [ebp - 8]
+  101b34a9 sub ecx, eax
+  101b34ab inc ecx
+  101b34ac push ecx
+  101b34ad lea ecx, [ebp - 0x14]
+  101b34b0 call 0x10002830
+  101b34b5 mov esi, dword ptr [ebp - 0x14]
+  101b34b8 mov ecx, dword ptr [ebp + 0x14]
+  101b34bb mov eax, dword ptr [ebp - 8]
+  101b34be inc eax
+  101b34bf mov dword ptr [ebp - 8], eax
+  101b34c2 sub eax, ecx
+  101b34c4 dec eax
+  101b34c5 mov dword ptr [ebp - 4], esi
+  101b34c8 test eax, eax
+  101b34ca jle 0x101b34e7
+  101b34cc lea edx, [eax*4]
+  101b34d3 lea ecx, [esi + ecx*4]
+  101b34d6 push edx
+  101b34d7 push ecx
+  101b34d8 add ecx, 4
+  101b34db push ecx
+  101b34dc call 0x103d16e0
+  101b34e1 mov ecx, dword ptr [ebp + 0x14]
+  101b34e4 add esp, 0xc
+  101b34e7 lea ecx, [esi + ecx*4]
+  101b34ea test ecx, ecx
+  101b34ec je 0x101b34f3
+  101b34ee mov eax, dword ptr [ebp + 0xc]
+  101b34f1 mov dword ptr [ecx], eax
+  101b34f3 mov eax, dword ptr [ebp + 0xc]
+  101b34f6 inc eax
+  101b34f7 cmp eax, 2
+  101b34fa jge 0x101b3520
+  101b34fc lea esp, [esp]
+  101b3500 mov ecx, eax
+  101b3502 and ecx, 0x1f
+  101b3505 mov edx, 1
+  101b350a shl edx, cl
+  101b350c mov ecx, eax
+  101b350e sar ecx, 5
+  101b3511 test dword ptr [ecx*4 + 0x107a2184], edx
+  101b3518 jne 0x101b3523
+  101b351a inc eax
+  101b351b cmp eax, 2
+  101b351e jl 0x101b3500
+  101b3520 or eax, 0xffffffff
+  101b3523 mov dword ptr [ebp + 0xc], eax
+  101b3526 cmp eax, -1
+  101b3529 jne 0x101b3496
+  101b352f mov eax, dword ptr [ebp + 8]
+  101b3532 sub eax, 2
+  101b3535 je 0x101b3670
+  101b353b dec eax
+  101b353c je 0x101b35f6
+  101b3542 dec eax
+  101b3543 je 0x101b3567
+  101b3545 mov eax, dword ptr [esi]
+  101b3547 mov edx, dword ptr [ebp + 0x10]
+  101b354a mov ecx, dword ptr [ebp + 0x18]
+  101b354d lea eax, [eax + eax*4]
+  101b3550 lea eax, [eax*4 + 0x107a2020]
+  101b3557 mov dword ptr [eax], ebx
+  101b3559 mov dword ptr [eax + 4], edx
+  101b355c mov dword ptr [eax + 8], edi
+  101b355f mov dword ptr [eax + 0xc], ecx
+  101b3562 jmp 0x101b36e4
+  101b3567 mov eax, edi
+  101b3569 mov edi, dword ptr [ebp + 0x10]
+  101b356c cdq 
+  101b356d sub eax, edx
+  101b356f mov ecx, eax
+  101b3571 mov eax, dword ptr [ebp + 0x18]
+  101b3574 cdq 
+  101b3575 sub eax, edx
+  101b3577 mov edx, dword ptr [esi]
+  101b3579 lea edx, [edx + edx*4]
+  101b357c mov dword ptr [edx*4 + 0x107a2024], edi
+  101b3583 mov dword ptr [edx*4 + 0x107a2020], ebx
+  101b358a lea edx, [edx*4 + 0x107a2020]
+  101b3591 sar ecx, 1
+  101b3593 mov dword ptr [edx + 8], ecx
+  101b3596 sar eax, 1
+  101b3598 mov dword ptr [edx + 0xc], eax
+  101b359b mov edx, dword ptr [esi + 4]
+  101b359e lea edx, [edx + edx*4]
+  101b35a1 lea edx, [edx*4 + 0x107a2020]
+  101b35a8 mov dword ptr [edx + 8], ecx
+  101b35ab mov dword ptr [edx + 0xc], eax
+  101b35ae lea edi, [ebx + ecx]
+  101b35b1 mov dword ptr [edx], edi
+  101b35b3 mov dword ptr [ebp + 0x18], edi
+  101b35b6 mov edi, dword ptr [ebp + 0x10]
+  101b35b9 mov dword ptr [edx + 4], edi
+  101b35bc mov edx, dword ptr [esi + 8]
+  101b35bf lea edx, [edx + edx*4]
+  101b35c2 lea edx, [edx*4 + 0x107a2020]
+  101b35c9 mov dword ptr [edx], ebx
+  101b35cb mov ebx, dword ptr [ebp + 0x18]
+  101b35ce mov dword ptr [edx + 8], ecx
+  101b35d1 mov dword ptr [edx + 0xc], eax
+  101b35d4 add edi, eax
+  101b35d6 mov dword ptr [edx + 4], edi
+  101b35d9 mov edx, dword ptr [esi + 0xc]
+  101b35dc lea edx, [edx + edx*4]
+  101b35df lea edx, [edx*4 + 0x107a2020]
+  101b35e6 mov dword ptr [edx], ebx
+  101b35e8 mov dword ptr [edx + 4], edi
+  101b35eb mov dword ptr [edx + 8], ecx
+  101b35ee mov dword ptr [edx + 0xc], eax
+  101b35f1 jmp 0x101b36e4
+  101b35f6 mov eax, edi
+  101b35f8 cdq 
+  101b35f9 sub eax, edx
+  101b35fb mov ecx, eax
+  101b35fd mov eax, dword ptr [ebp + 0x18]
+  101b3600 cdq 
+  101b3601 sub eax, edx
+  101b3603 mov dword ptr [ebp + 0xc], edi
+  101b3606 mov edi, eax
+  101b3608 mov eax, dword ptr [esi]
+  101b360a lea edx, [eax + eax*4]
+  101b360d lea eax, [edx*4 + 0x107a2020]
+  101b3614 mov dword ptr [ebp + 0x18], eax
+  101b3617 mov eax, dword ptr [ebp + 0xc]
+  101b361a sar ecx, 1
+  101b361c sub eax, ecx
+  101b361e cdq 
+  101b361f sub eax, edx
+  101b3621 mov edx, eax
+  101b3623 mov eax, dword ptr [ebp + 0x18]
+  101b3626 mov dword ptr [eax + 8], ecx
+  101b3629 sar edx, 1
+  101b362b add edx, ebx
+  101b362d mov dword ptr [eax], edx
+  101b362f mov edx, dword ptr [ebp + 0x10]
+  101b3632 mov dword ptr [eax + 4], edx
+  101b3635 sar edi, 1
+  101b3637 mov dword ptr [eax + 0xc], edi
+  101b363a mov eax, dword ptr [esi + 4]
+  101b363d lea eax, [eax + eax*4]
+  101b3640 lea eax, [eax*4 + 0x107a2020]
+  101b3647 mov dword ptr [eax], ebx
+  101b3649 mov dword ptr [eax + 8], ecx
+  101b364c mov dword ptr [eax + 0xc], edi
+  101b364f add edx, edi
+  101b3651 mov dword ptr [eax + 4], edx
+  101b3654 mov eax, dword ptr [esi + 8]
+  101b3657 lea eax, [eax + eax*4]
+  101b365a lea eax, [eax*4 + 0x107a2020]
+  101b3661 add ebx, ecx
+  101b3663 mov dword ptr [eax], ebx
+  101b3665 mov dword ptr [eax + 4], edx
+  101b3668 mov dword ptr [eax + 8], ecx
+  101b366b mov dword ptr [eax + 0xc], edi
+  101b366e jmp 0x101b36e4
+  101b3670 mov ecx, dword ptr [esi]
+  101b3672 mov eax, dword ptr [0x107a20a4]
+  101b3677 cmp dword ptr [eax + 0x30], 0
+  101b367b lea ecx, [ecx + ecx*4]
+  101b367e lea ecx, [ecx*4 + 0x107a2020]
+  101b3685 mov dword ptr [ecx], ebx
+  101b3687 je 0x101b36b6
+  101b3689 mov eax, edi
+  101b368b mov edi, dword ptr [ebp + 0x18]
+  101b368e cdq 
+  101b368f sub eax, edx
+  101b3691 mov edx, dword ptr [ebp + 0x10]
+  101b3694 sar eax, 1
+  101b3696 mov dword ptr [ecx + 4], edx
+  101b3699 mov dword ptr [ecx + 8], eax
+  101b369c mov dword ptr [ecx + 0xc], edi
+  101b369f mov ecx, dword ptr [esi + 4]
+  101b36a2 lea ecx, [ecx + ecx*4]
+  101b36a5 lea ecx, [ecx*4 + 0x107a2020]
+  101b36ac add ebx, eax
+  101b36ae mov dword ptr [ecx + 8], eax
+  101b36b1 mov dword ptr [ecx + 0xc], edi
+  101b36b4 jmp 0x101b36df
+  101b36b6 mov eax, dword ptr [ebp + 0x18]
+  101b36b9 cdq 
+  101b36ba sub eax, edx
+  101b36bc mov edx, dword ptr [ebp + 0x10]
+  101b36bf mov dword ptr [ecx + 4], edx
+  101b36c2 sar eax, 1
+  101b36c4 mov dword ptr [ecx + 8], edi
+  101b36c7 mov dword ptr [ecx + 0xc], eax
+  101b36ca mov ecx, dword ptr [esi + 4]
+  101b36cd lea ecx, [ecx + ecx*4]
+  101b36d0 lea ecx, [ecx*4 + 0x107a2020]
+  101b36d7 add edx, eax
+  101b36d9 mov dword ptr [ecx + 8], edi
+  101b36dc mov dword ptr [ecx + 0xc], eax
+  101b36df mov dword ptr [ecx + 4], edx
+  101b36e2 mov dword ptr [ecx], ebx
+  101b36e4 cmp dword ptr [ebp - 0xc], 0
+  101b36e8 jl 0x101b36fa
+  101b36ea mov ecx, dword ptr [0x105292b4]
+  101b36f0 mov ecx, dword ptr [ecx]
+  101b36f2 mov edx, dword ptr [ecx]
+  101b36f4 mov eax, dword ptr [edx + 0x14]
+  101b36f7 push esi
+  101b36f8 call eax
+  101b36fa pop edi
+  101b36fb pop esi
+  101b36fc pop ebx
+  101b36fd mov esp, ebp
+  101b36ff pop ebp
+  101b3700 ret 
+  101b3701 int3 

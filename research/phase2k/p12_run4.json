@@ -1,0 +1,1501 @@
+{
+ "started": "2026-11-26 21:36:44",
+ "mode": "p12",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x718f0000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.2,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.4,
+   "entry stop server.dll: OK"
+  ],
+  [
+   11.9,
+   "netcon on 172.19.192.1"
+  ],
+  [
+   35.3,
+   "1 player on c1m1_hotel"
+  ],
+  [
+   96.6,
+   "counter 40 = 4 (cap-2 expected)"
+  ],
+  [
+   96.6,
+   "counter 50 = 4 (cap-2 expected)"
+  ],
+  [
+   96.6,
+   "counter 73 = 1 (cap-2 expected)"
+  ],
+  [
+   107.7,
+   "2 local players"
+  ],
+  [
+   200.8,
+   "counter 40 = 9 (cap-2 expected)"
+  ],
+  [
+   200.8,
+   "counter 50 = 9 (cap-2 expected)"
+  ],
+  [
+   200.8,
+   "counter 73 = 2 (cap-2 expected)"
+  ],
+  [
+   210.2,
+   "3 local players"
+  ],
+  [
+   210.8,
+   "counter 8 = 200 (cap-2 expected)"
+  ],
+  [
+   210.8,
+   "counter 64 = 200 (cap-2 expected)"
+  ],
+  [
+   210.8,
+   "counter 65 = 200 (cap-2 expected)"
+  ],
+  [
+   210.8,
+   "counter 70 = 200 (cap-2 expected)"
+  ],
+  [
+   210.8,
+   "counter 74 = 200 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 0 = 908 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 1 = 1 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 3 = 300 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 4 = 1 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 5 = 76 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 6 = 39 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 7 = 150 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 8 = 3545 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 9 = 302 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 10 = 302 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 11 = 302 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 30 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 32 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 33 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 35 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 36 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 37 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 39 = 7 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 40 = 311 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 45 = 2103 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 46 = 1207 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 50 = 1215 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 53 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 56 = 902 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 59 = 602 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 60 = 300 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 61 = 1 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 64 = 537 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 65 = 537 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 69 = 39 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 70 = 537 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 71 = 1 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 72 = 301 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 74 = 537 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 75 = 302 (cap-2 expected)"
+  ],
+  [
+   212.8,
+   "counter 79 = 302 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 0 = 2481 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 3 = 825 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 5 = 196 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 6 = 99 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 7 = 734 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 8 = 9312 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 9 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 10 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 11 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 30 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 32 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 33 = 825 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 35 = 825 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 36 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 37 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 40 = 836 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 45 = 5771 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 46 = 3303 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 50 = 3312 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 53 = 825 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 56 = 2475 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 59 = 1650 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 60 = 825 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 64 = 1061 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 65 = 1061 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 69 = 99 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 70 = 1061 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 72 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 74 = 1061 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 75 = 826 (cap-2 expected)"
+  ],
+  [
+   214.8,
+   "counter 79 = 826 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 0 = 4041 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 3 = 1345 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 5 = 316 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 6 = 159 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 7 = 1314 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 8 = 15032 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 9 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 10 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 11 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 30 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 32 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 33 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 35 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 36 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 37 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 40 = 1356 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 45 = 9418 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 46 = 5383 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 50 = 5392 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 53 = 1345 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 56 = 4035 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 59 = 2690 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 60 = 1345 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 64 = 1581 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 65 = 1581 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 69 = 159 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 70 = 1581 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 72 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 74 = 1581 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 75 = 1346 (cap-2 expected)"
+  ],
+  [
+   216.8,
+   "counter 79 = 1346 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 0 = 5601 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 3 = 1865 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 5 = 438 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 6 = 220 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 7 = 1895 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 8 = 20752 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 9 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 10 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 11 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 30 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 32 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 33 = 1865 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 35 = 1865 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 36 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 37 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 40 = 1876 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 45 = 13051 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 46 = 7463 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 50 = 7472 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 53 = 1865 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 56 = 5595 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 59 = 3730 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 60 = 1865 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 64 = 2101 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 65 = 2101 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 69 = 220 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 70 = 2101 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 72 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 74 = 2101 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 75 = 1866 (cap-2 expected)"
+  ],
+  [
+   218.8,
+   "counter 79 = 1866 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 0 = 7155 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 3 = 2383 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 5 = 558 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 6 = 280 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 7 = 2473 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 8 = 26450 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 9 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 10 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 11 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 30 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 32 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 33 = 2383 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 35 = 2383 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 36 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 37 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 40 = 2394 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 45 = 16677 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 46 = 9535 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 50 = 9544 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 53 = 2383 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 56 = 7149 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 59 = 4766 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 60 = 2383 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 64 = 2619 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 65 = 2619 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 69 = 280 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 70 = 2619 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 72 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 74 = 2619 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 75 = 2384 (cap-2 expected)"
+  ],
+  [
+   220.8,
+   "counter 79 = 2384 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 0 = 8686 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 3 = 2893 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 5 = 678 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 6 = 340 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 7 = 3044 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 8 = 32061 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 9 = 2895 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 10 = 2895 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 11 = 2895 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 30 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 32 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 33 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 35 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 36 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 37 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 40 = 2904 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 45 = 20254 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 46 = 11579 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 50 = 11585 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 53 = 2893 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 56 = 8680 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 59 = 5787 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 60 = 2893 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 64 = 3130 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 65 = 3130 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 69 = 340 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 70 = 3130 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 72 = 2894 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 74 = 3130 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 75 = 2895 (cap-2 expected)"
+  ],
+  [
+   222.8,
+   "counter 79 = 2895 (cap-2 expected)"
+  ],
+  [
+   223.9,
+   "STOP: first-chance exception access violation at client.dll+0x2581a6"
+  ],
+  [
+   232.7,
+   "scenario failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+  ]
+ ],
+ "exceptions": [
+  {
+   "code": "0xc0000005",
+   "first_chance": true,
+   "addr": "0x5a5581a6",
+   "module": "client.dll",
+   "rva": "0x2581a6",
+   "t": 223.9,
+   "access": "0x4"
+  }
+ ],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "c0b880f9ab40168e2be7d6573dff8acbb0be5c1b4341c3aa407ef95cc52a898b",
+ "spec_sha256": "bcda21fcab99b81ee14538ac20f540892ec0ea6da0f45e648615953d014f9d98",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.04,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.17,
+   true
+  ],
+  [
+   "client.dll",
+   2.07,
+   true
+  ],
+  [
+   "server.dll",
+   2.26,
+   true
+  ]
+ ],
+ "set_active_slot": {
+  "calls": 6881877,
+  "negative": 0,
+  "first_ms": 2547,
+  "max_changes": [
+   [
+    2547,
+    1
+   ],
+   [
+    2938,
+    3
+   ]
+  ]
+ },
+ "heap": {
+  "checks": 22,
+  "bad": 0
+ },
+ "m6_alloc": {
+  "players": 13,
+  "witch": 0
+ },
+ "counters": {
+  "0": 8686,
+  "1": 1,
+  "3": 2893,
+  "4": 1,
+  "5": 678,
+  "6": 340,
+  "7": 3044,
+  "8": 32061,
+  "9": 2895,
+  "10": 2895,
+  "11": 2895,
+  "30": 2894,
+  "32": 2894,
+  "33": 2894,
+  "35": 2894,
+  "36": 2894,
+  "37": 2894,
+  "39": 7,
+  "40": 2904,
+  "45": 20254,
+  "46": 11579,
+  "50": 11585,
+  "53": 2893,
+  "56": 8680,
+  "59": 5787,
+  "60": 2893,
+  "61": 1,
+  "64": 3130,
+  "65": 3130,
+  "69": 340,
+  "70": 3130,
+  "71": 1,
+  "72": 2894,
+  "73": 2,
+  "74": 3130,
+  "75": 2895,
+  "79": 2895
+ },
+ "scenario": {
+  "host": "172.19.192.1",
+  "sv_lan": [],
+  "1p": {
+   "humans": 1,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 0, 0, 0 )",
+    "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 32 35 spawning 30000 loopback",
+    "#end"
+   ]
+  },
+  "connect_tries": [
+   {
+    "target": "localhost",
+    "reply": [
+     "Dropped Player1 from server (Disconnect by user.)",
+     "Sending UDP connect to public IP 127.0.0.1:27015",
+     "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+     "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+     "RememberIPAddressForLobby: lobby 0 from address loopback",
+     "CSteam3Client::InitiateConnection: loopback",
+     "Processing Split Screen connection packet.",
+     "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+     "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+     "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+     "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+     "",
+     "Left 4 Dead 2",
+     "Map: c1m1_hotel",
+     "Players: 2 (0 bots) / 4 humans",
+     "Build: 10097",
+     "Server Number: 1",
+     "",
+     "CAsyncWavDataCache:  105 .wavs total 0 bytes, 0.00 % of capacity",
+     "Duplicate sequence 3 in sheet file"
+    ]
+   }
+  ],
+  "connect_target": "localhost",
+  "2p": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 518, 5631, 2911 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:07 33 2 spawning 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+    "#end"
+   ]
+  },
+  "3p_reply": [
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+   "Dropped unnamed from server (leaving splitscreen)",
+   "Dropped Player1 from server (Disconnect by user.)",
+   "Sending UDP connect to public IP 127.0.0.1:27015",
+   "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+   "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+   "RememberIPAddressForLobby: lobby 0 from address loopback",
+   "CSteam3Client::InitiateConnection: loopback",
+   "S3: Client connected with invalid ticket: UserID: e",
+   "Processing Split Screen connection packet.",
+   "Processing Split Screen connection packet.",
+   "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+   "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+   "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!"
+  ],
+  "3p": {
+   "humans": 3,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+    "players : 3 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "# 14 1 \"Player1\" STEAM_1:0:0 00:07 33 2 spawning 30000 loopback",
+    "# 15 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+    "# 16 3 \"(1)unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+    "#end"
+   ]
+  },
+  "failed": "ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+ },
+ "positions": [
+  {
+   "label": "before changelevel",
+   "t": 210.2,
+   "cmd": "getpos",
+   "reply": [
+    "Receiving uncompressed update from server",
+    "Achievements disabled: Steam not running.",
+    "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+    "setpos 518.000671 5631.930176 2911.722900;setang -0.000222 154.994965 0.002544"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 212.6,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 585.856995 5597.709961 2910.000000;setang -0.000106 165.717438 -0.000104"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 215.1,
+   "cmd": "cmd3 getpos",
+   "reply": [
+    "setpos 518.000366 5631.930176 2911.722900;setang 0.000000 154.995117 0.000000"
+   ]
+  },
+  {
+   "label": "after hold",
+   "cmd": "getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd2 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd3 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  }
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5ec30000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0xf60000",
+    "spec_sha": "896d37d314f2315b733a75d2bdb08660a8ce734f1ebc4dee34386750f32fda8b"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.22,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a300000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0xf60000",
+    "spec_sha": "896d37d314f2315b733a75d2bdb08660a8ce734f1ebc4dee34386750f32fda8b"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.24,
+   "check_s": 0.1
+  },
+  "server.dll": {
+   "base": "0x59970000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0xf60000",
+    "spec_sha": "896d37d314f2315b733a75d2bdb08660a8ce734f1ebc4dee34386750f32fda8b"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.42,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "first-chance exception access violation at client.dll+0x2581a6",
+ "duration_s": 224.0,
+ "console_log": [
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.834924ms",
+  "Initializing Director's script",
+  "Couldn't find any entities named fire13_timer, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_clip, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_smoke, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_fog_volume, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire14_timer, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_clip, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_smoke, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_fog_volume, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire15_timer, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_clip, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_smoke, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_fog_volume, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire16_timer, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_clip, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_smoke, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_fog_volume, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named sound, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire03-sound, which point_template fire03-template is specifying.",
+  "Couldn't find any entities named fire04-sound, which point_template fire04-template is specifying.",
+  "Couldn't find any entities named fire10-sound, which point_template fire10-template is specifying.",
+  "Couldn't find any entities named fire27-sound, which point_template fire27-template is specifying.",
+  "Couldn't find any entities named fire28-sound, which point_template fire28-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_02-sound, which point_template fire_ballroom_02-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_01-sound, which point_template fire_ballroom_01-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_03-sound, which point_template fire_ballroom_03-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_04-sound, which point_template fire_ballroom_04-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_05-sound, which point_template fire_ballroom_05-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_06-sound, which point_template fire_ballroom_06-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-particles, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point1, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point3, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point5, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point6, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-hurt, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-sound, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_08-sound, which point_template fire_ballroom_08-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_09-sound, which point_template fire_ballroom_09-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_10-sound, which point_template fire_ballroom_10-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_11-sound, which point_template fire_ballroom_11-template is specifying.",
+  "Couldn't find any entities named inferno02-sound, which point_template inferno02-template is specifying.",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "Commentary: Loading commentary data from maps/c1m1_hotel_commentary.txt. ",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.030542ms",
+  "Initializing Director's script",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel",
+  "players : 0 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#end",
+  "Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)",
+  "Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)",
+  "VSCRIPT: Running anv_mapfixes.nut",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "   VAC secure mode disabled.",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 0, 0, 0 )",
+  "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 32 35 spawning 30000 loopback",
+  "#end",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 1 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.",
+  "Anniversary Demo Mode: Run \"script_execute z_developer_showupdate\" >> \"script ShowUpdate()\".",
+  "NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)",
+  "Initiating Reserved Wanderers",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "Processing Split Screen connection packet.",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 2 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  105 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 518, 5631, 2911 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:07 33 2 spawning 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "unnamed is now idle.",
+  "STEAMAUTH: Client Player1 received failure code 1",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Dropped unnamed from server (leaving splitscreen)",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "S3: Client connected with invalid ticket: UserID: e",
+  "Processing Split Screen connection packet.",
+  "Processing Split Screen connection packet.",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 3 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  186 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+  "players : 3 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "# 14 1 \"Player1\" STEAM_1:0:0 00:07 33 2 spawning 30000 loopback",
+  "# 15 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "# 16 3 \"(1)unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "setpos 518.000671 5631.930176 2911.722900;setang -0.000222 154.994965 0.002544",
+  "setpos 585.856995 5597.709961 2910.000000;setang -0.000106 165.717438 -0.000104",
+  "setpos 518.000366 5631.930176 2911.722900;setang 0.000000 154.995117 0.000000"
+ ],
+ "runtime_log": [
+  "[   1422 ms] notify loaded: unicode.dll at 689E0000",
+  "[   1438 ms] notify loaded: napinsp.dll at 71170000",
+  "[   1438 ms] notify loaded: DSPARSE.dll at 71B80000",
+  "[   1438 ms] notify loaded: DNSAPI.dll at 71B90000",
+  "[   1438 ms] notify loaded: winrnr.dll at 71150000",
+  "[   1453 ms] notify loaded: wshbth.dll at 71130000",
+  "[   1453 ms] notify loaded: fwpuclnt.dll at 714F0000",
+  "[   1453 ms] notify loaded: rasadhlp.dll at 71890000",
+  "[   1453 ms] notify loaded: MSCTF.dll at 76110000",
+  "[   1469 ms] notify loaded: textinputframework.dll at 5B5B0000",
+  "[   1484 ms] notify loaded: wintypes.dll at 6A610000",
+  "[   1484 ms] notify loaded: CoreUIComponents.dll at 5B310000",
+  "[   1516 ms] notify loaded: Oleacc.dll at 5B2B0000",
+  "[   1516 ms] notify loaded: resourcepolicyclient.dll at 689C0000",
+  "[   1688 ms] notify loaded: nvspcap.dll at 5B170000",
+  "[   1719 ms] notify loaded: ntmarta.dll at 71F00000",
+  "[   1797 ms] notify loaded: gpapi.dll at 71A10000",
+  "[   1859 ms] notify loaded: nvppe.dll at 5B030000",
+  "[   1953 ms] notify loaded: MMDevApi.dll at 5AFA0000",
+  "[   1969 ms] notify loaded: AUDIOSES.DLL at 5AE20000",
+  "[   1969 ms] notify loaded: Windows.UI.dll at 5AD00000",
+  "[   2016 ms] notify loaded: matchmaking.dll at 5AC70000",
+  "[   2031 ms] notify loaded: client.dll at 5A300000",
+  "[   2047 ms] client.dll base 5a300000 via notify: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9",
+  "[   2047 ms] client.dll PATCHED: 788 writes, 90 trampolines (22050000, 5648 B), 84 stores (15504 B)",
+  "[   2219 ms] notify loaded: server.dll at 59970000",
+  "[   2234 ms] server.dll base 59970000 via notify: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0",
+  "[   2234 ms] server.dll PATCHED: 3 writes, 2 trampolines (22160000, 64 B), 0 stores (0 B)",
+  "[   2391 ms] notify loaded: soundemittersystem.dll at 59940000",
+  "[   2391 ms] notify loaded: scenefilecache.dll at 689C0000",
+  "[   2547 ms] SetActiveSplitScreenPlayerSlot: engine max now 1 (call 1)",
+  "[   2938 ms] SetActiveSplitScreenPlayerSlot: engine max now 3 (call 7)",
+  "[   2953 ms] notify loaded: gameui.dll at 596D0000",
+  "[   5188 ms] notify loaded: mss32.dll at 26C40000",
+  "[   5188 ms] notify loaded: vaudio_miles.dll at 5F7A0000",
+  "[   5188 ms] notify loaded: mssmp3.asi at 26CC0000",
+  "[   5188 ms] notify loaded: mssdolby.flt at 26CE0000",
+  "[   5188 ms] notify loaded: mssds3d.flt at 26CF0000",
+  "[   5188 ms] notify loaded: mssdsp.flt at 26D00000",
+  "[   5188 ms] notify loaded: msseax.flt at 21DF0000",
+  "[   5203 ms] notify loaded: msssrs.flt at 21E00000",
+  "[   5203 ms] notify loaded: msdmo.dll at 694E0000",
+  "[   5203 ms] notify loaded: ResampleDmo.DLL at 59570000",
+  "[   5203 ms] notify loaded: winmmbase.dll at 59620000",
+  "[   5203 ms] notify loaded: dsound.dll at 59650000",
+  "[   5234 ms] notify loaded: resourcepolicyclient.dll at 5F520000",
+  "[   5266 ms] notify loaded: avrt.dll at 69060000",
+  "[   7031 ms] notify loaded: serverbrowser.dll at 59470000",
+  "[  29750 ms] notify loaded: DXGI.dll at 72BB0000",
+  "[  29859 ms] notify loaded: dhcpcsvc6.DLL at 71D00000",
+  "[  29953 ms] notify loaded: Wlanapi.dll at 593F0000",
+  "[  29953 ms] notify loaded: MobileNetworking.dll at 593D0000",
+  "[  30813 ms] notify loaded: WINNSI.DLL at 73200000",
+  "[  39531 ms] notify loaded: wdmaud.drv at 59380000",
+  "[  39531 ms] notify loaded: wdmaud2.drv at 59350000",
+  "[  39563 ms] notify loaded: msacm32.drv at 59340000",
+  "[  39578 ms] notify loaded: midimap.dll at 59330000",
+  "[  39625 ms] notify loaded: vaudio_speex.dll at 59300000",
+  "[ 107422 ms] notify loaded: vaudio_speex.dll at 59300000",
+  "[ 210203 ms] notify loaded: vaudio_speex.dll at 59300000"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 0 changed 12"
+  ]
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "three_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": false,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-26 21:45:40"
+}

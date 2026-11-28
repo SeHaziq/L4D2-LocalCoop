@@ -1,0 +1,4 @@
+--- attached pid 6772 at Fri Nov 20 01:29:22 2026
+01:29:33 tid=14356 1st-chance ACCESS_VIOLATION at client.dll+0x13418b read of 0x0 bytes=8b1056518bc8d91c248b426cffd084c0
+--- process exited at Fri Nov 20 01:29:34 2026
+--- detached

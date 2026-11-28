@@ -1,0 +1,14 @@
+# L4D2 build fingerprint (captured 2026-11-20)
+// NetworkVersion is the version in the wire protcol between client<->server,
+// its not used for matchmaking, PatchVersion is used for that to ensure
+NetworkVersion=2.1.0.0
+PatchVersion=2.2.4.3
+c1007187e05ed681173b1c44c043980edf72dfcb2183ad90ec8e6d874d1b14e3  ts=1729294129  left4dead2.exe
+8a6d468059394bf4cfce32f11dcba12ef45de88da1373084d5a2916d0bf7ba86  ts=1782845142  bin/engine.dll
+f8a6284832659402ed2a627de9064b273cc529eec983616e32c31e002e2f85a3  ts=1782845009  bin/inputsystem.dll
+321ec9b5865582330af61e81eb347da31cc213cc6c95b80d6d98170b8a5fbb40  ts=1782845066  bin/gameui.dll
+09fd324cd977d5d4e2a216ee831c07ff8b882efd024137c27de4155fbdfcf0ba  ts=1782844863  bin/materialsystem.dll
+0db402cc58f86aa4318d5cdb59c8f081a77374448e5d0214a3618910568c3aa6  ts=1782844938  bin/shaderapidx9.dll
+c0a8e1e88f7312db11bcfd4b0ec574d224a34b2d9a615d6088b28335eeb4af1f  ts=1782845135  left4dead2/bin/client.dll
+a93ec916a8f26fbea85688c321d2ba8dd346d435fab09a0b926dd950c2e1ea12  ts=1782845011  left4dead2/bin/server.dll
+b405c7a2b786775e1940eccebcd6756335ceb20b583b43a05df7a457f9fe0e61  ts=1782845006  left4dead2/bin/matchmaking.dll

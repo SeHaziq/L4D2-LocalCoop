@@ -1,0 +1,292 @@
+{
+ "started": "2026-11-26 18:25:12",
+ "mode": "p11",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x71910000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.1,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.2,
+   "entry stop server.dll: OK"
+  ],
+  [
+   3.4,
+   "STOP: first-chance exception access violation at client.dll+0x3e8a56"
+  ],
+  [
+   15.4,
+   "scenario failed: TimeoutError: netcon not reachable"
+  ]
+ ],
+ "exceptions": [
+  {
+   "code": "0xc0000005",
+   "first_chance": true,
+   "addr": "0x5a708a56",
+   "module": "client.dll",
+   "rva": "0x3e8a56",
+   "t": 3.4,
+   "access": "0x0"
+  }
+ ],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "7c08fdd3693ab65e428329d42612a423df9acf2fbdb0e89084012b275e08c523",
+ "spec_sha256": "5ab0babf355fe4042a8d6ff231b1ac0f1d417c73c8afd657180a1829f7bfaa09",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.02,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.13,
+   true
+  ],
+  [
+   "client.dll",
+   1.87,
+   true
+  ],
+  [
+   "server.dll",
+   2.07,
+   true
+  ]
+ ],
+ "scenario": {
+  "failed": "TimeoutError: netcon not reachable"
+ },
+ "set_active_slot": {
+  "calls": 0,
+  "negative": 0
+ },
+ "counters": {},
+ "entries": {
+  "engine.dll": {
+   "base": "0x5ec30000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 11,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0x2740000",
+    "spec_sha": "317062128dfd82641ec324474a973af61c366054a7040517aab62230fad61c46"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.19,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a320000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 11,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0x2740000",
+    "spec_sha": "317062128dfd82641ec324474a973af61c366054a7040517aab62230fad61c46"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.06,
+   "check_s": 0.2
+  },
+  "server.dll": {
+   "base": "0x59990000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 11,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0x2740000",
+    "spec_sha": "317062128dfd82641ec324474a973af61c366054a7040517aab62230fad61c46"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.22,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "first-chance exception access violation at client.dll+0x3e8a56",
+ "duration_s": 3.4,
+ "console_log": [
+  "Parent cvar in server.dll not allowed (spit_scaling_min_scale)",
+  "Game supporting (2) split screen players",
+  "maxplayers set to 18",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Couldn't find custom font file 'resource/marlett.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'",
+  "Steam config directory: D:\\L4D2-4P-testbed\\Left 4 Dead 2\\left4dead2.exe\\platform\\config"
+ ],
+ "runtime_log": [
+  "[   1000 ms] notify loaded: DINPUT.DLL at 0D980000",
+  "[   1016 ms] notify loaded: HID.DLL at 718D0000",
+  "[   1156 ms] notify loaded: stdshader_dbg.dll at 69070000",
+  "[   1156 ms] notify loaded: stdshader_dx9.dll at 5CF80000",
+  "[   1172 ms] notify loaded: USP10.dll at 68C80000",
+  "[   1172 ms] notify loaded: WINSPOOL.DRV at 5BA50000",
+  "[   1172 ms] notify loaded: COMDLG32.dll at 15D90000",
+  "[   1172 ms] notify loaded: WINHTTP.dll at 72D50000",
+  "[   1172 ms] notify loaded: USERENV.dll at 73180000",
+  "[   1172 ms] notify loaded: srvcli.dll at 71F80000",
+  "[   1172 ms] notify loaded: netutils.dll at 72CD0000",
+  "[   1172 ms] notify loaded: iertutil.dll at 71FB0000",
+  "[   1188 ms] notify loaded: urlmon.dll at 729B0000",
+  "[   1188 ms] notify loaded: dhcpcsvc.DLL at 71CA0000",
+  "[   1203 ms] notify loaded: MSIMG32.dll at 71580000",
+  "[   1203 ms] notify loaded: libcef.dll at 5BAE0000",
+  "[   1203 ms] notify loaded: chromehtml.dll at 5CE80000",
+  "[   1203 ms] notify loaded: icudt.dll at 160A0000",
+  "[   1203 ms] notify loaded: GLU32.dll at 5B8E0000",
+  "[   1219 ms] notify loaded: opengl32.dll at 5B960000",
+  "[   1234 ms] notify loaded: NSI.dll at 77200000",
+  "[   1234 ms] notify loaded: nlansp_c.dll at 71CD0000",
+  "[   1250 ms] notify loaded: clbcatq.dll at 76EF0000",
+  "[   1250 ms] notify loaded: wbemcomn.dll at 5B860000",
+  "[   1250 ms] notify loaded: wbemprox.dll at 68C60000",
+  "[   1266 ms] notify loaded: wbemsvc.dll at 68C40000",
+  "[   1266 ms] notify loaded: fastprox.dll at 5B780000",
+  "[   1281 ms] notify loaded: amsi.dll at 68C20000",
+  "[   1281 ms] notify loaded: profapi.dll at 71D20000",
+  "[   1281 ms] notify loaded: MpOav.dll at 5B6F0000",
+  "[   1484 ms] notify loaded: unicode.dll at 689E0000",
+  "[   1484 ms] notify loaded: napinsp.dll at 71170000",
+  "[   1484 ms] notify loaded: DSPARSE.dll at 71B80000",
+  "[   1500 ms] notify loaded: DNSAPI.dll at 71B90000",
+  "[   1500 ms] notify loaded: winrnr.dll at 71150000",
+  "[   1500 ms] notify loaded: wshbth.dll at 71130000",
+  "[   1500 ms] notify loaded: fwpuclnt.dll at 714F0000",
+  "[   1516 ms] notify loaded: rasadhlp.dll at 71890000",
+  "[   1516 ms] notify loaded: MSCTF.dll at 76110000",
+  "[   1516 ms] notify loaded: textinputframework.dll at 5B4E0000",
+  "[   1531 ms] notify loaded: wintypes.dll at 6A610000",
+  "[   1531 ms] notify loaded: CoreUIComponents.dll at 5B240000",
+  "[   1547 ms] notify loaded: resourcepolicyclient.dll at 689C0000",
+  "[   1594 ms] notify loaded: nvspcap.dll at 5B100000",
+  "[   1609 ms] notify loaded: ntmarta.dll at 71F00000",
+  "[   1672 ms] notify loaded: gpapi.dll at 71A10000",
+  "[   1734 ms] notify loaded: nvppe.dll at 5AFC0000",
+  "[   1797 ms] notify loaded: MMDevApi.dll at 5B660000",
+  "[   1813 ms] notify loaded: AUDIOSES.DLL at 5AE40000",
+  "[   1813 ms] notify loaded: Windows.UI.dll at 5AD20000",
+  "[   1828 ms] notify loaded: matchmaking.dll at 5AC90000",
+  "[   1844 ms] notify loaded: client.dll at 5A320000",
+  "[   1859 ms] client.dll base 5a320000 via notify: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9",
+  "[   1859 ms] client.dll PATCHED: 691 writes, 84 trampolines (22180000, 5344 B), 84 stores (15504 B)",
+  "[   2047 ms] notify loaded: server.dll at 59990000",
+  "[   2063 ms] server.dll base 59990000 via notify: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0",
+  "[   2063 ms] server.dll PATCHED: 2 writes, 2 trampolines (22290000, 64 B), 0 stores (0 B)",
+  "[   2203 ms] notify loaded: soundemittersystem.dll at 5B630000",
+  "[   2203 ms] notify loaded: scenefilecache.dll at 689C0000",
+  "[   2531 ms] notify loaded: gameui.dll at 59720000"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 0 changed 12"
+  ]
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": false,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-26 18:27:16"
+}

@@ -1,0 +1,430 @@
+### client.dll arch=x86 ts=1782845135 size=8305664
+  0052e800 splitscreenplayer
+  0052e8d0 userid
+  0052f3fc ACT_SECONDARY_VM_LOWERED_TO_IDLE
+  0052f420 ACT_SECONDARY_VM_IDLE_LOWERED
+  0052f440 ACT_SECONDARY_VM_IDLE_TO_LOWERED
+  0052f464 ACT_SECONDARY_VM_DRYFIRE
+  0052f480 ACT_SECONDARY_VM_RELOAD
+  0052f4bc ACT_SECONDARY_VM_PRIMARYATTACK
+  0052f4dc ACT_SECONDARY_VM_PULLBACK
+  0052f4f8 ACT_SECONDARY_VM_IDLE
+  0052f510 ACT_SECONDARY_VM_HOLSTER
+  0052f52c ACT_SECONDARY_VM_DRAW
+  0052fac0 ACT_MP_GESTURE_VC_NODNO_SECONDARY
+  0052fae4 ACT_MP_GESTURE_VC_NODYES_SECONDARY
+  0052fb08 ACT_MP_GESTURE_VC_THUMBSUP_SECONDARY
+  0052fb30 ACT_MP_GESTURE_VC_FISTPUMP_SECONDARY
+  0052fb58 ACT_MP_GESTURE_VC_FINGERPOINT_SECONDARY
+  0052fb80 ACT_MP_GESTURE_VC_HANDMOUTH_SECONDARY
+  00530270 ACT_MP_SECONDARY_GRENADE2_ATTACK
+  00530294 ACT_MP_SECONDARY_GRENADE2_IDLE
+  005302b4 ACT_MP_SECONDARY_GRENADE2_DRAW
+  005302d4 ACT_MP_SECONDARY_GRENADE1_ATTACK
+  005302f8 ACT_MP_SECONDARY_GRENADE1_IDLE
+  00530318 ACT_MP_SECONDARY_GRENADE1_DRAW
+  005305b4 ACT_MP_GESTURE_FLINCH_SECONDARY
+  00530644 ACT_MP_ATTACK_CROUCH_ITEM2_SECONDARY
+  00530688 ACT_MP_ATTACK_STAND_ITEM2_SECONDARY
+  005307f0 ACT_MP_ATTACK_CROUCH_ITEM1_SECONDARY
+  00530834 ACT_MP_ATTACK_STAND_ITEM1_SECONDARY
+  00530a2c ACT_MP_ATTACK_CROUCH_MELEE_SECONDARY
+  00530a70 ACT_MP_ATTACK_STAND_MELEE_SECONDARY
+  00530ba0 ACT_MP_ATTACK_AIRWALK_GRENADE_SECONDARY
+  00530bc8 ACT_MP_ATTACK_SWIM_GRENADE_SECONDARY
+  00530bf0 ACT_MP_ATTACK_CROUCH_GRENADE_SECONDARY
+  00530c18 ACT_MP_ATTACK_STAND_GRENADE_SECONDARY
+  00530c40 ACT_MP_RELOAD_AIRWALK_SECONDARY_END
+  00530c64 ACT_MP_RELOAD_AIRWALK_SECONDARY_LOOP
+  00530c8c ACT_MP_RELOAD_AIRWALK_SECONDARY
+  00530cac ACT_MP_RELOAD_SWIM_SECONDARY_END
+  00530cd0 ACT_MP_RELOAD_SWIM_SECONDARY_LOOP
+  00530cf4 ACT_MP_RELOAD_SWIM_SECONDARY
+  00530d14 ACT_MP_RELOAD_CROUCH_SECONDARY_END
+  00530d38 ACT_MP_RELOAD_CROUCH_SECONDARY_LOOP
+  00530d5c ACT_MP_RELOAD_CROUCH_SECONDARY
+  00530d7c ACT_MP_RELOAD_STAND_SECONDARY_END
+  00530da0 ACT_MP_RELOAD_STAND_SECONDARY_LOOP
+  00530dc4 ACT_MP_RELOAD_STAND_SECONDARY
+  00530de4 ACT_MP_ATTACK_AIRWALK_SECONDARY
+  00530e04 ACT_MP_ATTACK_SWIM_SECONDARY
+  00530e24 ACT_MP_ATTACK_CROUCH_SECONDARY
+  00530e44 ACT_MP_ATTACK_STAND_SECONDARY
+  00530e64 ACT_MP_SWIM_SECONDARY
+  00530e7c ACT_MP_JUMP_LAND_SECONDARY
+  00530e98 ACT_MP_JUMP_FLOAT_SECONDARY
+  00530eb4 ACT_MP_JUMP_START_SECONDARY
+  00530ed0 ACT_MP_JUMP_SECONDARY
+  00530ee8 ACT_MP_CROUCHWALK_SECONDARY
+  00530f04 ACT_MP_AIRWALK_SECONDARY
+  00530f20 ACT_MP_WALK_SECONDARY
+  00530f38 ACT_MP_RUN_SECONDARY
+  00530f50 ACT_MP_CROUCH_SECONDARY
+  00530f68 ACT_MP_STAND_SECONDARY
+  00533e94 ACT_SHOOT_SECONDARY_IDLE_GUITAR
+  00533eb4 ACT_SHOOT_SECONDARY_GUITAR
+  005340cc ACT_SHOOT_SECONDARY_IDLE_FRYINGPAN
+  005340f0 ACT_SHOOT_SECONDARY_FRYINGPAN
+  00534350 ACT_SHOOT_SECONDARY_IDLE_BAT
+  00534370 ACT_SHOOT_SECONDARY_BAT
+  00534528 ACT_SHOOT_SECONDARY_IDLE_AXE
+  00534548 ACT_SHOOT_SECONDARY_AXE
+  00538f24 ACT_GAUSS_SPINCYCLE
+  00538f38 ACT_GAUSS_SPINUP
+  00539340 ACT_READINESS_PISTOL_STIMULATED_TO_RELAXED
+  0053936c ACT_READINESS_PISTOL_AGITATED_TO_STIMULATED
+  00539398 ACT_READINESS_PISTOL_RELAXED_TO_STIMULATED_WALK
+  005393c8 ACT_READINESS_PISTOL_RELAXED_TO_STIMULATED
+  005393f4 ACT_READINESS_STIMULATED_TO_RELAXED
+  00539418 ACT_READINESS_AGITATED_TO_STIMULATED
+  00539440 ACT_READINESS_RELAXED_TO_STIMULATED_WALK
+  0053946c ACT_READINESS_RELAXED_TO_STIMULATED
+  0053cc94 ERROR: Weapon (%s) using undefined secondary ammo type (%s)
+  0053e610 sv_suppress_viewpunch
+  0054578d ![%s]->Weapon_GetSlot([%d] 
+  00546590 success_limit
+  00546920 SUPPRESS_REST
+  005470cc m_skybox3d.fog.colorSecondary
+  0054c5b4 m_fog.colorSecondaryLerpTo
+  0054c624 m_fog.colorSecondary
+  00557588 UpdatePlayerName with bogus slot %d
+  0055c264 suppress_on_restore
+  0055c5c8 cl_ss_origin
+  00564560 CClientShadowMgr::UpdateSplitscreenLocalPlayerShadowSkip
+  0056a58c impact_glass_cheap
+  0056a73c impact_grass_cheap
+  0056b437 ?ElevatorPushPlayer2
+  0056bd4c IsSplitScreen
+  005748dc in_forceuser
+  0057491c ss_mimic
+  0057495c ss_teleport
+  00574968 Teleport other splitscreen player to my location.
+  005750e0 Windows mouse acceleration (0 to disable, 1 to enable [Windows 2000: enable initial threshold], 2 to enable secondary threshold [Windows 2000 only]).
+  005751b4 Windows mouse acceleration secondary threshold (4x movement).
+  005779d0 Gesture Slot %d(%s): NOT ACTIVE!
+  005779f4 Gesture Slot %d(%s): %s %s(%s, %s, C:%f W:%f R:%f)
+  00577b08 CMultiPlayerAnimState::AddToGestureSlot - unknown activity %d ( player %s, activity %s )
+  00586568 debugfov: splitscreen type %d
+  00586588 splitscreen_config.txt
+  005865a0 splitscreen
+  005865f4 debugfov: CSplitScreenLetterBox::Init
+  00586658 debugfov: using non-splitscreen defaults: m_bValid: %s m_nSplitScreenPlayers: %d
+  005866b0 debugfov: CSplitScreenLetterBox::GetSettings: SPLITSCREEN_NONWIDESCREEN_HORIZONTAL_SPLIT
+  00586710 debugfov: CSplitScreenLetterBox::GetSettings: SPLITSCREEN_WIDESCREEN_HORIZONTAL_SPLIT
+  00586768 debugfov: CSplitScreenLetterBox::GetSettings: SPLITSCREEN_WIDESCREEN_VERTICAL_SPLIT
+  005867c0 debugfov: CSplitScreenLetterBox::GetSettings: ERROR
+  0058689c ss_verticalsplit
+  005868b0 Two player split screen uses vertical split (do not set this directly, use ss_splitmode instead).
+  00586914 ss_splitmode
+  00589478 ss_debug_draw_player
+  0058aa08 dev/engine_post_splitscreen
+  0058b2f0 mat_postprocess_x
+  0058b304 mat_postprocess_y
+  0058b318 mat_postprocess_enable
+  0058bf18 VGui_IsSplitScreen
+  0058ced8 secondary_ammo
+  0058e264 if_split_screen_bottom
+  0058e27c if_split_screen_top
+  0058e290 if_split_screen_horizontal
+  0058e2ac if_split_screen_right
+  0058e2c4 if_split_screen_left
+  0058e2dc if_split_screen_vertical
+  0058e2f8 if_split_screen_active
+  00593304 r_RainAllowInSplitScreen
+  00593320 Allows rain in splitscreen
+  005992c4 fx_glass_velocity_cap
+  0059d054 Secondary
+  005a3a78 EjectBrass_9mm
+  005a3aa0 EjectBrass_12Gauge
+  005a3acc EjectBrass_57
+  005a3af4 EjectBrass_556
+  005a3b1c EjectBrass_762Nato
+  005a3b48 EjectBrass_338Mag
+  005b5ac0 Client-side fov control that is global for all splitscreen players on this machine.  This gets overriden via splitscreen_config.txt for splitscreen.
+  005bc278 %s_ss%d
+  005bc4ac Sets the base field-of-view for non-splitscreen.
+  005c02e4 m_secondaryWeaponID
+  005c03a0 m_userID
+  005c36a0 tongue_miss_delay
+  005c760c #L4D_progress_open_upgrade_pack_explosive
+  005c7650 #L4D_progress_open_upgrade_pack_incendiary
+  005c7690 #L4D_progress_defibrillator
+  005c76ac #L4D_progress_defibrillator_target
+  005c76e4 #L4D_progress_using_cola_bottles_alt1
+  005c771c #L4D_progress_using_gas_can
+  005c7744 #L4D_progress_giving_ammo_to_self
+  005c7768 #L4D_progress_giving_ammo
+  005c7784 #L4D_progress_giving_ammo_target
+  005c77a8 #L4D_progress_being_given_ammo
+  005c77d8 #L4D_progress_heal
+  005c77ec #L4D_progress_heal_friend
+  005c7808 #L4D_progress_healing_target
+  005c7828 #L4D_progress_being_healed
+  005c7844 #L4D_progress_healing_player
+  005c7864 #L4D_progress_reviving_player
+  005c7884 #L4D_progress_being_revived
+  005c78a0 #L4D_progress_being_helped_up
+  005c78d0 #L4D_progress_reviving_friend
+  005c78f0 #L4D_progress_helping_friend_up
+  005cab38 InstructorTitle_ss
+  005cb098 m_hCaptionFont_ss
+  005cb0c8 m_hButtonFont_ss
+  005cb110 InstructorButtonsSteamController_ss
+  005cb134 m_hButtonFontSC_ss
+  005cd788 SplitscreenPlayer2
+  005cd79c SplitscreenPlayer1
+  005cf650 How did you add a non-existant HUD Element (slot %d flags %x)?!?
+  005d23d0 hud_targetid_pz_ss_view_cone
+  005d23f8 View cone for seeing player names as a PZ in splitscreen
+  005d7670 m_humanSpectatorUserID
+  005e15b0 #L4D_Zombie_UI_Press_Fire_To_Play
+  005efed4 claw_swing_miss_interval
+  00607a6c tank_swing_miss_interval
+  006e1d84 .?AVCResourcePrecacher@EjectBrass_9mmPrecache@@
+  006e1dbc .?AVCResourcePrecacher@EjectBrass_12GaugePrecache@@
+  006e1df8 .?AVCResourcePrecacher@EjectBrass_57Precache@@
+  006e1e30 .?AVCResourcePrecacher@EjectBrass_556Precache@@
+  006e1e68 .?AVCResourcePrecacher@EjectBrass_762NatoPrecache@@
+  006e1ea4 .?AVCResourcePrecacher@EjectBrass_338MagPrecache@@
+### server.dll arch=x86 ts=1782845011 size=9130288
+  005c5864 ACT_SECONDARY_VM_LOWERED_TO_IDLE
+  005c5888 ACT_SECONDARY_VM_IDLE_LOWERED
+  005c58a8 ACT_SECONDARY_VM_IDLE_TO_LOWERED
+  005c58cc ACT_SECONDARY_VM_DRYFIRE
+  005c58e8 ACT_SECONDARY_VM_RELOAD
+  005c5924 ACT_SECONDARY_VM_PRIMARYATTACK
+  005c5944 ACT_SECONDARY_VM_PULLBACK
+  005c5960 ACT_SECONDARY_VM_IDLE
+  005c5978 ACT_SECONDARY_VM_HOLSTER
+  005c5994 ACT_SECONDARY_VM_DRAW
+  005c5f28 ACT_MP_GESTURE_VC_NODNO_SECONDARY
+  005c5f4c ACT_MP_GESTURE_VC_NODYES_SECONDARY
+  005c5f70 ACT_MP_GESTURE_VC_THUMBSUP_SECONDARY
+  005c5f98 ACT_MP_GESTURE_VC_FISTPUMP_SECONDARY
+  005c5fc0 ACT_MP_GESTURE_VC_FINGERPOINT_SECONDARY
+  005c5fe8 ACT_MP_GESTURE_VC_HANDMOUTH_SECONDARY
+  005c66d8 ACT_MP_SECONDARY_GRENADE2_ATTACK
+  005c66fc ACT_MP_SECONDARY_GRENADE2_IDLE
+  005c671c ACT_MP_SECONDARY_GRENADE2_DRAW
+  005c673c ACT_MP_SECONDARY_GRENADE1_ATTACK
+  005c6760 ACT_MP_SECONDARY_GRENADE1_IDLE
+  005c6780 ACT_MP_SECONDARY_GRENADE1_DRAW
+  005c6a1c ACT_MP_GESTURE_FLINCH_SECONDARY
+  005c6aac ACT_MP_ATTACK_CROUCH_ITEM2_SECONDARY
+  005c6af0 ACT_MP_ATTACK_STAND_ITEM2_SECONDARY
+  005c6c58 ACT_MP_ATTACK_CROUCH_ITEM1_SECONDARY
+  005c6c9c ACT_MP_ATTACK_STAND_ITEM1_SECONDARY
+  005c6e94 ACT_MP_ATTACK_CROUCH_MELEE_SECONDARY
+  005c6ed8 ACT_MP_ATTACK_STAND_MELEE_SECONDARY
+  005c7008 ACT_MP_ATTACK_AIRWALK_GRENADE_SECONDARY
+  005c7030 ACT_MP_ATTACK_SWIM_GRENADE_SECONDARY
+  005c7058 ACT_MP_ATTACK_CROUCH_GRENADE_SECONDARY
+  005c7080 ACT_MP_ATTACK_STAND_GRENADE_SECONDARY
+  005c70a8 ACT_MP_RELOAD_AIRWALK_SECONDARY_END
+  005c70cc ACT_MP_RELOAD_AIRWALK_SECONDARY_LOOP
+  005c70f4 ACT_MP_RELOAD_AIRWALK_SECONDARY
+  005c7114 ACT_MP_RELOAD_SWIM_SECONDARY_END
+  005c7138 ACT_MP_RELOAD_SWIM_SECONDARY_LOOP
+  005c715c ACT_MP_RELOAD_SWIM_SECONDARY
+  005c717c ACT_MP_RELOAD_CROUCH_SECONDARY_END
+  005c71a0 ACT_MP_RELOAD_CROUCH_SECONDARY_LOOP
+  005c71c4 ACT_MP_RELOAD_CROUCH_SECONDARY
+  005c71e4 ACT_MP_RELOAD_STAND_SECONDARY_END
+  005c7208 ACT_MP_RELOAD_STAND_SECONDARY_LOOP
+  005c722c ACT_MP_RELOAD_STAND_SECONDARY
+  005c724c ACT_MP_ATTACK_AIRWALK_SECONDARY
+  005c726c ACT_MP_ATTACK_SWIM_SECONDARY
+  005c728c ACT_MP_ATTACK_CROUCH_SECONDARY
+  005c72ac ACT_MP_ATTACK_STAND_SECONDARY
+  005c72cc ACT_MP_SWIM_SECONDARY
+  005c72e4 ACT_MP_JUMP_LAND_SECONDARY
+  005c7300 ACT_MP_JUMP_FLOAT_SECONDARY
+  005c731c ACT_MP_JUMP_START_SECONDARY
+  005c7338 ACT_MP_JUMP_SECONDARY
+  005c7350 ACT_MP_CROUCHWALK_SECONDARY
+  005c736c ACT_MP_AIRWALK_SECONDARY
+  005c7388 ACT_MP_WALK_SECONDARY
+  005c73a0 ACT_MP_RUN_SECONDARY
+  005c73b8 ACT_MP_CROUCH_SECONDARY
+  005c73d0 ACT_MP_STAND_SECONDARY
+  005ca2fc ACT_SHOOT_SECONDARY_IDLE_GUITAR
+  005ca31c ACT_SHOOT_SECONDARY_GUITAR
+  005ca534 ACT_SHOOT_SECONDARY_IDLE_FRYINGPAN
+  005ca558 ACT_SHOOT_SECONDARY_FRYINGPAN
+  005ca7b8 ACT_SHOOT_SECONDARY_IDLE_BAT
+  005ca7d8 ACT_SHOOT_SECONDARY_BAT
+  005ca990 ACT_SHOOT_SECONDARY_IDLE_AXE
+  005ca9b0 ACT_SHOOT_SECONDARY_AXE
+  005cf38c ACT_GAUSS_SPINCYCLE
+  005cf3a0 ACT_GAUSS_SPINUP
+  005cf7a8 ACT_READINESS_PISTOL_STIMULATED_TO_RELAXED
+  005cf7d4 ACT_READINESS_PISTOL_AGITATED_TO_STIMULATED
+  005cf800 ACT_READINESS_PISTOL_RELAXED_TO_STIMULATED_WALK
+  005cf830 ACT_READINESS_PISTOL_RELAXED_TO_STIMULATED
+  005cf85c ACT_READINESS_STIMULATED_TO_RELAXED
+  005cf880 ACT_READINESS_AGITATED_TO_STIMULATED
+  005cf8a8 ACT_READINESS_RELAXED_TO_STIMULATED_WALK
+  005cf8d4 ACT_READINESS_RELAXED_TO_STIMULATED
+  005d7c08 ERROR: Weapon (%s) using undefined secondary ammo type (%s)
+  005df81c sv_suppress_viewpunch
+  005e4fe0 cfg/cpu_level_360_ss.ekv
+  005e50ac cfg/cpu_level_%d_pc_ss.ekv
+  005e5c5c userid
+  005f5b5c hint_suppress_rest
+  005fc720 CEventLog::PrintPlayerEvent: Failed to find player (userid: %i, event: %s)
+  005fff60 filter_activator_mass_greater
+  006022d0 m_fog.colorSecondaryLerpTo
+  00602358 m_fog.colorSecondary
+  0060282c InputSetColorSecondary
+  00602844 SetColorSecondary
+  006028d8 InputSetColorSecondaryLerpTo
+  006028f8 SetColorSecondaryLerpTo
+  0060509c models/brokenglass_piece.mdl
+  0060cd97 ?ElevatorPushPlayer2
+  0060d8f8 secondary
+  0060e25c Userid changed, clearing stats file
+  00618c3c info_mass_center
+  0061cff8 Gesture Slot %d(%s): NOT ACTIVE!
+  0061d01c Gesture Slot %d(%s): %s %s(%s, %s, C:%f W:%f R:%f)
+  0061d180 CMultiPlayerAnimState::AddToGestureSlot - unknown activity %d ( player %s, activity %s )
+  0062bed4 Usage: mp_disable_autokick <userid>
+  0062d8cc Prevents a userid from being auto-kicked
+  0062e428 m_skybox3d.fog.colorSecondary
+  0062e760 colorSecondary
+  0062e79c colorSecondaryLerpTo
+  00632768 postprocess_controller
+  0063dd50 %s(%s) found an entity that wasn't a logic_choreographed_scene or logic_scene_list_manager in slot %d, named %s
+  0063f7ec m_skyboxData.fog.colorSecondary
+  0064b7d4 IGNORED, no across_transition flag & no globalname
+  006553f4 SS_REVERSE
+  00655400 SS_TURBO
+  0065540c SS_GEAR_4_RESUME
+  00655420 SS_GEAR_3_RESUME
+  00655434 SS_GEAR_2_RESUME
+  00655448 SS_GEAR_1_RESUME
+  0065545c SS_GEAR_0_RESUME
+  00655470 SS_SLOWDOWN_HIGHSPEED
+  00655488 SS_SLOWDOWN
+  00655494 SS_GEAR_4
+  006554a0 SS_GEAR_3
+  006554ac SS_GEAR_2
+  006554b8 SS_GEAR_1
+  006554c4 SS_GEAR_0
+  006554d0 SS_IDLE
+  006554d8 SS_START_IDLE
+  006554e8 SS_START_WATER
+  006554f8 SS_SHUTDOWN_WATER
+  0065550c SS_SHUTDOWN
+  00655518 SS_NONE
+  0065722c slot%d
+  0065a204 Script_GetPlayerFromUserID
+  0065a220 GetPlayerFromUserID
+  0065c658 secondary_ammo
+  00667370 [TAKEOVER]: %s is spectated by an invalid userid - clearing spectator id.
+  006688b0   Slot #%d: Currently active.
+  006688d0   Slot #%d: %d seconds remaining for respawn.
+  00668900   Slot #%d: Slot available.
+  0066b620 director_tank_bypass_max_flow_travel
+  0066bc0c director_ingress_range
+  00670e14 GAUNTLET_BOSS_INCOMING
+  00670f14 FINALE_GAUNTLET_BOSS_INCOMING
+  00671d48 [INTROS] Adding %s to fully connected userid's. New count: %d
+  006729b4 allow_boss_mix
+  00672a00 versus_boss_spawning
+  00672c10 versus_boss_debug
+  00672e68 versus_boss_flow_min
+  00672eb8 versus_boss_flow_max
+  00672f08 versus_boss_flow_min_intro
+  00672f84 versus_boss_flow_max_intro
+  00672ffc versus_boss_flow_min_finale
+  00673074 versus_boss_flow_max_finale
+  006730ec versus_boss_padding_min
+  0067313c versus_boss_padding_max
+  00673154 versus_boss_buffer
+  006734a4 versus_boss_flow_test
+  00685b40 music_dynamic_solosuccess_decay
+  00685b60 music_dynamic_solosuccess_increment
+  00685b84 music_dynamic_solosuccess_damagemin
+  006865ac userID
+  006866a4 restoreSecondaryWeaponName
+  006866d0 lastSecondaryWeaponId
+  00686df8 Kick a transitioning player by userID
+  00689e1c game_scavenge_progress_display
+  00689ee8 Error: You used slot %d more than once in your HUD Table (key %s)
+  0068e1c8 z_push_mass_max
+  00692bf0 DMG_BLAMELESS_FRIENDLY_FIRE
+  00697ba8 ScriptGetPlayerUserId
+  00697bc0 GetPlayerUserId
+  00697bd0 Get the player's userID.
+  00699f88 survivor_incap_hopeless_decay_rate
+  0069b8ac action_progress_reset_interval
+  0069e088 Secondary
+  0069ebc4 callvote %s <userID>
+  0069efff ?m_secondaryWeaponID
+  0069f0b0 m_userID
+  0069f688 UserID %d (%s) has gone away - removing transition record
+  006a29a4 z_fallen_kill_suppress_time
+  006a5bb8 tongue_miss_delay
+  006a6cb4 tongue_los_forgiveness_time
+  006a6d18 tongue_no_progress_choke_early_delay
+  006a6dd8 tongue_no_progress_choke_early_ambush_delay
+  006a6eb8 tongue_no_progress_choke_time
+  006a6f44 tongue_no_progress_damage_interval
+  006a6fb0 tongue_no_progress_break_interval
+  006a7020 tongue_no_progress_tolerance
+  006ab78c FogSecondaryColor
+  006af258 m_humanSpectatorUserID
+  006b1040 sb_follow_stress_factor
+  006b11ec sb_toughness_buffer
+  006bd37c claw_swing_miss_interval
+  006d459c tank_swing_miss_interval
+  006d98e0 z_debug_path_stress_test
+  006e0a48 z_boss_crouch
+  006e5c20 hunteruserid
+  006e78f8 jockeyuserid
+  006f3de0 nav_compress_id
+### matchmaking.dll arch=x86 ts=1782845006 size=484656
+  0004f580 OnEngineSplitscreenClientAdded
+### gameui.dll arch=x86 ts=1782845066 size=2325296
+  0015f408 SecondaryProgressLabel
+  001606e4 SetLastActiveUserId: %d -> %d
+  00163278 dlc_bypass_ownership_check
+  00166d10 host_writeconfig_ss %d
+  00167684 DrpSplitScreenDirection
+  00167728 #L4D360UI_SplitScreenDirection_Vertical
+  00167750 #L4D360UI_SplitScreenDirection_Horizontal
+  0016777c ss_splitmode
+  0016778c #L4D360UI_SplitScreenDirection_Default
+  00167808 host_writeconfig_video_ss %d
+  001693b4 exec joy_preset_1.cfg
+  00169540 joy_preset_4.cfg
+  00169554 joy_preset_3.cfg
+  00169568 joy_preset_2.cfg
+  0016957c joy_preset_1.cfg
+  0016d938 #L4D_progress_workshop_download
+  0016ee60 #L4D360UI_FoundGames_GameCountInProgress_1
+  0016eea8 #L4D360UI_Mode_offline_SS
+  0016eec4 #L4D360UI_Access_Public
+  0016eedc #L4D360UI_Access_Friends
+  0016ef00 #L4D360UI_Access_Invite
+  00170f4c GameAccess_friends
+  0017113c Lobby: failed to add/update player %llx, slot count = %d
+  00171308 GameAccess_
+  001713a8 Lobby: Session slots: %d
+  001713f4 GameAccess_%s
+  00171674 #L4D360UI_Access_%s
+  00172648 #L4D360UI_Lobby_Access_Changed_%s
+  00176e24 #L4D360UI_MainMenu_SplitscreenChangeConfMsg
+  00176ef4 DisableSplitscreen
+  00176f08 EnableSplitscreen
+  00178e14 DisableSplitscreen_NoConfirm
+  00179140 Disabling splitscreen from main menu...
+  0017916c #L4D360UI_MainMenu_SplitscreenDisableConfMsg
+  0017919c #L4D360UI_MainMenu_SplitscreenDisableConf
+  001791c8 Enabling splitscreen from main menu...
+  0017d5ac PlaySplitscreen
+  001819f4 in_forceuser
+  00183a54 Secondary Color Slider
+  00183a6c #GameUI_SecondaryColor
+### materialsystem.dll arch=x86 ts=1782844863 size=1105200
+### vguimatsurface.dll arch=x86 ts=1782844836 size=1311536

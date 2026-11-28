@@ -1,0 +1,34 @@
+[   0.0] runtime DLL loaded at 0x718f0000
+[   0.2] entry stop engine.dll: OK
+[   2.1] entry stop client.dll: OK
+[   2.2] entry stop server.dll: OK
+[  12.2] netcon on 172.19.192.1
+[  35.7] 1 player on c1m1_hotel
+[  98.4] counter 40 = 4 (cap-2 expected)
+[  98.4] counter 50 = 4 (cap-2 expected)
+[  98.4] counter 73 = 1 (cap-2 expected)
+[ 108.0] 2 local players
+[ 200.5] counter 40 = 9 (cap-2 expected)
+[ 200.5] counter 50 = 9 (cap-2 expected)
+[ 200.5] counter 73 = 2 (cap-2 expected)
+[ 210.5] counter 8 = 71 (cap-2 expected)
+[ 210.5] counter 64 = 71 (cap-2 expected)
+[ 210.5] counter 65 = 71 (cap-2 expected)
+[ 210.5] counter 70 = 71 (cap-2 expected)
+[ 210.5] counter 74 = 71 (cap-2 expected)
+[ 210.6] 3 local players
+[ 211.7] STOP: first-chance exception access violation at client.dll+0x1342a3
+[ 224.0] scenario failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+entry_checks                   True
+session_completed              False
+two_local_players              False
+three_local_players            False
+no_stop                        False
+no_unlisted_fatal_exception    False
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p12); report research/phase2k/p12_run3.json
+testbed changes: ['CHANGED install/left4dead2/demoheader.tmp', 'CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 81 removed 0 changed 12']

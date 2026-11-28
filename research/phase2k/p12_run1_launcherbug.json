@@ -1,0 +1,142 @@
+{
+ "started": "2026-11-26 20:23:41",
+ "mode": "p12",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x71910000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: FAILED"
+  ],
+  [
+   0.2,
+   "STOP: entry check failed for engine.dll"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "dll_sha256": "c0b880f9ab40168e2be7d6573dff8acbb0be5c1b4341c3aa407ef95cc52a898b",
+ "spec_sha256": "685fb335cf960acd97d647cb52fc6342389b650eb2ca82e0e5864940a59ce69d",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.02,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.14,
+   true
+  ]
+ ],
+ "entries": {
+  "engine.dll": {
+   "error": "Traceback (most recent call last):\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\p11_launcher.py\", line 406, in run\n    r, ok = self.entry_check(name, base)\n            ~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\p11_launcher.py\", line 140, in entry_check\n    probs = C.check([w for w in self.W if w['mod'] == name], {i: t for i, t in self.T.items() if t['mod'] == name},\n                    self.S, self.M, {name: (base, img)}, self.js, False, log=lambda s: None, stage='P1.2' if self.mode == 'p12' else 'P1.1')\n  File \"C:\\Users\\User\\Desktop\\Project\\L4D2-Split Screen\\tools\\check_p11_selftest.py\", line 235, in check\n    jsym['STORE:' + x_['lo']] = M['S'][k_][0]\n                                ~~~~~~^^^^\nKeyError: 0\n",
+   "seconds": 0.2,
+   "check_s": 0.0
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "entry check failed for engine.dll",
+ "duration_s": 0.2,
+ "console_log": null,
+ "runtime_log": [
+  "[      0 ms] l4d2_4p P1.x attach (pid 30316)",
+  "[      0 ms] spec: 3 modules, 646 verify records, 786 writes, 89 trampolines, 84 stores, 942 fixups, 86 counters, stage P1.2, sha acc60f2e9fa3dd2cb22a763d1b3c674cd3c8761d0de71085628c44236e425f16",
+  "[     16 ms] stage P1.2 cap 3, side pages read/write mask 155",
+  "[     16 ms] notify loaded: SHELL32.dll at 763D0000",
+  "[     16 ms] notify loaded: msvcrt.dll at 75670000",
+  "[     16 ms] notify loaded: sechost.dll at 762C0000",
+  "[     31 ms] notify loaded: RPCRT4.dll at 77210000",
+  "[     31 ms] notify loaded: ADVAPI32.dll at 75DE0000",
+  "[     31 ms] notify loaded: combase.dll at 75E70000",
+  "[     31 ms] notify loaded: ole32.dll at 75740000",
+  "[     31 ms] notify loaded: WS2_32.dll at 76D10000",
+  "[     31 ms] notify loaded: WSOCK32.dll at 71D50000",
+  "[     47 ms] notify loaded: steam_api.dll at 71590000",
+  "[     47 ms] notify loaded: WINMM.dll at 72E40000",
+  "[     47 ms] notify loaded: tier0.dll at 69F00000",
+  "[     47 ms] notify loaded: vstdlib.dll at 69E60000",
+  "[     47 ms] notify loaded: launcher.dll at 718E0000",
+  "[     47 ms] notify loaded: psapi.dll at 763C0000",
+  "[     94 ms] notify loaded: OLEAUT32.dll at 77120000",
+  "[     94 ms] notify loaded: CFGMGR32.dll at 71B30000",
+  "[     94 ms] notify loaded: GameOverlayRenderer.dll at 69CD0000",
+  "[    109 ms] notify loaded: filesystem_stdio.dll at 69C70000",
+  "[    109 ms] notify loaded: kernel.appcore.dll at 71EE0000",
+  "[    109 ms] notify loaded: bcryptPrimitives.dll at 770A0000",
+  "[    109 ms] notify loaded: uxtheme.dll at 71950000",
+  "[    125 ms] notify loaded: WININET.dll at 71190000",
+  "[    125 ms] notify loaded: IPHLPAPI.DLL at 72CE0000",
+  "[    125 ms] notify loaded: engine.dll at 5EC30000",
+  "[    141 ms] engine.dll base 5ec30000 via notify: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0",
+  "[    141 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)"
+ ],
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-11-26b: added 0 removed 0 changed 0"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/config/html/index",
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 11"
+  ]
+ },
+ "criteria": {
+  "entry_checks": false,
+  "session_completed": false,
+  "two_local_players": false,
+  "three_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-11-26 20:25:48"
+}

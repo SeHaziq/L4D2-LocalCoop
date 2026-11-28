@@ -1,0 +1,754 @@
+// l4d2_4p.dll - Left 4 Dead 2 four-player split-screen runtime.  Stage P1.1: apply the cap-2 patch set.
+//
+// Loaded into left4dead2.exe (testbed copy, -insecure) before client.dll/server.dll. It registers an ntdll DLL-load
+// notification. When engine.dll / server.dll / client.dll are mapped (relocated, before their DllMain):
+//   1. VERIFY gate (P1.0 logic, spec tools/export_verify_spec.py records): PE identity, .text hash with relocations
+//      undone, every expected immediate / redirected reference / end pointer.
+//   2. PATCH (spec tools/export_patch_spec.py records): only if the gate passed for that module AND every expected
+//      byte of every write for that module matches. All or nothing per module; nothing is ever written to a module that
+//      failed. If the second module fails after the first was patched, the process is terminated (no half-patched game).
+//      Order: new storage (M1/M2) -> trampolines (written RW, then made RX) -> site writes.
+// Tripwires: SetActiveSplitScreenPlayerSlot(slot >= max) terminates (0xDEAD4005, engine vtable hook, see below);
+// the side arena is PAGE_NOACCESS except the spec's SIDEPAGE pages (none in P1.1; the slot-2 pages in P1.2);
+// a 10 s thread runs HeapValidate on every process heap (0xDEAD4006) (no cap-2 path reaches it, docs/phase2i-patchspec.md 3.3);
+// a vectored handler logs and terminates on `ud2` inside a trampoline or an access violation in the side arena.
+// Counters (CTR_BASE) live in the exported status block, read by the launcher.
+// Every modification is listed in docs/phase2k-p11-build.md.
+//
+// Environment: L4D2_4P_SPEC (spec path, required), L4D2_4P_LOG (log path, required).
+// Refuses unless the process is left4dead2.exe with -insecure. The offline self-test is a SEPARATE build
+// (-DL4D2_4P_SELFTEST_BUILD -> build/l4d2_4p_selftest.dll, status.selftest_build = 1); the launcher refuses that build.
+// Build: i686-w64-mingw32-clang++ -O2 -static -shared -o l4d2_4p.dll l4d2_4p.cpp
+#include <windows.h>
+#include <stdint.h>
+#include <string.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <stdarg.h>
+#include <stddef.h>
+
+#ifdef L4D2_4P_SELFTEST_BUILD
+#define SELFTEST_BUILD 1
+#else
+#define SELFTEST_BUILD 0
+#endif
+
+// ---------------------------------------------------------------- exported status (read by the launcher)
+enum { NCTR = 96 };
+struct ModStatus {
+    char name[16];
+    uint32_t seen, base, when_ms, via_notify;  // via_notify: 1 = load notification, 2 = already loaded at attach
+    uint32_t ident_ok, text_ok, imm_ok, imm_bad, ref_ok, ref_bad, end_ok, end_bad;
+};
+struct Status {                                  // v2 = v1 + fields appended after mod[3]
+    uint32_t magic, version, active, refused_reason, spec_lines, errors;
+    ModStatus mod[3];
+    uint32_t stage, selftest_build, side_arena, patched_mask, writes_done, tramps_placed, stores_placed;
+    uint32_t trap_code, trap_eip, trap_addr, trap_regs[8];   // eax ecx edx ebx esp ebp esi edi
+    uint32_t ctr_n;
+    uint8_t ctr_expect[NCTR];                    // 1 = counter may be non-zero at cap 2 (docs/phase2i-patchspec.md 3.3)
+    uint32_t ctr[NCTR];                          // CTR_BASE
+    char spec_sha[68];
+    // v3: active-slot tripwire (CSplitScreen::SetActiveSplitScreenPlayerSlot, docs/phase2l-p11-hud-regression.md)
+    uint32_t slot_hooked, slot_calls, slot_neg_calls, slot_trap_slot, slot_trap_max, slot_trap_caller;
+    // v4 (P1.2): stage cap, engine max history, periodic HeapValidate
+    uint32_t cap, slot_first_ms, slot_max_last, slot_max_changes, slot_max_change_ms[4], slot_max_change_val[4];
+    uint32_t heap_checks, heap_bad, heap_bad_handle, side_rw_pages;
+    uint32_t m6_players, m6_witch, m6_bad_size;                 // M6 allocation probe (P1.2)
+    // M8 helper activity: calls, split player found for slot 2, eye added (PVS / origin) for slot 2
+    uint32_t sv_calls, sv_found2, sv_added2, v345_calls, v345_found2, v345_added2;
+    uint32_t slot_pairs;                                        // distinct (caller, slot) pairs seen by the tripwire
+};
+extern "C" __declspec(dllexport) volatile Status g_l4d2_4p_status = {0x50344c34 /* '4L4P' */, 4};
+// Offsets read by tools/p11_launcher.py (STATUS_OFF there).
+static_assert(offsetof(Status, stage) == 216 && offsetof(Status, trap_code) == 244 && offsetof(Status, ctr_n) == 288 &&
+              offsetof(Status, ctr_expect) == 292 && offsetof(Status, ctr) == 388 && offsetof(Status, spec_sha) == 772 &&
+              offsetof(Status, slot_hooked) == 840 && offsetof(Status, cap) == 864 &&
+              offsetof(Status, heap_checks) == 912 && offsetof(Status, m6_players) == 928 &&
+              offsetof(Status, sv_calls) == 940 && sizeof(Status) == 968, "status layout");
+
+// ---------------------------------------------------------------- logging
+static HANDLE g_log = INVALID_HANDLE_VALUE;
+static DWORD g_t0;
+static void logf(const char *fmt, ...) {
+    if (g_log == INVALID_HANDLE_VALUE) return;
+    char buf[1024];
+    int n = snprintf(buf, sizeof buf, "[%7lu ms] ", (unsigned long)(GetTickCount() - g_t0));
+    va_list ap; va_start(ap, fmt);
+    n += vsnprintf(buf + n, sizeof buf - n, fmt, ap);
+    va_end(ap);
+    if (n > (int)sizeof buf - 2) n = sizeof buf - 2;
+    buf[n++] = '\n';
+    DWORD w; WriteFile(g_log, buf, n, &w, nullptr); FlushFileBuffers(g_log);
+}
+
+static void die(uint32_t code, const char *why) {
+    logf("FATAL %s - terminating process (code %08x)", why, code);
+    TerminateProcess(GetCurrentProcess(), code);
+}
+
+// ---------------------------------------------------------------- spec
+enum { R_IMM, R_REF, R_END };
+struct Rec { uint8_t kind, mod; uint16_t len; uint32_t rva, target; uint32_t bytes_off; };
+struct ModSpec { char name[16]; uint32_t pref, size, stamp, entry, text_rva, text_size; uint64_t text_hash; };
+enum { S_CB, S_SB, S_SA, S_CT, S_T, S_S, S_HSV, S_HV345, S_HHUD, S_HSLOT, S_CAP, S_HM6 };
+struct Term { uint8_t sym; int8_t sign; uint16_t idx; };
+struct Fix { uint16_t at; char kind; uint8_t div, nt; int32_t addend; Term t[3]; };
+struct Tramp { uint8_t mod; uint16_t len; uint32_t code_off, fix0, nfix; uint8_t *addr; };
+struct Store { uint8_t mod; uint32_t lo, copy, size, align; uint8_t *addr; };
+struct Wr { uint8_t mod; uint16_t len; uint32_t rva, exp_off, rep_off, relocmask, fix0, nfix; };
+
+static ModSpec g_mods[3]; static int g_nmods;
+static Rec *g_recs; static int g_nrecs; static uint8_t *g_bytes; static uint32_t g_nbytes;
+static Fix *g_fix; static uint32_t g_nfix;
+static Tramp *g_tr; static int g_ntr;
+static Store *g_st; static int g_nst;
+static Wr *g_wr; static int g_nwr;
+static char g_stage[8];
+static uint8_t *g_base[3];                     // load address per module (set when seen)
+static uint8_t *g_side;                        // SIDE_ARENA
+static const uint32_t SIDE_SIZE = 0xa000;
+static uint32_t g_side_rw;                     // bit n = side-arena page n read/write (SIDEPAGE records; P1.1: none)
+static bool g_refuse_patch;                    // set once anything fails: no further module gets patched
+static struct { uint8_t *p; uint32_t n; } g_pools[8]; static int g_npools;
+
+static int mod_index(const char *n) {
+    for (int i = 0; i < g_nmods; ++i) if (!_stricmp(g_mods[i].name, n)) return i;
+    return -1;
+}
+
+static void *halloc(size_t n) { return HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY, n ? n : 1); }
+
+static uint32_t put_hex(const char *hex) {     // append hex bytes to g_bytes, return offset
+    uint32_t off = g_nbytes, n = (uint32_t)strlen(hex) / 2;
+    for (uint32_t i = 0; i < n; ++i) { char t[3] = {hex[2 * i], hex[2 * i + 1], 0}; g_bytes[g_nbytes++] = (uint8_t)strtoul(t, nullptr, 16); }
+    return off;
+}
+
+static bool parse_fix(char *tok, Fix &f) {       // F:<at>:<a|r>:<div>:<addend>:<sym>*<sign>[,...]
+    char *s = nullptr, *p = strtok_r(tok, ":", &s);
+    if (!p || strcmp(p, "F")) return false;
+    char *at = strtok_r(nullptr, ":", &s), *k = strtok_r(nullptr, ":", &s), *dv = strtok_r(nullptr, ":", &s),
+         *ad = strtok_r(nullptr, ":", &s), *terms = strtok_r(nullptr, ":", &s);
+    if (!at || !k || !dv || !ad || !terms) return false;
+    f.at = (uint16_t)strtoul(at, nullptr, 16); f.kind = k[0]; f.div = (uint8_t)atoi(dv); f.addend = (int32_t)strtol(ad, nullptr, 10);
+    if ((f.kind != 'a' && f.kind != 'r') || !f.div) return false;
+    f.nt = 0;
+    char *s2 = nullptr;
+    for (char *t = strtok_r(terms, ",", &s2); t; t = strtok_r(nullptr, ",", &s2)) {
+        if (f.nt == 3) return false;
+        char *star = strchr(t, '*'); if (!star) return false;
+        *star = 0; Term &x = f.t[f.nt++]; x.sign = (int8_t)atoi(star + 1); x.idx = 0;
+        if (x.sign != 1 && x.sign != -1) return false;
+        if (!strcmp(t, "CB")) x.sym = S_CB; else if (!strcmp(t, "SB")) x.sym = S_SB; else if (!strcmp(t, "SA")) x.sym = S_SA;
+        else if (!strcmp(t, "CT")) x.sym = S_CT; else if (!strcmp(t, "H_SV")) x.sym = S_HSV;
+        else if (!strcmp(t, "H_V345")) x.sym = S_HV345; else if (!strcmp(t, "H_HUD")) x.sym = S_HHUD;
+        else if (!strcmp(t, "H_SLOT")) x.sym = S_HSLOT;
+        else if (!strcmp(t, "CAP")) x.sym = S_CAP;
+        else if (!strcmp(t, "H_M6")) x.sym = S_HM6;                 // value = stage cap (P1.1 2, P1.2 3)
+        else if (t[0] == 'T') { x.sym = S_T; x.idx = (uint16_t)atoi(t + 1); }
+        else if (t[0] == 'S') { x.sym = S_S; x.idx = (uint16_t)atoi(t + 1); }
+        else return false;
+    }
+    return f.nt > 0;
+}
+
+static uint32_t parse_fixes(char **save, uint32_t *n) {   // remaining tokens of the line
+    uint32_t f0 = g_nfix; *n = 0;
+    for (char *t = strtok_r(nullptr, " ", save); t; t = strtok_r(nullptr, " ", save)) {
+        if (!parse_fix(t, g_fix[g_nfix])) { logf("spec: bad fixup token"); g_l4d2_4p_status.errors++; continue; }
+        ++g_nfix; ++*n;
+    }
+    return f0;
+}
+
+static bool load_spec(const wchar_t *path) {
+    HANDLE f = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, nullptr, OPEN_EXISTING, 0, nullptr);
+    if (f == INVALID_HANDLE_VALUE) { logf("spec: cannot open (err %lu)", GetLastError()); return false; }
+    DWORD sz = GetFileSize(f, nullptr), rd = 0;
+    char *txt = (char *)halloc(sz + 1);
+    ReadFile(f, txt, sz, &rd, nullptr); CloseHandle(f); txt[rd] = 0;
+    int cap = 1; for (DWORD i = 0; i < rd; ++i) cap += txt[i] == '\n';
+    g_recs = (Rec *)halloc(cap * sizeof(Rec)); g_tr = (Tramp *)halloc(cap * sizeof(Tramp));
+    g_st = (Store *)halloc(cap * sizeof(Store)); g_wr = (Wr *)halloc(cap * sizeof(Wr));
+    g_fix = (Fix *)halloc((rd / 8 + 16) * sizeof(Fix));           // a fixup token is > 8 characters
+    g_bytes = (uint8_t *)halloc(rd / 2 + 16);
+    char *save = nullptr;
+    for (char *line = strtok_r(txt, "\n", &save); line; line = strtok_r(nullptr, "\n", &save)) {
+        if (line[0] == '#' || !line[0]) continue;
+        g_l4d2_4p_status.spec_lines++;
+        char *ls = nullptr, *kind = strtok_r(line, " ", &ls), *a1 = strtok_r(nullptr, " ", &ls);
+        if (!kind || !a1) continue;
+        if (!strcmp(kind, "SPEC")) {
+            strncpy((char *)g_l4d2_4p_status.spec_sha, a1, 64);
+            if (char *stg = strtok_r(nullptr, " ", &ls)) strncpy(g_stage, stg, 7);
+            continue;
+        }
+        if (!strcmp(kind, "SIDEPAGE")) {                           // SIDEPAGE <page> <1 = read/write>  (default no-access)
+            uint32_t pg = strtoul(a1, nullptr, 16); char *rw = strtok_r(nullptr, " ", &ls);
+            if (pg >= SIDE_SIZE / 0x1000 || !rw) { g_l4d2_4p_status.errors++; continue; }
+            if (atoi(rw)) g_side_rw |= 1u << pg;
+            continue;
+        }
+        if (!strcmp(kind, "CTR")) {
+            uint32_t i = strtoul(a1, nullptr, 16); char *e = strtok_r(nullptr, " ", &ls), *nm = strtok_r(nullptr, " ", &ls);
+            if (i < NCTR && e) { g_l4d2_4p_status.ctr_expect[i] = (uint8_t)atoi(e); if (i + 1 > g_l4d2_4p_status.ctr_n) g_l4d2_4p_status.ctr_n = i + 1; }
+            (void)nm; continue;
+        }
+        if (!strcmp(kind, "TRAMP") || !strcmp(kind, "STORE")) {  // <n> <module> ...
+            int n = atoi(a1); char *mn = strtok_r(nullptr, " ", &ls); int mi = mn ? mod_index(mn) : -1;
+            if (mi < 0) { g_l4d2_4p_status.errors++; continue; }
+            if (kind[0] == 'T') {
+                if (n != g_ntr) { logf("spec: TRAMP out of order"); g_l4d2_4p_status.errors++; continue; }
+                Tramp &t = g_tr[g_ntr++]; t.mod = (uint8_t)mi;
+                char *hex = strtok_r(nullptr, " ", &ls); if (!hex) { g_l4d2_4p_status.errors++; continue; }
+                t.len = (uint16_t)(strlen(hex) / 2); t.code_off = put_hex(hex); t.fix0 = parse_fixes(&ls, &t.nfix);
+            } else {
+                if (n != g_nst) { logf("spec: STORE out of order"); g_l4d2_4p_status.errors++; continue; }
+                Store &s = g_st[g_nst++]; s.mod = (uint8_t)mi;
+                char *lo = strtok_r(nullptr, " ", &ls), *cp = strtok_r(nullptr, " ", &ls), *ns = strtok_r(nullptr, " ", &ls), *al = strtok_r(nullptr, " ", &ls);
+                if (!al) { g_l4d2_4p_status.errors++; continue; }
+                s.lo = strtoul(lo, nullptr, 16); s.copy = strtoul(cp, nullptr, 16); s.size = strtoul(ns, nullptr, 16); s.align = strtoul(al, nullptr, 16);
+                if (s.copy > s.size || !s.align || (s.align & (s.align - 1))) { g_l4d2_4p_status.errors++; --g_nst; }
+            }
+            continue;
+        }
+        if (!strcmp(kind, "MODULE") && g_nmods < 3) {
+            ModSpec &m = g_mods[g_nmods]; unsigned long long v[7] = {0};
+            for (int i = 0; i < 7; ++i) { char *t = strtok_r(nullptr, " ", &ls); if (t) v[i] = strtoull(t, nullptr, 16); }
+            strncpy(m.name, a1, 15); m.pref = (uint32_t)v[0]; m.size = (uint32_t)v[1]; m.stamp = (uint32_t)v[2];
+            m.entry = (uint32_t)v[3]; m.text_rva = (uint32_t)v[4]; m.text_size = (uint32_t)v[5]; m.text_hash = v[6];
+            strncpy((char *)g_l4d2_4p_status.mod[g_nmods].name, a1, 15);
+            ++g_nmods; continue;
+        }
+        int mi = mod_index(a1); if (mi < 0) continue;
+        char *b1 = strtok_r(nullptr, " ", &ls), *b2 = strtok_r(nullptr, " ", &ls);
+        if (!b1 || !b2) { g_l4d2_4p_status.errors++; continue; }
+        if (!strcmp(kind, "W")) {                                   // W <mod> <rva> <exp> <relocs|-> <repl> <fix>*
+            char *rl = strtok_r(nullptr, " ", &ls), *rp = strtok_r(nullptr, " ", &ls);
+            Wr &w = g_wr[g_nwr]; w.mod = (uint8_t)mi; w.rva = strtoul(b1, nullptr, 16); w.len = (uint16_t)(strlen(b2) / 2);
+            if (!rl || !rp || strlen(rp) != strlen(b2) || w.len > 32 || !w.len) { logf("spec: bad W line"); g_l4d2_4p_status.errors++; continue; }
+            w.exp_off = put_hex(b2); w.rep_off = put_hex(rp); w.relocmask = 0;
+            if (strcmp(rl, "-")) { char *s3 = nullptr; for (char *o = strtok_r(rl, ",", &s3); o; o = strtok_r(nullptr, ",", &s3)) w.relocmask |= 1u << strtoul(o, nullptr, 16); }
+            w.fix0 = parse_fixes(&ls, &w.nfix);
+            ++g_nwr; continue;
+        }
+        Rec &r = g_recs[g_nrecs]; r.mod = (uint8_t)mi;
+        if (!strcmp(kind, "IMM")) {
+            r.kind = R_IMM; r.rva = strtoul(b1, nullptr, 16); r.len = (uint16_t)(strlen(b2) / 2); r.bytes_off = put_hex(b2);
+        } else if (!strcmp(kind, "REF") || !strcmp(kind, "END")) {
+            r.kind = kind[0] == 'R' ? R_REF : R_END; r.rva = strtoul(b1, nullptr, 16); r.target = strtoul(b2, nullptr, 16);
+        } else continue;
+        ++g_nrecs;
+    }
+    HeapFree(GetProcessHeap(), 0, txt);
+    logf("spec: %d modules, %d verify records, %d writes, %d trampolines, %d stores, %u fixups, %u counters, stage %s, sha %s",
+         g_nmods, g_nrecs, g_nwr, g_ntr, g_nst, g_nfix, g_l4d2_4p_status.ctr_n, g_stage, (const char *)g_l4d2_4p_status.spec_sha);
+    return g_nmods == 3 && !g_l4d2_4p_status.errors;
+}
+
+// ---------------------------------------------------------------- verification (read-only)
+static uint32_t *reloc_slots(uint8_t *base, uint32_t *count) {
+    auto dos = (IMAGE_DOS_HEADER *)base; auto nt = (IMAGE_NT_HEADERS32 *)(base + dos->e_lfanew);
+    auto &dd = nt->OptionalHeader.DataDirectory[IMAGE_DIRECTORY_ENTRY_BASERELOC];
+    uint32_t n = 0, cap = dd.Size / 2 + 1;
+    uint32_t *out = (uint32_t *)HeapAlloc(GetProcessHeap(), 0, cap * sizeof(uint32_t));
+    for (uint32_t off = 0; off + 8 <= dd.Size;) {
+        auto blk = (IMAGE_BASE_RELOCATION *)(base + dd.VirtualAddress + off);
+        if (blk->SizeOfBlock < 8) break;
+        auto ent = (uint16_t *)(blk + 1); uint32_t k = (blk->SizeOfBlock - 8) / 2;
+        for (uint32_t i = 0; i < k; ++i)
+            if ((ent[i] >> 12) == IMAGE_REL_BASED_HIGHLOW) out[n++] = blk->VirtualAddress + (ent[i] & 0xfff);
+        off += blk->SizeOfBlock;
+    }
+    *count = n; return out;   // ascending within and across blocks for MSVC/clang images
+}
+
+// Turn buf (a copy of module bytes [rva0, rva0+len)) back into file bytes: for every relocation slot overlapping the
+// window, take the full dword from the module, subtract the load delta, and copy back only the overlapping bytes
+// (a slot may straddle either edge of the window).
+static void unrelocate(uint8_t *buf, const uint8_t *base, uint32_t rva0, uint32_t len, const uint32_t *slots, uint32_t ns, uint32_t delta) {
+    uint32_t lo = 0, hi = ns;                                    // first slot with slot+4 > rva0
+    while (lo < hi) { uint32_t m = (lo + hi) / 2; if (slots[m] + 4 <= rva0) lo = m + 1; else hi = m; }
+    for (uint32_t i = lo; i < ns && slots[i] < rva0 + len; ++i) {
+        uint32_t s = slots[i], v; memcpy(&v, base + s, 4); v -= delta;
+        uint8_t b[4]; memcpy(b, &v, 4);
+        for (int k = 0; k < 4; ++k)
+            if (s + k >= rva0 && s + k < rva0 + len) buf[s + k - rva0] = b[k];
+    }
+}
+
+static uint64_t fnv1a64(const uint8_t *p, uint32_t n) {
+    uint64_t h = 0xcbf29ce484222325ull;
+    for (uint32_t i = 0; i < n; ++i) { h ^= p[i]; h *= 0x100000001b3ull; }
+    return h;
+}
+
+static bool verify_module(int mi, uint8_t *base, uint32_t via) {
+    ModSpec &m = g_mods[mi]; volatile ModStatus &st = g_l4d2_4p_status.mod[mi];
+    st.seen = 1; st.base = (uint32_t)(uintptr_t)base; st.when_ms = GetTickCount() - g_t0; st.via_notify = via;
+    auto nt = (IMAGE_NT_HEADERS32 *)(base + ((IMAGE_DOS_HEADER *)base)->e_lfanew);
+    st.ident_ok = nt->OptionalHeader.SizeOfImage == m.size && nt->FileHeader.TimeDateStamp == m.stamp &&
+                  nt->OptionalHeader.AddressOfEntryPoint == m.entry;
+    uint32_t delta = (uint32_t)(uintptr_t)base - m.pref, ns = 0;
+    uint32_t *slots = reloc_slots(base, &ns);
+    uint8_t *copy = (uint8_t *)HeapAlloc(GetProcessHeap(), 0, m.text_size);
+    memcpy(copy, base + m.text_rva, m.text_size);
+    unrelocate(copy, base, m.text_rva, m.text_size, slots, ns, delta);
+    uint64_t h = fnv1a64(copy, m.text_size);
+    st.text_ok = h == m.text_hash;
+    HeapFree(GetProcessHeap(), 0, copy);
+    uint8_t tmp[512];
+    for (int i = 0; i < g_nrecs; ++i) {
+        Rec &r = g_recs[i]; if (r.mod != mi) continue;
+        if (r.kind == R_IMM) {
+            memcpy(tmp, base + r.rva, r.len); unrelocate(tmp, base, r.rva, r.len, slots, ns, delta);
+            if (!memcmp(tmp, g_bytes + r.bytes_off, r.len)) st.imm_ok++; else { st.imm_bad++; logf("  IMM mismatch %s+%x", m.name, r.rva); }
+        } else if (r.kind == R_REF) {
+            uint32_t v; memcpy(&v, base + r.rva, 4);
+            if (v == (uint32_t)(uintptr_t)base + r.target) st.ref_ok++; else { st.ref_bad++; logf("  REF mismatch %s+%x got %08x", m.name, r.rva, v); }
+        } else {
+            bool ok = false;
+            for (int k = 0; k < 8 && !ok; ++k) { uint32_t v; memcpy(&v, base + r.rva + k, 4); ok = v == (uint32_t)(uintptr_t)base + r.target; }
+            if (ok) st.end_ok++; else { st.end_bad++; logf("  END mismatch %s+%x", m.name, r.rva); }
+        }
+    }
+    HeapFree(GetProcessHeap(), 0, slots);
+    logf("%s base %08x via %s: ident %s text %s (%016llx) imm %u/%u ref %u/%u end %u/%u", m.name, st.base,
+         via == 1 ? "notify" : "attach", st.ident_ok ? "ok" : "BAD", st.text_ok ? "ok" : "BAD", (unsigned long long)h,
+         st.imm_ok, st.imm_ok + st.imm_bad, st.ref_ok, st.ref_ok + st.ref_bad, st.end_ok, st.end_ok + st.end_bad);
+    return st.ident_ok && st.text_ok && !st.imm_bad && !st.ref_bad && !st.end_bad;
+}
+
+// ---------------------------------------------------------------- M8 helpers (server.dll; docs/phase2i-patchspec.md 7)
+// Called from the M8 trampolines on every ClientSetupVisibility / CBasePlayer vf345 call. They only act for split slots
+// 2 .. (server GetMaxSplitscreenPlayers()-1), so at cap 2 (P1.1) the loop body never runs.
+struct Vec3 { float x, y, z; };
+typedef int(__cdecl *GetMaxFn)();                                   // 0x100eec40: mov eax,N; ret (thiscall, no args)
+typedef int(__thiscall *EntIndexFn)(void *);                        // 0x100253a0 CBaseEntity::entindex
+typedef void *(__thiscall *SplitForEdictFn)(void *, int, int);      // engine vf117 (+0x1d4) GetSplitScreenPlayerForEdict
+typedef void *(__thiscall *GetBaseEntFn)(void *);                   // IServerUnknown vf5 (+0x14)
+typedef bool(__thiscall *BoolFn)(void *);                           // entity vf (+0x168)
+typedef Vec3 *(__thiscall *EyePosFn)(void *, Vec3 *);               // entity vf (+0x230) EyePosition (sret)
+typedef void(__thiscall *AddPVSFn)(void *, int, Vec3 *);            // 0x100c7ea0
+typedef void(__thiscall *AddOriginFn)(void *, Vec3 *);              // engine vf (+0xf0) AddOriginToPVS
+
+static uint8_t *sbase() { return g_base[mod_index("server.dll")]; }
+static void **vt(void *o) { return *(void ***)o; }
+
+static bool split_eye(void *pPlayer, int slot, Vec3 *out, void **engine) {
+    uint8_t *sb = sbase();
+    int idx = ((EntIndexFn)(sb + 0x253a0))(pPlayer);
+    void *e = *(void **)(sb + 0x7f7698); *engine = e;
+    if (!e) return false;
+    void *pSplit = ((SplitForEdictFn)vt(e)[0x1d4 / 4])(e, idx, slot);
+    if (!pSplit) return false;
+    void *unk = *(void **)((uint8_t *)pSplit + 0xc); if (!unk) return false;
+    void *ent = ((GetBaseEntFn)vt(unk)[0x14 / 4])(unk); if (!ent) return false;
+    if (!((BoolFn)vt(ent)[0x168 / 4])(ent)) return false;
+    Vec3 tmp; *out = *((EyePosFn)vt(ent)[0x230 / 4])(ent, &tmp);
+    return true;
+}
+
+static int split_cap() { int n = ((GetMaxFn)(sbase() + 0xeec40))(); return n > 4 ? 4 : n; }
+
+// Argument order follows the M8 trampoline (`push esi; lea eax,[ebp-0x1044]; push eax; call`): first = pPVSInfo.
+// (docs/phase2i-patchspec.md 7 lists (pPlayer, pPVSInfo); the trampoline bytes are authoritative.)
+// Diagnostics (P1.2): about once a second, log the server-side eye position and entity index of the main player
+// and of each split player (slots 1..cap-1), so the input matrix and "3 distinct players" can be read from the log.
+static void sample_positions(void *pPlayer) {
+    static DWORD last; DWORD now = GetTickCount();
+    if (now - last < 1000) return;
+    last = now;
+    char line[512]; int n = snprintf(line, sizeof line, "POS");
+    Vec3 tmp, *ep = ((EyePosFn)vt(pPlayer)[0x230 / 4])(pPlayer, &tmp);
+    n += snprintf(line + n, sizeof line - n, " s0 ent %d %.1f %.1f %.1f", ((EntIndexFn)(sbase() + 0x253a0))(pPlayer), ep->x, ep->y, ep->z);
+    for (int slot = 1; slot < split_cap() && n < (int)sizeof line - 80; ++slot) {
+        Vec3 v; void *e;
+        if (!split_eye(pPlayer, slot, &v, &e)) { n += snprintf(line + n, sizeof line - n, " s%d none", slot); continue; }
+        n += snprintf(line + n, sizeof line - n, " s%d %.1f %.1f %.1f", slot, v.x, v.y, v.z);
+    }
+    logf("%s", line);
+}
+
+extern "C" __declspec(dllexport) void __cdecl helper_sv_setupvis(void *pPVSInfo, void *pPlayer) {
+    volatile Status &s = g_l4d2_4p_status;
+    s.sv_calls++;
+    if (pPlayer) sample_positions(pPlayer);
+    for (int slot = 2; slot < split_cap(); ++slot) {
+        Vec3 v; void *e;
+        if (!pPlayer || !split_eye(pPlayer, slot, &v, &e)) continue;
+        s.sv_found2++;
+        ((AddPVSFn)(sbase() + 0xc7ea0))(pPVSInfo, *(int *)((uint8_t *)pPVSInfo + 0xc), &v);
+        s.sv_added2++;
+    }
+}
+
+extern "C" __declspec(dllexport) void __cdecl helper_vf345(void *pThis) {
+    volatile Status &s = g_l4d2_4p_status;
+    s.v345_calls++;
+    for (int slot = 2; slot < split_cap(); ++slot) {
+        Vec3 v; void *e;
+        if (!pThis || !split_eye(pThis, slot, &v, &e)) continue;
+        s.v345_found2++;
+        ((AddOriginFn)vt(e)[0xf0 / 4])(e, &v);
+        s.v345_added2++;
+    }
+}
+
+// ---------------------------------------------------------------- active-slot tripwire (engine.dll)
+// The engine's CSplitScreen::SetActiveSplitScreenPlayerSlot (vtable 0x103673bc + 0x18 -> 0x10082ff0) silently clamps a
+// slot >= max split players ([0x1042ffc4], set once at 0x10122400) to max-1. A loop widened past the cap would then
+// run as the last real player (aliasing, docs/phase2l-p11-hud-regression.md). The spec replaces that vtable dword with
+// this helper, so every caller (IVEngineClient vf 0x1fc, the client guard 0x100a97d0, engine-internal) goes through it.
+// slot >= max: log + terminate 0xDEAD4005. Negative slots (the engine maps them to 0; not aliasing) are only counted.
+static const uint32_t ENG_MAX_RVA = 0x42ffc4, ENG_SETSLOT_RVA = 0x82ff0, ENG_VT_SLOT_RVA = 0x3673d4;
+typedef int(__thiscall *SetSlotFn)(void *, int);
+static uint8_t *g_eng, *g_cli;                         // engine/client base, set in on_module (no lookup per call)
+static const uint32_t CLI_GUARD_LO = 0xa97d0, CLI_GUARD_HI = 0xa9930;   // ACTIVE_SPLITSCREEN_PLAYER_GUARD ctor/dtor
+static uint32_t g_pairs[2048];                           // open addressing, key = caller | slot (caller is 4-aligned? no: slot in low byte below)
+
+// Remember (caller, slot) the first time it is seen and log it (diagnostics: which per-player paths run for slot 2).
+static void note_pair(uint32_t caller, int slot) {
+    uint32_t key = (caller << 2) ^ (uint32_t)(slot & 3) ^ 0x80000000u;   // never 0
+    uint32_t h = (key * 2654435761u) >> 21;                            // 11 bits
+    for (uint32_t i = 0; i < 2048; ++i) {
+        uint32_t &k = g_pairs[(h + i) & 2047];
+        if (k == key) return;
+        if (!k) {
+            k = key; g_l4d2_4p_status.slot_pairs++;
+            uint32_t cb = (uint32_t)(uintptr_t)g_cli, eb = (uint32_t)(uintptr_t)g_eng;
+            if (cb && caller - cb < 0x1000000) logf("SLOTCALL slot %d client+%x", slot, caller - cb);
+            else if (eb && caller - eb < 0x1000000) logf("SLOTCALL slot %d engine+%x", slot, caller - eb);
+            else logf("SLOTCALL slot %d %08x", slot, caller);
+            return;
+        }
+    }
+}
+
+// __fastcall with an unused edx == __thiscall for the caller (this in ecx, callee pops the one stack argument).
+extern "C" __declspec(dllexport) int __fastcall helper_set_active_slot(void *self, void *, int slot) {
+    volatile Status &s = g_l4d2_4p_status;
+    int max = *(volatile int *)(g_eng + ENG_MAX_RVA);
+    if (!s.slot_calls++) s.slot_first_ms = GetTickCount() - g_t0;
+    if ((uint32_t)max != s.slot_max_last) {                         // init ordering evidence (engine 0x10122400 writes it)
+        uint32_t k = s.slot_max_changes++;
+        if (k < 4) { s.slot_max_change_ms[k] = GetTickCount() - g_t0; s.slot_max_change_val[k] = (uint32_t)max; }
+        s.slot_max_last = (uint32_t)max;
+        logf("SetActiveSplitScreenPlayerSlot: engine max now %d (call %u)", max, s.slot_calls);
+    }
+    if (slot >= max) {
+        uint32_t caller = (uint32_t)(uintptr_t)__builtin_return_address(0);
+        s.slot_trap_slot = (uint32_t)slot; s.slot_trap_max = (uint32_t)max; s.slot_trap_caller = caller;
+        s.trap_code = 0xDEAD4005; s.trap_eip = caller;
+        uint8_t *cb = g_cli;
+        uint32_t crva = cb && caller - (uint32_t)(uintptr_t)cb < 0x1000000 ? caller - (uint32_t)(uintptr_t)cb : 0;
+        logf("TRIPWIRE SetActiveSplitScreenPlayerSlot(%d) with max %d (the engine would run it as slot %d) caller %08x client rva %x",
+             slot, max, max - 1, caller, crva);
+        die(0xDEAD4005, "tripwire");
+    }
+    if (slot < 0) s.slot_neg_calls++;
+    if (g_l4d2_4p_status.cap > 2 && slot >= 1) {               // P1.2 diagnostics: slots 1 and 2 only (slot 0 is everywhere)
+        uint32_t caller = (uint32_t)(uintptr_t)__builtin_return_address(0), cb = (uint32_t)(uintptr_t)g_cli;
+        if (cb && caller - cb >= CLI_GUARD_LO && caller - cb < CLI_GUARD_HI) {
+            // through the guard: the IVEngineClient stub 0x1005e080 restored ebp before `jmp eax`, so the saved ebp in
+            // our frame is the guard's frame and [guard ebp + 4] is the guard's own return address
+            uint32_t *fp = (uint32_t *)__builtin_frame_address(0), *gfp = (uint32_t *)(uintptr_t)fp[0];
+            if (gfp && !IsBadReadPtr(gfp, 8)) caller = gfp[1];
+        }
+        note_pair(caller, slot);
+    }
+    return ((SetSlotFn)(g_eng + ENG_SETSLOT_RVA))(self, slot);
+}
+
+// ---------------------------------------------------------------- M6 allocation probe (client.dll, P1.2)
+// The spec redirects the `call 0x10042ac0` (operator new: g_pMemAlloc vf1, then memset) of each M6 allocation to here.
+// The size must be the enlarged one (players 0x29f0, Witch 0x1318); anything else means the M6 immediate did not take.
+static const uint32_t CLI_NEW_RVA = 0x42ac0;
+extern "C" __declspec(dllexport) void *__cdecl helper_m6_alloc(size_t n) {
+    volatile Status &s = g_l4d2_4p_status;
+    if (n != 0x29f0 && n != 0x1318) {
+        s.m6_bad_size = (uint32_t)n; s.trap_code = 0xDEAD4007; s.trap_eip = (uint32_t)(uintptr_t)__builtin_return_address(0);
+        logf("TRIPWIRE M6 allocation of size %x (expected 29f0 or 1318) from %08x", (unsigned)n, s.trap_eip);
+        die(0xDEAD4007, "tripwire");
+    }
+    void *p = ((void *(__cdecl *)(size_t))(g_cli + CLI_NEW_RVA))(n);
+    if (n == 0x29f0) s.m6_players++; else s.m6_witch++;
+    return p;
+}
+
+// ---------------------------------------------------------------- patching
+static bool resolve(const Term &t, int64_t *v) {
+    uint8_t *p = nullptr;
+    switch (t.sym) {
+    case S_CB: p = g_base[mod_index("client.dll")]; break;
+    case S_SB: p = g_base[mod_index("server.dll")]; break;
+    case S_SA: p = g_side; break;
+    case S_CT: p = (uint8_t *)g_l4d2_4p_status.ctr; break;
+    case S_T: p = t.idx < g_ntr ? g_tr[t.idx].addr : nullptr; break;
+    case S_S: p = t.idx < g_nst ? g_st[t.idx].addr : nullptr; break;
+    case S_HSV: p = (uint8_t *)&helper_sv_setupvis; break;
+    case S_HV345: p = (uint8_t *)&helper_vf345; break;
+    case S_HHUD: p = nullptr; break;                                // optional stage, not provided
+    case S_HSLOT: p = (uint8_t *)&helper_set_active_slot; break;
+    case S_CAP: *v = g_l4d2_4p_status.cap; return g_l4d2_4p_status.cap != 0;
+    case S_HM6: p = (uint8_t *)&helper_m6_alloc; break;
+    }
+    *v = (int64_t)(uintptr_t)p;
+    return p != nullptr;
+}
+
+// buf = bytes destined for final address `dst`; apply fixups [f0, f0+n)
+static bool apply_fixups(uint8_t *buf, uint32_t len, uintptr_t dst, uint32_t f0, uint32_t n) {
+    for (uint32_t i = 0; i < n; ++i) {
+        Fix &f = g_fix[f0 + i];
+        if (f.at + 4u > len) return false;
+        int64_t v = f.addend;
+        for (int k = 0; k < f.nt; ++k) { int64_t s; if (!resolve(f.t[k], &s)) return false; v += f.t[k].sign * s; }
+        if (v % f.div) return false;                                 // the spec guarantees exact division
+        v /= f.div;
+        if (f.kind == 'r') v -= (int64_t)(dst + f.at + 4);
+        uint32_t u = (uint32_t)v; memcpy(buf + f.at, &u, 4);
+    }
+    return true;
+}
+
+static uint8_t *pool(uint32_t n, DWORD prot) {
+    uint8_t *p = (uint8_t *)VirtualAlloc(nullptr, n, MEM_RESERVE | MEM_COMMIT, prot);
+    if (p && g_npools < 8) { g_pools[g_npools].p = p; g_pools[g_npools].n = n; ++g_npools; }
+    return p;
+}
+
+static bool write_code(uint8_t *dst, const uint8_t *src, uint32_t n) {
+    DWORD old;
+    if (!VirtualProtect(dst, n, PAGE_EXECUTE_READWRITE, &old)) return false;
+    memcpy(dst, src, n);
+    VirtualProtect(dst, n, old, &old);
+    return true;
+}
+
+// All checks first, then storage, trampolines, site writes. Returns false with nothing written to the module if any
+// check fails; a failure after the first site write is impossible by construction (only VirtualProtect could fail).
+static bool patch_module(int mi, uint8_t *base) {
+    ModSpec &m = g_mods[mi];
+    uint32_t delta = (uint32_t)(uintptr_t)base - m.pref, nw = 0, nt = 0, ns = 0;
+    uint8_t buf[64];
+    for (int i = 0; i < g_nwr; ++i) {                               // 1. every expected byte
+        Wr &w = g_wr[i]; if (w.mod != mi) continue; ++nw;
+        memcpy(buf, g_bytes + w.exp_off, w.len);
+        for (int o = 0; o + 4 <= w.len; ++o) if (w.relocmask >> o & 1) { uint32_t v; memcpy(&v, buf + o, 4); v += delta; memcpy(buf + o, &v, 4); }
+        if (memcmp(buf, base + w.rva, w.len)) { logf("  W expected mismatch %s+%x", m.name, w.rva); return false; }
+    }
+    uint32_t tsz = 0, ssz = 0;
+    for (int i = 0; i < g_ntr; ++i) if (g_tr[i].mod == mi) { tsz += (g_tr[i].len + 15) & ~15u; ++nt; }
+    for (int i = 0; i < g_nst; ++i) if (g_st[i].mod == mi) { ssz = (ssz + g_st[i].align - 1) & ~(g_st[i].align - 1); ssz += g_st[i].size; ++ns; }
+    if (!nw) return true;
+    // 2. new storage (M1/M2): copy the in-memory block (file data + relocations, before DllMain), zero the rest
+    if (ns) {
+        uint8_t *sp = pool(ssz, PAGE_READWRITE); if (!sp) { logf("  store pool alloc failed"); return false; }
+        uint32_t off = 0;
+        for (int i = 0; i < g_nst; ++i) {
+            Store &s = g_st[i]; if (s.mod != mi) continue;
+            off = (off + s.align - 1) & ~(s.align - 1); s.addr = sp + off; off += s.size;
+            memcpy(s.addr, base + s.lo, s.copy);
+            g_l4d2_4p_status.stores_placed++;
+        }
+    }
+    // 3. trampolines: place, fix up, then RX
+    uint8_t *tp = nullptr;
+    if (nt) {
+        tp = pool(tsz, PAGE_READWRITE); if (!tp) { logf("  trampoline pool alloc failed"); return false; }
+        uint32_t off = 0;
+        for (int i = 0; i < g_ntr; ++i) if (g_tr[i].mod == mi) { g_tr[i].addr = tp + off; off += (g_tr[i].len + 15) & ~15u; }
+        for (int i = 0; i < g_ntr; ++i) {
+            Tramp &t = g_tr[i]; if (t.mod != mi) continue;
+            memcpy(t.addr, g_bytes + t.code_off, t.len);
+            if (!apply_fixups(t.addr, t.len, (uintptr_t)t.addr, t.fix0, t.nfix)) { logf("  trampoline %d fixup failed", i); return false; }
+            g_l4d2_4p_status.tramps_placed++;
+        }
+        DWORD old; if (!VirtualProtect(tp, tsz, PAGE_EXECUTE_READ, &old)) { logf("  trampoline protect failed"); return false; }
+        FlushInstructionCache(GetCurrentProcess(), tp, tsz);
+    }
+    // 4. resolve every site write before the first one is made
+    uint8_t *all = (uint8_t *)halloc(nw * 32);
+    for (int i = 0, k = 0; i < g_nwr; ++i) {
+        Wr &w = g_wr[i]; if (w.mod != mi) continue;
+        memcpy(all + 32 * k, g_bytes + w.rep_off, w.len);
+        if (!apply_fixups(all + 32 * k, w.len, (uintptr_t)(base + w.rva), w.fix0, w.nfix)) { logf("  W fixup failed %s+%x", m.name, w.rva); return false; }
+        ++k;
+    }
+    for (int i = 0, k = 0; i < g_nwr; ++i) {                        // 5. site writes
+        Wr &w = g_wr[i]; if (w.mod != mi) continue;
+        if (!write_code(base + w.rva, all + 32 * k++, w.len)) die(0xDEAD4003, "VirtualProtect failed mid-patch");
+        g_l4d2_4p_status.writes_done++;
+    }
+    HeapFree(GetProcessHeap(), 0, all);
+    FlushInstructionCache(GetCurrentProcess(), base, m.size);
+    logf("%s PATCHED: %u writes, %u trampolines (%p, %u B), %u stores (%u B)", m.name, nw, nt, tp, tsz, ns, ssz);
+    return true;
+}
+
+// ---------------------------------------------------------------- tripwires
+static bool in_pools(uintptr_t a) {
+    for (int i = 0; i < g_npools; ++i) if (a >= (uintptr_t)g_pools[i].p && a < (uintptr_t)g_pools[i].p + g_pools[i].n) return true;
+    return false;
+}
+
+static LONG CALLBACK veh(EXCEPTION_POINTERS *ep) {
+    DWORD code = ep->ExceptionRecord->ExceptionCode; CONTEXT *c = ep->ContextRecord;
+    uintptr_t addr = code == EXCEPTION_ACCESS_VIOLATION ? ep->ExceptionRecord->ExceptionInformation[1] : 0;
+    bool trap = code == EXCEPTION_ILLEGAL_INSTRUCTION && in_pools(c->Eip);
+    bool side = code == EXCEPTION_ACCESS_VIOLATION && g_side && addr >= (uintptr_t)g_side && addr < (uintptr_t)g_side + SIDE_SIZE;
+    if (!trap && !side) return EXCEPTION_CONTINUE_SEARCH;
+    volatile Status &s = g_l4d2_4p_status;
+    s.trap_code = code; s.trap_eip = c->Eip; s.trap_addr = (uint32_t)addr;
+    uint32_t r[8] = {c->Eax, c->Ecx, c->Edx, c->Ebx, c->Esp, c->Ebp, c->Esi, c->Edi};
+    for (int i = 0; i < 8; ++i) s.trap_regs[i] = r[i];
+    logf("TRIPWIRE %s eip %08lx addr %08x eax %08lx ecx %08lx edx %08lx ebx %08lx esp %08lx ebp %08lx esi %08lx edi %08lx",
+         trap ? "ud2 in trampoline (slot outside 0..3 or wrong this)" : "side-arena access (no-access in P1.1)",
+         c->Eip, (unsigned)addr, c->Eax, c->Ecx, c->Edx, c->Ebx, c->Esp, c->Ebp, c->Esi, c->Edi);
+    die(trap ? 0xDEAD4001 : 0xDEAD4002, "tripwire");
+    return EXCEPTION_CONTINUE_SEARCH;
+}
+
+// ---------------------------------------------------------------- periodic heap validation (plan 4.5 P1.2 item 6)
+// Every 10 s: HeapValidate(h, 0, NULL) on every process heap. A corrupt heap logs and terminates (0xDEAD4006).
+static DWORD WINAPI heap_thread(LPVOID) {
+    HANDLE hs[64];
+    for (;;) {
+        Sleep(10000);
+        DWORD n = GetProcessHeaps(64, hs); if (n > 64) n = 64;
+        for (DWORD i = 0; i < n; ++i)
+            if (!HeapValidate(hs[i], 0, nullptr)) {
+                g_l4d2_4p_status.heap_bad++; g_l4d2_4p_status.heap_bad_handle = (uint32_t)(uintptr_t)hs[i];
+                g_l4d2_4p_status.trap_code = 0xDEAD4006;
+                logf("TRIPWIRE HeapValidate failed for heap %p", (void *)hs[i]);
+                die(0xDEAD4006, "heap corruption");
+            }
+        g_l4d2_4p_status.heap_checks++;
+    }
+}
+
+// ---------------------------------------------------------------- per-module flow
+static void on_module(int mi, uint8_t *base, uint32_t via) {
+    if (g_l4d2_4p_status.mod[mi].seen) return;
+    g_base[mi] = base;
+    if (!_stricmp(g_mods[mi].name, "engine.dll")) g_eng = base; else if (!_stricmp(g_mods[mi].name, "client.dll")) g_cli = base;
+    bool ok = verify_module(mi, base, via);
+    bool has_patches = false;
+    for (int i = 0; i < g_nwr && !has_patches; ++i) has_patches = g_wr[i].mod == mi;
+    if (!has_patches && ok) return;                             // e.g. engine.dll: verified, nothing to patch
+    const char *why = !ok ? "verify gate failed" : g_refuse_patch ? "patching refused earlier"
+                    : (via != 1 && !SELFTEST_BUILD) ? "module was loaded before the runtime (its DllMain already ran)" : nullptr;
+    if (!why && !patch_module(mi, base)) why = "patch precheck failed";
+    if (!why) {
+        g_l4d2_4p_status.patched_mask |= 1u << mi;
+        if (!_stricmp(g_mods[mi].name, "engine.dll"))
+            g_l4d2_4p_status.slot_hooked = *(uint32_t *)(base + ENG_VT_SLOT_RVA) == (uint32_t)(uintptr_t)&helper_set_active_slot;
+        return;
+    }
+    g_refuse_patch = true;
+    logf("%s NOT patched: %s", g_mods[mi].name, why);
+    if (g_l4d2_4p_status.patched_mask) die(0xDEAD4004, "a module was patched but another failed - refusing a half-patched game");
+}
+
+// ---------------------------------------------------------------- loader notification
+struct UNICODE_STRING_ { USHORT Length, MaximumLength; PWSTR Buffer; };
+struct LDR_NOTIF { ULONG Flags; const UNICODE_STRING_ *FullDllName, *BaseDllName; PVOID DllBase; ULONG SizeOfImage; };
+typedef VOID(CALLBACK *LDR_CB)(ULONG, const LDR_NOTIF *, PVOID);
+typedef LONG(NTAPI *RegFn)(ULONG, LDR_CB, PVOID, PVOID *);
+typedef LONG(NTAPI *UnregFn)(PVOID);
+static PVOID g_cookie, g_veh;
+
+static int match_name(const wchar_t *s, USHORT bytes) {
+    char n[32]; int len = bytes / 2; if (len > 31) len = 31;
+    for (int i = 0; i < len; ++i) n[i] = (char)s[i];
+    n[len] = 0; return mod_index(n);
+}
+
+static VOID CALLBACK on_dll(ULONG reason, const LDR_NOTIF *d, PVOID) {
+    if (reason != 1 || !d || !d->BaseDllName) return;          // 1 = LDR_DLL_NOTIFICATION_REASON_LOADED
+    logf("notify loaded: %.*ls at %p", d->BaseDllName->Length / 2, d->BaseDllName->Buffer, d->DllBase);
+    int mi = match_name(d->BaseDllName->Buffer, d->BaseDllName->Length);
+    if (mi >= 0) on_module(mi, (uint8_t *)d->DllBase, 1);
+}
+
+static bool env(const wchar_t *k, wchar_t *out, DWORD n) { return GetEnvironmentVariableW(k, out, n) > 0; }
+
+static void scan_loaded(uint32_t via) {
+    for (int i = 0; i < g_nmods; ++i) {
+        wchar_t w[32]; MultiByteToWideChar(CP_ACP, 0, g_mods[i].name, -1, w, 32);
+        if (HMODULE h = GetModuleHandleW(w)) on_module(i, (uint8_t *)h, via);
+    }
+}
+
+static void attach() {
+    g_t0 = GetTickCount();
+    g_l4d2_4p_status.selftest_build = SELFTEST_BUILD;
+    wchar_t logp[MAX_PATH], specp[MAX_PATH], exe[MAX_PATH];
+    if (env(L"L4D2_4P_LOG", logp, MAX_PATH))
+        g_log = CreateFileW(logp, FILE_APPEND_DATA, FILE_SHARE_READ, nullptr, OPEN_ALWAYS, 0, nullptr);
+    logf("l4d2_4p P1.x attach (pid %lu)%s", GetCurrentProcessId(), SELFTEST_BUILD ? " SELFTEST BUILD" : "");
+    GetModuleFileNameW(nullptr, exe, MAX_PATH);
+    const wchar_t *cl = GetCommandLineW();
+    size_t el = wcslen(exe);
+    if (!SELFTEST_BUILD) {
+        if (el < 14 || _wcsicmp(exe + el - 14, L"left4dead2.exe")) { g_l4d2_4p_status.refused_reason = 1; logf("refused: not left4dead2.exe"); return; }
+        if (!wcsstr(cl, L" -insecure")) { g_l4d2_4p_status.refused_reason = 2; logf("refused: no -insecure on command line"); return; }
+    }
+    if (!env(L"L4D2_4P_SPEC", specp, MAX_PATH) || !load_spec(specp)) { g_l4d2_4p_status.refused_reason = 3; logf("refused: spec"); return; }
+    // P1.1 = cap 2, every side page no-access. P1.2 = cap 3: the spec's SIDEPAGE records open the slot-2 pages only.
+    if (!strcmp(g_stage, "P1.1") && !g_side_rw) { g_l4d2_4p_status.stage = 11; g_l4d2_4p_status.cap = 2; }
+    else if (!strcmp(g_stage, "P1.2") && g_side_rw) { g_l4d2_4p_status.stage = 12; g_l4d2_4p_status.cap = 3; }
+    else { g_l4d2_4p_status.refused_reason = 5; logf("refused: stage %s with side pages %x (P1.1 needs none, P1.2 needs some)", g_stage, g_side_rw); return; }
+    g_side = (uint8_t *)VirtualAlloc(nullptr, SIDE_SIZE, MEM_RESERVE | MEM_COMMIT, PAGE_NOACCESS);
+    g_l4d2_4p_status.side_arena = (uint32_t)(uintptr_t)g_side;
+    if (!g_side) { g_l4d2_4p_status.refused_reason = 6; logf("refused: side arena"); return; }
+    for (uint32_t pg = 0; pg < SIDE_SIZE / 0x1000; ++pg) {
+        if (!(g_side_rw >> pg & 1)) continue;
+        DWORD old; if (!VirtualProtect(g_side + pg * 0x1000, 0x1000, PAGE_READWRITE, &old)) { g_l4d2_4p_status.refused_reason = 6; logf("refused: side page %u", pg); return; }
+        g_l4d2_4p_status.side_rw_pages++;
+    }
+    logf("stage %s cap %u, side pages read/write mask %x", g_stage, g_l4d2_4p_status.cap, g_side_rw);
+    g_veh = AddVectoredExceptionHandler(1, veh);
+    auto reg = (RegFn)GetProcAddress(GetModuleHandleW(L"ntdll.dll"), "LdrRegisterDllNotification");
+    if (!reg || reg(0, on_dll, nullptr, &g_cookie) != 0) { g_l4d2_4p_status.refused_reason = 4; logf("refused: LdrRegisterDllNotification"); return; }
+    g_l4d2_4p_status.active = 1;
+    if (!SELFTEST_BUILD) CloseHandle(CreateThread(nullptr, 0, heap_thread, nullptr, 0, nullptr));
+    scan_loaded(2);                                             // modules mapped before we were loaded (verify; patch refused)
+}
+
+#if SELFTEST_BUILD
+// Self-test only: images mapped with DONT_RESOLVE_DLL_REFERENCES get no load notification (and run no code), so
+// selftest.exe calls this, then l4d2_4p_manifest() to record where everything was placed.
+extern "C" __declspec(dllexport) void l4d2_4p_scan_loaded() { if (g_l4d2_4p_status.active) scan_loaded(2); }
+
+extern "C" __declspec(dllexport) int l4d2_4p_manifest(const wchar_t *path) {
+    FILE *f = _wfopen(path, L"w"); if (!f) return 0;
+    for (int i = 0; i < g_nmods; ++i) fprintf(f, "BASE %s %p\n", g_mods[i].name, (void *)g_base[i]);
+    fprintf(f, "SA %p\nCT %p\nH_SV %p\nH_V345 %p\nH_SLOT %p\nH_M6 %p\n", (void *)g_side, (void *)g_l4d2_4p_status.ctr, (void *)&helper_sv_setupvis,
+            (void *)&helper_vf345, (void *)&helper_set_active_slot, (void *)&helper_m6_alloc);
+    for (int i = 0; i < g_ntr; ++i) {
+        fprintf(f, "TRAMP %d %p ", i, (void *)g_tr[i].addr);
+        for (int k = 0; g_tr[i].addr && k < g_tr[i].len; ++k) fprintf(f, "%02x", g_tr[i].addr[k]);
+        fputc('\n', f);
+    }
+    for (int i = 0; i < g_nst; ++i) {
+        fprintf(f, "STORE %d %p ", i, (void *)g_st[i].addr);
+        for (uint32_t k = 0; g_st[i].addr && k < g_st[i].size; ++k) fprintf(f, "%02x", g_st[i].addr[k]);
+        fputc('\n', f);
+    }
+    fclose(f); return 1;
+}
+#endif
+
+BOOL WINAPI DllMain(HINSTANCE, DWORD why, LPVOID) {
+    if (why == DLL_PROCESS_ATTACH) attach();
+    else if (why == DLL_PROCESS_DETACH && g_cookie) {
+        if (g_veh) RemoveVectoredExceptionHandler(g_veh);
+        auto un = (UnregFn)GetProcAddress(GetModuleHandleW(L"ntdll.dll"), "LdrUnregisterDllNotification");
+        if (un) un(g_cookie);
+        logf("detach");
+    }
+    return TRUE;
+}

@@ -1,0 +1,11 @@
+﻿engine.dll 0x5e4d0000 verified_before_dllmain True {'active': 1, 'refused': 0, 'seen': 1, 'base': '0x5e4d0000', 'via': 1, 'ident': 1, 'text': 1, 'imm_ok': 0, 'imm_bad': 0, 'ref_ok': 0, 'ref_bad': 0, 'end_ok': 0, 'end_bad': 0}
+client.dll 0x59b70000 verified_before_dllmain True {'active': 1, 'refused': 0, 'seen': 1, 'base': '0x59b70000', 'via': 1, 'ident': 1, 'text': 1, 'imm_ok': 73, 'imm_bad': 0, 'ref_ok': 546, 'ref_bad': 0, 'end_ok': 8, 'end_bad': 0}
+server.dll 0x591e0000 verified_before_dllmain True {'active': 1, 'refused': 0, 'seen': 1, 'base': '0x591e0000', 'via': 1, 'ident': 1, 'text': 1, 'imm_ok': 1, 'imm_bad': 0, 'ref_ok': 0, 'ref_bad': 0, 'end_ok': 0, 'end_bad': 0}
+inject {'ok': True, 'at_s': 0.02, 'err': 0}
+dll_loaded_s 0.02
+load_order [['engine.dll', 0.48, True], ['client.dll', 4.14, True], ['server.dll', 4.42, True]]
+missing []
+unexpected_breaks []
+alive_25s True
+errors []
+guard after: original clean True | testbed clean False

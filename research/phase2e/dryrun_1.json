@@ -1,0 +1,184 @@
+{
+ "started": "2026-11-20 11:17:01",
+ "mode": "DRY RUN - verify only, no writes to game memory",
+ "offline": "Steam client running; game started directly (not via Steam) with -insecure; no server joined, no map loaded",
+ "debug_registers": "hardware exec breakpoints set in thread contexts, cleared on all threads before detach",
+ "errors": [],
+ "disk_hashes": {
+  "engine.dll": {
+   "sha256": "8a6d468059394bf4cfce32f11dcba12ef45de88da1373084d5a2916d0bf7ba86",
+   "expected": "8a6d468059394bf4cfce32f11dcba12ef45de88da1373084d5a2916d0bf7ba86"
+  },
+  "server.dll": {
+   "sha256": "a93ec916a8f26fbea85688c321d2ba8dd346d435fab09a0b926dd950c2e1ea12",
+   "expected": "a93ec916a8f26fbea85688c321d2ba8dd346d435fab09a0b926dd950c2e1ea12"
+  },
+  "client.dll": {
+   "sha256": "c0a8e1e88f7312db11bcfd4b0ec574d224a34b2d9a615d6088b28335eeb4af1f",
+   "expected": "c0a8e1e88f7312db11bcfd4b0ec574d224a34b2d9a615d6088b28335eeb4af1f"
+  }
+ },
+ "launch": {
+  "exe": "D:\\SteamLibrary\\steamapps\\common\\Left 4 Dead 2\\left4dead2.exe",
+  "args": [
+   "-insecure",
+   "-novid",
+   "-console",
+   "-windowed",
+   "-w",
+   "1280",
+   "-h",
+   "720",
+   "-netconport",
+   "27999",
+   "-netconpassword",
+   "<random>"
+  ]
+ },
+ "modules": {
+  "engine.dll": {
+   "path": "\\\\?\\D:\\SteamLibrary\\steamapps\\common\\Left 4 Dead 2\\bin\\engine.dll",
+   "base": "0x5e4d0000",
+   "preferred": "0x10000000",
+   "entry": "0x5e7e5db8",
+   "stop_thread": 8880,
+   "seconds_after_launch": 0.1,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 3460474,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 870003,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 115712,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rsrc",
+     "bytes": 16,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".reloc",
+     "bytes": 346506,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ]
+  },
+  "client.dll": {
+   "path": "\\\\?\\D:\\SteamLibrary\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\bin\\client.dll",
+   "base": "0x59cb0000",
+   "preferred": "0x10000000",
+   "entry": "0x5a13305b",
+   "stop_thread": 8880,
+   "seconds_after_launch": 1.9,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 5404733,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 1649646,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 408064,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rsrc",
+     "bytes": 16,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".reloc",
+     "bytes": 840868,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ],
+   "patchlist_v1": {
+    "immediates_ok": 72,
+    "immediates_bad": [],
+    "refs_ok": 443,
+    "refs_bad": [],
+    "end_ok": 8,
+    "end_bad": []
+   }
+  },
+  "server.dll": {
+   "path": "\\\\?\\D:\\SteamLibrary\\steamapps\\common\\Left 4 Dead 2\\left4dead2\\bin\\server.dll",
+   "base": "0x59320000",
+   "preferred": "0x10000000",
+   "entry": "0x5988071e",
+   "stop_thread": 8880,
+   "seconds_after_launch": 2.2,
+   "sections": [
+    {
+     "section": ".text",
+     "bytes": 6028506,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".rdata",
+     "bytes": 1607822,
+     "diff_bytes": 0,
+     "diff_runs": []
+    },
+    {
+     "section": ".data",
+     "bytes": 545792,
+     "diff_bytes": 4,
+     "diff_runs": [
+      {
+       "rva": "0x7cdbd8",
+       "len": 4,
+       "file": "4ee640bb",
+       "mem": "d44b0537"
+      }
+     ]
+    },
+    {
+     "section": ".reloc",
+     "bytes": 923554,
+     "diff_bytes": 0,
+     "diff_runs": []
+    }
+   ],
+   "patchlist_v1": {
+    "immediates_ok": 1,
+    "immediates_bad": [],
+    "refs_ok": 0,
+    "refs_bad": [],
+    "end_ok": 0,
+    "end_bad": []
+   }
+  }
+ },
+ "missing": [],
+ "unexpected_breaks": [],
+ "process_exited_during_debug": null,
+ "alive_25s_after_detach": true,
+ "quit": true,
+ "exit_code": 0,
+ "finished": "2026-11-20 11:17:35"
+}
