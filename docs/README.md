@@ -30,7 +30,7 @@ Last updated: **2026-11-29**. Game build **2.2.4.3 / exe 10097**. All runtime te
 3. **Counters and guards explained** (criterion 7).
 4. **Controllers:** not all pads were detected; Steam Input with Steam offline is unconfirmed.
 5. Player 3's wide bottom view: its field of view has not been reviewed in detail.
-6. An unpatched 2-iteration loop `0x101b37cd` (per-slot panel visibility at layout time). No visible effect so far.
+6. (Corrected: loop `0x101b37cd` is already staged in P1.2.)
 7. Window size is fixed at 1280×720 in the launcher; 1920×1080 has not been run live.
 
 ## Components

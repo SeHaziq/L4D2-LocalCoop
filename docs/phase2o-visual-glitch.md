@@ -34,3 +34,45 @@ Not yet known:
 - The generator's static ranking, plus addresses to sample live.
 - A screenshot from the user of the glitch, noting which view and where on the map.
 - Optional: a 2-player patched run on `c1m1_hotel`, to tell a 3-player-specific fault from an existing quirk of the map.
+
+## Static ranking from the patch-spec generator (2026-11-29, read-only)
+
+**Leading cause: colour correction is switched off for player 3 by design, by guards M7.G3 / M7.G4** (group "GUARD_FADE", a misleading name).
+
+- `C_ColorCorrection` keeps per-slot member arrays of 2 at `+0x764..+0x78c`:
+  - `+0x764` bytes[2], `+0x768` floats[2], `+0x770` bytes[2], `+0x774` floats[2], `+0x77c` floats[2], `+0x784` floats[2].
+- Two functions use them: `0x1006dbc0` (enable / fade set) and `0x1006dd20` (per-frame update of every colour-correction entity). The update pushes each entity's weight into the colour-correction manager (`[0x106d2a70]` → `0x106d2a74`, via `0x100dba50`). The manager keeps **one shared list, not one per slot**.
+- G3 / G4 return early for slot ≥ 2, so player 3's fades and weights are never computed. **View 3 renders with the weights left by players 1–2 that frame.** It gets the wrong tint or brightness whenever player 3 is in a different colour-correction zone or fade than players 1–2. `c1m1_hotel` has fire and smoke colour-correction entities, which fits "rare, first map only".
+- Removing the guards alone would make slot 2 index element 2 of those 2-element member arrays, i.e. the next member. A real fix needs per-slot storage for this entity, like the player-entity tail, plus a larger allocation.
+
+Other candidates, as ranked by the generator:
+
+| Candidate | Finding |
+|---|---|
+| `C_ColorCorrectionVolume` (touch handlers) | Not traced (H). It feeds the same shared list |
+| Tone mapping / auto-exposure | No unclassified slot-derived access; the exposure state looks shared |
+| Fog | Taken from the slot's own local player; no 2-element arrays |
+| Post-process controller | No slot indexing |
+| Flashlight `0x100ee520` | Already 4 slots |
+| HDR / bloom with the T layout | Driven by each view's rect; nothing sized for 2 found (H) |
+| Loop `0x101b37cd` | **Already patched in P1.2** (`W 1b37cd 83fe02 → 83fe03`). The earlier note in `docs/README.md` and `phase2n` was wrong; corrected |
+
+## Live evidence already in the reports
+
+The guard counters (`CTR 0x47` = G3, `0x48` = G4) confirm that the guards fire on `c1m1_hotel`:
+
+| Run | G3 | G4 |
+|---|---|---|
+| 9 | 11 | 106163 |
+| 11 | 5 | 35646 |
+
+So colour correction is active on that map, and player 3's update is skipped every frame. This supports the leading cause. It does not prove that this is what the user saw.
+
+## Ways to confirm without changing code
+
+During a run, in the console (`sv_cheats 1` is already set for `in_forceuser`):
+- `mat_colorcorrection 0`: if the glitch disappears, it is colour correction (candidate 1 or 2);
+- `mat_dynamic_tonemapping 0`: tests tone mapping;
+- `fog_override 1; fog_enable 0`: tests fog.
+
+Revert each afterwards. These ConVars are written to the testbed's `config.cfg`, and the Steam Cloud copy is auto-restored after the run.

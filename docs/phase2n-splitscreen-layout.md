@@ -116,4 +116,4 @@ The user reports the views fill their areas ("it works okay").
 Still open:
 - the player-3 field of view on the wide strip, not separately reviewed;
 - 1920×1080 not run live;
-- the `0x101b37cd` panel-visibility loop.
+- (corrected 2026-11-29: the `0x101b37cd` loop is already staged in P1.2, `W 1b37cd 83fe02 → 83fe03`).
