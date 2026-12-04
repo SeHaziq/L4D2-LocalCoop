@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="Split layouts: 2 players top and bottom, 3 players in a T, 4 players in quadrants">
+  <rect width="900" height="230" rx="16" fill="#13151A"/>
+  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-weight="700" font-size="14" text-anchor="middle">
+    <!-- 2 players: top / bottom -->
+    <g transform="translate(40 36)">
+      <rect width="240" height="135" rx="8" fill="#0B0C0F" stroke="#2C313A" stroke-width="2"/>
+      <rect x="4" y="4" width="232" height="62" rx="5" fill="#E0393E" fill-opacity="0.22"/>
+      <rect x="4" y="69" width="232" height="62" rx="5" fill="#F2A33A" fill-opacity="0.20"/>
+      <text x="120" y="41" fill="#E0393E">P1</text>
+      <text x="120" y="106" fill="#F2A33A">P2</text>
+      <text x="120" y="166" fill="#C9CDD3" font-weight="600">2 players</text>
+    </g>
+    <!-- 3 players: T layout -->
+    <g transform="translate(330 36)">
+      <rect width="240" height="135" rx="8" fill="#0B0C0F" stroke="#2C313A" stroke-width="2"/>
+      <rect x="4" y="4" width="114" height="62" rx="5" fill="#E0393E" fill-opacity="0.22"/>
+      <rect x="122" y="4" width="114" height="62" rx="5" fill="#F2A33A" fill-opacity="0.20"/>
+      <rect x="4" y="69" width="232" height="62" rx="5" fill="#3BB89A" fill-opacity="0.20"/>
+      <text x="61" y="41" fill="#E0393E">P1</text>
+      <text x="179" y="41" fill="#F2A33A">P2</text>
+      <text x="120" y="106" fill="#3BB89A">P3</text>
+      <text x="120" y="166" fill="#C9CDD3" font-weight="600">3 players</text>
+    </g>
+    <!-- 4 players: quadrants -->
+    <g transform="translate(620 36)">
+      <rect width="240" height="135" rx="8" fill="#0B0C0F" stroke="#2C313A" stroke-width="2"/>
+      <rect x="4" y="4" width="114" height="62" rx="5" fill="#E0393E" fill-opacity="0.22"/>
+      <rect x="122" y="4" width="114" height="62" rx="5" fill="#F2A33A" fill-opacity="0.20"/>
+      <rect x="4" y="69" width="114" height="62" rx="5" fill="#3BB89A" fill-opacity="0.20"/>
+      <rect x="122" y="69" width="114" height="62" rx="5" fill="#4C8DF0" fill-opacity="0.22"/>
+      <text x="61" y="41" fill="#E0393E">P1</text>
+      <text x="179" y="41" fill="#F2A33A">P2</text>
+      <text x="61" y="106" fill="#3BB89A">P3</text>
+      <text x="179" y="106" fill="#4C8DF0">P4</text>
+      <text x="120" y="166" fill="#C9CDD3" font-weight="600">4 players</text>
+    </g>
+  </g>
+</svg>

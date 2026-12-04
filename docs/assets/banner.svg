@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="L4D2 Local Co-op: native split-screen for up to 4 players on one PC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16181D"/>
+      <stop offset="1" stop-color="#0E1014"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E0393E" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E0393E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="q1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0393E" stop-opacity="0.34"/><stop offset="1" stop-color="#E0393E" stop-opacity="0.06"/></linearGradient>
+    <linearGradient id="q2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2A33A" stop-opacity="0.30"/><stop offset="1" stop-color="#F2A33A" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="q3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3BB89A" stop-opacity="0.30"/><stop offset="1" stop-color="#3BB89A" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="q4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8DF0" stop-opacity="0.32"/><stop offset="1" stop-color="#4C8DF0" stop-opacity="0.05"/></linearGradient>
+    <clipPath id="screen"><rect x="790" y="62" width="410" height="236" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#glow)"/>
+
+  <!-- Mark: four player tiles -->
+  <g transform="translate(80 112)">
+    <rect x="0" y="0" width="64" height="64" rx="14" fill="#E0393E"/>
+    <rect x="72" y="0" width="64" height="64" rx="14" fill="#F2A33A"/>
+    <rect x="0" y="72" width="64" height="64" rx="14" fill="#3BB89A"/>
+    <rect x="72" y="72" width="64" height="64" rx="14" fill="#4C8DF0"/>
+    <text x="32" y="45" text-anchor="middle" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">4</text>
+  </g>
+
+  <!-- Wordmark -->
+  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+    <text x="252" y="168" font-size="54" font-weight="700" fill="#F2F3F5" letter-spacing="-0.5">L4D2 Local Co-op</text>
+    <text x="254" y="210" font-size="22" fill="#A3A9B3">Native split-screen for up to 4 players on one PC</text>
+    <text x="254" y="252" font-size="15" font-weight="600" fill="#6B717C" letter-spacing="2.4">CAMPAIGN · REALISM · SURVIVAL · MUTATIONS</text>
+  </g>
+
+  <!-- Screen: 4-way split -->
+  <g clip-path="url(#screen)">
+    <rect x="790" y="62" width="410" height="236" fill="#0B0C0F"/>
+    <rect x="790" y="62" width="204" height="117" fill="url(#q1)"/>
+    <rect x="996" y="62" width="204" height="117" fill="url(#q2)"/>
+    <rect x="790" y="181" width="204" height="117" fill="url(#q3)"/>
+    <rect x="996" y="181" width="204" height="117" fill="url(#q4)"/>
+  </g>
+  <rect x="790" y="62" width="410" height="236" rx="10" fill="none" stroke="#2C313A" stroke-width="2"/>
+  <path d="M995 62V298M790 180H1200" stroke="#0E1014" stroke-width="3"/>
+
+  <!-- Per-view HUD: player tag, crosshair, health bar -->
+  <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">
+    <g transform="translate(790 62)">
+      <text x="14" y="24" fill="#E0393E">P1</text>
+      <path d="M102 52v14M95 59h14" stroke="#F2F3F5" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="14" y="98" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/><rect x="14" y="98" width="52" height="6" rx="3" fill="#E0393E"/>
+    </g>
+    <g transform="translate(996 62)">
+      <text x="14" y="24" fill="#F2A33A">P2</text>
+      <path d="M102 52v14M95 59h14" stroke="#F2F3F5" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="14" y="98" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/><rect x="14" y="98" width="40" height="6" rx="3" fill="#F2A33A"/>
+    </g>
+    <g transform="translate(790 181)">
+      <text x="14" y="24" fill="#3BB89A">P3</text>
+      <path d="M102 52v14M95 59h14" stroke="#F2F3F5" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="14" y="98" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/><rect x="14" y="98" width="58" height="6" rx="3" fill="#3BB89A"/>
+    </g>
+    <g transform="translate(996 181)">
+      <text x="14" y="24" fill="#4C8DF0">P4</text>
+      <path d="M102 52v14M95 59h14" stroke="#F2F3F5" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="14" y="98" width="64" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.12"/><rect x="14" y="98" width="30" height="6" rx="3" fill="#4C8DF0"/>
+    </g>
+  </g>
+</svg>

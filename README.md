@@ -1,0 +1,126 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="L4D2 Local Co-op: native split-screen for up to 4 players on one PC" width="100%">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-Setup.exe-E0393E?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <img alt="Version 0.7.0" src="https://img.shields.io/badge/version-0.7.0-2C313A?style=for-the-badge">
+  <img alt="Players 1 to 4" src="https://img.shields.io/badge/players-1--4-3BB89A?style=for-the-badge">
+  <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4C8DF0?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#-features">Features</a> ·
+  <a href="#-install">Install</a> ·
+  <a href="#-how-to-play">How to play</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="#-build-from-source">Build</a> ·
+  <a href="#-faq">FAQ</a>
+</p>
+
+---
+
+**L4D2 Local Co-op** brings back couch co-op in Left 4 Dead 2 on PC. Plug in up to four controllers and everyone plays on one screen, each with their own view, HUD and controls. Under the hood it uses the game's own split-screen code, raised from 2 players to 4.
+
+Your game files are never changed. The mod patches the game in memory only, and it starts from its own shortcut. Steam's Play button still starts the normal game.
+
+## ✨ Features
+
+- **Up to 4 players on one PC.** Every player gets their own camera, viewmodel, HUD, hints and kill feed.
+- **Console-style lobby.** A **Local Co-op** card leads the main menu. Players join with their own pad and pick a survivor.
+- **Game modes:** Campaign, Realism, Survival and the co-op Mutations.
+- **Layouts that fill the screen** for 2, 3 and 4 players.
+- **Named players.** Guests show up as *Player 2*, *Player 3* and *Player 4*.
+- **Readable teammate panels**, scaled to 75% so they fit in a split view.
+- **One app does it all.** Setup installs, repairs, uninstalls and launches.
+- **Safe by design.** The mod checks your game build before it patches anything. It refuses any build it doesn't know.
+
+<p align="center">
+  <img src="docs/assets/layouts.svg" alt="Split layouts for 2, 3 and 4 players" width="80%">
+</p>
+
+## 📦 Install
+
+1. Download **`L4D2LocalCoop-Setup.exe`** from the [latest release](../../releases/latest).
+2. Run it. It finds your Left 4 Dead 2 folder and checks that the game version is supported.
+3. Tick **I understand** and click **Install**. Then start the game from the **L4D2 Local Co-op** shortcut on your desktop.
+
+Run Setup again at any time to **repair**, **uninstall** or **launch**. You can also uninstall from Windows *Settings › Apps › Installed apps*.
+
+<p align="center">
+  <img src="docs/installer/PageSetup.png" alt="Setup: install page" width="32%">
+  <img src="docs/installer/PageManage.png" alt="Setup: manage an existing install" width="32%">
+  <img src="docs/installer/PageDone.png" alt="Setup: done" width="32%">
+</p>
+
+## 🎮 How to play
+
+1. Start the game from the **L4D2 Local Co-op** shortcut.
+2. On the main menu, open the **Local Co-op** card and pick a mode.
+3. Each guest presses any button on their pad to join the lobby.
+4. The host presses **Start** to begin.
+
+| Action in the lobby | Control |
+|---|---|
+| Join | Any button on a free pad |
+| Pick a survivor | Left stick or d-pad |
+| Leave | **B** |
+| Start the game | **Start** (host) |
+
+> [!TIP]
+> Connect every controller the same way: all through Steam Input, or all as plain XInput pads. If you mix the two, one pad can send the same press twice.
+
+## 🛠 How it works
+
+| Part | What it does |
+|---|---|
+| **Launcher** (`L4D2LocalCoop.exe`) | Checks the game files against the supported build. Then it starts the game with the runtime loaded and, for that session only, adds the menu add-on. |
+| **Runtime** (`l4d2_4p.dll`) | Applies the patch list in memory: about 1,100 writes across `engine.dll`, `client.dll` and `server.dll`. These raise the engine's split-screen limit from 2 to 4 and give each player separate state. |
+| **Patch spec** (`patch_spec_p4.txt`) | Lists every patched byte, together with the bytes the runtime expects to find there first. If any of them differ, nothing is patched. |
+| **Menu add-on** (`l4d2_4p_menu.vpk`) | The Local Co-op card, lobby, layouts and HUD. It is removed again when the session ends. |
+| **Setup** (`L4D2LocalCoop-Setup.exe`) | A WPF installer with everything inside it: install, repair, uninstall and launch. |
+
+The full engineering log is in [`docs/`](docs/README.md): from the first feasibility study to the patch spec, the test procedure, and the port to each new Steam build.
+
+## 🧱 Build from source
+
+You need Windows, Git Bash, the [llvm-mingw](https://github.com/mstorsjo/llvm-mingw/releases) i686 toolchain (release `20261104`, unpacked to `toolchain/`), Python 3.14 with `tools/requirements.txt`, and the .NET Framework 4 C# compiler, which ships with Windows.
+
+```bash
+TC=toolchain/llvm-mingw-20261104-ucrt-x86_64/bin
+$TC/i686-w64-mingw32-clang++ -O2 -static -Wall -shared -o build/l4d2_4p.dll src/l4d2_4p/l4d2_4p.cpp
+python tools/build_menu_vpk.py
+bash tools/build_installer.sh      # set GAME= to your Left 4 Dead 2 folder first
+```
+
+The output goes to `build/`. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against.
+
+## ❓ FAQ
+
+<details>
+<summary><b>Can I get VAC banned?</b></summary>
+
+Local Co-op starts the game with `-insecure`, which turns VAC off for that session. You can't join VAC-secured servers while it runs. When you start the game through Steam as usual, nothing changes.
+</details>
+
+<details>
+<summary><b>Steam updated the game and Local Co-op won't start.</b></summary>
+
+That's expected. The mod only patches game builds it has been checked against, so a new build needs a new patch spec. Wait for an update to Local Co-op. Your normal game is not affected.
+</details>
+
+<details>
+<summary><b>Does it change my game files?</b></summary>
+
+No. All patching happens in memory. The only file it puts in the game folder is the menu add-on, and only while a Local Co-op session is running.
+</details>
+
+<details>
+<summary><b>Which game build is supported?</b></summary>
+
+Steam build **26770911** (the update of 29 Nov 2026).
+</details>
+
+## ⚖️ Disclaimer
+
+This is a fan project. It is not affiliated with or endorsed by Valve Corporation. *Left 4 Dead 2* is a trademark of Valve Corporation. You need your own copy of the game from Steam. Use the mod at your own risk.
