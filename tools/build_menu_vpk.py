@@ -96,7 +96,7 @@ def flyout_decl(name, res):
             '\t\t"InitialFocus"\t\t\t"BtnLcCampaign"\n\t\t"ResourceFile"\t\t\t"%s"\n\t}\n' % (name, name, res))
 
 # Teammate strip per split view (main session's H_HUDCOND gives each view if_split_screen_top/_bottom/_left/_right with
-# 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73.
+# 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73, then lowered 16 units because the 0.8 panels end 16 units higher (bottom 79 -> 63).
 HUD = 'scripts/hudlayout.res'
 TEAM_BLOCK = '''	CHudTeamDisplay
 	{
@@ -105,11 +105,11 @@ TEAM_BLOCK = '''	CHudTeamDisplay
 		"enabled" "1"
 		"usetitlesafe"	"1"
 		"xpos"		"5"
-		"ypos"		"r73"
+		"ypos"		"r57"
 		"wide"		"f0"
 		"tall"		"100"
-		"if_split_screen_top"		{ "ypos" "c-85" }
-		"if_split_screen_bottom"	{ "ypos" "r85" }
+		"if_split_screen_top"		{ "ypos" "c-69" }
+		"if_split_screen_bottom"	{ "ypos" "r69" }
 		"if_split_screen_left"		{ "xpos" "5"  "wide" "300" }
 		"if_split_screen_right"		{ "xpos" "c5" "wide" "300" }
 	}'''
