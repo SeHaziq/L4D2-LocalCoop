@@ -23,10 +23,12 @@
 
 <p align="center">
   <a href="#features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#install">Install</a> ·
   <a href="#how-to-play">How to play</a> ·
   <a href="#supported-controllers">Controllers</a> ·
   <a href="#known-issues">Known issues</a> ·
+  <a href="#report-a-bug-or-help-out">Report a bug</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#build-from-source">Build</a> ·
   <a href="#faq">FAQ</a> ·
@@ -52,11 +54,24 @@ Your game files are never changed. The mod patches the game in memory only, and 
 - **Layouts that fill the screen** for 2, 3 and 4 players.
 - **Named players.** Guests show up as *Player 2*, *Player 3* and *Player 4*.
 - **Readable teammate panels**, scaled to 75% so they fit in a split view.
+- **Clean audio.** Every sound plays once, at normal volume. Other split-screen mods can play each sound two or four times over, once per player.
 - **One app does it all.** Setup installs, repairs, uninstalls and launches.
 - **Safe by design.** The mod checks your game build before it patches anything. It refuses any build it doesn't know.
 
 <p align="center">
   <img src="docs/assets/layouts.svg" alt="Split layouts for 2, 3 and 4 players" width="80%">
+</p>
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/gameplay-4p.webp" alt="Four players in split screen on Dead Center" width="100%">
+  <br><sub>Four players on one screen, each with their own view and HUD</sub>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/lobby.webp" alt="The Local Co-op lobby with four players" width="100%">
+  <br><sub>The Local Co-op lobby: guests join with their own pad and show up as Player 2, 3 and 4</sub>
 </p>
 
 ## Install
@@ -91,26 +106,36 @@ Run Setup again at any time to **repair**, **uninstall** or **launch**. You can 
 
 ## Supported controllers
 
-Local Co-op is built for **every player on a controller**. The game's split-screen reads controllers through XInput, the Xbox controller standard on Windows.
+Local Co-op is built for **every player on a controller**. The game's split-screen reads controllers through XInput, the Xbox controller standard on Windows. Steam Input turns other controllers into XInput pads, so with Steam Input on, most controllers work.
 
 | Controller | Status |
 |---|---|
-| Xbox 360 / Xbox One / Xbox Series pads | ✅ Works. This is what it was built and tested with. |
-| Other XInput pads (most third-party "Xbox-style" pads) | ✅ Should work. They look like an Xbox pad to Windows. |
-| PlayStation 4 (DualShock 4) | ⚠️ Not fully tested. Needs Steam Input or another XInput wrapper. |
-| PlayStation 5 (DualSense) | ❌ Known issue, see [below](#known-issues). |
-| Generic / DirectInput pads | ⚠️ Not tested. Only works through an XInput wrapper, such as Steam Input. |
-| Keyboard and mouse | ⚠️ Not tested in a mix with pads, and most likely won't work. |
+| Xbox 360 / Xbox One / Xbox Series | ✅ Works |
+| Other XInput pads (most "Xbox-style" pads) | ✅ Works |
+| PlayStation 5 (DualSense) | ✅ Works with Steam Input (tested) |
+| Nintendo Switch Pro Controller | ✅ Works with Steam Input (tested) |
+| PlayStation 4 (DualShock 4) | ✅ Works with Steam Input |
+| Generic / DirectInput pads | ⚠️ Should work with Steam Input, not tested |
+| Keyboard and mouse | ⚠️ Not tested in a mix with pads, and most likely won't work |
 
 > [!TIP]
+> For PlayStation, Switch and generic pads, turn on Steam Input: *Steam › Settings › Controller*, enable the support for that controller type.
+>
 > Connect every controller the same way: all through Steam Input, or all as plain XInput pads. If you mix the two, one pad can send the same press twice.
 
 ## Known issues
 
-- **PlayStation 5 (DualSense) controllers don't work properly.** A possible workaround is to make the pad show up as an Xbox pad, using Steam Input or a tool such as DSX or DS4Windows. *We haven't confirmed that this works yet.*
+- **PlayStation and Switch controllers need Steam Input.** Without it, the game doesn't see them as split-screen pads.
 - **Mixing keyboard and mouse with controllers is not tested** and most likely won't work. Play with every player on a controller.
+- **Not every map and mode has been tested.** If something breaks, please [report it](#report-a-bug-or-help-out).
 - **Mixing Steam Input pads with native XInput pads** can make one pad send the same button twice. Connect all pads the same way.
 - **Every Steam update of Left 4 Dead 2 stops Local Co-op** until a new version is released. Check the status badge at the top. Steam's normal game keeps working.
+
+## Report a bug or help out
+
+This is a one-person project, and not every campaign, map and game mode has been played through. If you find a bug, please [open an issue](../../issues/new). Say which map and mode it was, how many players, and which controllers. Screenshots help a lot.
+
+Pull requests are welcome too: fixes, testing notes, or support for more modes.
 
 ## How it works
 
