@@ -18,7 +18,7 @@
   <img alt="Version 0.7.0" src="https://img.shields.io/badge/version-0.7.0-2C313A?style=for-the-badge">
   <img alt="Players 1 to 4" src="https://img.shields.io/badge/players-1--4-3BB89A?style=for-the-badge">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4C8DF0?style=for-the-badge">
-  <a href="../../stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/SeHaziq/L4D2-Local-Coop-Native?style=for-the-badge&logo=github&color=F2A33A"></a>
+  <a href="../../stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/SeHaziq/L4D2-LocalCoop?style=for-the-badge&logo=github&color=F2A33A"></a>
 </p>
 
 <p align="center">
@@ -218,10 +218,10 @@ Steam build **26770911** (the update of 29 Nov 2026).
 If Local Co-op made your couch nights better, a ⭐ helps others find it.
 
 <p align="center">
-<a href="https://star-history.com/#SeHaziq/L4D2-Local-Coop-Native&Date">
+<a href="https://star-history.com/#SeHaziq/L4D2-LocalCoop&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=SeHaziq/L4D2-Local-Coop-Native&type=Date&theme=dark">
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=SeHaziq/L4D2-Local-Coop-Native&type=Date" width="600">
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=SeHaziq/L4D2-LocalCoop&type=Date&theme=dark">
+    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=SeHaziq/L4D2-LocalCoop&type=Date" width="600">
   </picture>
 </a>
 </p>
