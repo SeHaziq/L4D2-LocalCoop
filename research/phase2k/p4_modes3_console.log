@@ -1,0 +1,499 @@
+Parent cvar in server.dll not allowed (spit_scaling_min_scale)
+Game supporting (4) split screen players
+maxplayers set to 18
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Couldn't find custom font file 'resource/marlett.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'
+Steam config directory: D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe\platform\config
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Duplicate sequence 3 in sheet file
+Unknown command "chet_debug_idle"
+Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'
+NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'
+NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'
+Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 5 )
+Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 65542 )
+Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL
+Network console: IP 172.19.192.1 port 27999
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COMP.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_PIPE_BOMB does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_GAS_CAN does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_FRYING_PAN does not exist - needs to be first configured on the Steamworks site
+
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background04.bik )
+Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+l4d2_4p 
+Can't load malformed vpk "d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3558049615.vpk"
+CAsyncWavDataCache:  2 .wavs total 0 bytes, 0.00 % of capacity
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+SignalXWriteOpportunity(1)
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+---- Host_NewGame ----
+CAsyncWavDataCache:  5 .wavs total 0 bytes, 0.00 % of capacity
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+Host_NewGame on map c7m1_docks
+Executing listen server config file
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Error: Material "yulily/destroyer/face" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/brows" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/emotions" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyes+" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyeshadow" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyes" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyewhite" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/lashes" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/lowerteeth" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/tongue" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/upperteeth" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-earmic+hat" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/haira" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/hairb" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/bodyskin" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-mecharms" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-top1" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-top2" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-skirt" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechhand" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-panties" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-trans" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechlegs" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-bullet" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/weapon02" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/weapon01" uses unknown shader "PBR"
+survivors/survivor_biker.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "PlayerTeam" unable to initialize!
+No such variable "$one" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Subtract" unable to initialize!
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Multiply" unable to initialize!
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/mtl_wpn_t9_shotgun_semiauto_grip.vmt
+(*VertexLitGeneric*), 
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/a9charm.vmt
+(*VertexLitGeneric*), 
+VSCRIPT: Running mapspawn.nut
+SCRIPT PERF WARNING --- "main" ran long at 1.734031ms
+CSpeechScriptBridge initializing...
+SCRIPT PERF WARNING --- "main" ran long at 8.020183ms
+	HSCRIPT loaded successfully
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 3.071069ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Commentary: Loading commentary data from maps/c7m1_docks_commentary.txt. 
+VSCRIPT: Running anv_mapfixes.nut
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.543316ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Sending UDP connect to public IP 127.0.0.1:27015
+Server using '<none>' lobbies, requiring pw no, lobby id 0
+RememberIPAddressForLobby: lobby 0 from address loopback
+CSteam3Client::InitiateConnection: loopback
+Processing Split Screen connection packet.
+String Table dictionary for downloadables should be rebuilt, only found 75 of 91 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 16096 of 19096 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 13099 of 15775 strings in dictionary
+SQUIRREL c7m1_docks script
+   VAC secure mode disabled.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+
+Left 4 Dead 2
+Map: c7m1_docks
+Players: 2 (0 bots) / 4 humans
+Build: 10097
+Server Number: 1
+
+CAsyncWavDataCache:  5 .wavs total 0 bytes, 0.00 % of capacity
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Attempted to precache unknown particle system "muzzle_smoke_sniper_extra"!
+Attempted to precache unknown particle system "muzzle_sparks_shotgun"!
+Attempted to precache unknown particle system "muzzle_fire_simple"!
+No pure server whitelist. sv_pure = 0
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+Error: Material "yulily/destroyer/face" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/brows" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/emotions" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyes+" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyeshadow" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyes" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/eyewhite" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/lashes" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/lowerteeth" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/tongue" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/upperteeth" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-earmic+hat" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/haira" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/hairb" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/bodyskin" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-mecharms" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-top1" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-top2" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-skirt" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechhand" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-panties" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-trans" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechlegs" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth1-bullet" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/weapon02" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/weapon01" uses unknown shader "PBR"
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "PlayerTeam" unable to initialize!
+No such variable "$one" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Subtract" unable to initialize!
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Multiply" unable to initialize!
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/mtl_wpn_t9_shotgun_semiauto_grip.vmt
+(*VertexLitGeneric*), 
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/a9charm.vmt
+(*VertexLitGeneric*), 
+Redownloading all lightmaps
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.InfectedKilledHour.Avg does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.ThePassingPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.TheSacrificePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.NoMercyPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.CrashCoursePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.DeathTollPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.DeadAirPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.BloodHarvestPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.ColdStreamPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.TheLastStandPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+Unknown command: survival_record
+NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)
+[STEAM] [S_API WARN] ISteamTimeline::AddSimpleTimelineEvent requires the caller to provide an icon and a title
+unnamed is now idle.
+Player1 attacked Zoey
+[STEAM] [S_API WARN] ISteamTimeline::AddSimpleTimelineEvent requires the caller to provide an icon and a title
+Player1 attacked Louis
+Sound Device:   Direct Sound
+  Channels:     2
+  Samples:      32768
+  Bits/Sample:  16
+  Rate:         44100
+total_channels: 128
+  64: timeleft(1.000000) looped(1) ambient\atmosphere\crucial_town_ambience.wav sc:11025 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  65: timeleft(1.000000) looped(1) ambient\water\dock_close_loop.wav sc:22050 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  66: timeleft(1.000000) looped(1) ambient\spacial_loops\mediumfire_loop.wav sc:44100 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  67: timeleft(1.000000) looped(1) ambient\ambience\rur5b_cricket_loopl.wav sc:22050 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  68: timeleft(1.000000) looped(1) ambient\creatures\housefly_loop_02.wav sc:44100 igp:0 zv:1 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  69: timeleft(1.000000) looped(1) ambient\creatures\flies_loop.wav sc:44100 igp:0 zv:1 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  70: timeleft(1.000000) looped(1) ambient\fire\fire_small_loop2.wav sc:44100 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  71: timeleft(1.000000) looped(1) ambient\atmosphere\crucial_town_ambience.wav sc:11025 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  72: timeleft(1.000000) looped(1) ambient\water\dock_close_loop.wav sc:22050 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  73: timeleft(1.000000) looped(1) ambient\spacial_loops\mediumfire_loop.wav sc:44100 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  74: timeleft(1.000000) looped(1) ambient\ambience\rur5b_cricket_loopl.wav sc:22050 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  75: timeleft(1.000000) looped(1) ambient\creatures\housefly_loop_02.wav sc:44100 igp:0 zv:1 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  76: timeleft(1.000000) looped(1) ambient\creatures\flies_loop.wav sc:44100 igp:0 zv:1 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  77: timeleft(1.000000) looped(1) ambient\fire\fire_small_loop2.wav sc:44100 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  78: timeleft(0.403764) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:8903 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  79: timeleft(1.426327) looped(0) player\tank\hit\thrown_projectile_hit_01.wav sc:62901 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  80: timeleft(0.294195) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:6487 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  81: timeleft(8.193107) looped(0) ambient\random_amb_sfx\rur5b_distfoghorn.wav sc:180658 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  82: timeleft(0.635329) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:14009 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  83: timeleft(13.163629) looped(0) ambient\wind\wind_med2.wav sc:145129 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  84: timeleft(0.606939) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:26766 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  85: timeleft(8.101043) looped(0) ambient\wind\wind_med2.wav sc:89314 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  86: timeleft(0.601134) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:13255 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  87: timeleft(2.036689) looped(0) player\tank\hit\thrown_projectile_hit_01.wav sc:89818 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  88: timeleft(0.257619) looped(0) physics\wood\wood_box_break1.wav sc:11361 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  89: timeleft(1.508141) looped(0) player\tank\hit\thrown_projectile_hit_01.wav sc:66509 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  90: timeleft(0.308277) looped(0) physics\wood\wood_box_break1.wav sc:13595 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  91: timeleft(1.000000) looped(1) @#music\tank\tank.wav sc:44100 igp:0 zv:0 cs:1 dry:1 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  92: timeleft(0.315465) looped(0) physics\wood\wood_box_break1.wav sc:13912 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  93: timeleft(0.052812) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:2329 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  94: timeleft(0.441678) looped(0) physics\wood\wood_box_break1.wav sc:19478 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  95: timeleft(0.129569) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:5714 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  96: timeleft(0.102290) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:4511 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  97: timeleft(0.134875) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:5948 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  98: timeleft(0.121973) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:5379 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  99: timeleft(0.201429) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:8883 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  100: timeleft(0.242698) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:10703 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  101: timeleft(0.215420) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:9500 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  102: timeleft(0.258254) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:11389 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  103: timeleft(0.244671) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:10790 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  104: timeleft(0.240771) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:10618 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  105: timeleft(0.271950) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:11993 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  106: timeleft(0.278095) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:12264 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  107: timeleft(0.273991) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:12083 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  108: timeleft(0.283946) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:12522 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  109: timeleft(0.710068) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:15657 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  110: timeleft(0.300295) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:13243 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  111: timeleft(0.729887) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:16094 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  112: timeleft(0.319955) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:14110 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  113: timeleft(0.359478) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:15853 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  114: timeleft(0.440317) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:19418 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  115: timeleft(0.440317) looped(0) physics\wood\wood_crate_impact_hard3.wav sc:19418 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  116: timeleft(0.487415) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:21495 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  117: timeleft(0.878231) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:19365 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  118: timeleft(0.377823) looped(0) physics\wood\wood_box_impact_hard3.wav sc:8331 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  119: timeleft(0.266621) looped(0) physics\wood\wood_box_impact_hard2.wav sc:5879 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  120: timeleft(0.277551) looped(0) physics\wood\wood_box_impact_hard1.wav sc:6120 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  121: timeleft(0.147029) looped(0) physics\wood\wood_crate_impact_soft2.wav sc:6484 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  122: timeleft(0.441406) looped(0) physics\wood\wood_box_impact_hard3.wav sc:9733 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  123: timeleft(0.564807) looped(0) physics\wood\wood_crate_impact_hard2.wav sc:24908 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  124: timeleft(0.330159) looped(0) physics\wood\wood_box_impact_hard1.wav sc:7280 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  125: timeleft(0.300000) looped(0) physics\wood\wood_box_impact_soft3.wav sc:13230 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  126: timeleft(0.354512) looped(0) physics\wood\wood_box_impact_hard2.wav sc:7817 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  127: timeleft(1.007347) looped(0) physics\wood\wood_panel_impact_hard1.wav sc:22212 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+Player1 attacked Zoey
+Player1 attacked Zoey
+Player1 attacked Zoey
+[STEAM] [S_API WARN] ISteamTimeline::AddSimpleTimelineEvent requires the caller to provide an icon and a title
+SignalXWriteOpportunity(2)
+Player: Player1 - Damage Given
+-------------------------
+Damage Given to "Tank" - 1230 in 22 hits
+Damage Given to "Player1" - 4 in 1 hit
+Damage Given to "Zoey" - 10 in 5 hits
+Damage Given to "Louis" - 5 in 2 hits
+Damage Given to "Charger" - 405 in 7 hits
+Player: Player1 - Damage Taken
+-------------------------
+Damage Taken from "Tank" - 30 in 2 hits
+Damage Taken from "Player1" - 4 in 1 hit
+Damage Taken from "NORMAL" - 10 in 4 hits
+Damage Taken from "Charger" - 20 in 2 hits
+Damage Taken from "Jockey" - 26 in 6 hits
+Damage Taken from "world" - 38 in 6 hits
+SignalXWriteOpportunity(2)
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.518262ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Couldn't find any entities named gascan_scavenge, which point_template template_scavenge_items is specifying.
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.415391ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+SQUIRREL c7m1_docks script
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.GameMode.Recent does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] UpdateAvgRateStat() failed, stat Stat.InfectedKilledHour.Avg does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.ThePassingPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.TheSacrificePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.NoMercyPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.CrashCoursePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.DeathTollPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.DeadAirPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.BloodHarvestPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.ColdStreamPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat Stat.TheLastStandPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+CAsyncWavDataCache:  971 .wavs total 0 bytes, 0.00 % of capacity
+Duplicate sequence 3 in sheet file
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+SignalXWriteOpportunity(3)
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background04.bik )
+Dropped Player1 from server (Server shutting down)
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COMP.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_PIPE_BOMB does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_GAS_CAN does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_FRYING_PAN does not exist - needs to be first configured on the Steamworks site
+
+Host_WriteConfiguration: Wrote cfg/config.cfg
+CAsyncWavDataCache:  971 .wavs total 0 bytes, 0.00 % of capacity
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_biker.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_producer.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/anim_Biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/survivor_Manager.mdl/survivors/gestures_biker.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Unable to remove d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\textwindow_temp.html!
+Shutdown function ShutdownMixerControls() not in list!!!

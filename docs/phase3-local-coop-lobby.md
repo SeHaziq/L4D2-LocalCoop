@@ -647,3 +647,14 @@ Settings changes it. Offline self-test with the FINAL spec: PASS, `research/phas
 (H) until run: the stock lobby/settings screen accepts realism, survival and mutation modes for an offline session;
 survival chapter 1 of L4D2C1 is a valid survival map; the `#` line with `;` runs all parts; the new main-menu row sits
 right under the carousel without overlapping it; mutation scripts behave with 3-4 split-screen players.
+
+### 13.1 Carousel card and runs p4_modes1-3 (2026-12-04)
+
+User feedback: the text row was wrong; wanted a console-style **featured card** in the mode carousel. Now Local Co-op is
+the first `"mode"` card of `BtnGameModes` (art `vgui/menu_mode_offline_coop`, the stock X360 split-screen card), its
+title opens `FlmLocalCoopFlyout`; the rest of `mainmenu.res` is stock (addon 0.6, commit `799f23e`).
+Runs p4_modes1 and 2: menu only, no lobby opened. Run p4_modes3: lobby created for mode realism once and survival
+three times (runtime log `LOBBY CreateSession(network offline, mode ...)`, so the `#...;l4d2_4p_lobby <mode>` line
+works); survival started on `c7m1_docks` with `Players: 2 (0 bots) / 4 humans`, about 250 s in game, 0 fatal
+exceptions, Steam Cloud restored. Console `Unknown command: survival_record` = stock, harmless. Not yet run: realism
+start, mutations, 3-4 players.

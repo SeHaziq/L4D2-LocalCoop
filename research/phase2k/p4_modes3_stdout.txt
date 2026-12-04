@@ -1,0 +1,72 @@
+note: no --benign baseline report; every fatal exception in a game module stops the test
+[   0.0] runtime DLL loaded at 0x714f0000
+[   0.2] entry stop engine.dll: OK
+[   2.1] entry stop client.dll: OK
+[   2.3] entry stop server.dll: OK
+[  11.8] netcon on 172.19.192.1
+[  24.3] menu only: staying at the main menu for up to 900 s (close the game to end)
+[ 174.7] counter 40 = 2 (cap-2 expected)
+[ 174.7] counter 50 = 2 (cap-2 expected)
+[ 242.8] counter 40 = 4 (cap-2 expected)
+[ 242.8] counter 50 = 6 (cap-2 expected)
+[ 244.8] counter 50 = 8 (cap-2 expected)
+[ 246.8] counter 40 = 6 (cap-2 expected)
+[ 246.8] counter 50 = 10 (cap-2 expected)
+[ 252.8] counter 50 = 12 (cap-2 expected)
+[ 254.8] counter 40 = 8 (cap-2 expected)
+[ 254.8] counter 50 = 14 (cap-2 expected)
+[ 260.8] counter 40 = 10 (cap-2 expected)
+[ 260.8] counter 50 = 18 (cap-2 expected)
+[ 280.9] counter 40 = 12 (cap-2 expected)
+[ 280.9] counter 50 = 22 (cap-2 expected)
+[ 290.9] counter 40 = 14 (cap-2 expected)
+[ 290.9] counter 50 = 26 (cap-2 expected)
+[ 292.9] counter 40 = 16 (cap-2 expected)
+[ 292.9] counter 50 = 30 (cap-2 expected)
+[ 309.0] counter 40 = 18 (cap-2 expected)
+[ 309.0] counter 50 = 34 (cap-2 expected)
+[ 319.0] counter 40 = 20 (cap-2 expected)
+[ 319.0] counter 50 = 40 (cap-2 expected)
+[ 321.0] counter 40 = 22 (cap-2 expected)
+[ 321.0] counter 50 = 42 (cap-2 expected)
+[ 341.0] counter 50 = 44 (cap-2 expected)
+[ 343.0] counter 40 = 24 (cap-2 expected)
+[ 343.0] counter 50 = 46 (cap-2 expected)
+[ 345.0] counter 50 = 48 (cap-2 expected)
+[ 347.0] counter 40 = 26 (cap-2 expected)
+[ 347.0] counter 50 = 52 (cap-2 expected)
+[ 349.0] counter 40 = 28 (cap-2 expected)
+[ 349.0] counter 50 = 54 (cap-2 expected)
+[ 355.1] counter 50 = 56 (cap-2 expected)
+[ 357.1] counter 40 = 30 (cap-2 expected)
+[ 357.1] counter 50 = 58 (cap-2 expected)
+[ 373.1] counter 40 = 32 (cap-2 expected)
+[ 373.1] counter 50 = 62 (cap-2 expected)
+[ 375.1] counter 50 = 64 (cap-2 expected)
+[ 377.1] counter 40 = 34 (cap-2 expected)
+[ 377.1] counter 50 = 66 (cap-2 expected)
+[ 379.1] counter 50 = 68 (cap-2 expected)
+[ 381.1] counter 40 = 36 (cap-2 expected)
+[ 381.1] counter 50 = 70 (cap-2 expected)
+[ 389.1] counter 40 = 38 (cap-2 expected)
+[ 389.1] counter 50 = 74 (cap-2 expected)
+[ 393.1] counter 40 = 42 (cap-2 expected)
+[ 393.1] counter 50 = 80 (cap-2 expected)
+[ 403.2] counter 40 = 46 (cap-2 expected)
+[ 403.2] counter 50 = 84 (cap-2 expected)
+[ 407.2] counter 40 = 54 (cap-2 expected)
+[ 407.2] counter 50 = 92 (cap-2 expected)
+Steam Cloud files restored from original_slim_2026-12-02 (copies of the changed files in backup\steamcloud_after_p4_modes3_20261204_180807): verify clean
+entry_checks                   True
+session_completed              False
+two_local_players              False
+four_local_players             False
+no_stop                        True
+no_unlisted_fatal_exception    True
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p4); report research/phase2k/p4_modes3.json
+testbed changes: ['CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED install/left4dead2/serverconfig.vdf', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 83 removed 0 changed 12 (fast)']
