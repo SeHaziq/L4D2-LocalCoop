@@ -210,9 +210,21 @@ namespace L4D2LocalCoop
             bool inside = self.StartsWith(Path.GetFullPath(Root) + "\\", StringComparison.OrdinalIgnoreCase);
             if (Directory.Exists(Root))
             {
+                // A file still in use (our own Setup.exe, also when the same folder shows under another path, e.g. a
+                // packaged app's redirected AppData) is left for the delayed delete after this process exits.
                 foreach (string f in Directory.GetFiles(Root, "*", SearchOption.AllDirectories))
-                    if (!string.Equals(Path.GetFullPath(f), self, StringComparison.OrdinalIgnoreCase)) File.Delete(f);
-                if (!inside) Directory.Delete(Root, true);
+                {
+                    if (string.Equals(Path.GetFullPath(f), self, StringComparison.OrdinalIgnoreCase)) continue;
+                    try { File.Delete(f); }
+                    catch (UnauthorizedAccessException) { inside = true; }
+                    catch (IOException) { inside = true; }
+                }
+                if (!inside)
+                {
+                    try { Directory.Delete(Root, true); }
+                    catch (UnauthorizedAccessException) { inside = true; }
+                    catch (IOException) { inside = true; }
+                }
             }
             log("Done");
             return inside;

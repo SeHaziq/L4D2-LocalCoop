@@ -1,0 +1,6 @@
+﻿19:14:21 launcher in C:\Users\User\AppData\Local\Packages\Claude_pzs8sxrjxfjjc\LocalCache\Local\L4D2LocalCoop\, game D:\L4D2-4P-testbed\Left 4 Dead 2
+19:14:21 vpk already present (not ours), left alone
+19:14:21 started pid 25140: "D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe" -insecure -novid
+19:14:21 inject thread started
+19:14:21 runtime base 714f0000 magic 50344c34 refused 0
+19:15:20 game exited 0x00000000
