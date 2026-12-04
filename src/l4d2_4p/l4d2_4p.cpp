@@ -574,10 +574,27 @@ static const uint32_t MM_SESS_VT_RVA = 0x54e60, MM_KV_GETNAME_RVA = 0x301e0, GUI
 static void hook_session(void *sess);
 static void log_windows(const char *when);
 static uint32_t g_lobby_cmd[16]; static bool g_lobby_cmd_done;
-static const char LOBBY_SETTINGS[] =
-    " System {  network offline  }  Game {  mode localcoop  campaign L4D2C1  chapter #int#1  difficulty normal  }"
-    "  Options {  action create  } ";
-static void __cdecl lobby_cmd(const void *) {
+// `l4d2_4p_lobby [mode]`: the Local Co-op menu passes the game mode (branch localcoop-modes). Only 4-player modes whose
+// base is coop, realism or survival; no argument or any other value = localcoop. The callback gets const CCommand &
+// (engine ctor 0x10282ab0 sets m_bUsingNewCommandCallback, `or byte [esi+0x20],2`). CCommand: argc +0, argv0 size +4,
+// ArgSBuffer[512] +8, ArgvBuffer[512] +0x208, ppArgv[64] +0x408; argv[1] must point into ArgvBuffer.
+static const char *const LOBBY_MODES[] = {"localcoop", "realism", "survival", "mutation2", "mutation3", "mutation4",
+    "mutation5", "mutation7", "mutation8", "mutation9", "mutation10", "mutation14", "mutation16", "mutation20",
+    "community2", "community4", "community5"};
+static const char *lobby_mode(const void *cmd) {
+    const uint8_t *c = (const uint8_t *)cmd;
+    if (!c || *(const int *)c < 2 || *(const int *)c > 64) return LOBBY_MODES[0];
+    const char *a = *(const char *const *)(c + 0x408 + 4);
+    if (a < (const char *)c + 0x208 || a >= (const char *)c + 0x408) { logf("LOBBY mode argument not in CCommand buffer"); return LOBBY_MODES[0]; }
+    for (const char *m : LOBBY_MODES) if (!strcmp(a, m)) return m;
+    logf("LOBBY mode '%.32s' not allowed, using localcoop", a);
+    return LOBBY_MODES[0];
+}
+static void __cdecl lobby_cmd(const void *cmd) {
+    const char *mode = lobby_mode(cmd);
+    char settings[256];
+    snprintf(settings, sizeof settings, " System {  network offline  }  Game {  mode %s  campaign L4D2C1  chapter #int#1"
+             "  difficulty normal  }  Options {  action create  } ", mode);
     uint8_t *gui = (uint8_t *)GetModuleHandleW(L"gameui.dll");
     HMODULE mm = GetModuleHandleW(L"matchmaking.dll");
     // gameui is not a verified module: check every function we call (testbed build 2.2.4.3; prefixes stop at relocs)
@@ -608,9 +625,9 @@ static void __cdecl lobby_cmd(const void *) {
     auto ci = (void *(__cdecl *)(const char *, int *))GetProcAddress(mm, "CreateInterface");
     void *fw = ci ? ci("MATCHFRAMEWORK_001", nullptr) : nullptr;
     if (!fw) { logf("LOBBY refused: no MATCHFRAMEWORK_001"); return; }
-    void *kv = ((void *(__cdecl *)(const char *, const char *, const char **))(gui + GUI_KV_FROMSTRING_RVA))("Settings", LOBBY_SETTINGS, nullptr);
+    void *kv = ((void *(__cdecl *)(const char *, const char *, const char **))(gui + GUI_KV_FROMSTRING_RVA))("Settings", settings, nullptr);
     if (!kv) { logf("LOBBY refused: settings did not parse"); return; }
-    logf("LOBBY CreateSession(network offline, mode localcoop) framework %p", fw);
+    logf("LOBBY CreateSession(network offline, mode %s) framework %p", mode, fw);
     ((void(__thiscall *)(void *, void *))vt(fw)[0x30 / 4])(fw, kv);
     ((void(__thiscall *)(void *))(gui + GUI_KV_DELETE_RVA))(kv);
     void *sess = ((void *(__thiscall *)(void *))vt(fw)[0x24 / 4])(fw);   // GetMatchSession (gameui uses vf+0x24)
@@ -811,7 +828,7 @@ static void lobby_register() {
     if (g_lobby_cmd_done || g_l4d2_4p_status.stage != 14 || !*(volatile uint32_t *)(g_eng + ENG_CVAR_ACCESSOR_RVA)) return;
     g_lobby_cmd_done = true;
     ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + ENG_CONCMD_CTOR_RVA))(
-        g_lobby_cmd, "l4d2_4p_lobby", (void *)&lobby_cmd, "Local co-op: create a lan lobby session (probe).", 0xa0000, nullptr);
+        g_lobby_cmd, "l4d2_4p_lobby", (void *)&lobby_cmd, "Local co-op lobby: l4d2_4p_lobby [mode], default localcoop.", 0xa0000, nullptr);
     logf("LOBBY command l4d2_4p_lobby registered");
 }
 

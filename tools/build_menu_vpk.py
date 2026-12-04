@@ -1,7 +1,8 @@
 """Build the local co-op menu addon: build/l4d2_4p_menu.vpk (docs/phase3-local-coop-lobby.md, sections 11-12).
 
-Reads the stock campaignflyout.res from the TESTBED update VPK (read-only), adds a "Local Co-op" row to the Play
-Campaign flyout (under Single Player) and the game mode it starts, and writes a single-file VPK v1. Nothing is written
+Reads the stock mainmenu.res from the TESTBED update VPK (read-only), adds a LOCAL CO-OP row to the main menu (console
+style, branch localcoop-modes) with a flyout of game modes (Campaign, Realism, Survival, Mutations) and a second
+flyout of the 4-player coop/survival mutations, plus the localcoop game mode, and writes a single-file VPK v1. Nothing is written
 outside build/. Install = copy the VPK to <testbed>/left4dead2/addons/ (a separate, user-approved step).
 
   toolchain/py-venv/Scripts/python.exe tools/build_menu_vpk.py [--players N]
@@ -11,7 +12,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import vpkls
 
 TESTBED = r'D:/L4D2-4P-testbed/Left 4 Dead 2'
-RES = 'resource/ui/l4d360ui/campaignflyout.res'
+RES = 'resource/ui/l4d360ui/mainmenu.res'
+FLY = 'resource/ui/l4d360ui/localcoopflyout.res'
+MUT = 'resource/ui/l4d360ui/localcoopmutationsflyout.res'
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'build', 'l4d2_4p_menu.vpk')
 
 # The game mode localcoop (base coop) carries the player count: its convar block sets sv_rcon_banpenalty, which the map
@@ -44,30 +47,49 @@ MODE = '''"localcoop"
 }
 '''
 
-ROW = '''	"BtnLocalCoop"
-	{
-		"ControlName"			"L4D360HybridButton"
-		"fieldName"				"BtnLocalCoop"
-		"xpos"					"0"
-		"ypos"					"40"
-		"wide"					"150"
-		"tall"					"20"
-		"autoResize"			"1"
-		"pinCorner"				"0"
-		"visible"				"1"
-		"enabled"				"1"
-		"tabPosition"			"0"
-		"wrap"					"1"
-		"navUp"					"BtnSinglePlayer"
-		"navDown"				"BtnPlayCoopWithAnyone"
-		"labelText"				"Local Co-op"
-		"tooltiptext"			"Split screen on this PC, 2 to 4 players"
-		"disabled_tooltiptext"	""
-		"style"					"FlyoutMenuButton"
-		"command"				"#l4d2_4p_lobby"
-		"ActivationType"		"1"
-	}
-'''
+# Each flyout row runs one console line through MainMenu::OnCommand '#' (gameui 0x1006939d -> engine client vf 0x1ac,
+# ClientCmd_Unrestricted, so ';' chains): the ConVars the localcoop mode file sets (stock modes have no such block), then
+# the runtime's lobby command with the mode (DLL whitelist LOBBY_MODES; anything else falls back to localcoop).
+PRE = 'sv_lan 1;ss_splitmode 1;sc_mouse_sensitivity 0;sc_mouse_sensitivity2 0;sc_mouse_sensitivity3 0;sc_mouse_sensitivity4 0'
+MODES = [('BtnLcCampaign', '#L4D360UI_Mode_coop', 'localcoop'), ('BtnLcRealism', '#L4D360UI_Mode_realism', 'realism'),
+         ('BtnLcSurvival', '#L4D360UI_Mode_survival', 'survival')]
+# 4-player mutations with base coop or survival (research/phase3/stock_gamemodes.txt; maxplayers 1 and versus/scavenge out)
+MUTATIONS = ['mutation2', 'mutation3', 'mutation4', 'mutation5', 'mutation7', 'mutation8', 'mutation9', 'mutation10',
+             'mutation14', 'mutation16', 'mutation20', 'community2', 'community4', 'community5']
+
+def button(name, label, cmd, x, y, up, down, wide=150, style='FlyoutMenuButton', tip=''):
+    return ('\t"%s"\n\t{\n\t\t"ControlName"\t\t\t"L4D360HybridButton"\n\t\t"fieldName"\t\t\t\t"%s"\n'
+            '\t\t"xpos"\t\t\t\t\t"%d"\n\t\t"ypos"\t\t\t\t\t"%d"\n\t\t"wide"\t\t\t\t\t"%d"\n\t\t"tall"\t\t\t\t\t"20"\n'
+            '\t\t"autoResize"\t\t\t"1"\n\t\t"pinCorner"\t\t\t\t"0"\n\t\t"visible"\t\t\t\t"1"\n\t\t"enabled"\t\t\t\t"1"\n'
+            '\t\t"tabPosition"\t\t\t"0"\n\t\t"wrap"\t\t\t\t\t"1"\n\t\t"navUp"\t\t\t\t\t"%s"\n\t\t"navDown"\t\t\t\t"%s"\n'
+            '\t\t"labelText"\t\t\t\t"%s"\n\t\t"tooltiptext"\t\t\t"%s"\n\t\t"disabled_tooltiptext"\t""\n'
+            '\t\t"style"\t\t\t\t\t"%s"\n\t\t"command"\t\t\t\t"%s"\n\t\t"ActivationType"\t\t"1"\n\t}\n'
+            % (name, name, x, y, wide, up, down, label, tip, style, cmd))
+
+def background(wide, tall):
+    return ('\t"PnlBackground"\n\t{\n\t\t"ControlName"\t\t\t"Panel"\n\t\t"fieldName"\t\t\t\t"PnlBackground"\n'
+            '\t\t"xpos"\t\t\t\t\t"0"\n\t\t"ypos"\t\t\t\t\t"0"\n\t\t"zpos"\t\t\t\t\t"-1"\n\t\t"wide"\t\t\t\t\t"%d"\n'
+            '\t\t"tall"\t\t\t\t\t"%d"\n\t\t"visible"\t\t\t\t"1"\n\t\t"enabled"\t\t\t\t"1"\n\t\t"paintbackground"\t\t"1"\n'
+            '\t\t"paintborder"\t\t\t"1"\n\t}\n' % (wide, tall))
+
+def flyouts():
+    """LocalCoopFlyout.res (modes + Mutations row) and LocalCoopMutationsFlyout.res (two columns of 7)."""
+    rows = [(n, l, '#%s;l4d2_4p_lobby %s' % (PRE, m)) for n, l, m in MODES] + [('BtnLcMutations', 'Mutations', 'FlmLocalCoopMutations')]
+    names = [r[0] for r in rows]
+    fly = '"Resource/UI/LocalCoopFlyout.res"\n{\n' + background(180, 20 * len(rows) + 5) + ''.join(
+        button(n, l, c, 0, 20 * i, names[i - 1], names[(i + 1) % len(rows)]) for i, (n, l, c) in enumerate(rows)) + '}\n'
+    half = (len(MUTATIONS) + 1) // 2; mut = []
+    for i, m in enumerate(MUTATIONS):
+        col, row = divmod(i, half); colm = MUTATIONS[col * half:(col + 1) * half]
+        mut.append(button('BtnLc_' + m, '#L4D360UI_Mode_' + m, '#%s;l4d2_4p_lobby %s' % (PRE, m), 150 * col, 20 * row,
+                          'BtnLc_' + colm[row - 1], 'BtnLc_' + colm[(row + 1) % len(colm)]))
+    mutf = '"Resource/UI/LocalCoopMutationsFlyout.res"\n{\n' + background(305, 20 * half + 5) + ''.join(mut) + '}\n'
+    return fly, mutf
+
+def flyout_decl(name, res):
+    return ('\t"%s"\n\t{\n\t\t"ControlName"\t\t\t"FlyoutMenu"\n\t\t"fieldName"\t\t\t\t"%s"\n\t\t"visible"\t\t\t\t"0"\n'
+            '\t\t"wide"\t\t\t\t\t"0"\n\t\t"tall"\t\t\t\t\t"0"\n\t\t"zpos"\t\t\t\t\t"5"\n'
+            '\t\t"InitialFocus"\t\t\t"BtnLcCampaign"\n\t\t"ResourceFile"\t\t\t"%s"\n\t}\n' % (name, name, res))
 
 # Teammate strip per split view (main session's H_HUDCOND gives each view if_split_screen_top/_bottom/_left/_right with
 # 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73.
@@ -99,20 +121,31 @@ def sub(text, pat, repl):
     assert n == 1, 'stock campaignflyout.res changed: %r matched %d times' % (pat, n)
     return out
 
-def build_files(camp, players, hud):
-    """camp, hud = stock campaignflyout.res / hudlayout.res text -> {vpk path: text}"""
-    # Play Campaign flyout: new row at ypos 40 under Single Player, the three rows below move down
-    for y in (80, 60, 40):
-        camp = sub(camp, r'("ypos"\s+)"%d"' % y, r'\1"%d"' % (y + 20))
-    camp = sub(camp, r'("tall"\s+)"105"(\s+\[\$WIN32\])', r'\1"125"\2')
-    camp = sub(camp, r'("navUp"\s+"BtnQuickMatch"\s+"navDown"\s+)"BtnPlayCoopWithAnyone"', r'\1"BtnLocalCoop"')
-    camp = sub(camp, r'("navUp"\s+)"BtnSinglePlayer"', r'\1"BtnLocalCoop"')
+def build_files(menu, players, hud):
+    """menu, hud = stock mainmenu.res / hudlayout.res text -> {vpk path: text}"""
+    # Main menu: LOCAL CO-OP at ypos 255 under the mode carousel; every row from 255 down moves 20 (stock rows end at 355,
+    # the 480-unit screen has room). BtnChangeGamers is X360-guest only, moved too so its stock nav stays valid.
+    for y in (355, 335, 315, 295, 275, 255):
+        menu, n = re.subn(r'("ypos"\s+)"%d"' % y, r'\1"%d"' % (y + 20), menu)
+        assert n >= 1, 'stock mainmenu.res changed: ypos %d' % y
+    menu = sub(menu, r'("navDown"\s+)"BtnStatsAndAchievements"(\s+\[\$WIN32\])', r'\1"BtnLocalCoop"\2')
+    menu = sub(menu, r'("fieldName"\s+"BtnStatsAndAchievements"[^}]*?"navUp"\s+)"BtnChangeGamers"', r'\1"BtnLocalCoop"')
+    row = button('BtnLocalCoop', 'Local Co-op', 'FlmLocalCoopFlyout', 100, 255, 'BtnGameModes', 'BtnStatsAndAchievements',
+                 wide=180, style='MainMenuButton', tip='Split screen on this PC, 2 to 4 players')
+    # hidden anchor: a click inside a flyout opens the next flyout only via a direct main-menu child with that command
+    anchor = button('BtnLcMutationsAnchor', '', 'FlmLocalCoopMutations', 100, 255, 'BtnLocalCoop', 'BtnLocalCoop')
+    anchor = anchor.replace('"visible"\t\t\t\t"1"', '"visible"\t\t\t\t"0"').replace('"enabled"\t\t\t\t"1"', '"enabled"\t\t\t\t"0"')
+    decl = flyout_decl('FlmLocalCoopFlyout', 'resource/UI/L4D360UI/LocalCoopFlyout.res') + flyout_decl(
+        'FlmLocalCoopMutations', 'resource/UI/L4D360UI/LocalCoopMutationsFlyout.res').replace('BtnLcCampaign', 'BtnLc_' + MUTATIONS[0])
+    cut = menu.rstrip().rfind('}')
+    fly, mutf = flyouts()
     return {
-        RES: camp[:camp.rstrip().rfind('}')] + ROW + '}\n',
+        RES: menu[:cut] + (row + anchor + decl).replace('\n', '\r\n') + '}\r\n',   # stock file is CRLF
+        FLY: fly, MUT: mutf,
         'modes/localcoop.txt': MODE % ('\t\tsv_rcon_banpenalty %d\n' % players if players else ''),
         HUD: patch_hud(hud),
-        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.4"\n'
-                          '\t"addonDescription"\t"Adds Local Co-op (split screen, 2 to 4 players) to Play Campaign."\n}\n'),
+        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.5"\n'
+                          '\t"addonDescription"\t"Adds LOCAL CO-OP (split screen, 2 to 4 players) to the main menu."\n}\n'),
     }
 
 def vpk1(files):
@@ -141,7 +174,7 @@ def main():
     a = ap.parse_args()
     with tempfile.TemporaryDirectory() as t:
         f = os.path.join(t, 'stock.res')
-        assert vpkls.extract(TESTBED + '/update/pak01_dir.vpk', RES, f), 'stock campaignflyout.res not found'
+        assert vpkls.extract(TESTBED + '/update/pak01_dir.vpk', RES, f), 'stock mainmenu.res not found'
         camp = open(f, 'rb').read().decode('latin1')
         assert vpkls.extract(TESTBED + '/update/pak01_dir.vpk', HUD, f), 'stock hudlayout.res not found'
         hud = open(f, 'rb').read().decode('latin1')
@@ -157,9 +190,14 @@ def main():
     assert seen == files, 'VPK round trip failed'
     for k, v in files.items():
         s = v.decode('latin1'); assert s.count('{') == s.count('}') and s.count('"') % 2 == 0, k
-    c = files[RES].decode('latin1')
-    assert c.count('"#l4d2_4p_lobby"') == 1 and (b'sv_rcon_banpenalty' in files['modes/localcoop.txt']) == bool(a.players)
-    assert [int(y) for y in re.findall(r'"ypos"\s+"(\d+)"', c)] == [0, 0, 20, 60, 80, 100, 40]   # background, 5 stock rows, new row
+    c = files[RES].decode('latin1'); fl = files[FLY].decode('latin1') + files[MUT].decode('latin1')
+    assert (b'sv_rcon_banpenalty' in files['modes/localcoop.txt']) == bool(a.players)
+    assert fl.count('l4d2_4p_lobby ') == len(MODES) + len(MUTATIONS) and c.count('"FlmLocalCoopFlyout"') == 3   # block, fieldName, row command
+    ys = [int(y) for y in re.findall(r'"fieldName"\s+"Btn(?:StatsAndAchievements|Options|Addons|Extras|BlogPost|Quit)"\s+"xpos"\s+"\d+"\s+"ypos"\s+"(\d+)"', c)]
+    assert ys == [275, 295, 315, 335, 355, 375], ys          # stock 255..355 moved down one row
+    names = set(re.findall(r'"fieldName"\s+"(\w+)"', c + fl))
+    for nav in re.findall(r'"nav(?:Up|Down)"\s+"(\w+)"', c + fl):
+        assert nav in names, 'nav target %s missing' % nav
     h = files[HUD].decode('latin1'); hs = hud
     assert h.count('if_split_screen_bottom') == 1 and len(h) - len(hs) == len(TEAM_BLOCK.replace('\n', '\r\n')) - len(
         re.search(r'\tCHudTeamDisplay\r\n\t\{.*?\r\n\t\}', hs, re.S).group())   # only the team block differs

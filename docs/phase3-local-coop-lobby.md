@@ -619,3 +619,31 @@ lists bots and remote players, never local split-screen partners. Not yet run.
 Both HUD parts installed (runtime `9817838c…`, specs `f7e0247a…`/`cd15c79d…`; addon with `scripts/hudlayout.res`).
 User: "Look right". Each view shows the teammate strip in its own half, aligned with its own health. The user paused the
 work here and will comment on the other parts later. Not checked in this run: idle, 3 and 4 players.
+
+## 13. LOCAL CO-OP on the main menu with game modes (branch `localcoop-modes`, built 2026-12-04, not run)
+
+User request: a console-style split-screen entry on the main menu that offers more than campaign (Realism, Survival,
+coop Mutations). Work is on git branch `localcoop-modes`; `main` holds the snapshot of the working state (2-3 players
+from the Play Campaign row, commit `ff7e800`).
+
+Menu (addon `build/l4d2_4p_menu.vpk` 0.5, `tools/build_menu_vpk.py`):
+- Main menu: **Local Co-op** row at ypos 255 under the mode carousel; Stats to Quit move down one row (20 units).
+  The Play Campaign flyout is stock again (the old Local Co-op row is removed).
+- Flyout `LocalCoopFlyout.res`: Campaign, Realism, Survival (stock localized names), Mutations.
+- Mutations opens `LocalCoopMutationsFlyout.res` (two columns of 7) through a hidden anchor button in `mainmenu.res`
+  (the method confirmed in 11.1): the 4-player mutations with base coop or survival: mutation2, 3, 4, 5, 7, 8, 9, 10,
+  14, 16, 20, community2, community4, community5. Left out: maxplayers 1 (mutation1, 17) and versus/scavenge bases.
+- Each row runs, through the menu's `#` prefix (gameui `0x1006939d` -> engine client vf `0x1ac`, the unrestricted
+  client command, which splits on `;`): `sv_lan 1; ss_splitmode 1; sc_mouse_sensitivity[ ,2,3,4] 0;
+  l4d2_4p_lobby <mode>`. The ConVars are the ones the `localcoop` mode file sets; stock modes have no such block.
+
+Runtime (`src/l4d2_4p/l4d2_4p.cpp`): `l4d2_4p_lobby [mode]`. The engine ctor `0x10282ab0` sets
+m_bUsingNewCommandCallback (`or byte [esi+0x20],2`), so the callback receives `const CCommand &`; argv[1] is read at
++0x40c and must point into the CCommand's own ArgvBuffer (+0x208..+0x408). Only the modes in `LOBBY_MODES` are
+accepted; no argument or anything else = `localcoop` (old behaviour). The session settings use the stock mode name, so
+mutation VScripts (keyed by mode name) still load. Campaign L4D2C1 chapter 1 is the default; the lobby's Edit Game
+Settings changes it. Offline self-test with the FINAL spec: PASS, `research/phase2k/selftest_p4_modes/`.
+
+(H) until run: the stock lobby/settings screen accepts realism, survival and mutation modes for an offline session;
+survival chapter 1 of L4D2C1 is a valid survival map; the `#` line with `;` runs all parts; the new main-menu row sits
+right under the carousel without overlapping it; mutation scripts behave with 3-4 split-screen players.
