@@ -138,6 +138,8 @@ Local Co-op is built for **every player on a controller**. The game's split-scre
 
 This is a one-person project, and not every campaign, map and game mode has been played through. If you find a bug, please [open an issue](../../issues/new). Say which map and mode it was, how many players, and which controllers. Screenshots help a lot.
 
+**Performance:** Local Co-op was tested on an NVIDIA RTX 5070 Ti only. On weaker PCs, 3 or 4 players may run slower or stutter, because the game draws the world once for each view. If you get a big FPS drop or lag, please report it with your CPU, GPU, resolution and player count.
+
 Pull requests are welcome too: fixes, testing notes, or support for more modes.
 
 ## How it works
