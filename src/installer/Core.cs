@@ -286,16 +286,12 @@ namespace L4D2LocalCoop
                         g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
                         g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAliasGridFit;
                         g.DrawImage(art, 0, 0, 256, 256);
-                        using (System.Drawing.Drawing2D.GraphicsPath p = new System.Drawing.Drawing2D.GraphicsPath())
-                        {
-                            System.Drawing.RectangleF r = new System.Drawing.RectangleF(16, 172, 224, 72); float c = 18;
-                            p.AddArc(r.X, r.Y, c, c, 180, 90); p.AddArc(r.Right - c, r.Y, c, c, 270, 90);
-                            p.AddArc(r.Right - c, r.Bottom - c, c, c, 0, 90); p.AddArc(r.X, r.Bottom - c, c, c, 90, 90); p.CloseFigure();
-                            using (System.Drawing.SolidBrush red = new System.Drawing.SolidBrush(System.Drawing.Color.FromArgb(224, 57, 62))) g.FillPath(red, p);
-                            using (System.Drawing.Font f = new System.Drawing.Font("Segoe UI", 44, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel))
-                            using (System.Drawing.StringFormat sf = new System.Drawing.StringFormat { Alignment = System.Drawing.StringAlignment.Center, LineAlignment = System.Drawing.StringAlignment.Center })
-                                g.DrawString("CO-OP", f, System.Drawing.Brushes.White, r, sf);
-                        }
+                        // CO-OP band flush across the top edge
+                        System.Drawing.RectangleF r = new System.Drawing.RectangleF(0, 0, 256, 70);
+                        using (System.Drawing.SolidBrush red = new System.Drawing.SolidBrush(System.Drawing.Color.FromArgb(224, 57, 62))) g.FillRectangle(red, r);
+                        using (System.Drawing.Font f = new System.Drawing.Font("Segoe UI", 50, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel))
+                        using (System.Drawing.StringFormat sf = new System.Drawing.StringFormat { Alignment = System.Drawing.StringAlignment.Center, LineAlignment = System.Drawing.StringAlignment.Center })
+                            g.DrawString("CO-OP", f, System.Drawing.Brushes.White, new System.Drawing.RectangleF(0, 2, 256, 70), sf);
                     }
                     art.Dispose();
                     int[] sizes = { 256, 48, 32, 16 };
