@@ -185,12 +185,14 @@ Steam build **26770911** (the update of 29 Nov 2026).
 
 If Local Co-op made your couch nights better, a ⭐ helps others find it.
 
+<p align="center">
 <a href="https://star-history.com/#SeHaziq/L4D2-Local-Coop-Native&Date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=SeHaziq/L4D2-Local-Coop-Native&type=Date&theme=dark">
-    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=SeHaziq/L4D2-Local-Coop-Native&type=Date" width="100%">
+    <img alt="Star history chart" src="https://api.star-history.com/svg?repos=SeHaziq/L4D2-Local-Coop-Native&type=Date" width="600">
   </picture>
 </a>
+</p>
 
 ## Disclaimer
 
