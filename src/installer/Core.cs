@@ -153,13 +153,14 @@ namespace L4D2LocalCoop
                 File.Copy(self, SetupPath, true);
             }
             log("Shortcuts");
+            string icon = MakeIcon(gameDir, log) ?? LauncherPath + ",0";
             RemoveShortcuts();
-            if (desktop) Shortcut(DesktopLink, LauncherPath, "", "Start Left 4 Dead 2 with split screen for 2-4 players");
+            if (desktop) Shortcut(DesktopLink, LauncherPath, "", "Start Left 4 Dead 2 with split screen for 2-4 players", icon);
             if (startMenu)
             {
                 Directory.CreateDirectory(MenuDir);
-                Shortcut(Path.Combine(MenuDir, AppName + ".lnk"), LauncherPath, "", "Start Left 4 Dead 2 with split screen for 2-4 players");
-                Shortcut(Path.Combine(MenuDir, "Setup " + AppName + ".lnk"), SetupPath, "", "Repair or uninstall " + AppName);
+                Shortcut(Path.Combine(MenuDir, AppName + ".lnk"), LauncherPath, "", "Start Left 4 Dead 2 with split screen for 2-4 players", icon);
+                Shortcut(Path.Combine(MenuDir, "Setup " + AppName + ".lnk"), SetupPath, "", "Repair or uninstall " + AppName, SetupPath + ",0");
             }
             log("Registering in Installed apps");
             using (RegistryKey k = Registry.CurrentUser.CreateSubKey(UninstallKey))
@@ -168,7 +169,7 @@ namespace L4D2LocalCoop
                 k.SetValue("DisplayVersion", Version);
                 k.SetValue("URLInfoAbout", ProjectUrl);
                 k.SetValue("Publisher", Publisher);
-                k.SetValue("DisplayIcon", LauncherPath);
+                k.SetValue("DisplayIcon", icon);
                 k.SetValue("InstallLocation", Root);
                 k.SetValue("UninstallString", "\"" + SetupPath + "\" /uninstall");
                 k.SetValue("QuietUninstallString", "\"" + SetupPath + "\" /uninstall /quiet");
@@ -261,7 +262,75 @@ namespace L4D2LocalCoop
             if (File.Exists(DesktopLink)) File.Delete(DesktopLink);
             if (Directory.Exists(MenuDir)) Directory.Delete(MenuDir, true);
         }
-        static void Shortcut(string lnk, string target, string args, string desc)
+        [System.Runtime.InteropServices.DllImport("user32.dll", CharSet = System.Runtime.InteropServices.CharSet.Unicode)]
+        static extern uint PrivateExtractIcons(string file, int index, int cx, int cy, IntPtr[] icons, uint[] ids, uint n, uint flags);
+        [System.Runtime.InteropServices.DllImport("user32.dll")]
+        static extern bool DestroyIcon(IntPtr h);
+
+        // Shortcut icon: the player's own left4dead2.exe icon with a CO-OP label, built here on their PC (no Valve art
+        // ships with the mod). Written as a PNG-framed .ico next to the launcher. Null if the game icon can't be read.
+        static string MakeIcon(string gameDir, Action<string> log)
+        {
+            try
+            {
+                IntPtr[] h = new IntPtr[1]; uint[] id = new uint[1];
+                if (PrivateExtractIcons(Path.Combine(gameDir, "left4dead2.exe"), 0, 256, 256, h, id, 1, 0) != 1 || h[0] == IntPtr.Zero) return null;
+                System.Drawing.Bitmap art;
+                using (System.Drawing.Icon gi = System.Drawing.Icon.FromHandle(h[0])) art = gi.ToBitmap();
+                DestroyIcon(h[0]);
+                using (System.Drawing.Bitmap big = new System.Drawing.Bitmap(256, 256, System.Drawing.Imaging.PixelFormat.Format32bppArgb))
+                {
+                    using (System.Drawing.Graphics g = System.Drawing.Graphics.FromImage(big))
+                    {
+                        g.SmoothingMode = System.Drawing.Drawing2D.SmoothingMode.AntiAlias;
+                        g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+                        g.TextRenderingHint = System.Drawing.Text.TextRenderingHint.AntiAliasGridFit;
+                        g.DrawImage(art, 0, 0, 256, 256);
+                        using (System.Drawing.Drawing2D.GraphicsPath p = new System.Drawing.Drawing2D.GraphicsPath())
+                        {
+                            System.Drawing.RectangleF r = new System.Drawing.RectangleF(16, 172, 224, 72); float c = 18;
+                            p.AddArc(r.X, r.Y, c, c, 180, 90); p.AddArc(r.Right - c, r.Y, c, c, 270, 90);
+                            p.AddArc(r.Right - c, r.Bottom - c, c, c, 0, 90); p.AddArc(r.X, r.Bottom - c, c, c, 90, 90); p.CloseFigure();
+                            using (System.Drawing.SolidBrush red = new System.Drawing.SolidBrush(System.Drawing.Color.FromArgb(224, 57, 62))) g.FillPath(red, p);
+                            using (System.Drawing.Font f = new System.Drawing.Font("Segoe UI", 44, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Pixel))
+                            using (System.Drawing.StringFormat sf = new System.Drawing.StringFormat { Alignment = System.Drawing.StringAlignment.Center, LineAlignment = System.Drawing.StringAlignment.Center })
+                                g.DrawString("CO-OP", f, System.Drawing.Brushes.White, r, sf);
+                        }
+                    }
+                    art.Dispose();
+                    int[] sizes = { 256, 48, 32, 16 };
+                    List<byte[]> pngs = new List<byte[]>();
+                    foreach (int s in sizes)
+                        using (System.Drawing.Bitmap b = new System.Drawing.Bitmap(s, s, System.Drawing.Imaging.PixelFormat.Format32bppArgb))
+                        using (MemoryStream ms = new MemoryStream())
+                        {
+                            using (System.Drawing.Graphics g = System.Drawing.Graphics.FromImage(b))
+                            {
+                                g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+                                g.DrawImage(big, 0, 0, s, s);
+                            }
+                            b.Save(ms, System.Drawing.Imaging.ImageFormat.Png); pngs.Add(ms.ToArray());
+                        }
+                    string path = Path.Combine(Root, "LocalCoop.ico");
+                    using (BinaryWriter w = new BinaryWriter(File.Create(path)))
+                    {
+                        w.Write((short)0); w.Write((short)1); w.Write((short)sizes.Length);
+                        int off = 6 + 16 * sizes.Length;
+                        for (int i = 0; i < sizes.Length; i++)
+                        {
+                            w.Write((byte)(sizes[i] & 0xff)); w.Write((byte)(sizes[i] & 0xff)); w.Write((byte)0); w.Write((byte)0);
+                            w.Write((short)1); w.Write((short)32); w.Write(pngs[i].Length); w.Write(off); off += pngs[i].Length;
+                        }
+                        foreach (byte[] png in pngs) w.Write(png);
+                    }
+                    log("Shortcut icon: " + path);
+                    return path + ",0";
+                }
+            }
+            catch (Exception ex) { log("Shortcut icon skipped: " + ex.Message); return null; }
+        }
+
+        static void Shortcut(string lnk, string target, string args, string desc, string icon)
         {
             Type t = Type.GetTypeFromProgID("WScript.Shell");
             object shell = Activator.CreateInstance(t);
@@ -271,7 +340,7 @@ namespace L4D2LocalCoop
             st.InvokeMember("Arguments", BindingFlags.SetProperty, null, sc, new object[] { args });
             st.InvokeMember("WorkingDirectory", BindingFlags.SetProperty, null, sc, new object[] { Path.GetDirectoryName(target) });
             st.InvokeMember("Description", BindingFlags.SetProperty, null, sc, new object[] { desc });
-            st.InvokeMember("IconLocation", BindingFlags.SetProperty, null, sc, new object[] { target + ",0" });
+            st.InvokeMember("IconLocation", BindingFlags.SetProperty, null, sc, new object[] { icon });
             st.InvokeMember("Save", BindingFlags.InvokeMethod, null, sc, null);
         }
         static long FolderSize(string d)

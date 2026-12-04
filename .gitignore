@@ -4,3 +4,5 @@ backup/
 research/**/*.img
 research/**/*.mdmp
 toolchain/
+# Build output. Players get Setup from GitHub Releases; developers build it (README, Build from source).
+build/

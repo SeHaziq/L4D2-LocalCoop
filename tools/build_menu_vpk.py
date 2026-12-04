@@ -6,12 +6,16 @@ flyout of the 4-player coop/survival mutations, plus the localcoop game mode, an
 outside build/. Install = copy the VPK to <testbed>/left4dead2/addons/ (a separate, user-approved step).
 
   toolchain/py-venv/Scripts/python.exe tools/build_menu_vpk.py [--players N]
+
+The game folder to read the stock files from is $GAME (any Left 4 Dead 2 install); default: the project's testbed.
 """
 import argparse, os, re, struct, sys, tempfile, zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import vpkls
 
-TESTBED = r'D:/L4D2-4P-testbed/Left 4 Dead 2'
+TESTBED = os.environ.get('GAME', r'D:/L4D2-4P-testbed/Left 4 Dead 2')
+if not os.path.isfile(TESTBED + '/update/pak01_dir.vpk'):
+    sys.exit('Left 4 Dead 2 not found at %s: set GAME to your game folder' % TESTBED)
 RES = 'resource/ui/l4d360ui/mainmenu.res'
 FLY = 'resource/ui/l4d360ui/localcoopflyout.res'
 MUT = 'resource/ui/l4d360ui/localcoopmutationsflyout.res'

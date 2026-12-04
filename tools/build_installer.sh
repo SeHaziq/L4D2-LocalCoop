@@ -7,7 +7,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 TC=toolchain/llvm-mingw-20261104-ucrt-x86_64/bin
-GAME="D:/SteamLibrary/steamapps/common/Left 4 Dead 2"
+GAME="${GAME:-D:/SteamLibrary/steamapps/common/Left 4 Dead 2}"   # set GAME to build against another install
+[ -f "$GAME/bin/engine.dll" ] || { echo "Left 4 Dead 2 not found at $GAME: set GAME to your game folder"; exit 1; }
 SPEC=research/phase2k/patch_spec_p4_b26770911.txt
 FW=/c/Windows/Microsoft.NET/Framework64/v4.0.30319
 OUT=build/installer

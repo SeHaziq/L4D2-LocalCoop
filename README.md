@@ -37,6 +37,9 @@
 
 ---
 
+> [!NOTE]
+> **This project is AI-assisted.** It was developed with the help of an AI coding assistant, then tested by hand on real hardware.
+
 **L4D2 Local Co-op** brings back couch co-op in Left 4 Dead 2 on PC. Plug in up to four controllers and everyone plays on one screen, each with their own view, HUD and controls. Under the hood it uses the game's own split-screen code, raised from 2 players to 4.
 
 Your game files are never changed. The mod patches the game in memory only, and it starts from its own shortcut. Steam's Play button still starts the normal game.
@@ -154,13 +157,15 @@ The full engineering log is in [`docs/`](docs/README.md): from the first feasibi
 You need Windows, Git Bash, the [llvm-mingw](https://github.com/mstorsjo/llvm-mingw/releases) i686 toolchain (release `20261104`, unpacked to `toolchain/`), Python 3.14 with `tools/requirements.txt`, and the .NET Framework 4 C# compiler, which ships with Windows.
 
 ```bash
+export GAME="C:/Program Files (x86)/Steam/steamapps/common/Left 4 Dead 2"   # your game folder
 TC=toolchain/llvm-mingw-20261104-ucrt-x86_64/bin
+mkdir -p build
 $TC/i686-w64-mingw32-clang++ -O2 -static -Wall -shared -o build/l4d2_4p.dll src/l4d2_4p/l4d2_4p.cpp
 python tools/build_menu_vpk.py
-bash tools/build_installer.sh      # set GAME= to your Left 4 Dead 2 folder first
+bash tools/build_installer.sh
 ```
 
-The output goes to `build/`. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against.
+The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against.
 
 ## FAQ
 
