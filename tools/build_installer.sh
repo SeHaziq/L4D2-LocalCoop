@@ -24,7 +24,7 @@ grep -q '^SPEC ' $SPEC || { echo "patch_spec_p4.txt has no SPEC header"; exit 1;
 
 w() { cygpath -w "$1"; }
 "$FW/csc.exe" -nologo -optimize+ -target:winexe -out:"$(w build/L4D2LocalCoop-Setup.exe)" \
-    -win32manifest:"$(w src/installer/app.manifest)" \
+    -win32manifest:"$(w src/installer/app.manifest)" -win32icon:"$(w src/installer/app.ico)" \
     -r:"$(w $FW/WPF/PresentationFramework.dll)" -r:"$(w $FW/WPF/PresentationCore.dll)" -r:"$(w $FW/WPF/WindowsBase.dll)" \
     -r:"$(w $FW/System.Xaml.dll)" -r:System.Windows.Forms.dll \
     -resource:"$(w build/L4D2LocalCoop.exe)",L4D2LocalCoop.exe \

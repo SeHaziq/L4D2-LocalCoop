@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="L4D2 Local Co-op: native split-screen for up to 4 players on one PC">
   <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16181D"/>
+      <stop offset="1" stop-color="#0E1014"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E0393E" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#E0393E" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
@@ -10,8 +18,9 @@
     <clipPath id="screen"><rect x="790" y="62" width="410" height="236" rx="10"/></clipPath>
   </defs>
 
-  <rect width="1280" height="360" rx="20" fill="#13151A"/>
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
   <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#glow)"/>
 
   <!-- Mark: four player tiles -->
   <g transform="translate(80 112)">
