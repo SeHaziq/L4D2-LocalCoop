@@ -19,7 +19,7 @@ namespace L4D2LocalCoop
         const string Xaml = @"
 <Window xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation'
         xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'
-        Title='L4D2 Local Co-op Setup' Width='600' Height='520' WindowStyle='None' AllowsTransparency='True'
+        Title='L4D2 Local Co-op Setup' Width='600' Height='570' WindowStyle='None' AllowsTransparency='True'
         Background='Transparent' ResizeMode='NoResize' WindowStartupLocation='CenterScreen'
         FontFamily='Segoe UI Variable Text, Segoe UI' FontSize='13' Foreground='#E6E8EB'
         TextOptions.TextFormattingMode='Display' UseLayoutRounding='True'>
