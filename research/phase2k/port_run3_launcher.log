@@ -1,0 +1,7 @@
+﻿19:50:56 launcher in C:\Users\User\AppData\Local\L4D2LocalCoop\, game D:\SteamLibrary\steamapps\common\Left 4 Dead 2
+19:50:56 vpk placed for this session
+19:50:56 started pid 25220: "D:\SteamLibrary\steamapps\common\Left 4 Dead 2\left4dead2.exe" -insecure -novid
+19:50:56 inject thread started
+19:50:56 runtime base 714f0000 magic 50344c34 refused 0
+19:51:30 game exited 0x00000000
+19:51:30 vpk removed
