@@ -324,7 +324,9 @@ namespace L4D2LocalCoop
             E<Button>("MBrowseBtn").Click += delegate { Browse(E<TextBox>("MPathBox")); };
             E<TextBox>("PathBox").TextChanged += delegate { Validate("PathBox", "StatusDot", "StatusText"); };
             E<TextBox>("MPathBox").TextChanged += delegate { Validate("MPathBox", "MStatusDot", "MStatusText"); };
-            E<CheckBox>("AgreeBox").Click += delegate { Validate("PathBox", "StatusDot", "StatusText"); };
+            // Checked/Unchecked, not Click: screen readers and UI Automation toggle without a click
+            E<CheckBox>("AgreeBox").Checked += delegate { Validate("PathBox", "StatusDot", "StatusText"); };
+            E<CheckBox>("AgreeBox").Unchecked += delegate { Validate("PathBox", "StatusDot", "StatusText"); };
             w.Closed += delegate { if (deleteRootOnExit) Core.ScheduleRootDelete(); };
 
             if (Core.IsInstalled)
