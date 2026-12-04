@@ -1,2 +1,6 @@
-# Local backups of game files and Steam Cloud snapshots (GBs). The few already tracked stay tracked.
+# Local backups of game files and Steam Cloud snapshots (GBs).
 backup/
+# Not for publishing: game DLL images from the self-test, crash dumps, and the downloaded compiler toolchain.
+research/**/*.img
+research/**/*.mdmp
+toolchain/
