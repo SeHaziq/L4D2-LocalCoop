@@ -2,6 +2,17 @@
   <img src="docs/assets/banner.svg" alt="L4D2 Local Co-op: native split-screen for up to 4 players on one PC" width="100%">
 </p>
 
+<!--
+  STATUS: update this by hand when Steam updates the game.
+  Working:   https://img.shields.io/badge/status-working-3BB89A?style=for-the-badge
+  Outdated:  https://img.shields.io/badge/status-outdated%20(game%20updated)-E0393E?style=for-the-badge
+  Also change the game build in the second badge and in the FAQ.
+-->
+<p align="center">
+  <img alt="Status: working" src="https://img.shields.io/badge/status-working-3BB89A?style=for-the-badge">
+  <img alt="Game build 26770911" src="https://img.shields.io/badge/game%20build-26770911-2C313A?style=for-the-badge&logo=steam&logoColor=white">
+</p>
+
 <p align="center">
   <a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-Setup.exe-E0393E?style=for-the-badge&logo=windows&logoColor=white"></a>
   <img alt="Version 0.7.0" src="https://img.shields.io/badge/version-0.7.0-2C313A?style=for-the-badge">
@@ -13,6 +24,8 @@
   <a href="#-features">Features</a> ·
   <a href="#-install">Install</a> ·
   <a href="#-how-to-play">How to play</a> ·
+  <a href="#-supported-controllers">Controllers</a> ·
+  <a href="#-known-issues">Known issues</a> ·
   <a href="#-how-it-works">How it works</a> ·
   <a href="#-build-from-source">Build</a> ·
   <a href="#-faq">FAQ</a>
@@ -67,8 +80,28 @@ Run Setup again at any time to **repair**, **uninstall** or **launch**. You can 
 | Leave | **B** |
 | Start the game | **Start** (host) |
 
+## 🕹 Supported controllers
+
+Local Co-op is built for **every player on a controller**. The game's split-screen reads controllers through XInput, the Xbox controller standard on Windows.
+
+| Controller | Status |
+|---|---|
+| Xbox 360 / Xbox One / Xbox Series pads | ✅ Works. This is what it was built and tested with. |
+| Other XInput pads (most third-party "Xbox-style" pads) | ✅ Should work. They look like an Xbox pad to Windows. |
+| PlayStation 4 (DualShock 4) | ⚠️ Not fully tested. Needs Steam Input or another XInput wrapper. |
+| PlayStation 5 (DualSense) | ❌ Known issue, see [below](#-known-issues). |
+| Generic / DirectInput pads | ⚠️ Not tested. Only works through an XInput wrapper, such as Steam Input. |
+| Keyboard and mouse | ⚠️ Not tested in a mix with pads, and most likely won't work. |
+
 > [!TIP]
 > Connect every controller the same way: all through Steam Input, or all as plain XInput pads. If you mix the two, one pad can send the same press twice.
+
+## 🐞 Known issues
+
+- **PlayStation 5 (DualSense) controllers don't work properly.** A possible workaround is to make the pad show up as an Xbox pad, using Steam Input or a tool such as DSX or DS4Windows. *We haven't confirmed that this works yet.*
+- **Mixing keyboard and mouse with controllers is not tested** and most likely won't work. Play with every player on a controller.
+- **Mixing Steam Input pads with native XInput pads** can make one pad send the same button twice. Connect all pads the same way.
+- **Every Steam update of Left 4 Dead 2 stops Local Co-op** until a new version is released. Check the status badge at the top. Steam's normal game keeps working.
 
 ## 🛠 How it works
 
@@ -113,6 +146,12 @@ That's expected. The mod only patches game builds it has been checked against, s
 <summary><b>Does it change my game files?</b></summary>
 
 No. All patching happens in memory. The only file it puts in the game folder is the menu add-on, and only while a Local Co-op session is running.
+</details>
+
+<details>
+<summary><b>Will in-memory patching make the game lag?</b></summary>
+
+No. The patches are written once while the game starts, which takes a few milliseconds, and after that they cost nothing. FPS does drop with more players, because the game draws the world once for each view. That happens in any split-screen game.
 </details>
 
 <details>
