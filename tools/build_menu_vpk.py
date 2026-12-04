@@ -50,7 +50,10 @@ MODE = '''"localcoop"
 # Each flyout row runs one console line through MainMenu::OnCommand '#' (gameui 0x1006939d -> engine client vf 0x1ac,
 # ClientCmd_Unrestricted, so ';' chains): the ConVars the localcoop mode file sets (stock modes have no such block), then
 # the runtime's lobby command with the mode (DLL whitelist LOBBY_MODES; anything else falls back to localcoop).
-PRE = 'sv_lan 1;ss_splitmode 1;sc_mouse_sensitivity 0;sc_mouse_sensitivity2 0;sc_mouse_sensitivity3 0;sc_mouse_sensitivity4 0'
+# name2..name4: split-screen copies of `name` (engine ConVar flags 0x10008680 incl. FCVAR_SS 0x8000, default "unnamed",
+# so guests showed as "unnamed (1)"). A ConVar set with several words takes the rest of the command, so no quotes.
+PRE = ('sv_lan 1;ss_splitmode 1;sc_mouse_sensitivity 0;sc_mouse_sensitivity2 0;sc_mouse_sensitivity3 0;sc_mouse_sensitivity4 0;'
+       'name2 Player 2;name3 Player 3;name4 Player 4')
 MODES = [('BtnLcCampaign', '#L4D360UI_Mode_coop', 'localcoop'), ('BtnLcRealism', '#L4D360UI_Mode_realism', 'realism'),
          ('BtnLcSurvival', '#L4D360UI_Mode_survival', 'survival')]
 # 4-player mutations with base coop or survival (research/phase3/stock_gamemodes.txt; maxplayers 1 and versus/scavenge out)
@@ -111,18 +114,49 @@ TEAM_BLOCK = '''	CHudTeamDisplay
 		"if_split_screen_right"		{ "xpos" "c5" "wide" "300" }
 	}'''
 
+# Kill feed ("X killed a Smoker"): stock HudDeathNotice covers the full screen (xpos 0 ypos 0, wide f0 tall 480). HUD
+# elements are laid out in full-screen units and clipped to each view (docs/phase2n), so every view drew its feed at the
+# top-right of the whole screen. Per view (H_HUDCOND conditions, 2+ views): top/bottom half, and for a left view a panel
+# whose right edge is the screen centre (c-426 + 426, independent of aspect). Right views keep the full-width right edge.
+DEATH_SPLIT = ('\t\t"if_split_screen_top"\t\t{ "ypos" "0" "tall" "240" }\n'
+               '\t\t"if_split_screen_bottom"\t{ "ypos" "c0" "tall" "240" }\n'
+               '\t\t"if_split_screen_left"\t\t{ "xpos" "c-426" "wide" "426" }\n')
+
 def patch_hud(text):
-    """Replace the one CHudTeamDisplay block of the stock hudlayout.res (keeps CRLF)."""
+    """Replace the one CHudTeamDisplay block of the stock hudlayout.res, add per-view HudDeathNotice (keeps CRLF)."""
     m = re.search(r'\tCHudTeamDisplay\r\n\t\{.*?\r\n\t\}', text, re.S)
     assert m and text.count('CHudTeamDisplay') == 2, 'stock hudlayout.res changed'
-    return text[:m.start()] + TEAM_BLOCK.replace('\n', '\r\n') + text[m.end():]
+    text = text[:m.start()] + TEAM_BLOCK.replace('\n', '\r\n') + text[m.end():]
+    m = re.search(r'\tHudDeathNotice\r\n\t\{[^}]*?"TextFont"\s+"Default"\r\n', text)
+    assert m and text.count('HudDeathNotice') == 2, 'stock HudDeathNotice changed'
+    return text[:m.end()] + DEATH_SPLIT.replace('\n', '\r\n') + text[m.end():]
+
+# Teammate health panels (other survivors and bots, bottom strip) 20 % smaller: every plain number of xpos/ypos/wide/tall
+# times 0.8 in the panel layouts and in the 4-slot team display. Fonts keep their size. Sources: stock VPKs, read-only.
+TEAM_RES = [('update', 'resource/ui/hud/teammatepanel.res'), ('update', 'resource/ui/hud/teammatepanel_incap.res'),
+            ('left4dead2', 'resource/ui/hud/teamdisplayhud.res')]
+TEAM_SCALE = 0.8
+
+def scale_res(text):
+    """Scale numeric xpos/ypos/wide/tall values; commented-out lines and r/c/f values are left alone. Text labels keep
+    their height: the font does not scale, so a shorter label would clip the name."""
+    out = []; label = False
+    for line in text.split('\n'):
+        if '"ControlName"' in line and not line.lstrip().startswith('//'):
+            label = '"Label"' in line
+        if not line.lstrip().startswith('//'):
+            keys = 'xpos|ypos|wide' if label else 'xpos|ypos|wide|tall'
+            line = re.sub(r'("(?:%s)"\s+)"(-?\d+)"' % keys,
+                          lambda m: '%s"%d"' % (m.group(1), round(int(m.group(2)) * TEAM_SCALE)), line)
+        out.append(line)
+    return '\n'.join(out)
 
 def sub(text, pat, repl):
     out, n = re.subn(pat, repl, text)
     assert n == 1, 'stock campaignflyout.res changed: %r matched %d times' % (pat, n)
     return out
 
-def build_files(menu, players, hud):
+def build_files(menu, players, hud, team=None):
     """menu, hud = stock mainmenu.res / hudlayout.res text -> {vpk path: text}"""
     # Main menu: Local Co-op is the FIRST card of the mode carousel (GameModes control BtnGameModes), console style: big
     # picture, the title under it opens the mode flyout. Art = the stock X360 split-screen card vgui/menu_mode_offline_coop
@@ -145,7 +179,8 @@ def build_files(menu, players, hud):
         FLY: fly, MUT: mutf,
         'modes/localcoop.txt': MODE % ('\t\tsv_rcon_banpenalty %d\n' % players if players else ''),
         HUD: patch_hud(hud),
-        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.6"\n'
+        **{path: scale_res(t) for path, t in (team or {}).items()},
+        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.7"\n'
                           '\t"addonDescription"\t"Adds a LOCAL CO-OP card (split screen, 2 to 4 players) to the main menu carousel."\n}\n'),
     }
 
@@ -179,7 +214,11 @@ def main():
         camp = open(f, 'rb').read().decode('latin1')
         assert vpkls.extract(TESTBED + '/update/pak01_dir.vpk', HUD, f), 'stock hudlayout.res not found'
         hud = open(f, 'rb').read().decode('latin1')
-    files = {k: v.encode('latin1') for k, v in build_files(camp, a.players, hud).items()}
+        team = {}
+        for pak, path in TEAM_RES:
+            assert vpkls.extract('%s/%s/pak01_dir.vpk' % (TESTBED, pak), path, f), 'stock %s not found' % path
+            team[path] = open(f, 'rb').read().decode('latin1')
+    files = {k: v.encode('latin1') for k, v in build_files(camp, a.players, hud, team).items()}
     blob = vpk1(files)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, 'wb').write(blob)
@@ -199,8 +238,14 @@ def main():
     for nav in re.findall(r'"nav(?:Up|Down)"\s+"(\w+)"', c + fl):
         assert nav in names, 'nav target %s missing' % nav
     h = files[HUD].decode('latin1'); hs = hud
-    assert h.count('if_split_screen_bottom') == 1 and len(h) - len(hs) == len(TEAM_BLOCK.replace('\n', '\r\n')) - len(
-        re.search(r'\tCHudTeamDisplay\r\n\t\{.*?\r\n\t\}', hs, re.S).group())   # only the team block differs
+    team_old = re.search(r'\tCHudTeamDisplay\r\n\t\{.*?\r\n\t\}', hs, re.S).group()
+    assert h.count('if_split_screen_bottom') == 2 and len(h) - len(hs) == (len(TEAM_BLOCK.replace('\n', '\r\n')) - len(team_old)
+        + len(DEATH_SPLIT.replace('\n', '\r\n')))      # only the team block and the kill-feed conditions differ
+    for path, t in team.items():                       # same text except the scaled numbers
+        o = files[path].decode('latin1'); strip = lambda x: re.sub(r'"-?\d+"', '""', x)
+        assert strip(o) == strip(t) and o != t, path
+    assert re.search(r'"TeamPlayer2".*?"xpos"\s+"110"', files[TEAM_RES[2][1]].decode('latin1'), re.S)   # 138 * 0.8
+    assert fl.count('name2 Player 2;name3 Player 3;name4 Player 4;l4d2_4p_lobby ') == len(MODES) + len(MUTATIONS)
     print('OK %s  %d bytes, %d files, %d players' % (os.path.normpath(OUT), len(blob), len(files), a.players))
 
 if __name__ == '__main__':
