@@ -9,3 +9,17 @@ note: no --benign baseline report; every fatal exception in a game module stops 
 [ 183.3] counter 50 = 2 (cap-2 expected)
 [ 265.5] counter 40 = 12 (cap-2 expected)
 [ 265.5] counter 50 = 12 (cap-2 expected)
+Steam Cloud files restored from original_slim_2026-12-02 (copies of the changed files in backup\steamcloud_after_p4_modes5_20261204_182938): verify clean
+entry_checks                   True
+session_completed              False
+two_local_players              False
+four_local_players             False
+no_stop                        True
+no_unlisted_fatal_exception    True
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p4); report research/phase2k/p4_modes5.json
+testbed changes: ['CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED install/left4dead2/serverconfig.vdf', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 83 removed 0 changed 12 (fast)']

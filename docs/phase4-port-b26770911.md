@@ -64,7 +64,23 @@ The other RVAs did not move: the data RVAs, engine SetActiveSlot and its vtable 
 | `check_p11_selftest.py` with `L4D2_4P_GAME=<real install>` `L4D2_4P_PORT_FROM=<testbed>` (JSON addresses translated) | **CHECK PASS (0 problems)**: JSON-direct 541 entries, 116 own trampolines, 4 bias sites; connect mask, ss_map, tripwire |
 | Testbed regression: new DLL, old spec, `research/phase2k/selftest_p4_buildtable_old/` | **CHECK PASS (0 problems)** |
 
-**Not verified:** a live run on the new build. The package (`tools/build_installer.sh`) now ships the ported spec, and `supported.txt` carries the new build's hashes.
+The package (`tools/build_installer.sh`) ships the ported spec, and `supported.txt` carries the new build's hashes.
+
+## Live runs (real Steam install, 2026-12-04)
+
+All three runs went through the installed launcher. Each one ended with the mod loaded (`refused 0`), the patches applied (engine 5 W, client 1105 W, server 3 W), the game exiting with code 0, and a clean uninstall.
+
+| Run | Logs | Result |
+|---|---|---|
+| 1 | `research/phase2k/port_run1_{launcher,runtime}.log` | Menu and a 1-player campaign worked. In single view the teammate panels clipped names at r53, so they moved to r65. |
+| 2 | `port_run2_*` | Same as run 1. No second pad was pressed. |
+| 3 | `port_run3_*` | Pad 2 joined the lobby (`PADJOIN pad 1 JOIN`) and cycled survivors. |
+
+**Known issue.** Pad 2's d-pad events also fired slot-0 codes in the same millisecond. Windows' XInput and Steam Input both passed the same press through. Workaround: connect every pad the same way.
+
+**Not verified:**
+- A full 2-player campaign on this build.
+- 3 or 4 players on this build.
 
 ## Next Steam update
 
