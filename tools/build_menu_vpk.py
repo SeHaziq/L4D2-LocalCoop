@@ -54,6 +54,7 @@ PRE = 'sv_lan 1;ss_splitmode 1;sc_mouse_sensitivity 0;sc_mouse_sensitivity2 0;sc
 MODES = [('BtnLcCampaign', '#L4D360UI_Mode_coop', 'localcoop'), ('BtnLcRealism', '#L4D360UI_Mode_realism', 'realism'),
          ('BtnLcSurvival', '#L4D360UI_Mode_survival', 'survival')]
 # 4-player mutations with base coop or survival (research/phase3/stock_gamemodes.txt; maxplayers 1 and versus/scavenge out)
+STOCK_MODE_COUNT = 10   # "mode" strings in stock mainmenu.res (9 cards + 1 commented out)
 MUTATIONS = ['mutation2', 'mutation3', 'mutation4', 'mutation5', 'mutation7', 'mutation8', 'mutation9', 'mutation10',
              'mutation14', 'mutation16', 'mutation20', 'community2', 'community4', 'community5']
 
@@ -123,29 +124,29 @@ def sub(text, pat, repl):
 
 def build_files(menu, players, hud):
     """menu, hud = stock mainmenu.res / hudlayout.res text -> {vpk path: text}"""
-    # Main menu: LOCAL CO-OP at ypos 255 under the mode carousel; every row from 255 down moves 20 (stock rows end at 355,
-    # the 480-unit screen has room). BtnChangeGamers is X360-guest only, moved too so its stock nav stays valid.
-    for y in (355, 335, 315, 295, 275, 255):
-        menu, n = re.subn(r'("ypos"\s+)"%d"' % y, r'\1"%d"' % (y + 20), menu)
-        assert n >= 1, 'stock mainmenu.res changed: ypos %d' % y
-    menu = sub(menu, r'("navDown"\s+)"BtnStatsAndAchievements"(\s+\[\$WIN32\])', r'\1"BtnLocalCoop"\2')
-    menu = sub(menu, r'("fieldName"\s+"BtnStatsAndAchievements"[^}]*?"navUp"\s+)"BtnChangeGamers"', r'\1"BtnLocalCoop"')
-    row = button('BtnLocalCoop', 'Local Co-op', 'FlmLocalCoopFlyout', 100, 255, 'BtnGameModes', 'BtnStatsAndAchievements',
-                 wide=180, style='MainMenuButton', tip='Split screen on this PC, 2 to 4 players')
+    # Main menu: Local Co-op is the FIRST card of the mode carousel (GameModes control BtnGameModes), console style: big
+    # picture, the title under it opens the mode flyout. Art = the stock X360 split-screen card vgui/menu_mode_offline_coop
+    # (in the PC VPK; stock entry exists only under [$X360SPLITSCREEN]). The rest of the main menu stays stock.
+    card = ('\t\t"mode"\n\t\t{\n\t\t\t"id"\t\t\t\t"BtnLocalCoop"\n\t\t\t"name"\t\t\t\t"LOCAL CO-OP"\n'
+            '\t\t\t"image"\t\t\t\t"vgui/menu_mode_offline_coop"\n\t\t\t"command"\t\t\t"FlmLocalCoopFlyout"\n'
+            '\t\t\t"menutitle"\t\t\t"Local Co-op"\n\t\t\t"menuhint"\t\t\t"Split screen on this PC, 2 to 4 players"\n'
+            '\t\t}\n\n').replace('\n', '\r\n')                   # stock file is CRLF
+    i = menu.index('\t\t"mode" [!$X360GUEST]\r\n\t\t{\r\n\t\t\t"id"\t\t\t\t"BtnCoOp"')   # first stock card
+    menu = menu[:i] + card + menu[i:]
     # hidden anchor: a click inside a flyout opens the next flyout only via a direct main-menu child with that command
-    anchor = button('BtnLcMutationsAnchor', '', 'FlmLocalCoopMutations', 100, 255, 'BtnLocalCoop', 'BtnLocalCoop')
+    anchor = button('BtnLcMutationsAnchor', '', 'FlmLocalCoopMutations', 100, 255, 'BtnGameModes', 'BtnGameModes')
     anchor = anchor.replace('"visible"\t\t\t\t"1"', '"visible"\t\t\t\t"0"').replace('"enabled"\t\t\t\t"1"', '"enabled"\t\t\t\t"0"')
     decl = flyout_decl('FlmLocalCoopFlyout', 'resource/UI/L4D360UI/LocalCoopFlyout.res') + flyout_decl(
         'FlmLocalCoopMutations', 'resource/UI/L4D360UI/LocalCoopMutationsFlyout.res').replace('BtnLcCampaign', 'BtnLc_' + MUTATIONS[0])
     cut = menu.rstrip().rfind('}')
     fly, mutf = flyouts()
     return {
-        RES: menu[:cut] + (row + anchor + decl).replace('\n', '\r\n') + '}\r\n',   # stock file is CRLF
+        RES: menu[:cut] + (anchor + decl).replace('\n', '\r\n') + '}\r\n',   # stock file is CRLF
         FLY: fly, MUT: mutf,
         'modes/localcoop.txt': MODE % ('\t\tsv_rcon_banpenalty %d\n' % players if players else ''),
         HUD: patch_hud(hud),
-        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.5"\n'
-                          '\t"addonDescription"\t"Adds LOCAL CO-OP (split screen, 2 to 4 players) to the main menu."\n}\n'),
+        'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.6"\n'
+                          '\t"addonDescription"\t"Adds a LOCAL CO-OP card (split screen, 2 to 4 players) to the main menu carousel."\n}\n'),
     }
 
 def vpk1(files):
@@ -192,9 +193,8 @@ def main():
         s = v.decode('latin1'); assert s.count('{') == s.count('}') and s.count('"') % 2 == 0, k
     c = files[RES].decode('latin1'); fl = files[FLY].decode('latin1') + files[MUT].decode('latin1')
     assert (b'sv_rcon_banpenalty' in files['modes/localcoop.txt']) == bool(a.players)
-    assert fl.count('l4d2_4p_lobby ') == len(MODES) + len(MUTATIONS) and c.count('"FlmLocalCoopFlyout"') == 3   # block, fieldName, row command
-    ys = [int(y) for y in re.findall(r'"fieldName"\s+"Btn(?:StatsAndAchievements|Options|Addons|Extras|BlogPost|Quit)"\s+"xpos"\s+"\d+"\s+"ypos"\s+"(\d+)"', c)]
-    assert ys == [275, 295, 315, 335, 355, 375], ys          # stock 255..355 moved down one row
+    assert fl.count('l4d2_4p_lobby ') == len(MODES) + len(MUTATIONS) and c.count('"FlmLocalCoopFlyout"') == 3   # decl block, fieldName, card command
+    assert c.index('"BtnLocalCoop"') < c.index('"BtnCoOp"') and c.count('"mode"') == STOCK_MODE_COUNT + 1, 'card not first'
     names = set(re.findall(r'"fieldName"\s+"(\w+)"', c + fl))
     for nav in re.findall(r'"nav(?:Up|Down)"\s+"(\w+)"', c + fl):
         assert nav in names, 'nav target %s missing' % nav
