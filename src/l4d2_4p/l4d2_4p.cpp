@@ -337,6 +337,25 @@ typedef Vec3 *(__thiscall *EyePosFn)(void *, Vec3 *);               // entity vf
 typedef void(__thiscall *AddPVSFn)(void *, int, Vec3 *);            // 0x100c7ea0
 typedef void(__thiscall *AddOriginFn)(void *, Vec3 *);              // engine vf (+0xf0) AddOriginToPVS
 
+// Code RVAs called directly (not through the spec) that moved between game builds; data RVAs did not move
+// (tools/port_map.py: .data equal after masking relocations). Picked by engine.dll's PE timestamp. The spec's MODULE
+// gate admits only these builds, so nothing here runs on another one.
+struct BuildRvas { uint32_t eng_stamp, srv_getmax, srv_addpvs, eng_pad2slot, eng_concmd_ctor, cli_hud_addcond,
+                   mm_sess_vt, mm_kv_getname, mm_offline_cmd; };
+static const BuildRvas BUILDS[] = {
+    {0x6a440ed6, 0xeec40, 0xc7ea0, 0x1a2470, 0x282ab0, 0x1e0e90, 0x54e60, 0x301e0, 0x25840},   // testbed (2026-11-15)
+    {0x6afcb59c, 0xeecf0, 0xc7f20, 0x1a24c0, 0x282c30, 0x1e0f10, 0x54ec0, 0x30220, 0x258c0}};  // Steam buildid 26770911
+static const BuildRvas &bld() {
+    static const BuildRvas *b = nullptr;
+    if (!b) {
+        uint32_t stamp = 0;
+        if (uint8_t *e = (uint8_t *)GetModuleHandleW(L"engine.dll")) stamp = *(uint32_t *)(e + *(uint32_t *)(e + 0x3c) + 8);
+        for (auto &x : BUILDS) if (x.eng_stamp == stamp) b = &x;
+        if (!b) { logf("unknown engine build %x: using the testbed RVAs", stamp); b = &BUILDS[0]; }
+    }
+    return *b;
+}
+
 static uint8_t *sbase() { return g_base[mod_index("server.dll")]; }
 static void **vt(void *o) { return *(void ***)o; }
 
@@ -354,7 +373,7 @@ static bool split_eye(void *pPlayer, int slot, Vec3 *out, void **engine) {
     return true;
 }
 
-static int split_cap() { int n = ((GetMaxFn)(sbase() + 0xeec40))(); return n > 4 ? 4 : n; }
+static int split_cap() { int n = ((GetMaxFn)(sbase() + bld().srv_getmax))(); return n > 4 ? 4 : n; }
 
 // Argument order follows the M8 trampoline (`push esi; lea eax,[ebp-0x1044]; push eax; call`): first = pPVSInfo.
 // (docs/phase2i-patchspec.md 7 lists (pPlayer, pPVSInfo); the trampoline bytes are authoritative.)
@@ -383,7 +402,7 @@ extern "C" __declspec(dllexport) void __cdecl helper_sv_setupvis(void *pPVSInfo,
         Vec3 v; void *e;
         if (!pPlayer || !split_eye(pPlayer, slot, &v, &e)) continue;
         s.sv_found2++;
-        ((AddPVSFn)(sbase() + 0xc7ea0))(pPVSInfo, *(int *)((uint8_t *)pPVSInfo + 0xc), &v);
+        ((AddPVSFn)(sbase() + bld().srv_addpvs))(pPVSInfo, *(int *)((uint8_t *)pPVSInfo + 0xc), &v);
         s.sv_added2++;
     }
 }
@@ -479,8 +498,7 @@ extern "C" __declspec(dllexport) int __fastcall helper_set_active_slot(void *sel
 // if_split_screen_top/bottom (rect y == 0) and, when another view shares the row, if_split_screen_left/right, through
 // the builder's own AddCondition 0x101e0e90, and returns 1 (the trampoline then loads the .res with those). The addon's
 // scripts/hudlayout.res positions CHudTeamDisplay per condition. 1 view / bad slot: returns 0 = stock code.
-static const uint32_t CLI_RECTS_RVA = 0x7a2020, CLI_RECT_VALID_RVA = 0x7a2184, CLI_ENGINECLIENT_RVA = 0x735e3c,
-                      CLI_HUD_ADDCOND_RVA = 0x1e0e90;
+static const uint32_t CLI_RECTS_RVA = 0x7a2020, CLI_RECT_VALID_RVA = 0x7a2184, CLI_ENGINECLIENT_RVA = 0x735e3c;
 extern "C" __declspec(dllexport) int __cdecl helper_hudcond(void *conds) {
     if (!g_cli || !conds) return 0;
     uint32_t valid = *(volatile uint32_t *)(g_cli + CLI_RECT_VALID_RVA) & 0xf;
@@ -489,7 +507,7 @@ extern "C" __declspec(dllexport) int __cdecl helper_hudcond(void *conds) {
     int slot = ec ? ((int(__thiscall *)(void *))vt(ec)[0x1f8 / 4])(ec) : -1;   // GetActiveSplitScreenPlayerSlot
     if (slot < 0 || slot > 3 || !(valid >> slot & 1)) return 0;
     const int *r = (const int *)(g_cli + CLI_RECTS_RVA), *me = r + slot * 5;   // x, y, w, h, (pad); stride 0x14
-    auto add = (void(__cdecl *)(void *, const char *))(g_cli + CLI_HUD_ADDCOND_RVA);
+    auto add = (void(__cdecl *)(void *, const char *))(g_cli + bld().cli_hud_addcond);
     add(conds, me[1] == 0 ? "if_split_screen_top" : "if_split_screen_bottom");
     for (int k = 0; k < 4; ++k)
         if (k != slot && (valid >> k & 1) && r[k * 5 + 1] == me[1]) {   // another view on the same row
@@ -503,7 +521,6 @@ extern "C" __declspec(dllexport) int __cdecl helper_hudcond(void *conds) {
 // The spec sends engine Key_Event's pad path (0x101a308a: slot = 0x101a2470(code)) here with the InputEvent_t
 // (+0 type: 0 pressed, 1 released, 2 double; +8 code). Returns the stock slot: observe only, no remap yet.
 // XInput pad k button n = 0x72 + 32k + n (LB 4, RB 5); Steam Input codes 0x132.. are logged to learn their layout.
-static const uint32_t ENG_PAD2SLOT_RVA = 0x1a2470;
 static uint32_t g_pad_log;
 extern "C" __declspec(dllexport) uint32_t g_pad_avatar[4];        // index into AVATARS per pad (selftest reads it)
 uint32_t g_pad_avatar[4];
@@ -516,7 +533,7 @@ static void log_windows(const char *when);
 extern "C" __declspec(dllexport) uint32_t g_pad_joined;          // bit k = pad k joined (selftest --pad-test reads it)
 uint32_t g_pad_joined;
 extern "C" __declspec(dllexport) int __cdecl helper_pad_slot(int code, const int *ev) {
-    int slot = ((int(__cdecl *)(int))(g_eng + ENG_PAD2SLOT_RVA))(code);
+    int slot = ((int(__cdecl *)(int))(g_eng + bld().eng_pad2slot))(code);
     bool down = ev[0] != 1;
     if (down && g_pad_log < 400) { ++g_pad_log; logf("PADEVT code %x slot %d type %d", code, slot, ev[0]); }
     // Local co-op lobby (user rule, p4_menu12): pad 0 + keyboard = host and drive the menu. While the lobby is up, every
@@ -561,7 +578,7 @@ extern "C" __declspec(dllexport) int __cdecl helper_pad_slot(int code, const int
 // 0, 1, settings); panel = [gameui 0x101ffb10]. Probe: N = 2 fixed; joins come later.
 // The command object is built by engine's own ConCommand ctor (0x10282ab0); once the cvar accessor is set
 // ([0x106dd984]) the ctor registers it (vf+0x2c), so it is created lazily from the first active-slot call.
-static const uint32_t ENG_CONCMD_CTOR_RVA = 0x282ab0, ENG_CVAR_ACCESSOR_RVA = 0x6dd984;
+static const uint32_t ENG_CVAR_ACCESSOR_RVA = 0x6dd984;
 static const uint32_t GUI_KV_FROMSTRING_RVA = 0xc2640, GUI_KV_DELETE_RVA = 0xc2000, GUI_KV_SETSTRING_RVA = 0xc1be0,
                       GUI_CLOSEWINDOWS_RVA = 0xa690, GUI_OPENWINDOW_RVA = 0xac00, GUI_PANEL_RVA = 0x1ffb10;
 static const uint32_t GUI_KV_FINDKEY_RVA = 0xc16d0, GUI_KV_SETUINT64_RVA = 0xc1d00, GUI_HANDLE_GET_RVA = 0xcc440,
@@ -570,7 +587,7 @@ static const uint32_t GUI_KV_FINDKEY_RVA = 0xc16d0, GUI_KV_SETUINT64_RVA = 0xc1d
                       ENG_SSMAP_COUNT_RVA = 0x6734a8;
 static const uint32_t LOBBY_XUID_LO = 0x4c344400, LOBBY_XUID_HI = 0x00000001;   // made-up local xuids, + pad
 static uint8_t *g_gui, *g_mm; static void *g_fw; static uint32_t g_lobby_shown;
-static const uint32_t MM_SESS_VT_RVA = 0x54e60, MM_KV_GETNAME_RVA = 0x301e0, GUI_KV_GETU64_RVA = 0xc1920, GUI_KV_GETSTR_RVA = 0xc2e10;
+static const uint32_t GUI_KV_GETU64_RVA = 0xc1920, GUI_KV_GETSTR_RVA = 0xc2e10;
 static void hook_session(void *sess);
 static void log_windows(const char *when);
 static uint32_t g_lobby_cmd[16]; static bool g_lobby_cmd_done;
@@ -614,13 +631,13 @@ static void __cdecl lobby_cmd(const void *cmd) {
         {0x4b670, 11, "\x55\x8b\xec\x51\x53\x56\x57\x33\xdb\x53\x68"},
         {0xc1920, 16, "\x55\x8b\xec\x8b\x45\x08\x56\x33\xf6\x56\x50\xe8\xa0\xfd\xff\xff"},
         {0xc2e10, 10, "\x55\x8b\xec\x81\xec\x44\x02\x00\x00\xa1"}};
-    static const struct { uint32_t rva, n; const char *b; } chk_mm[] = {             // matchmaking.dll
-        {0x301e0, 16, "\x56\x8b\xf1\x85\xf6\x74\x1b\x8b\x46\x14\x85\xc0\x75\x06\xff\x15"},
-        {0x25840, 10, "\x55\x8b\xec\x81\xec\x30\x01\x00\x00\xa1"}};
+    const struct { uint32_t rva, n; const char *b; } chk_mm[] = {             // matchmaking.dll
+        {bld().mm_kv_getname, 16, "\x56\x8b\xf1\x85\xf6\x74\x1b\x8b\x46\x14\x85\xc0\x75\x06\xff\x15"},
+        {bld().mm_offline_cmd, 10, "\x55\x8b\xec\x81\xec\x30\x01\x00\x00\xa1"}};
     bool ok = gui && mm;
     for (auto &c : chk) if (ok && memcmp(gui + c.rva, c.b, c.n)) { logf("LOBBY gameui bytes differ at %x", c.rva); ok = false; }
     for (auto &c : chk_mm) if (ok && memcmp((uint8_t *)mm + c.rva, c.b, c.n)) { logf("LOBBY matchmaking bytes differ at %x", c.rva); ok = false; }
-    if (ok && *(uint32_t *)((uint8_t *)mm + MM_SESS_VT_RVA + 12) != (uint32_t)(uintptr_t)((uint8_t *)mm + 0x25840)) { logf("LOBBY offline vtable +0xc unexpected"); ok = false; }
+    if (ok && *(uint32_t *)((uint8_t *)mm + bld().mm_sess_vt + 12) != (uint32_t)(uintptr_t)((uint8_t *)mm + bld().mm_offline_cmd)) { logf("LOBBY offline vtable +0xc unexpected"); ok = false; }
     if (!ok) { logf("LOBBY refused: gameui %p matchmaking %p", (void *)gui, (void *)mm); return; }
     auto ci = (void *(__cdecl *)(const char *, int *))GetProcAddress(mm, "CreateInterface");
     void *fw = ci ? ci("MATCHFRAMEWORK_001", nullptr) : nullptr;
@@ -786,7 +803,7 @@ static bool avatar_taken(int idx, int except_pad) {
 
 static void __fastcall sess_command(void *sess, void *, void *kv) {
     auto orig = (void(__thiscall *)(void *, void *))g_sess_cmd_orig;
-    const char *name = kv ? ((const char *(__thiscall *)(void *))(g_mm + MM_KV_GETNAME_RVA))(kv) : nullptr;
+    const char *name = kv ? ((const char *(__thiscall *)(void *))(g_mm + bld().mm_kv_getname))(kv) : nullptr;
     logf("LOBBY session Command %s", name ? name : "(null)");
     log_windows("at session Command");
     bool avatar = name && !strcmp(name, "Game::Avatar"), ready = name && !strcmp(name, "Game::Ready");
@@ -817,7 +834,7 @@ static void __fastcall sess_command(void *sess, void *, void *kv) {
 }
 static void hook_session(void *sess) {
     void **vtab = sess ? *(void ***)sess : nullptr;
-    if (!g_mm || vtab != (void **)(g_mm + MM_SESS_VT_RVA)) { logf("LOBBY session vtable %p not the offline one: Command not hooked", (void *)vtab); return; }
+    if (!g_mm || vtab != (void **)(g_mm + bld().mm_sess_vt)) { logf("LOBBY session vtable %p not the offline one: Command not hooked", (void *)vtab); return; }
     memcpy(g_sess_vt, vtab - 1, sizeof g_sess_vt);                     // [-1] = RTTI locator, then 8 entries
     g_sess_cmd_orig = g_sess_vt[1 + 3]; g_sess_vt[1 + 3] = (void *)&sess_command;
     g_sess_destroy_orig = g_sess_vt[1 + 5]; g_sess_vt[1 + 5] = (void *)&sess_destroy;   // vf+0x14 (CloseSession)
@@ -827,7 +844,7 @@ static void hook_session(void *sess) {
 static void lobby_register() {
     if (g_lobby_cmd_done || g_l4d2_4p_status.stage != 14 || !*(volatile uint32_t *)(g_eng + ENG_CVAR_ACCESSOR_RVA)) return;
     g_lobby_cmd_done = true;
-    ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + ENG_CONCMD_CTOR_RVA))(
+    ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + bld().eng_concmd_ctor))(
         g_lobby_cmd, "l4d2_4p_lobby", (void *)&lobby_cmd, "Local co-op lobby: l4d2_4p_lobby [mode], default localcoop.", 0xa0000, nullptr);
     logf("LOBBY command l4d2_4p_lobby registered");
 }

@@ -1,0 +1,9 @@
+engine.dll base 69530000 changed bytes 19, windows 24 bytes
+server.dll base 5e5e0000 changed bytes 15, windows 20 bytes
+client.dll base 5dc70000 changed bytes 3907, windows 5368 bytes
+JSON-direct: 541 entries/immediates, 116 own trampolines, 4 M1 bias sites
+connect mask: engine 0x10192136 -> 0x200
+ss_map: engine 0x1018edb8 -> mov eax,[69ba34a8]
+tripwire: engine vtable 0x103673d4 -> 714f19b0 (H_SLOT)
+trampolines 122, stores 90, writes 1113 checked
+CHECK PASS (0 problems)

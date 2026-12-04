@@ -1,0 +1,6 @@
+﻿runtime active=1 refused=0 spec_lines=2071 errors=0
+mapped \bin\engine.dll at 69530000 (err 0)
+mapped \left4dead2\bin\server.dll at 5E5E0000 (err 0)
+mapped \left4dead2\bin\client.dll at 5DC70000 (err 0)
+stage=14 selftest_build=1 patched_mask=7 writes=1113 tramps=122 stores=90
+slot_hooked=1

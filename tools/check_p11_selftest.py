@@ -15,7 +15,7 @@ import pefile
 from capstone import Cs, CS_ARCH_X86, CS_MODE_32
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-GAME = r'D:/L4D2-4P-testbed/Left 4 Dead 2'
+GAME = os.environ.get('L4D2_4P_GAME', r'D:/L4D2-4P-testbed/Left 4 Dead 2')   # another build: L4D2_4P_GAME=<game dir>
 FILES = {'engine.dll': 'bin/engine.dll', 'server.dll': 'left4dead2/bin/server.dll', 'client.dll': 'left4dead2/bin/client.dll'}
 PREF = 0x10000000
 BASESYM = {'CB': 'client.dll', 'SB': 'server.dll', 'EB': 'engine.dll'}
@@ -135,11 +135,31 @@ def load_json():
     return json.load(open(os.path.join(ROOT, 'research', 'phase2i', 'patchspec_p1.json')))
 
 
+class _Same:
+    def code(self, m, r): return r
+    def any(self, m, r): return r
+    def data(self, m, r): return r
+
+
+def translator():
+    """JSON and hard-coded addresses are testbed-build RVAs. With L4D2_4P_PORT_FROM=<testbed game dir> (checking a
+    spec ported by tools/port_spec.py) they are translated to the build in GAME with tools/port_map.py."""
+    old = os.environ.get('L4D2_4P_PORT_FROM')
+    if not old:
+        return _Same()
+    sys.path.insert(0, os.path.dirname(__file__))
+    from port_map import Mapper
+    return Mapper(old, GAME)
+
+
 def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'):
     """dumps: {module: (base, image bytes)} for the modules to check (a subset is fine, e.g. at one entry stop).
     M: placements (manifest.txt, or built from a live process by tools/p11_launcher.py). Returns the problem list."""
     md = Cs(CS_ARCH_X86, CS_MODE_32)
     problems = []
+    X = translator()
+    BASEMOD = {'CLIENT_BASE': 'client.dll', 'SERVER_BASE': 'server.dll'}
+    cva = lambda m, va: X.any(m, int(va, 16) - PREF) + PREF   # JSON VA -> VA in GAME's build
     imgs, ranges = {}, {}
     for name, (base, dump) in dumps.items():
         cl = Clean.get(name); clean = cl.relocated(base)
@@ -203,11 +223,11 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
             if data != bytes(clean[lo - PREF:lo - PREF + copy]) + b'\0' * (new - copy):
                 problems.append('store %d contents' % st)
             for r in x['ref_sites']:
-                v = struct.unpack_from('<I', dump, int(r['site'], 16) - PREF)[0]
+                v = struct.unpack_from('<I', dump, cva('client.dll', r['site']) - PREF)[0]
                 if v != addr + int(r['target'], 16) - lo:
                     problems.append('M1/M2 ref %s = %08x' % (r['site'], v))
             for e in x.get('end_ptr_sites', []):
-                s0 = int(e['site'], 16) - PREF
+                s0 = cva('client.dll', e['site']) - PREF
                 n_ = e.get('elements_by_stage', {}).get(stage)       # phase2l: elements that exist in P1.1
                 want_ = addr + (n_ * copy // 2 if n_ is not None else new)
                 if n_ is not None and e['addend_by_stage'][stage] != n_ * copy // 2:
@@ -221,7 +241,7 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
                     grow = (b['elements_by_stage'][stage] - 2) * copy // 2
                 if add != v - lo + grow:
                     problems.append('bias %s addend %d != formula' % (b['site'], add))
-                got = struct.unpack_from('<I', dump, int(b['site'], 16) - PREF)[0]
+                got = struct.unpack_from('<I', dump, cva('client.dll', b['site']) - PREF)[0]
                 if got != (addr + v - lo + grow) & 0xffffffff:
                     problems.append('bias %s = %08x' % (b['site'], got))
                 nbias += 1
@@ -238,7 +258,11 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
         def jres(code, dst, fixups, extra):
             buf = bytearray(code)
             for f in fixups:
-                v = f['addend'] + sum(sg * (extra[sy] if sy in extra else jsym[sy]) for sy, sg in f['expr'])
+                add = f['addend']
+                bm = [BASEMOD[sy] for sy, sg in f['expr'] if sy in BASEMOD and sg == 1]
+                if bm:
+                    add = X.any(bm[0], add)
+                v = add + sum(sg * (extra[sy] if sy in extra else jsym[sy]) for sy, sg in f['expr'])
                 assert v % f['div'] == 0
                 v //= f['div']
                 if f['kind'] == 'rel32':
@@ -247,7 +271,7 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
             return bytes(buf)
         nj = nt = 0
         for e in (x for x in js['entries'] if stage in x['stage'] and x['module'] in imgs):
-            base, dump = imgs[e['module']]; rva = int(e['rva'], 16)
+            base, dump = imgs[e['module']]; rva = X.any(e['module'], int(e['rva'], 16))
             extra = {}
             if e.get('trampoline'):
                 tgt = (base + rva + 5 + struct.unpack_from('<i', dump, rva + 1)[0]) & 0xffffffff
@@ -265,13 +289,13 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
                 problems.append('JSON: %s site bytes' % e['id'])
             nj += 1
         for x in (x for x in js['merged_v2'] if x.get('m3_class') == 'slot_loop' and x['module'] in imgs):
-            base, dump = imgs[x['module']]; rva = int(x['rva'], 16)   # phase2l: slot-loop bound = the stage cap
+            base, dump = imgs[x['module']]; rva = X.code(x['module'], int(x['rva'], 16))   # phase2l: slot-loop bound = the stage cap
             want_ = bytes.fromhex(x['expected'] if stage == 'P1.1' else x['new_by_stage'][stage])
             if dump[rva:rva + len(want_)] != want_:
                 problems.append('JSON: M3 slot loop %s is not at the %s cap' % (x['va'], stage))
             nj += 1
         for x in (x for x in js['merged_v2'] if x['kind'] == 'immediate' and stage in x['stage'] and x['module'] in imgs):
-            base, dump = imgs[x['module']]; rva = int(x['rva'], 16)
+            base, dump = imgs[x['module']]; rva = X.code(x['module'], int(x['rva'], 16))
             new = bytes.fromhex(x.get('new_by_stage', {}).get(stage, x['new']))
             if dump[rva:rva + len(new)] != new:
                 problems.append('JSON: M3 %s' % x['va'])
@@ -280,25 +304,27 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
         # active-slot tripwire (not in the JSON): exactly one engine write, CSplitScreen vtable +0x18 -> helper
         # (+ FINAL only: the CONNECT userinfo mask 0x10192136 0x40200 -> 0x200, export_patch_spec.py; checked here)
         ew = [w for w in W if w['mod'] == 'engine.dll']
-        cw = [w for w in ew if w['rva'] == 0x192136]
+        E = lambda r: X.any('engine.dll', r)
+        e_conn, e_je, e_mov, e_pad, e_vt = E(0x192136), E(0x18edb6), E(0x18edb8), E(0x1a308a), E(0x3673bc + 0x18)
+        cw = [w for w in ew if w['rva'] == e_conn]
         if cw and 'engine.dll' in imgs:
-            if imgs['engine.dll'][1][0x192136:0x19213a] != bytes.fromhex('00020000'):
+            if imgs['engine.dll'][1][e_conn:e_conn + 4] != bytes.fromhex('00020000'):
                 problems.append('connect mask: engine 0x10192136 not 00020000')
             log('connect mask: engine 0x10192136 -> 0x200')
         # FINAL only: ss_map reads sv_rcon_banpenalty's value (engine RVA 0x6734a8) instead of max players
-        mw = [w for w in ew if w['rva'] in (0x18edb6, 0x18edb8)]
-        if mw and 'engine.dll' in imgs and imgs['engine.dll'][1][0x18edb6:0x18edb8] != b'\x90\x90':
+        mw = [w for w in ew if w['rva'] in (e_je, e_mov)]
+        if mw and 'engine.dll' in imgs and imgs['engine.dll'][1][e_je:e_je + 2] != b'\x90\x90':
             problems.append('ss_map: engine 0x1018edb6 je not nopped')
         if mw and 'engine.dll' in imgs:
             base, dump = imgs['engine.dll']
-            if dump[0x18edb8:0x18edbd] != b'\xa1' + struct.pack('<I', (base + 0x6734a8) & 0xffffffff):
+            if dump[e_mov:e_mov + 5] != b'\xa1' + struct.pack('<I', (base + 0x6734a8) & 0xffffffff):
                 problems.append('ss_map: engine 0x1018edb8 not mov eax,[EB+0x6734a8]')
             log('ss_map: engine 0x1018edb8 -> mov eax,[%08x]' % (base + 0x6734a8))
-        ew = [w for w in ew if w not in cw and w not in mw and w['rva'] != 0x1a308a]   # PADJOIN site: trampoline checks above
+        ew = [w for w in ew if w not in cw and w not in mw and w['rva'] != e_pad]   # PADJOIN site: trampoline checks above
         if 'engine.dll' in imgs:
             base, dump = imgs['engine.dll']
-            got = struct.unpack_from('<I', dump, 0x3673bc + 0x18)[0]
-            if [w['rva'] for w in ew] != [0x3673bc + 0x18] or got != M['sym'].get('H_SLOT'):
+            got = struct.unpack_from('<I', dump, e_vt)[0]
+            if [w['rva'] for w in ew] != [e_vt] or got != M['sym'].get('H_SLOT'):
                 problems.append('tripwire: engine writes %s, vtable slot = %08x, H_SLOT = %s' % ([hex(w['rva']) for w in ew], got, M['sym'].get('H_SLOT')))
             log('tripwire: engine vtable 0x103673d4 -> %08x (H_SLOT)' % got)
         log('trampolines %d, stores %d, writes %d checked' % (len(T), st, len(W)))

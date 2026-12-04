@@ -1,0 +1,15 @@
+[      0 ms] l4d2_4p P1.x attach (pid 28908) SELFTEST BUILD
+[      0 ms] spec: cannot open (err 2)
+[      0 ms] refused: spec
+[      0 ms] l4d2_4p P1.x attach (pid 29672) SELFTEST BUILD
+[     15 ms] spec: 3 modules, 646 verify records, 1113 writes, 122 trampolines, 90 stores, 1170 fixups, 86 counters, stage FINAL, sha 6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb
+[     15 ms] stage FINAL cap 4, side pages read/write mask 3ff
+[     31 ms] engine.dll base 69530000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     31 ms] engine.dll PATCHED: 5 writes, 1 trampolines (016C0000, 32 B), 0 stores (0 B)
+[     47 ms] server.dll base 5e5e0000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     47 ms] server.dll PATCHED: 3 writes, 2 trampolines (016D0000, 64 B), 0 stores (0 B)
+[     62 ms] client.dll base 5dc70000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     62 ms] client.dll PATCHED: 1105 writes, 119 trampolines (01700000, 7536 B), 90 stores (82080 B)
+[     78 ms] notify loaded: msvcrt.dll at 75F80000
+[     94 ms] notify loaded: kernel.appcore.dll at 71BE0000
+[     94 ms] detach
