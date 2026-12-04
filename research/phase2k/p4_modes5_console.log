@@ -1,0 +1,590 @@
+Parent cvar in server.dll not allowed (spit_scaling_min_scale)
+Game supporting (4) split screen players
+maxplayers set to 18
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Couldn't find custom font file 'resource/marlett.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'
+Steam config directory: D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe\platform\config
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Duplicate sequence 3 in sheet file
+Unknown command "chet_debug_idle"
+Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'
+NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'
+NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'
+Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 9 )
+Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 65546 )
+Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL
+Network console: IP 172.19.192.1 port 27999
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COMP.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_PIPE_BOMB does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_GAS_CAN does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat TD2.COUNT.ASSET_FRYING_PAN does not exist - needs to be first configured on the Steamworks site
+
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background05.bik )
+Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+l4d2_4p 
+Can't load malformed vpk "d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3558049615.vpk"
+CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493698]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+SignalXWriteOpportunity(1)
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+---- Host_NewGame ----
+CAsyncWavDataCache:  3 .wavs total 0 bytes, 0.00 % of capacity
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+Host_NewGame on map c1m1_hotel
+Executing listen server config file
+survivors\survivor_producer.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_producer.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Error: Material "yulily/destroyer/cth1-mecharms" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/bodyskin" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechhand" uses unknown shader "PBR"
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "PlayerTeam" unable to initialize!
+No such variable "$one" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Subtract" unable to initialize!
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Multiply" unable to initialize!
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/mtl_wpn_t9_shotgun_semiauto_grip.vmt
+(*VertexLitGeneric*), 
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/a9charm.vmt
+(*VertexLitGeneric*), 
+VSCRIPT: Running mapspawn.nut
+SCRIPT PERF WARNING --- "main" ran long at 1.762349ms
+CSpeechScriptBridge initializing...
+SCRIPT PERF WARNING --- "main" ran long at 5.211193ms
+	HSCRIPT loaded successfully
+Activating Mutation 3
+ScriptMode loaded mutation3 and now Initializing
+Registered scripthelp_ScriptedMode_CallNextUpdate for (native function : 0x063484C0)
+Registered scripthelp_DeepPrintTable for (native function : 0x063484C0)
+Registered scripthelp_Ticker_AddToHud for (native function : 0x063484C0)
+Registered scripthelp_CheckOrSetMapCallback for (native function : 0x063484C0)
+Registered scripthelp_StageInfo_Execute for (native function : 0x063484C0)
+Registered scripthelp_SpawnStartBox for (native function : 0x063484C0)
+Registered scripthelp_DuplicateTable for (native function : 0x063484C0)
+Registered scripthelp_CheckForSpecialStage for (native function : 0x063484C0)
+Registered scripthelp_ScriptMode_SystemCall for (native function : 0x063484C0)
+Registered scripthelp_TeleportPlayersToStartPoints for (native function : 0x063484C0)
+Registered scripthelp_Ticker_NewStr for (native function : 0x063484C0)
+Registered scripthelp_TimeToDisplayString for (native function : 0x063484C0)
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 6.312895ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Couldn't find any entities named fire13_timer, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_clip, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_smoke, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_fog_volume, which point_template fire13_template is specifying.
+Couldn't find any entities named fire14_timer, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_clip, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_smoke, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_fog_volume, which point_template fire14_template is specifying.
+Couldn't find any entities named fire15_timer, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_clip, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_smoke, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_fog_volume, which point_template fire15_template is specifying.
+Couldn't find any entities named fire16_timer, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_clip, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_smoke, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_fog_volume, which point_template fire16_template is specifying.
+Couldn't find any entities named sound, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire03-sound, which point_template fire03-template is specifying.
+Couldn't find any entities named fire04-sound, which point_template fire04-template is specifying.
+Couldn't find any entities named fire10-sound, which point_template fire10-template is specifying.
+Couldn't find any entities named fire27-sound, which point_template fire27-template is specifying.
+Couldn't find any entities named fire28-sound, which point_template fire28-template is specifying.
+Couldn't find any entities named fire_ballroom_02-sound, which point_template fire_ballroom_02-template is specifying.
+Couldn't find any entities named fire_ballroom_01-sound, which point_template fire_ballroom_01-template is specifying.
+Couldn't find any entities named fire_ballroom_03-sound, which point_template fire_ballroom_03-template is specifying.
+Couldn't find any entities named fire_ballroom_04-sound, which point_template fire_ballroom_04-template is specifying.
+Couldn't find any entities named fire_ballroom_05-sound, which point_template fire_ballroom_05-template is specifying.
+Couldn't find any entities named fire_ballroom_06-sound, which point_template fire_ballroom_06-template is specifying.
+Couldn't find any entities named fire_ballroom_07-particles, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point1, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point3, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point5, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point6, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-hurt, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-sound, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_08-sound, which point_template fire_ballroom_08-template is specifying.
+Couldn't find any entities named fire_ballroom_09-sound, which point_template fire_ballroom_09-template is specifying.
+Couldn't find any entities named fire_ballroom_10-sound, which point_template fire_ballroom_10-template is specifying.
+Couldn't find any entities named fire_ballroom_11-sound, which point_template fire_ballroom_11-template is specifying.
+Couldn't find any entities named inferno02-sound, which point_template inferno02-template is specifying.
+prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+Commentary: Loading commentary data from maps/c1m1_hotel_commentary.txt. 
+Scripted Mode: Could not find entity data file 'ems\maps\c1m1_hotel_entities_mutation3.txt'. 
+Activating Mutation 3
+ScriptMode loaded mutation3 and now Initializing
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 4.467722ms
+Initializing Director's script
+>>> Loading addon script d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\addons\workshop\3431145142.vpk\scripts\vscripts\director_base_addon.nut
+Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)
+Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)
+Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)
+Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)
+VSCRIPT: Running anv_mapfixes.nut
+Sending UDP connect to public IP 127.0.0.1:27015
+Server using '<none>' lobbies, requiring pw no, lobby id 0
+RememberIPAddressForLobby: lobby 0 from address loopback
+CSteam3Client::InitiateConnection: loopback
+Processing Split Screen connection packet.
+String Table dictionary for downloadables should be rebuilt, only found 74 of 91 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary
+   VAC secure mode disabled.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+
+Left 4 Dead 2
+Map: c1m1_hotel
+Players: 2 (0 bots) / 4 humans
+Build: 10097
+Server Number: 1
+
+CAsyncWavDataCache:  3 .wavs total 0 bytes, 0.00 % of capacity
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+survivors\survivor_producer.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_producer.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Attempted to precache unknown particle system "muzzle_smoke_sniper_extra"!
+Attempted to precache unknown particle system "muzzle_sparks_shotgun"!
+Attempted to precache unknown particle system "muzzle_fire_simple"!
+No pure server whitelist. sv_pure = 0
+CMaterial::PrecacheVars: error loading vmt file for particle/water/watersplash_001a_refract
+Error: Material "yulily/destroyer/cth1-mecharms" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/bodyskin" uses unknown shader "PBR"
+Error: Material "yulily/destroyer/cth2-mechhand" uses unknown shader "PBR"
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "PlayerTeam" unable to initialize!
+No such variable "$one" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Subtract" unable to initialize!
+No such variable "$proxTeam" for material "models/codmw2022/weapons/dndnexpedite12/mb"
+Error: Material "models/codmw2022/weapons/dndnexpedite12/mb" : proxy "Multiply" unable to initialize!
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/mtl_wpn_t9_shotgun_semiauto_grip.vmt
+(*VertexLitGeneric*), 
+KeyValues Error: LoadFromBuffer: missing { in file materials/models/codmw2022/weapons/dndnexpedite12/a9charm.vmt
+(*VertexLitGeneric*), 
+Redownloading all lightmaps
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.InfectedKilledHour.Avg does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.ThePassingPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.TheSacrificePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.NoMercyPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.CrashCoursePlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.DeathTollPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.DeadAirPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.BloodHarvestPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.ColdStreamPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] GetStat() failed, stat Stat.TheLastStandPlayTime.Total does not exist - needs to be first configured on the Steamworks site
+
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)
+Initiating Reserved Wanderers
+Player1 attacked Coach
+Player 2 is now idle.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+CAsyncWavDataCache:  161 .wavs total 0 bytes, 0.00 % of capacity
+Duplicate sequence 3 in sheet file
+survivors\survivor_producer.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_producer.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+SignalXWriteOpportunity(3)
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background05.bik )
+Dropped Player1 from server (Server shutting down)
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COMP.ASSET_MED_KIT does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_PIPE_BOMB does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_GAS_CAN does not exist - needs to be first configured on the Steamworks site
+
+[STEAM] [S_API WARN] SetStat() failed, stat TD2.COUNT.ASSET_FRYING_PAN does not exist - needs to be first configured on the Steamworks site
+
+Host_WriteConfiguration: Wrote cfg/config.cfg
+CAsyncWavDataCache:  162 .wavs total 0 bytes, 0.00 % of capacity
+survivors\survivor_producer.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_producer.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/gestures_NamVet_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_producer_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors/KSEP.mdl/survivors/anim_Biker_bq.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/anim_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+survivors\survivor_mechanic.mdl/survivors/gestures_teenangst.mdl : missmatched parent bones on "ValveBiped.attachment_bandage_legL"
+Unable to remove d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\textwindow_temp.html!
+Shutdown function ShutdownMixerControls() not in list!!!

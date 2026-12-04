@@ -1,0 +1,11 @@
+note: no --benign baseline report; every fatal exception in a game module stops the test
+[   0.1] runtime DLL loaded at 0x714f0000
+[   0.3] entry stop engine.dll: OK
+[   2.8] entry stop client.dll: OK
+[   2.9] entry stop server.dll: OK
+[  13.4] netcon on 172.19.192.1
+[  25.9] menu only: staying at the main menu for up to 900 s (close the game to end)
+[ 183.3] counter 40 = 2 (cap-2 expected)
+[ 183.3] counter 50 = 2 (cap-2 expected)
+[ 265.5] counter 40 = 12 (cap-2 expected)
+[ 265.5] counter 50 = 12 (cap-2 expected)
