@@ -1,0 +1,390 @@
+{
+ "started": "2026-12-02 14:42:13",
+ "mode": "p4",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.1,
+   "runtime DLL loaded at 0x716a0000"
+  ],
+  [
+   0.3,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   3.2,
+   "entry stop client.dll: OK"
+  ],
+  [
+   3.4,
+   "entry stop server.dll: OK"
+  ],
+  [
+   14.9,
+   "netcon on 169.254.83.107"
+  ],
+  [
+   27.4,
+   "menu only: staying at the main menu for up to 900 s (close the game to end)"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/serverconfig.vdf",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 83 removed 1 changed 11 (fast)"
+  ]
+ },
+ "dll_sha256": "8397aa8a02e22eb6476091c0753e9fad49aaf10acf2c627cd39326092dfcff01",
+ "spec_sha256": "ca5535fe1ebd3c513482202a35a629edef503f86eccd5ecc76f6e370fbbb73f1",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.06,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.19,
+   true
+  ],
+  [
+   "client.dll",
+   2.9,
+   true
+  ],
+  [
+   "server.dll",
+   3.21,
+   true
+  ]
+ ],
+ "set_active_slot": {
+  "calls": 431087,
+  "negative": 0,
+  "first_ms": 3610,
+  "max_changes": [
+   [
+    3610,
+    1
+   ],
+   [
+    4203,
+    4
+   ]
+  ]
+ },
+ "heap": {
+  "checks": 8,
+  "bad": 0
+ },
+ "m6_alloc": {
+  "players": 0,
+  "witch": 0
+ },
+ "m8": {
+  "sv_calls": 0,
+  "sv_found2": 0,
+  "sv_added2": 0,
+  "v345_calls": 0,
+  "v345_found2": 0,
+  "v345_added2": 0
+ },
+ "slot_pairs": 84,
+ "counters": {},
+ "scenario": {
+  "host": "169.254.83.107",
+  "sv_lan": [],
+  "menu_only": true
+ },
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0x1d20000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.27,
+   "check_s": 0.1
+  },
+  "client.dll": {
+   "base": "0x5a090000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0x1d20000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 3.18,
+   "check_s": 0.2
+  },
+  "server.dll": {
+   "base": "0x59700000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0x1d20000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 3.4,
+   "check_s": 0.2
+  }
+ },
+ "exit_code": "0x0",
+ "stop_reason": null,
+ "duration_s": 89.5,
+ "console_log": [
+  "Parent cvar in server.dll not allowed (spit_scaling_min_scale)",
+  "Game supporting (4) split screen players",
+  "maxplayers set to 18",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Couldn't find custom font file 'resource/marlett.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'",
+  "Steam config directory: D:\\L4D2-4P-testbed\\Left 4 Dead 2\\left4dead2.exe\\platform\\config",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Duplicate sequence 3 in sheet file",
+  "Unknown command \"chet_debug_idle\"",
+  "Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.",
+  "CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity",
+  "CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity",
+  "NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'",
+  "NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'",
+  "NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'",
+  "Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 53 )",
+  "Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 65590 )",
+  "Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL",
+  "Network console: IP 172.19.192.1 port 27999",
+  "Unable to enumerate user's subscribed files!",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background03.bik )",
+  "Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "l4d2_4p ",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "Host_WriteConfiguration: Wrote cfg/config.cfg",
+  "CAsyncWavDataCache:  3 .wavs total 0 bytes, 0.00 % of capacity",
+  "Unable to remove d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\textwindow_temp.html!",
+  "Shutdown function ShutdownMixerControls() not in list!!!"
+ ],
+ "runtime_log": [
+  "[  57328 ms] PADS xinput users connected mask 1 (user0..3 = 1000)",
+  "[  58328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  59328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  60328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  60328 ms] PADUSE active seconds in the last minute: user0 1 user1 0 user2 0 user3 0",
+  "[  61344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  62344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  63344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  64344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  65344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  66344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  67344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  68360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  69360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  70360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  71360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  72360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  73360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  74360 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  75375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  76375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  77375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  78375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  79219 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA6923C",
+  "[  79235 ms] LOBBY after CreateSession: session 059A0840 settings 059FE310 panel 041A4900",
+  "[  79235 ms] LOBBY OpenWindow(9 GameLobby) -> 05A12A00",
+  "[  79235 ms] LOBBY sync: joined mask 0, 1 players (lobby 05A12A00)",
+  "[  79375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  80375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  81391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  82391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  83391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  84391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  85391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  86391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  87406 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  88406 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[  89016 ms] SLOTCALL slot 1 client+b2465",
+  "[  89016 ms] SLOTCALL slot 2 client+b2465",
+  "[  89016 ms] SLOTCALL slot 3 client+b2465",
+  "[  89016 ms] SLOTCALL slot 1 client+b2607",
+  "[  89016 ms] SLOTCALL slot 2 client+b2607",
+  "[  89016 ms] SLOTCALL slot 3 client+b2607",
+  "[  89016 ms] SLOTCALL slot 1 client+81831",
+  "[  89031 ms] SLOTCALL slot 2 client+81831",
+  "[  89031 ms] SLOTCALL slot 3 client+81831",
+  "[  89031 ms] SLOTCALL slot 1 client+9b9cb",
+  "[  89031 ms] SLOTCALL slot 2 client+9b9cb",
+  "[  89031 ms] SLOTCALL slot 3 client+9b9cb",
+  "[  89031 ms] SLOTCALL slot 1 client+b27d8",
+  "[  89031 ms] SLOTCALL slot 2 client+b27d8",
+  "[  89031 ms] SLOTCALL slot 3 client+b27d8",
+  "[  89031 ms] SLOTCALL slot 1 client+1b29d6",
+  "[  89031 ms] SLOTCALL slot 2 client+1b29d6",
+  "[  89047 ms] SLOTCALL slot 3 client+1b29d6",
+  "[  89047 ms] SLOTCALL slot 1 client+1b2a26",
+  "[  89047 ms] SLOTCALL slot 2 client+1b2a26",
+  "[  89047 ms] SLOTCALL slot 3 client+1b2a26",
+  "[  89125 ms] notify unloaded: client.dll, client sampling stopped",
+  "[  89391 ms] detach"
+ ],
+ "guard_after": {
+  "original_clean": false,
+  "original": [
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 2 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 83 removed 0 changed 11 (fast)"
+  ]
+ },
+ "cloud_restore": {
+  "diffs": [
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf"
+  ],
+  "done": true,
+  "backup": "backup\\steamcloud_after_p4_menu11_20261202_144409",
+  "restore_out": [
+   "  userdata550:<steamid>/remote/cfg/config.cfg",
+   "  userdata550:<steamid>/remotecache.vdf",
+   "cannot restore (not in tar, large files):",
+   "added since snapshot (left in place, listed only):",
+   "restore these files? [y/N] restored userdata550:<steamid>/remote/cfg/config.cfg",
+   "restored userdata550:<steamid>/remotecache.vdf"
+  ],
+  "verify_after": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "clean": true
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "four_local_players": false,
+  "no_stop": true,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-12-02 14:55:16"
+}

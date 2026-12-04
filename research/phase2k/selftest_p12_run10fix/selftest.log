@@ -1,0 +1,24 @@
+[      0 ms] l4d2_4p P1.x attach (pid 47320) SELFTEST BUILD
+[     15 ms] spec: 3 modules, 646 verify records, 843 writes, 105 trampolines, 86 stores, 1014 fixups, 86 counters, stage P1.2, sha 9aad846421e70cd8eae01b63c4295355813dd1771e8b34eae9f24884b9c48e9f
+[     15 ms] stage P1.2 cap 3, side pages read/write mask 155
+[     15 ms] engine.dll base 69420000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     31 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[     47 ms] server.dll base 5e750000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     47 ms] server.dll PATCHED: 3 writes, 2 trampolines (00DC0000, 64 B), 0 stores (0 B)
+[     62 ms] client.dll base 5dde0000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     62 ms] client.dll PATCHED: 839 writes, 103 trampolines (00DF0000, 6560 B), 86 stores (81056 B)
+[     93 ms] notify loaded: msvcrt.dll at 756C0000
+[     93 ms] notify loaded: kernel.appcore.dll at 71C90000
+[     93 ms] detach
+[      0 ms] l4d2_4p P1.x attach (pid 42256) SELFTEST BUILD
+[      0 ms] spec: 3 modules, 646 verify records, 843 writes, 105 trampolines, 86 stores, 1014 fixups, 86 counters, stage P1.2, sha b9a7738285a8d03e9643e097c429f71eeee7bf06b5c28e53479bae66b3590ae5
+[      0 ms] stage P1.2 cap 3, side pages read/write mask 155
+[     16 ms] engine.dll base 69420000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     16 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[     31 ms] server.dll base 5e750000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     31 ms] server.dll PATCHED: 3 writes, 2 trampolines (00E60000, 64 B), 0 stores (0 B)
+[     47 ms] client.dll base 5dde0000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     47 ms] client.dll PATCHED: 839 writes, 103 trampolines (00E90000, 6560 B), 86 stores (81056 B)
+[     78 ms] notify loaded: msvcrt.dll at 756C0000
+[     78 ms] notify loaded: kernel.appcore.dll at 71C90000
+[     78 ms] detach

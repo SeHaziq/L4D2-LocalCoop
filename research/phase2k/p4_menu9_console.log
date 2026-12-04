@@ -1,0 +1,66 @@
+Parent cvar in server.dll not allowed (spit_scaling_min_scale)
+Game supporting (4) split screen players
+maxplayers set to 18
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Couldn't find custom font file 'resource/marlett.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'
+Steam config directory: D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe\platform\config
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Duplicate sequence 3 in sheet file
+Unknown command "chet_debug_idle"
+Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'
+NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'
+NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'
+Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 49 )
+Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 65586 )
+Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL
+Network console: IP 172.19.192.1 port 27999
+Unable to enumerate user's subscribed files!
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background01.bik )
+Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+l4d2_4p 
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+Steam API did not return glyph image for origin 0
+Steam API did not return glyph image for origin 0
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+Host_WriteConfiguration: Wrote cfg/config.cfg
+CAsyncWavDataCache:  5 .wavs total 0 bytes, 0.00 % of capacity
+Unable to remove d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\textwindow_temp.html!
+Shutdown function ShutdownMixerControls() not in list!!!

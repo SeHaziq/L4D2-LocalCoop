@@ -1,0 +1,134 @@
+Parent cvar in server.dll not allowed (spit_scaling_min_scale)
+Game supporting (4) split screen players
+maxplayers set to 18
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Couldn't find custom font file 'resource/marlett.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'
+Steam config directory: D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe\platform\config
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Duplicate sequence 3 in sheet file
+Unknown command "chet_debug_idle"
+Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'
+NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'
+NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'
+Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 73 )
+Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 65610 )
+Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL
+Network console: IP 172.19.192.1 port 27999
+Unable to enumerate user's subscribed files!
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background03.bik )
+Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+l4d2_4p 
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+SignalXWriteOpportunity(1)
+[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name
+
+---- Host_NewGame ----
+CAsyncWavDataCache:  4 .wavs total 0 bytes, 0.00 % of capacity
+Host_NewGame on map c5m1_waterfront
+Executing listen server config file
+VSCRIPT: Running mapspawn.nut
+SCRIPT PERF WARNING --- "main" ran long at 2.089931ms
+CSpeechScriptBridge initializing...
+SCRIPT PERF WARNING --- "main" ran long at 9.043952ms
+	HSCRIPT loaded successfully
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 5.347079ms
+Initializing Director's script
+Couldn't find any entities named spawn_fryingpan_demo, which point_template template_demo is specifying.
+jukebox_script executing script: jukebox_main
+Commentary: Loading commentary data from maps/c5m1_waterfront_commentary.txt. 
+VSCRIPT: Running anv_mapfixes.nut
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.977874ms
+Initializing Director's script
+Sending UDP connect to public IP 127.0.0.1:27015
+Server using '<none>' lobbies, requiring pw no, lobby id 0
+RememberIPAddressForLobby: lobby 0 from address loopback
+CSteam3Client::InitiateConnection: loopback
+Processing Split Screen connection packet.
+String Table dictionary for downloadables should be rebuilt, only found 77 of 91 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 9709 of 19088 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary
+Initiating NoThreat Script
+   VAC secure mode disabled.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+
+Left 4 Dead 2
+Map: c5m1_waterfront
+Players: 2 (0 bots) / 4 humans
+Build: 10097
+Server Number: 1
+
+CAsyncWavDataCache:  4 .wavs total 0 bytes, 0.00 % of capacity
+No pure server whitelist. sv_pure = 0
+Redownloading all lightmaps
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+SignalXWriteOpportunity(2)
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+SCRIPT PERF WARNING --- "__RunGameEventCallbacks" ran long at 1.989503ms
+NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)
+Achievements disabled: Steam not running.
+Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE
+Player1 attacked Coach
+Player1 attacked Coach
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+CAsyncWavDataCache:  125 .wavs total 0 bytes, 0.00 % of capacity
+Duplicate sequence 3 in sheet file
+SignalXWriteOpportunity(3)
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background03.bik )
+Dropped Player1 from server (Server shutting down)
+Host_WriteConfiguration: Wrote cfg/config.cfg
+CAsyncWavDataCache:  125 .wavs total 0 bytes, 0.00 % of capacity
+Unable to remove d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\textwindow_temp.html!
+Shutdown function ShutdownMixerControls() not in list!!!

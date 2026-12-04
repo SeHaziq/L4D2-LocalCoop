@@ -1,0 +1,465 @@
+{
+ "started": "2026-12-02 17:48:44",
+ "mode": "p4",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.1,
+   "runtime DLL loaded at 0x718c0000"
+  ],
+  [
+   0.4,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   9.1,
+   "entry stop client.dll: OK"
+  ],
+  [
+   9.3,
+   "entry stop server.dll: OK"
+  ],
+  [
+   20.9,
+   "netcon on 169.254.83.107"
+  ],
+  [
+   33.3,
+   "menu only: staying at the main menu for up to 900 s (close the game to end)"
+  ],
+  [
+   478.2,
+   "STOP: first-chance exception access violation at gameui.dll+0x4f4e0"
+  ]
+ ],
+ "exceptions": [
+  {
+   "code": "0xc0000005",
+   "first_chance": true,
+   "addr": "0x5948f4e0",
+   "module": "gameui.dll",
+   "rva": "0x4f4e0",
+   "t": 478.2,
+   "access": "0x0",
+   "stack": {
+    "eip": "0x5948f4e0",
+    "ebp": "0x7cdca8",
+    "esp": "0x7cdb84",
+    "regs": {
+     "eax": "0x0",
+     "ecx": "0x5aa4923c",
+     "edx": "0x5a9fbca0",
+     "ebx": "0x52f3480",
+     "esi": "0x52828e0",
+     "edi": "0x5333100"
+    },
+    "strings": {
+     "esi": "character_coach",
+     "ebp+8": "character_coach",
+     "ebp+c": "character_coach"
+    },
+    "frames": [
+     "gameui.dll+2d263",
+     "gameui.dll+2d500",
+     "gameui.dll+d2b37",
+     "vgui2.dll+1c4ea",
+     "vgui2.dll+1c914",
+     "engine.dll+221308",
+     "engine.dll+d37c4",
+     "engine.dll+18e628"
+    ],
+    "at_esp": [
+     "0x52f3480",
+     "0x52828e0",
+     "0x4491b80",
+     "0x1",
+     "0x0",
+     "0x0",
+     "tier0.dll+6cd80",
+     "tier0.dll+6c4a8",
+     "0x7cdbb4",
+     "tier0.dll+7b00",
+     "0x52ebde0",
+     "0x52ebde0",
+     "0x7cdbc0",
+     "tier0.dll+809f",
+     "0x52ebde0",
+     "0x7cdbd0"
+    ],
+    "esi_entry": {
+     "key": "0x72616863",
+     "p": "0x65746361",
+     "p_in": "nvgpucomp32.dll+1f76361",
+     "around_p": "0000528d8de4e9ffffe8916116fe8b4804518b10528b4d14e812db16fe8b4514506a178b4d08518b4dfce8c0c516006a028b1520ed146881c2ac7b0000528d8ddce9ffffe8566116fe8b4804518b10528b4d14e8d7da16fee9bc141500e9e19505006a0ea120ed14680566650000508d8dd4e9ffffe8256116fe8b4804518b10"
+    }
+   }
+  }
+ ],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-12-02: added 0 removed 0 changed 0 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/serverconfig.vdf",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 83 removed 1 changed 11 (fast)"
+  ]
+ },
+ "dll_sha256": "62637673624015dbe95c4cd0f8af9d9575e31681db33a0f6d267cac1f9304af9",
+ "spec_sha256": "7b90a909273b82cc35f2a680368a6cdf69c96f2e7b891c0e3bc211b3525e2e6a",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.06,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.32,
+   true
+  ],
+  [
+   "client.dll",
+   8.8,
+   true
+  ],
+  [
+   "server.dll",
+   9.1,
+   true
+  ]
+ ],
+ "set_active_slot": {
+  "calls": 5754358,
+  "negative": 0,
+  "first_ms": 9438,
+  "max_changes": [
+   [
+    9438,
+    1
+   ],
+   [
+    9984,
+    4
+   ]
+  ]
+ },
+ "heap": {
+  "checks": 47,
+  "bad": 0
+ },
+ "m6_alloc": {
+  "players": 0,
+  "witch": 0
+ },
+ "m8": {
+  "sv_calls": 0,
+  "sv_found2": 0,
+  "sv_added2": 0,
+  "v345_calls": 0,
+  "v345_found2": 0,
+  "v345_added2": 0
+ },
+ "slot_pairs": 84,
+ "counters": {},
+ "scenario": {
+  "host": "169.254.83.107",
+  "sv_lan": [],
+  "menu_only": true
+ },
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0xd90000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.42,
+   "check_s": 0.1
+  },
+  "client.dll": {
+   "base": "0x5a070000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0xd90000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 9.08,
+   "check_s": 0.2
+  },
+  "server.dll": {
+   "base": "0x596e0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 14,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0xd90000",
+    "spec_sha": "6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 9.29,
+   "check_s": 0.2
+  }
+ },
+ "exit_code": "0x4c344b21",
+ "stop_reason": "first-chance exception access violation at gameui.dll+0x4f4e0",
+ "duration_s": 478.2,
+ "console_log": [
+  "Parent cvar in server.dll not allowed (spit_scaling_min_scale)",
+  "Game supporting (4) split screen players",
+  "maxplayers set to 18",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Couldn't find custom font file 'resource/marlett.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'",
+  "Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'",
+  "Steam config directory: D:\\L4D2-4P-testbed\\Left 4 Dead 2\\left4dead2.exe\\platform\\config",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "Duplicate sequence 3 in sheet file",
+  "Unknown command \"chet_debug_idle\"",
+  "Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.",
+  "CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity",
+  "CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity",
+  "NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'",
+  "NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'",
+  "NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'",
+  "Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 65603 )",
+  "Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 68 )",
+  "Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL",
+  "Network console: IP 172.19.192.1 port 27999",
+  "Unable to enumerate user's subscribed files!",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "l4d2_4p ",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  "",
+  "[STEAM] [S_API WARN] GetFriendAvatar() called with bad steamID [I:0:1278493697]",
+  "",
+  "[STEAM] [S_API WARN] GetFriendPersonaName() called with an invalid steamID, returning an empty name",
+  ""
+ ],
+ "runtime_log": [
+  "[ 452266 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 453266 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 454266 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 455266 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 456281 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 457281 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 457688 ms] PADEVT code 111 slot 1 type 0",
+  "[ 457875 ms] PADEVT code 111 slot 1 type 0",
+  "[ 458188 ms] PADEVT code 111 slot 1 type 0",
+  "[ 458281 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 459281 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 460188 ms] PADEVT code 111 slot 1 type 0",
+  "[ 460281 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 460391 ms] PADEVT code 111 slot 1 type 0",
+  "[ 460672 ms] PADEVT code 111 slot 1 type 0",
+  "[ 461047 ms] PADEVT code 92 slot 1 type 0",
+  "[ 461297 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 461469 ms] PADEVT code 110 slot 1 type 0",
+  "[ 461688 ms] PADEVT code 110 slot 1 type 0",
+  "[ 462266 ms] PADEVT code 92 slot 1 type 0",
+  "[ 462281 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA4923C",
+  "[ 462281 ms] LOBBY after CreateSession: session 052C04C8 settings 0531CE70 panel 03AC4900",
+  "[ 462281 ms] LOBBY session 052C04C8: Command hooked (orig 5AA05840)",
+  "[ 462281 ms] LOBBY OpenWindow(9 GameLobby) -> 05332A00",
+  "[ 462281 ms] LOBBY sync: joined mask 0, 1 players (lobby 05332A00)",
+  "[ 462297 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 462906 ms] PADEVT code 10e slot 1 type 0",
+  "[ 462906 ms] PADJOIN pad 1 JOIN (code 10e, joined mask 2)",
+  "[ 462906 ms] LOBBY sync: joined mask 2, 2 players (lobby 05333100)",
+  "[ 463297 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 463469 ms] PADEVT code 10f slot 1 type 0",
+  "[ 463469 ms] PADJOIN pad 1 avatar producer",
+  "[ 463469 ms] LOBBY sync: joined mask 2, 2 players (lobby 05333100)",
+  "[ 463469 ms] PADEVT code 110 slot 1 type 0",
+  "[ 463844 ms] PADEVT code 10f slot 1 type 0",
+  "[ 463844 ms] PADJOIN pad 1 avatar mechanic",
+  "[ 463859 ms] LOBBY sync: joined mask 2, 2 players (lobby 05333100)",
+  "[ 464109 ms] PADEVT code 10f slot 1 type 0",
+  "[ 464297 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 465297 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 466313 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 466969 ms] PADEVT code 111 slot 1 type 0",
+  "[ 467297 ms] PADEVT code 111 slot 1 type 0",
+  "[ 467313 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 467906 ms] PADEVT code 10f slot 1 type 0",
+  "[ 467906 ms] PADJOIN pad 1 avatar gambler",
+  "[ 467922 ms] LOBBY sync: joined mask 2, 2 players (lobby 05333100)",
+  "[ 468313 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 469313 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 470328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 471328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 472328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 473328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 474328 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 474531 ms] LOBBY session Game::Avatar xuid 0110000148df9f83  -> player0",
+  "[ 474531 ms] LOBBY session Game::Avatar xuid 0110000148df9f83  -> player0",
+  "[ 474531 ms] LOBBY session Game::Avatar xuid 0110000148df9f83  -> player0",
+  "[ 475344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 476344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 477344 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0"
+ ],
+ "guard_after": {
+  "original_clean": false,
+  "original": [
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify original_slim_2026-12-02: added 0 removed 0 changed 1 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED install/left4dead2/serverconfig.vdf",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 83 removed 0 changed 12 (fast)"
+  ]
+ },
+ "cloud_restore": {
+  "diffs": [
+   "CHANGED userdata550:<steamid>/remotecache.vdf"
+  ],
+  "done": true,
+  "backup": "backup\\steamcloud_after_p4_menu17_20261202_175712",
+  "restore_out": [
+   "will restore:",
+   "  userdata550:<steamid>/remotecache.vdf",
+   "cannot restore (not in tar, large files):",
+   "added since snapshot (left in place, listed only):",
+   "restore these files? [y/N] restored userdata550:<steamid>/remotecache.vdf"
+  ],
+  "verify_after": [
+   "verify original_slim_2026-12-02: added 0 removed 0 changed 0 (fast)"
+  ],
+  "clean": true
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "four_local_players": false,
+  "no_stop": false,
+  "no_unlisted_fatal_exception": false,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-12-02 18:02:42"
+}

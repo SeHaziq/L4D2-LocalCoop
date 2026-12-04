@@ -1,0 +1,23 @@
+[   0.1] runtime DLL loaded at 0x718c0000
+[   0.2] entry stop engine.dll: OK
+[   2.7] entry stop client.dll: OK
+[   2.9] entry stop server.dll: OK
+[  13.4] netcon on 172.19.192.1
+[  41.8] 1 player on c1m1_hotel
+[ 105.1] counter 40 = 8 (cap-2 expected)
+[ 105.1] counter 50 = 8 (cap-2 expected)
+[ 142.7] scenario failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+Steam Cloud files restored from original_slim_2026-12-01 (copies of the changed files in backup\steamcloud_after_p4_run1_20261202_012859): verify clean
+entry_checks                   True
+session_completed              False
+two_local_players              False
+four_local_players             False
+no_stop                        True
+no_unlisted_fatal_exception    True
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p4); report research/phase2k/p4_run1.json
+testbed changes: ['CHANGED install/left4dead2/demoheader.tmp', 'CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 81 removed 0 changed 11 (fast)']

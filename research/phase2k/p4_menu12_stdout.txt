@@ -1,0 +1,7 @@
+note: no --benign baseline report; every fatal exception in a game module stops the test
+[   0.1] runtime DLL loaded at 0x718c0000
+[   0.2] entry stop engine.dll: OK
+[   2.6] entry stop client.dll: OK
+[   2.7] entry stop server.dll: OK
+[  13.3] netcon on 172.19.192.1
+[  25.7] menu only: staying at the main menu for up to 900 s (close the game to end)

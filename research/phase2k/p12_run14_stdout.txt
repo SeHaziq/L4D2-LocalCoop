@@ -1,0 +1,30 @@
+[   0.0] runtime DLL loaded at 0x718c0000
+[   0.2] entry stop engine.dll: OK
+[   2.0] entry stop client.dll: OK
+[   2.1] entry stop server.dll: OK
+[  11.6] netcon on 172.19.192.1
+[  37.7] 1 player on c1m1_hotel
+[ 100.3] counter 40 = 4 (cap-2 expected)
+[ 100.3] counter 50 = 4 (cap-2 expected)
+[ 110.2] 2 local players
+[ 252.7] counter 40 = 9 (cap-2 expected)
+[ 252.7] counter 50 = 9 (cap-2 expected)
+[ 262.7] counter 8 = 2 (cap-2 expected)
+[ 262.7] counter 64 = 2 (cap-2 expected)
+[ 262.7] counter 65 = 2 (cap-2 expected)
+[ 262.7] counter 70 = 2 (cap-2 expected)
+[ 264.3] STOP: first-chance exception access violation at vstdlib.dll+0x2c69
+[ 265.3] scenario failed: TimeoutError: 3 local players
+entry_checks                   True
+session_completed              False
+two_local_players              False
+three_local_players            False
+no_stop                        False
+no_unlisted_fatal_exception    False
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+inject                         True
+no_tripwire                    True
+AUTOMATED FAIL (p12); report research/phase2k/p12_run14.json
+testbed changes: ['CHANGED install/left4dead2/demoheader.tmp', 'CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 81 removed 0 changed 11 (fast)']

@@ -91,7 +91,7 @@ static void die(uint32_t code, const char *why) {
 enum { R_IMM, R_REF, R_END };
 struct Rec { uint8_t kind, mod; uint16_t len; uint32_t rva, target; uint32_t bytes_off; };
 struct ModSpec { char name[16]; uint32_t pref, size, stamp, entry, text_rva, text_size; uint64_t text_hash; };
-enum { S_CB, S_SB, S_SA, S_CT, S_T, S_S, S_HSV, S_HV345, S_HHUD, S_HSLOT, S_CAP, S_HM6, S_HLAY3 };
+enum { S_CB, S_SB, S_SA, S_CT, S_T, S_S, S_HSV, S_HV345, S_HHUD, S_HSLOT, S_CAP, S_HM6, S_HLAY3, S_EB, S_HPAD, S_HCOND };
 struct Term { uint8_t sym; int8_t sign; uint16_t idx; };
 struct Fix { uint16_t at; char kind; uint8_t div, nt; int32_t addend; Term t[3]; };
 struct Tramp { uint8_t mod; uint16_t len; uint32_t code_off, fix0, nfix; uint8_t *addr; };
@@ -146,6 +146,9 @@ static bool parse_fix(char *tok, Fix &f) {       // F:<at>:<a|r>:<div>:<addend>:
         else if (!strcmp(t, "H_SLOT")) x.sym = S_HSLOT;
         else if (!strcmp(t, "CAP")) x.sym = S_CAP;
         else if (!strcmp(t, "H_M6")) x.sym = S_HM6;
+        else if (!strcmp(t, "EB")) x.sym = S_EB;
+        else if (!strcmp(t, "H_PAD")) x.sym = S_HPAD;
+        else if (!strcmp(t, "H_HUDCOND")) x.sym = S_HCOND;                           // engine.dll load address
         else if (!strcmp(t, "H_LAYOUT3")) x.sym = S_HLAY3;                 // value = stage cap (P1.1 2, P1.2 3)
         else if (t[0] == 'T') { x.sym = S_T; x.idx = (uint16_t)atoi(t + 1); }
         else if (t[0] == 'S') { x.sym = S_S; x.idx = (uint16_t)atoi(t + 1); }
@@ -405,6 +408,7 @@ extern "C" __declspec(dllexport) void __cdecl helper_vf345(void *pThis) {
 // slot >= max: log + terminate 0xDEAD4005. Negative slots (the engine maps them to 0; not aliasing) are only counted.
 static const uint32_t ENG_MAX_RVA = 0x42ffc4, ENG_SETSLOT_RVA = 0x82ff0, ENG_VT_SLOT_RVA = 0x3673d4;
 typedef int(__thiscall *SetSlotFn)(void *, int);
+static SRWLOCK g_cli_lock = SRWLOCK_INIT;               // sampler thread vs client.dll unload
 static uint8_t *g_eng, *g_cli;                         // engine/client base, set in on_module (no lookup per call)
 static const uint32_t CLI_GUARD_LO = 0xa97d0, CLI_GUARD_HI = 0xa9930;   // ACTIVE_SPLITSCREEN_PLAYER_GUARD ctor/dtor
 static uint32_t g_pairs[2048];                           // open addressing, key = caller | slot (caller is 4-aligned? no: slot in low byte below)
@@ -428,8 +432,13 @@ static void note_pair(uint32_t caller, int slot) {
 }
 
 // __fastcall with an unused edx == __thiscall for the caller (this in ecx, callee pops the one stack argument).
+static void lobby_register();
+static void lobby_guard_settings();
+static uint32_t g_lobby_guard_tick;                          // nonzero once a local co-op lobby opened
 extern "C" __declspec(dllexport) int __fastcall helper_set_active_slot(void *self, void *, int slot) {
     volatile Status &s = g_l4d2_4p_status;
+    lobby_register();                                                  // FINAL: once, after the cvar accessor exists
+    if (g_lobby_guard_tick && !(++g_lobby_guard_tick & 63)) lobby_guard_settings();   // ~every 64th call
     int max = *(volatile int *)(g_eng + ENG_MAX_RVA);
     if (!s.slot_calls++) s.slot_first_ms = GetTickCount() - g_t0;
     if ((uint32_t)max != s.slot_max_last) {                         // init ordering evidence (engine 0x10122400 writes it)
@@ -460,6 +469,350 @@ extern "C" __declspec(dllexport) int __fastcall helper_set_active_slot(void *sel
         note_pair(caller, slot);
     }
     return ((SetSlotFn)(g_eng + ENG_SETSLOT_RVA))(self, slot);
+}
+
+// ---------------------------------------------------------------- HUD conditions per view (client.dll, P1.2+)
+// CHudTeamDisplay is positioned in FULL-SCREEN coordinates and every view draws it clipped to its own rect (p4_menu20/21
+// screenshots: stock horizontal c-59 = across the split; single-player r73 = only inside the bottom view). So each
+// view needs its own position: the spec sends HudLayout.res's condition builder (0x101e1680, at its ss_verticalsplit
+// step 0x101e1724; esi = the conditions KeyValues, if_split_screen_active already added) here. With 2+ views this adds
+// if_split_screen_top/bottom (rect y == 0) and, when another view shares the row, if_split_screen_left/right, through
+// the builder's own AddCondition 0x101e0e90, and returns 1 (the trampoline then loads the .res with those). The addon's
+// scripts/hudlayout.res positions CHudTeamDisplay per condition. 1 view / bad slot: returns 0 = stock code.
+static const uint32_t CLI_RECTS_RVA = 0x7a2020, CLI_RECT_VALID_RVA = 0x7a2184, CLI_ENGINECLIENT_RVA = 0x735e3c,
+                      CLI_HUD_ADDCOND_RVA = 0x1e0e90;
+extern "C" __declspec(dllexport) int __cdecl helper_hudcond(void *conds) {
+    if (!g_cli || !conds) return 0;
+    uint32_t valid = *(volatile uint32_t *)(g_cli + CLI_RECT_VALID_RVA) & 0xf;
+    if (!(valid & (valid - 1))) return 0;                              // fewer than 2 views: stock
+    void *ec = *(void **)(g_cli + CLI_ENGINECLIENT_RVA);
+    int slot = ec ? ((int(__thiscall *)(void *))vt(ec)[0x1f8 / 4])(ec) : -1;   // GetActiveSplitScreenPlayerSlot
+    if (slot < 0 || slot > 3 || !(valid >> slot & 1)) return 0;
+    const int *r = (const int *)(g_cli + CLI_RECTS_RVA), *me = r + slot * 5;   // x, y, w, h, (pad); stride 0x14
+    auto add = (void(__cdecl *)(void *, const char *))(g_cli + CLI_HUD_ADDCOND_RVA);
+    add(conds, me[1] == 0 ? "if_split_screen_top" : "if_split_screen_bottom");
+    for (int k = 0; k < 4; ++k)
+        if (k != slot && (valid >> k & 1) && r[k * 5 + 1] == me[1]) {   // another view on the same row
+            add(conds, me[0] < r[k * 5] ? "if_split_screen_left" : "if_split_screen_right");
+            break;
+        }
+    return 1;
+}
+
+// ---------------------------------------------------------------- pad join observer (engine.dll, FINAL, phase 3 step 1)
+// The spec sends engine Key_Event's pad path (0x101a308a: slot = 0x101a2470(code)) here with the InputEvent_t
+// (+0 type: 0 pressed, 1 released, 2 double; +8 code). Returns the stock slot: observe only, no remap yet.
+// XInput pad k button n = 0x72 + 32k + n (LB 4, RB 5); Steam Input codes 0x132.. are logged to learn their layout.
+static const uint32_t ENG_PAD2SLOT_RVA = 0x1a2470;
+static uint32_t g_pad_log;
+extern "C" __declspec(dllexport) uint32_t g_pad_avatar[4];        // index into AVATARS per pad (selftest reads it)
+uint32_t g_pad_avatar[4];
+static void lobby_sync();
+static bool lobby_up();
+static const char *const AVATARS[] = {"", "coach", "gambler", "mechanic", "producer"};   // "" = random
+static const int NAVATARS = 5;
+static bool avatar_taken(int idx, int except_pad);
+static void log_windows(const char *when);
+extern "C" __declspec(dllexport) uint32_t g_pad_joined;          // bit k = pad k joined (selftest --pad-test reads it)
+uint32_t g_pad_joined;
+extern "C" __declspec(dllexport) int __cdecl helper_pad_slot(int code, const int *ev) {
+    int slot = ((int(__cdecl *)(int))(g_eng + ENG_PAD2SLOT_RVA))(code);
+    bool down = ev[0] != 1;
+    if (down && g_pad_log < 400) { ++g_pad_log; logf("PADEVT code %x slot %d type %d", code, slot, ev[0]); }
+    // Local co-op lobby (user rule, p4_menu12): pad 0 + keyboard = host and drive the menu. While the lobby is up, every
+    // event of pad 1..3 is swallowed (return -1: the trampoline skips the dispatch) and used here instead: any press
+    // joins; once joined, B leaves and d-pad right/left cycles the survivor. Pad k always plays on screen k (no remap).
+    int pad = slot;
+    if (pad == 0 && lobby_up()) { lobby_guard_settings(); if (down && code == 0x73) log_windows("host B"); }
+    if (pad < 1 || pad > 3 || !lobby_up()) return slot;
+    if (!down || ev[0] == 2) return -1;                                // releases and double-click repeats: swallow only
+    int n = code - 0x72 - 32 * pad;                                    // XInput button n of this pad (B = 1)
+    int pov = code - 0xf2 - 4 * pad;                                   // d-pad: 0 up, 1 right, 2 down, 3 left
+    int ax = code - 0x102 - 12 * pad;                                  // left stick X as buttons: 0 = +X, 1 = -X
+    if (ax == 0 || ax == 1) pov = ax ? 3 : 1;                          // (the user's pad 2 has no d-pad codes, p4_menu14)
+    if (!(g_pad_joined >> pad & 1)) {
+        g_pad_joined |= 1u << pad;
+        logf("PADJOIN pad %d JOIN (code %x, joined mask %x)", pad, code, g_pad_joined);
+    } else if (n == 1) {
+        g_pad_joined &= ~(1u << pad);
+        logf("PADJOIN pad %d LEAVE (joined mask %x)", pad, g_pad_joined);
+    } else if (pov == 1 || pov == 3) {
+        static DWORD last[4];                                          // stick buttons arrive in bursts: one step per 300 ms
+        DWORD now = GetTickCount();
+        if (now - last[pad] < 300) return -1;
+        last[pad] = now;
+        int step = pov == 1 ? 1 : NAVATARS - 1, a = (int)g_pad_avatar[pad];
+        for (int i = 0; i < NAVATARS; ++i) { a = (a + step) % NAVATARS; if (!avatar_taken(a, pad)) break; }   // skip taken
+        g_pad_avatar[pad] = (uint32_t)a;
+        logf("PADJOIN pad %d avatar %s", pad, AVATARS[g_pad_avatar[pad]][0] ? AVATARS[g_pad_avatar[pad]] : "random");
+    } else return -1;
+    lobby_sync();
+    return -1;
+}
+
+// ---------------------------------------------------------------- local co-op lobby probe (FINAL, phase 3)
+// Console command `l4d2_4p_lobby` (FCVAR_RELEASE, so the menu's `#` can run it). A `lan` session needs Steam online
+// (p4_menu8: CSysSessionHost CreateSession error 3), so: create an OFFLINE session for mode localcoop the way gameui
+// does (0x10068784..0x100687ff: kv = KeyValues::FromString("Settings", text) 0x100c2640, framework vf+0x30
+// CreateSession(kv), kv deleteThis 0x100c2000). The offline init (matchmaking 0x100253e0) forces Members to one
+// local player and gameui then opens the settings screen (type 0xb; type 9 = GameLobby only when numPlayers > 1,
+// gameui 0x1000de58). So afterwards set Members to N local players in the session's own settings (session vf+4;
+// offline, nothing syncs) and open window 9 like gameui 0x1000df4a: 0x1000a690(panel, 0); 0x1000ac00(panel, &type,
+// 0, 1, settings); panel = [gameui 0x101ffb10]. Probe: N = 2 fixed; joins come later.
+// The command object is built by engine's own ConCommand ctor (0x10282ab0); once the cvar accessor is set
+// ([0x106dd984]) the ctor registers it (vf+0x2c), so it is created lazily from the first active-slot call.
+static const uint32_t ENG_CONCMD_CTOR_RVA = 0x282ab0, ENG_CVAR_ACCESSOR_RVA = 0x6dd984;
+static const uint32_t GUI_KV_FROMSTRING_RVA = 0xc2640, GUI_KV_DELETE_RVA = 0xc2000, GUI_KV_SETSTRING_RVA = 0xc1be0,
+                      GUI_CLOSEWINDOWS_RVA = 0xa690, GUI_OPENWINDOW_RVA = 0xac00, GUI_PANEL_RVA = 0x1ffb10;
+static const uint32_t GUI_KV_FINDKEY_RVA = 0xc16d0, GUI_KV_SETUINT64_RVA = 0xc1d00, GUI_HANDLE_GET_RVA = 0xcc440,
+                      GUI_WINDOWS_OFF = 0x1a8, GUI_LOBBY_ADD_RVA = 0x4eee0, GUI_LOBBY_REMOVE_RVA = 0x4ed00,
+                      GUI_LOBBY_REDRAW1_RVA = 0x4dc90, GUI_LOBBY_REDRAW2_RVA = 0x4e020, GUI_LOBBY_REDRAW3_RVA = 0x4b670,
+                      ENG_SSMAP_COUNT_RVA = 0x6734a8;
+static const uint32_t LOBBY_XUID_LO = 0x4c344400, LOBBY_XUID_HI = 0x00000001;   // made-up local xuids, + pad
+static uint8_t *g_gui, *g_mm; static void *g_fw; static uint32_t g_lobby_shown;
+static const uint32_t MM_SESS_VT_RVA = 0x54e60, MM_KV_GETNAME_RVA = 0x301e0, GUI_KV_GETU64_RVA = 0xc1920, GUI_KV_GETSTR_RVA = 0xc2e10;
+static void hook_session(void *sess);
+static void log_windows(const char *when);
+static uint32_t g_lobby_cmd[16]; static bool g_lobby_cmd_done;
+static const char LOBBY_SETTINGS[] =
+    " System {  network offline  }  Game {  mode localcoop  campaign L4D2C1  chapter #int#1  difficulty normal  }"
+    "  Options {  action create  } ";
+static void __cdecl lobby_cmd(const void *) {
+    uint8_t *gui = (uint8_t *)GetModuleHandleW(L"gameui.dll");
+    HMODULE mm = GetModuleHandleW(L"matchmaking.dll");
+    // gameui is not a verified module: check every function we call (testbed build 2.2.4.3; prefixes stop at relocs)
+    static const struct { uint32_t rva, n; const char *b; } chk[] = {
+        {0xc2640, 10, "\x55\x8b\xec\x81\xec\x1c\x02\x00\x00\xa1"},
+        {0xc2000, 16, "\x56\x8b\xf1\x85\xf6\x74\x31\xe8\x14\xe5\xff\xff\x8b\x4e\x14\x85"},
+        {0xc1be0, 16, "\x55\x8b\xec\x8b\x45\x08\x56\x6a\x01\x50\xe8\xe1\xfa\xff\xff\x8b"},
+        {0xa690, 16, "\x55\x8b\xec\x83\xec\x0c\x53\x8b\xd9\x8a\x83\xa1\x02\x00\x00\xc6"},
+        {0xac00, 16, "\x55\x8b\xec\x83\xec\x0c\x53\x8b\x5d\x08\x8b\x03\x56\x8b\xf1\x57"},
+        {0x4eee0, 16, "\x55\x8b\xec\x83\xec\x10\x56\x8b\xf1\x8b\x4d\x08\x89\x75\xf8\x85"},
+        {0x4ed00, 16, "\x55\x8b\xec\x83\xec\x0c\x53\x8b\x5d\x08\x8b\xc3\x0b\x45\x0c\x56"},
+        {0xc16d0, 10, "\x55\x8b\xec\x81\xec\x10\x01\x00\x00\xa1"},
+        {0xc1d00, 16, "\x55\x8b\xec\x8b\x45\x08\x56\x6a\x01\x50\xe8\xc1\xf9\xff\xff\x8b"},
+        {0xcc440, 10, "\x8b\x01\x56\x83\xf8\xff\x74\x33\x8b\x0d"},
+        {0x4dc90, 10, "\x55\x8b\xec\x81\xec\x38\x02\x00\x00\xa1"},
+        {0x4e020, 10, "\x55\x8b\xec\x81\xec\x48\x02\x00\x00\xa1"},
+        {0x4b670, 11, "\x55\x8b\xec\x51\x53\x56\x57\x33\xdb\x53\x68"},
+        {0xc1920, 16, "\x55\x8b\xec\x8b\x45\x08\x56\x33\xf6\x56\x50\xe8\xa0\xfd\xff\xff"},
+        {0xc2e10, 10, "\x55\x8b\xec\x81\xec\x44\x02\x00\x00\xa1"}};
+    static const struct { uint32_t rva, n; const char *b; } chk_mm[] = {             // matchmaking.dll
+        {0x301e0, 16, "\x56\x8b\xf1\x85\xf6\x74\x1b\x8b\x46\x14\x85\xc0\x75\x06\xff\x15"},
+        {0x25840, 10, "\x55\x8b\xec\x81\xec\x30\x01\x00\x00\xa1"}};
+    bool ok = gui && mm;
+    for (auto &c : chk) if (ok && memcmp(gui + c.rva, c.b, c.n)) { logf("LOBBY gameui bytes differ at %x", c.rva); ok = false; }
+    for (auto &c : chk_mm) if (ok && memcmp((uint8_t *)mm + c.rva, c.b, c.n)) { logf("LOBBY matchmaking bytes differ at %x", c.rva); ok = false; }
+    if (ok && *(uint32_t *)((uint8_t *)mm + MM_SESS_VT_RVA + 12) != (uint32_t)(uintptr_t)((uint8_t *)mm + 0x25840)) { logf("LOBBY offline vtable +0xc unexpected"); ok = false; }
+    if (!ok) { logf("LOBBY refused: gameui %p matchmaking %p", (void *)gui, (void *)mm); return; }
+    auto ci = (void *(__cdecl *)(const char *, int *))GetProcAddress(mm, "CreateInterface");
+    void *fw = ci ? ci("MATCHFRAMEWORK_001", nullptr) : nullptr;
+    if (!fw) { logf("LOBBY refused: no MATCHFRAMEWORK_001"); return; }
+    void *kv = ((void *(__cdecl *)(const char *, const char *, const char **))(gui + GUI_KV_FROMSTRING_RVA))("Settings", LOBBY_SETTINGS, nullptr);
+    if (!kv) { logf("LOBBY refused: settings did not parse"); return; }
+    logf("LOBBY CreateSession(network offline, mode localcoop) framework %p", fw);
+    ((void(__thiscall *)(void *, void *))vt(fw)[0x30 / 4])(fw, kv);
+    ((void(__thiscall *)(void *))(gui + GUI_KV_DELETE_RVA))(kv);
+    void *sess = ((void *(__thiscall *)(void *))vt(fw)[0x24 / 4])(fw);   // GetMatchSession (gameui uses vf+0x24)
+    void *set = sess ? ((void *(__thiscall *)(void *))vt(sess)[4 / 4])(sess) : nullptr;   // GetSessionSettings
+    void *panel = *(void **)(gui + GUI_PANEL_RVA);
+    logf("LOBBY after CreateSession: session %p settings %p panel %p", sess, set, panel);
+    if (!set || !panel) return;
+    auto setstr = (void(__thiscall *)(void *, const char *, const char *))(gui + GUI_KV_SETSTRING_RVA);
+    setstr(set, "Members/numSlots", "4");                              // 4 rows: host + 3 "Player Slot Available"
+    g_gui = gui; g_fw = fw; g_mm = (uint8_t *)mm; g_pad_joined = 0; g_lobby_shown = 0;   // new lobby: host only
+    memset(g_pad_avatar, 0, sizeof g_pad_avatar);
+    g_lobby_guard_tick = 1;
+    hook_session(sess);
+    ((void(__thiscall *)(void *, int))(gui + GUI_CLOSEWINDOWS_RVA))(panel, 0);
+    int type = 9;                                                      // WT_GAMELOBBY
+    void *win = ((void *(__thiscall *)(void *, const int *, void *, int, void *))(gui + GUI_OPENWINDOW_RVA))(panel, &type, nullptr, 1, set);
+    logf("LOBBY OpenWindow(9 GameLobby) -> %p", win);
+    lobby_sync();
+}
+
+// The open lobby window (panel's window handle for type 9, gameui 0x100cc440) or null, and the session settings.
+static void *lobby_window() {
+    void *panel = g_gui ? *(void **)(g_gui + GUI_PANEL_RVA) : nullptr;
+    return panel ? ((void *(__thiscall *)(void *))(g_gui + GUI_HANDLE_GET_RVA))((uint8_t *)panel + GUI_WINDOWS_OFF + 9 * 4) : nullptr;
+}
+static void *lobby_settings() {
+    void *sess = g_fw ? ((void *(__thiscall *)(void *))vt(g_fw)[0x24 / 4])(g_fw) : nullptr;
+    return sess ? ((void *(__thiscall *)(void *))vt(sess)[4 / 4])(sess) : nullptr;
+}
+#ifdef L4D2_4P_SELFTEST_BUILD
+extern "C" __declspec(dllexport) int g_test_lobby_up;                 // selftest --pad-test: pretend the lobby is up
+int g_test_lobby_up;
+static bool lobby_up() { return g_test_lobby_up != 0; }
+#else
+static bool lobby_up() { return g_gui && g_fw && lobby_window(); }
+#endif
+
+// Guest pad k (1..3) joins/leaves lobby row "Player k+1" (gameui lobby event handler 0x10050e38: OnPlayerUpdated ->
+// 0x1004eee0(lobby, playerKV), OnPlayerRemoved -> 0x1004ed00(lobby, xuid), then the redraws 0x1004dc90 / 0x1004e020 /
+// 0x1004b670). Rows need a unique non-zero xuid (0x1004ef10); the row shows "name", "Game/avatar", "Game/ready" (row
+// fill 0x1004cee0). Members/machine0 is rebuilt in pad order each time; the joined count also goes to the ss_map
+// player-count carrier (sv_rcon_banpenalty m_nValue, engine 0x106734a8). Main thread only (Key_Event hook, console
+// command, session Command).
+static void lobby_sync() {
+    uint8_t *gui = g_gui; if (!gui || !g_fw) return;
+    void *lobby = lobby_window(), *set = lobby_settings();
+    if (!lobby || !set) { logf("LOBBY sync skipped: lobby %p settings %p", lobby, set); return; }
+    auto setstr = (void(__thiscall *)(void *, const char *, const char *))(gui + GUI_KV_SETSTRING_RVA);
+    auto setu64 = (void(__thiscall *)(void *, const char *, uint32_t, uint32_t))(gui + GUI_KV_SETUINT64_RVA);
+    auto findkey = (void *(__thiscall *)(void *, const char *, int))(gui + GUI_KV_FINDKEY_RVA);
+    for (int pad = 1; pad < 4; ++pad)                                  // rows of pads that left
+        if ((g_lobby_shown >> pad & 1) && !(g_pad_joined >> pad & 1))
+            ((void(__thiscall *)(void *, uint32_t, uint32_t))(gui + GUI_LOBBY_REMOVE_RVA))(lobby, LOBBY_XUID_LO + pad, LOBBY_XUID_HI);
+    int n = 1; char key[64], num[4], name[16];
+    for (int pad = 1; pad < 4; ++pad) {
+        if (!(g_pad_joined >> pad & 1)) continue;
+        snprintf(key, sizeof key, "Members/machine0/player%d", n++);
+        void *pk = findkey(set, key, 1); if (!pk) continue;
+        snprintf(name, sizeof name, "Player %d", pad + 1);
+        setu64(pk, "xuid", LOBBY_XUID_LO + pad, LOBBY_XUID_HI); setstr(pk, "name", name);
+        setstr(pk, "Game/avatar", AVATARS[g_pad_avatar[pad]]);
+        setstr(pk, "Game/ready", "");   // not "yes": ready guests trip the stock majority auto-start (p4_menu16)
+        ((void(__thiscall *)(void *, void *))(gui + GUI_LOBBY_ADD_RVA))(lobby, pk);
+    }
+    if (n == 1) {                                                      // host only: keep a hidden player1 (xuid 0 is
+        void *pk = findkey(set, "Members/machine0/player1", 1);        // skipped by 0x1004eee0), because gameui's ready
+        if (pk) { setu64(pk, "xuid", 0, 0); setstr(pk, "name", ""); }  // handler 0x1000de58 swaps numPlayers <= 1 offline
+    }                                                                  // to the settings screen (p4_menu10)
+    snprintf(num, sizeof num, "%d", n > 1 ? n : 2);
+    setstr(set, "Members/numPlayers", num); setstr(set, "Members/machine0/numPlayers", num);
+    static const uint32_t redraw[3] = {GUI_LOBBY_REDRAW1_RVA, GUI_LOBBY_REDRAW2_RVA, GUI_LOBBY_REDRAW3_RVA};
+    for (uint32_t r : redraw) ((void(__thiscall *)(void *))(gui + r))(lobby);
+    *(volatile int *)(g_eng + ENG_SSMAP_COUNT_RVA) = n;
+    g_lobby_shown = g_pad_joined;
+    logf("LOBBY sync: joined mask %x, %d players (lobby %p)", g_pad_joined, n, lobby);
+    log_windows("after sync");
+}
+
+// The offline session's Command (matchmaking vtable 0x10054e60 +0xc = 0x10025840) handles only "Start", so the lobby's
+// Game::Avatar (Choose Character) and Game::Ready (Start The Game) were dropped (p4_menu9). Our session object gets a
+// copied vtable (data only) whose Command handles those two and passes everything else on: Game::Avatar sets that
+// player's Game/avatar and redraws its row; Game::Ready sets Game/ready, and the host's "yes" forwards "Start".
+static void *g_sess_vt[9]; static void *g_sess_cmd_orig;
+static void *player_by_xuid(void *set, uint32_t lo, uint32_t hi, int *idx) {
+    auto findkey = (void *(__thiscall *)(void *, const char *, int))(g_gui + GUI_KV_FINDKEY_RVA);
+    auto getu64 = (uint64_t(__thiscall *)(void *, const char *, uint32_t, uint32_t))(g_gui + GUI_KV_GETU64_RVA);
+    char key[64];
+    for (int i = 0; i < 4; ++i) {
+        snprintf(key, sizeof key, "Members/machine0/player%d", i);
+        void *pk = findkey(set, key, 0);
+        if (pk && getu64(pk, "xuid", 0, 0) == ((uint64_t)hi << 32 | lo)) { *idx = i; return pk; }
+    }
+    return nullptr;
+}
+// Diagnostic (p4_menu17: the session vanished in the lobby and gameui 0x1004f4e0 faulted on a null session): log who
+// destroys our session. Framework CloseSession (matchmaking 0x1001bea0) calls session vf+0x14; the copied vtable logs
+// the ebp return-address chain there, then calls the original.
+static void *g_sess_destroy_orig;
+static void log_callers(const char *what) {
+    char line[512]; int n = snprintf(line, sizeof line, "%s callers:", what);
+    uint32_t *fp = (uint32_t *)__builtin_frame_address(0);
+    for (int i = 0; i < 10 && fp && !IsBadReadPtr(fp, 8) && n < (int)sizeof line - 48; ++i) {
+        void *ret = (void *)(uintptr_t)fp[1]; HMODULE h = nullptr; wchar_t path[MAX_PATH] = L"?";
+        if (GetModuleHandleExW(GET_MODULE_HANDLE_EX_FLAG_FROM_ADDRESS | GET_MODULE_HANDLE_EX_FLAG_UNCHANGED_REFCOUNT, (LPCWSTR)ret, &h) && h)
+            GetModuleFileNameW(h, path, MAX_PATH);
+        const wchar_t *b = wcsrchr(path, L'\\'); b = b ? b + 1 : path;
+        n += snprintf(line + n, sizeof line - n, " %ls+%x", b, (unsigned)((uint8_t *)ret - (uint8_t *)h));
+        uint32_t *next = (uint32_t *)(uintptr_t)fp[0]; if (next <= fp) break; fp = next;
+    }
+    logf("%s", line);
+}
+// p4_menu17/18 crash: a GameSettings window (L4D360UI::GameSettings, vtable gameui 0x10174604) open beside our lobby
+// had its "I own the offline session" flag (+0x2f4, set 0x100544df) set; its close (vf+0x3ac, 0x100536a3) and its B
+// path (0x10054ac8) then call CloseSession, so the lobby's next command dereferenced a null session (0x1004f4e0).
+// While our lobby is up the session belongs to the lobby: clear that flag on every GameSettings window.
+static const uint32_t GUI_GAMESETTINGS_VT_RVA = 0x174604, GUI_GAMESETTINGS_OWNS_OFF = 0x2f4;
+static void lobby_guard_settings() {
+    void *panel = g_gui ? *(void **)(g_gui + GUI_PANEL_RVA) : nullptr; if (!panel || !lobby_window()) return;
+    for (int t = 0; t < 0x30; ++t) {
+        uint8_t *w = (uint8_t *)((void *(__thiscall *)(void *))(g_gui + GUI_HANDLE_GET_RVA))((uint8_t *)panel + GUI_WINDOWS_OFF + t * 4);
+        if (w && *(uint8_t **)w == g_gui + GUI_GAMESETTINGS_VT_RVA && w[GUI_GAMESETTINGS_OWNS_OFF]) {
+            w[GUI_GAMESETTINGS_OWNS_OFF] = 0;
+            logf("LOBBY GameSettings window %x=%p no longer owns the session", t, (void *)w);
+        }
+    }
+}
+
+// Which gameui windows exist (panel window handles, types 0..0x2f): which window's Back closed the session (p4_menu18).
+static void log_windows(const char *when) {
+    lobby_guard_settings();
+    void *panel = g_gui ? *(void **)(g_gui + GUI_PANEL_RVA) : nullptr; if (!panel) return;
+    char line[512]; int n = snprintf(line, sizeof line, "LOBBY windows %s:", when);
+    for (int t = 0; t < 0x30 && n < (int)sizeof line - 24; ++t) {
+        void *w = ((void *(__thiscall *)(void *))(g_gui + GUI_HANDLE_GET_RVA))((uint8_t *)panel + GUI_WINDOWS_OFF + t * 4);
+        if (w) n += snprintf(line + n, sizeof line - n, " %x=%p", t, w);
+    }
+    logf("%s", line);
+}
+static void __fastcall sess_destroy(void *sess, void *) {
+    log_windows("at session destroy");
+    log_callers("LOBBY session destroyed");
+    ((void(__thiscall *)(void *))g_sess_destroy_orig)(sess);
+}
+
+// One survivor per player ("" = random may repeat). host = player0's Game/avatar in the session settings.
+static const char *host_avatar() {
+    void *set = lobby_settings(); if (!set || !g_gui) return "";
+    void *pk = ((void *(__thiscall *)(void *, const char *, int))(g_gui + GUI_KV_FINDKEY_RVA))(set, "Members/machine0/player0", 0);
+    return pk ? ((const char *(__thiscall *)(void *, const char *, const char *))(g_gui + GUI_KV_GETSTR_RVA))(pk, "Game/avatar", "") : "";
+}
+static bool avatar_taken(int idx, int except_pad) {
+    if (!idx) return false;
+    for (int p = 1; p < 4; ++p) if (p != except_pad && (g_pad_joined >> p & 1) && (int)g_pad_avatar[p] == idx) return true;
+    return !strcmp(host_avatar(), AVATARS[idx]);
+}
+
+static void __fastcall sess_command(void *sess, void *, void *kv) {
+    auto orig = (void(__thiscall *)(void *, void *))g_sess_cmd_orig;
+    const char *name = kv ? ((const char *(__thiscall *)(void *))(g_mm + MM_KV_GETNAME_RVA))(kv) : nullptr;
+    logf("LOBBY session Command %s", name ? name : "(null)");
+    log_windows("at session Command");
+    bool avatar = name && !strcmp(name, "Game::Avatar"), ready = name && !strcmp(name, "Game::Ready");
+    void *set = (avatar || ready) ? lobby_settings() : nullptr;
+    if (!set) { orig(sess, kv); return; }
+    uint64_t x = ((uint64_t(__thiscall *)(void *, const char *, uint32_t, uint32_t))(g_gui + GUI_KV_GETU64_RVA))(kv, "xuid", 0, 0);
+    auto getstr = (const char *(__thiscall *)(void *, const char *, const char *))(g_gui + GUI_KV_GETSTR_RVA);
+    auto setstr = (void(__thiscall *)(void *, const char *, const char *))(g_gui + GUI_KV_SETSTRING_RVA);
+    const char *val = getstr(kv, avatar ? "avatar" : "ready", "");
+    int idx = -1; void *pk = player_by_xuid(set, (uint32_t)x, (uint32_t)(x >> 32), &idx);
+    logf("LOBBY session %s xuid %08x%08x %s -> player%d", name, (uint32_t)(x >> 32), (uint32_t)x, val, idx);
+    if (!pk) return;
+    setstr(pk, avatar ? "Game/avatar" : "Game/ready", val);
+    if (void *lobby = lobby_window()) ((void(__thiscall *)(void *, void *))(g_gui + GUI_LOBBY_ADD_RVA))(lobby, pk);
+    if (avatar && idx == 0 && val[0]) {                                // host took a guest's survivor: guest -> random
+        bool bumped = false;
+        for (int p = 1; p < 4; ++p)
+            if ((g_pad_joined >> p & 1) && g_pad_avatar[p] && !strcmp(AVATARS[g_pad_avatar[p]], val)) {
+                g_pad_avatar[p] = 0; bumped = true; logf("PADJOIN pad %d avatar random (host took %s)", p, val);
+            }
+        if (bumped) lobby_sync();
+    }
+    if (ready && idx == 0 && !strcmp(val, "yes")) {                   // host ready: start (guests are never marked ready)
+        void *start = ((void *(__cdecl *)(const char *, const char *, const char **))(g_gui + GUI_KV_FROMSTRING_RVA))("Start", " run host ", nullptr);
+        logf("LOBBY host ready: forwarding Start (%d players)", *(volatile int *)(g_eng + ENG_SSMAP_COUNT_RVA));
+        if (start) { orig(sess, start); ((void(__thiscall *)(void *))(g_gui + GUI_KV_DELETE_RVA))(start); }
+    }
+}
+static void hook_session(void *sess) {
+    void **vtab = sess ? *(void ***)sess : nullptr;
+    if (!g_mm || vtab != (void **)(g_mm + MM_SESS_VT_RVA)) { logf("LOBBY session vtable %p not the offline one: Command not hooked", (void *)vtab); return; }
+    memcpy(g_sess_vt, vtab - 1, sizeof g_sess_vt);                     // [-1] = RTTI locator, then 8 entries
+    g_sess_cmd_orig = g_sess_vt[1 + 3]; g_sess_vt[1 + 3] = (void *)&sess_command;
+    g_sess_destroy_orig = g_sess_vt[1 + 5]; g_sess_vt[1 + 5] = (void *)&sess_destroy;   // vf+0x14 (CloseSession)
+    *(void ***)sess = g_sess_vt + 1;
+    logf("LOBBY session %p: Command hooked (orig %p)", sess, g_sess_cmd_orig);
+}
+static void lobby_register() {
+    if (g_lobby_cmd_done || g_l4d2_4p_status.stage != 14 || !*(volatile uint32_t *)(g_eng + ENG_CVAR_ACCESSOR_RVA)) return;
+    g_lobby_cmd_done = true;
+    ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + ENG_CONCMD_CTOR_RVA))(
+        g_lobby_cmd, "l4d2_4p_lobby", (void *)&lobby_cmd, "Local co-op: create a lan lobby session (probe).", 0xa0000, nullptr);
+    logf("LOBBY command l4d2_4p_lobby registered");
 }
 
 // ---------------------------------------------------------------- M6 allocation probe (client.dll, P1.2)
@@ -513,6 +866,7 @@ static bool resolve(const Term &t, int64_t *v) {
     switch (t.sym) {
     case S_CB: p = g_base[mod_index("client.dll")]; break;
     case S_SB: p = g_base[mod_index("server.dll")]; break;
+    case S_EB: p = g_base[mod_index("engine.dll")]; break;
     case S_SA: p = g_side; break;
     case S_CT: p = (uint8_t *)g_l4d2_4p_status.ctr; break;
     case S_T: p = t.idx < g_ntr ? g_tr[t.idx].addr : nullptr; break;
@@ -524,6 +878,8 @@ static bool resolve(const Term &t, int64_t *v) {
     case S_CAP: *v = g_l4d2_4p_status.cap; return g_l4d2_4p_status.cap != 0;
     case S_HM6: p = (uint8_t *)&helper_m6_alloc; break;
     case S_HLAY3: p = (uint8_t *)&helper_layout3; break;
+    case S_HPAD: p = (uint8_t *)&helper_pad_slot; break;
+    case S_HCOND: p = (uint8_t *)&helper_hudcond; break;
     }
     *v = (int64_t)(uintptr_t)p;
     return p != nullptr;
@@ -652,6 +1008,25 @@ static uint8_t *store_of(uint32_t lo_rva) {
     return nullptr;
 }
 
+// Controller diagnostics: what XInput reports INSIDE the game process (where Steam Input's virtual pads appear when
+// Steam translates a PlayStation / Switch pad). Logs a PADS line when the set of connected users changes, and a
+// PADUSE line once a minute with each user's input packet count (shows which pads are actually being used).
+// It does not see pads the game reads through the Steam Input API (SteamInput006) instead of XInput.
+struct XState { DWORD pkt; WORD buttons; BYTE lt, rt; SHORT lx, ly, rx, ry; };
+static void sample_pads() {
+    static DWORD(WINAPI *get)(DWORD, XState *) = nullptr; static bool tried; static int lastmask = -1, tick; static DWORD pk0[4], used[4];
+    if (!tried) { tried = true; if (HMODULE h = LoadLibraryW(L"xinput1_4.dll")) get = (DWORD(WINAPI *)(DWORD, XState *))GetProcAddress(h, "XInputGetState"); }
+    if (!get) return;
+    int mask = 0;
+    for (DWORD i = 0; i < 4; ++i) {
+        XState s; if (get(i, &s) != 0) continue;
+        mask |= 1 << i;
+        if (s.pkt != pk0[i]) { used[i]++; pk0[i] = s.pkt; }
+    }
+    if (mask != lastmask) { lastmask = mask; logf("PADS xinput users connected mask %x (user0..3 = %d%d%d%d)", mask, mask & 1, mask >> 1 & 1, mask >> 2 & 1, mask >> 3 & 1); }
+    if (++tick % 60 == 0) { logf("PADUSE active seconds in the last minute: user0 %lu user1 %lu user2 %lu user3 %lu", used[0], used[1], used[2], used[3]); memset(used, 0, sizeof used); }
+}
+
 static void sample_client() {
     if (!g_cli || !(g_l4d2_4p_status.patched_mask >> mod_index("client.dll") & 1)) return;
     uint8_t *vo = store_of(0x7a25d8), *lp = store_of(0x726bd8);
@@ -659,7 +1034,7 @@ static void sample_client() {
     for (uint32_t slot = 0; slot < g_l4d2_4p_status.cap && n < (int)sizeof line - 120; ++slot) {
         float *v = vo ? (float *)(vo + slot * 12) : nullptr;
         uint32_t pl = lp ? *(volatile uint32_t *)(lp + slot * 4) : 0;
-        uint32_t *pr = slot < 2 ? (uint32_t *)(g_cli + 0x7b2e18 + 0x18 + slot * 0x14) : (g_side ? (uint32_t *)(g_side + 0x6fec) : nullptr);
+        uint32_t *pr = slot < 2 ? (uint32_t *)(g_cli + 0x7b2e18 + 0x18 + slot * 0x14) : (g_side ? (uint32_t *)(g_side + 0x6fec + (slot - 2) * 0x14) : nullptr);
         n += snprintf(line + n, sizeof line - n, " s%u view %.1f %.1f %.1f lp %08x pred", slot, v ? v[0] : 0.f, v ? v[1] : 0.f,
                       v ? v[2] : 0.f, pl);
         for (int k = 0; k < 5 && pr; ++k) n += snprintf(line + n, sizeof line - n, " %x", pr[k]);
@@ -681,7 +1056,11 @@ static void sample_client() {
 static DWORD WINAPI heap_thread(LPVOID) {
     HANDLE hs[64];
     for (;;) {
-        for (int t = 0; t < 10; ++t) { Sleep(1000); if (g_l4d2_4p_status.cap > 2) sample_client(); }
+        for (int t = 0; t < 10; ++t) {
+            Sleep(1000);
+            if (g_l4d2_4p_status.cap > 2) { AcquireSRWLockShared(&g_cli_lock); sample_client(); ReleaseSRWLockShared(&g_cli_lock); }
+            sample_pads();
+        }
         DWORD n = GetProcessHeaps(64, hs); if (n > 64) n = 64;
         for (DWORD i = 0; i < n; ++i)
             if (!HeapValidate(hs[i], 0, nullptr)) {
@@ -732,6 +1111,11 @@ static int match_name(const wchar_t *s, USHORT bytes) {
 }
 
 static VOID CALLBACK on_dll(ULONG reason, const LDR_NOTIF *d, PVOID) {
+    if (reason == 2 && d && d->DllBase == g_cli && g_cli) {     // 2 = UNLOADED (sent before unmapping): stop the sampler
+        AcquireSRWLockExclusive(&g_cli_lock); g_cli = nullptr; ReleaseSRWLockExclusive(&g_cli_lock);   // p4_menu2 AV at exit
+        logf("notify unloaded: client.dll, client sampling stopped");
+        return;
+    }
     if (reason != 1 || !d || !d->BaseDllName) return;          // 1 = LDR_DLL_NOTIFICATION_REASON_LOADED
     logf("notify loaded: %.*ls at %p", d->BaseDllName->Length / 2, d->BaseDllName->Buffer, d->DllBase);
     int mi = match_name(d->BaseDllName->Buffer, d->BaseDllName->Length);
@@ -765,6 +1149,7 @@ static void attach() {
     // P1.1 = cap 2, every side page no-access. P1.2 = cap 3: the spec's SIDEPAGE records open the slot-2 pages only.
     if (!strcmp(g_stage, "P1.1") && !g_side_rw) { g_l4d2_4p_status.stage = 11; g_l4d2_4p_status.cap = 2; }
     else if (!strcmp(g_stage, "P1.2") && g_side_rw) { g_l4d2_4p_status.stage = 12; g_l4d2_4p_status.cap = 3; }
+    else if (!strcmp(g_stage, "FINAL") && g_side_rw) { g_l4d2_4p_status.stage = 14; g_l4d2_4p_status.cap = 4; }   // P4: 4 players, slot-3 side pages read/write
     else { g_l4d2_4p_status.refused_reason = 5; logf("refused: stage %s with side pages %x (P1.1 needs none, P1.2 needs some)", g_stage, g_side_rw); return; }
     g_side = (uint8_t *)VirtualAlloc(nullptr, SIDE_SIZE, MEM_RESERVE | MEM_COMMIT, PAGE_NOACCESS);
     g_l4d2_4p_status.side_arena = (uint32_t)(uintptr_t)g_side;
@@ -791,8 +1176,8 @@ extern "C" __declspec(dllexport) void l4d2_4p_scan_loaded() { if (g_l4d2_4p_stat
 extern "C" __declspec(dllexport) int l4d2_4p_manifest(const wchar_t *path) {
     FILE *f = _wfopen(path, L"w"); if (!f) return 0;
     for (int i = 0; i < g_nmods; ++i) fprintf(f, "BASE %s %p\n", g_mods[i].name, (void *)g_base[i]);
-    fprintf(f, "SA %p\nCT %p\nH_SV %p\nH_V345 %p\nH_SLOT %p\nH_M6 %p\nH_LAYOUT3 %p\n", (void *)g_side, (void *)g_l4d2_4p_status.ctr,
-            (void *)&helper_sv_setupvis, (void *)&helper_vf345, (void *)&helper_set_active_slot, (void *)&helper_m6_alloc, (void *)&helper_layout3);
+    fprintf(f, "SA %p\nCT %p\nH_SV %p\nH_V345 %p\nH_SLOT %p\nH_M6 %p\nH_LAYOUT3 %p\nH_PAD %p\nH_HUDCOND %p\n",(void *)g_side, (void *)g_l4d2_4p_status.ctr,
+            (void *)&helper_sv_setupvis, (void *)&helper_vf345, (void *)&helper_set_active_slot, (void *)&helper_m6_alloc, (void *)&helper_layout3, (void *)&helper_pad_slot, (void *)&helper_hudcond);
     for (int i = 0; i < g_ntr; ++i) {
         fprintf(f, "TRAMP %d %p ", i, (void *)g_tr[i].addr);
         for (int k = 0; g_tr[i].addr && k < g_tr[i].len; ++k) fprintf(f, "%02x", g_tr[i].addr[k]);

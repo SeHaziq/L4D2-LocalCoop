@@ -15,9 +15,11 @@ Records added after the verify records (hex without 0x, one per line):
   CTR <n> <cap2_expected 0|1> <name>                              counter metadata
 fix := F:<at>:<a|r>:<div>:<addend>:<term>[,<term>]   term := <sym>*<sign>   (addend is signed decimal)
   value = (sum sign*sym + addend) / div (exact); a = abs32, r = rel32 (value - (field address + 4))
-  sym: CB (CLIENT_BASE) SB (SERVER_BASE) SA (SIDE_ARENA) CT (CTR_BASE) T<n> (trampoline n) S<n> (store n)
+  sym: CB (CLIENT_BASE) SB (SERVER_BASE) EB (engine.dll load address) SA (SIDE_ARENA) CT (CTR_BASE) T<n> (trampoline n) S<n> (store n)
        H_SV (DLL_HELPER_SvSetupVisExtraSplit) H_V345 (DLL_HELPER_Vf345ExtraSplit) H_HUD (DLL_HELPER_HudSplitConditions)
        H_SLOT (helper_set_active_slot: the active-slot tripwire, not from the JSON, see TRIPWIRE below)
+       H_PAD (helper_pad_slot: engine pad event observer, FINAL, see PADJOIN)
+       H_HUDCOND (helper_hudcond: per-view HudLayout.res conditions, P1.2+, see HUDCOND)
 Usage: python export_patch_spec.py <stage P1.1|P1.2> <out.txt>"""
 import collections, hashlib, json, os, struct, sys
 import pefile
@@ -86,12 +88,15 @@ def main(stage, out):
     allimm = [x for x in s['merged_v2'] if x['kind'] == 'immediate' and x['module'] == 'client.dll']
     assert sorted(collections.Counter(x['m3_class'] for x in allimm).items()) == [('object_count', 13), ('slot_loop', 64)]
     assert all(x['m3_class'] == 'object_count' for x in imm) or stage != 'P1.1'
-    assert (len(obj), sum(len(x['ref_sites']) for x in obj), len(imm)) == ({'P1.1': 2, 'P1.2': 3}[stage], 7,
-                                                                          {'P1.1': 13, 'P1.2': 77}[stage])
+    assert (len(obj), sum(len(x['ref_sites']) for x in obj), len(imm)) == ({'P1.1': 2, 'P1.2': 8, 'FINAL': 8}[stage], {'P1.1': 7, 'P1.2': 60, 'FINAL': 60}[stage],   # P4 run 3: + SOUNDSCAPE_SYSTEM (39 refs)
+                                                                          {'P1.1': 13, 'P1.2': 77, 'FINAL': 77}[stage])
     # run 8: P1.2's third object is the zero table LEAF_SPLIT_HI (copy 0, no refs), last so P1.1 indices do not move
     zt = [x for x in obj if x.get('p1_group') == 'M2Z']
-    assert len(zt) == {'P1.1': 0, 'P1.2': 1}[stage] and (not zt or (obj[-1] is zt[0] and zt[0]['old_size'] == '0x0'
+    assert len(zt) == {'P1.1': 0, 'P1.2': 1, 'FINAL': 1}[stage] and (not zt or (obj[-6] is zt[0] and zt[0]['old_size'] == '0x0'
                                                                     and not zt[0]['ref_sites']))
+    # run 10: P1.2's fourth object (last) is PRED_SHOWERROR_LINE (cl_showerror int[2] -> 4, 2 refs)
+    assert stage == 'P1.1' or [(x['p1_group'], x['lo']) for x in obj[-5:]] == [
+        ('M2S', '0x10782a38'), ('M2R', '0x10730218'), ('M2R', '0x10732f5c'), ('M2J', '0x10758e80'), ('M2N', '0x10733778')]   # run 17: joystick last
     bias = {int(b['site'], 16): (b, x) for x in rng for b in x.get('bias_sites', [])}
     assert sorted(bias) == [0x10507b07, 0x1051e38f, 0x10521f9f, 0x105254ff], sorted(map(hex, bias))
     assert not any(x.get('bias_sites') for x in obj)
@@ -104,8 +109,8 @@ def main(stage, out):
     grp = s['layout']['side_arena']['groups']
     s2 = sorted(g['slot2_page'] for g in grp.values()); s3 = {g['slot3_page'] for g in grp.values()}
     assert not set(s2) & s3 and len(set(s2)) == len(s2)
-    side = s2 if stage == 'P1.2' else []
-    assert not set(side) & s3
+    side = s2 if stage == 'P1.2' else (sorted(s2 + list(s3)) if stage == 'FINAL' else [])   # P4: all pages RW
+    assert stage == 'FINAL' or not set(side) & s3
     lines += ['SIDEPAGE %x 1' % pg for pg in side]
     windows = []                                                 # (module, rva, len) for the overlap check
 
@@ -165,20 +170,22 @@ def main(stage, out):
 
     def tramp_of(e):     # P1.2: trampolines trap a slot >= 3 (the cap); P1.1 keeps the run-7 bytes (trap >= 4)
         return e.get('trampoline_by_stage', {}).get(stage, e.get('trampoline'))
-    if stage == 'P1.2':
+    if stage in ('P1.2', 'FINAL'):
         groups = collections.Counter(e['group'] for e in ents)
         assert (groups['M9'], groups['M10'], groups['M3P'], groups['INIT'], groups['M6P'], groups['M3L'],
-                groups['M4P'], groups['M4U'], groups['M3V'], groups['M4L'], groups['M3G']) == (1, 9, 2, 6, 13, 4, 5, 1, 2, 4, 4), groups  # run 9: M3G 4 (CLocatorPanel[slot] bounds)
+                groups['M4P'], groups['M4U'], groups['M3V'], groups['M4L'], groups['M3G'], groups['M4C'], groups['M6C'],
+                groups['M4R'], groups['M4X'], groups['M6X'], groups['M3N']) == (1, 9, 2, 7, 13, 4, 5, 1, 6, 4, 4, 26, 1, 11, 187, 2, 6), groups  # P4 run 3: M3N 6 (soundscape block loops)  # P4 run 2: M3V 6 (+4 m_ShadowBits end masks)  # run 12: M4X 187 / M6X 2 / INIT +1 (CClient_Precipitation per-viewer block)  # run 11: M4R 11 (rumble)  # run 10: M4C 26 / M6C 1 (C_ColorCorrection per-slot block)  # run 9: M3G 4 (CLocatorPanel[slot] bounds)
         # run 8: M3V 2 (ent+0x160 end masks), M4L 4 (leaf-system split draw mask bits 2-3)   # run 6: M3L+2, M4P 3, M4U 1  # M3L 2: CInput Init_All / Shutdown_All (run 3); INIT 5: + TP tail (run 4)  # INIT 4: CViewRender + run 2 (0x10506520, 0x10507a60, 0x101c81a0)
         assert all(e['replacement'] == 'e800000000' and e['replacement_fixups'][0]['expr'] == [['DLL_HELPER_M6Alloc', 1]]
                    and e['expected'][:2] == 'e8' for e in ents if e['group'] == 'M6P')
         assert sum(1 for e in ents if e['id'].startswith('M7.G15.')) == 2
         assert all('trampoline_by_stage' in e for e in ents if e.get('trampoline') and e['group'] in ('M4', 'M7'))
-        assert all(x.get('m3_class') != 'slot_loop' or x['new_by_stage']['P1.2'].endswith('03') for x in imm)
-        assert all(e['addend_by_stage']['P1.2'] <= int(x['new_size_bytes'], 16) for x in rng
+        assert all(x.get('m3_class') != 'slot_loop' or x['new_by_stage'][stage].endswith(
+            {'P1.2': '03', 'FINAL': '04'}[stage]) for x in imm)
+        assert all(e['addend_by_stage'][stage] <= int(x['new_size_bytes'], 16) for x in rng
                    for e in x.get('end_ptr_sites', []))
     else:
-        assert not any(e['group'] in ('M10', 'M3P', 'INIT', 'M9', 'M6P', 'M3L', 'M4P', 'M4U', 'M3V', 'M4L', 'M3G') or
+        assert not any(e['group'] in ('M10', 'M3P', 'INIT', 'M9', 'M6P', 'M3L', 'M4P', 'M4U', 'M3V', 'M4L', 'M3G', 'M4C', 'M6C', 'M4R', 'M4X', 'M6X', 'M3N') or
                        e['id'].startswith('M7.G15.')
                        for e in ents)
     for e in ents:
@@ -217,6 +224,110 @@ def main(stage, out):
         # exactly 2 players, as natively; 1 player unchanged; 3-4 players draw the whole rect.
         assert cli.mem[0x1b2d80:0x1b2d8a] == bytes.fromhex('837f64010f84bf000000'), 'letterbox count check'
         W('client.dll', 0x1b2d83, bytes.fromhex('010f84'), [], bytes.fromhex('020f85'))
+    # HUDCOND (P1.2+, docs/phase2i-patchspec.md section 17): the three builders of the HUD .res "conditions"
+    # (0x101e1680 scripts/HudLayout.res, 0x102cc8xx, 0x102e1dxx) know only the 2-player shapes: ss_verticalsplit ->
+    # vertical + left/right, else horizontal + (slot 0 ? top : bottom). With 3-4 players a quadrant (same aspect as the
+    # whole screen) got the wide-strip layout (CHudTeamDisplay ypos c-59 = teammate bars in the middle; slot 0 "top",
+    # the others "bottom"). Trampoline at the builder's ss_verticalsplit step: fewer than 3 valid rects (CBitVec
+    # 0x107a2184) -> original code. Else, from the rect table 0x107a2020 (x, y, w, h; stride 0x14): another rect with
+    # the same y and w = quadrant -> only if_split_screen_active (single-player positions inside the quadrant);
+    # otherwise (the wide strip of the 3-player T) -> the horizontal branch. Reads only; eax/ecx/edx are dead there.
+    # 2026-12-02 (user report, p4_menu20): the stock horizontal layout itself is the problem. CHudTeamDisplay
+    # `if_split_screen_horizontal { ypos c-59 }` puts ONE teammate strip at the centre of the whole screen, across the
+    # split line; every view below the top one draws it outside its own rect, clipped (2-player bottom view and the
+    # 3-player strip had no teammate panels). Now: 2+ valid rects -> every view gets only if_split_screen_active (the
+    # single-player layout inside its own rect, what 4 players already used); 1 view -> original code. The quad test
+    # is kept but both of its exits go to the active-only branch.
+    if stage != 'P1.1':
+        cli = img['client.dll']
+        code = bytes.fromhex(
+            'a100000000' '83e00f' '8d48ff' '85c8' '9090909090' '744e'         # valid bits: fewer than 2 -> orig
+            '8b0d00000000' '8b01' 'ff90f8010000' '83f804' '733b'              # active slot (engine vf 0x1f8)
+            '8d0480' '8d048500000000' '53' '8b5004' '8b5808' 'b900000000'     # eax = my rect, edx = y, ebx = w
+            '39c1' '740a' '395104' '7505' '395908' '7411'                     # another rect, same y and w -> quad
+            '83c114' '81f900000000' '72e7'
+            '5b' 'e900000000'                                                 # wide strip: horizontal branch
+            '5b' 'e900000000')                                                # quad: conditions = active only
+        assert len(code) == 0x62
+        for n_h, (site, old, horiz, quad) in enumerate((
+                (0x1e1724, '689c7a5810', 0x1e177a, 0x1e17cd),                 # push "ss_verticalsplit"
+                (0x2cc8e1, '689c7a5810', 0x2cc943, 0x2cc988),
+                (0x2e1da5, 'b990ab7c10', 0x2e1df3, 0x2e1e2a))):               # mov ecx, offset ConVarRef
+            old = bytes.fromhex(old)
+            assert cli.mem[site:site + 5] == old and site + 1 in cli.rset, ('hudcond site', hex(site))
+            hz = horiz + 0x12 if cli.mem[horiz:horiz + 2] == bytes.fromhex('6a2c') else horiz   # inline KeyValues alloc first
+            assert cli.mem[hz] == 0x68 and cli.dword(hz + 1) == 0x1058f490, ('hudcond horizontal', hex(horiz))
+            assert cli.mem[0x1b2c77:0x1b2c7e] == bytes.fromhex('85148d84217a10'), 'valid bits'
+            t_h = len(tramp_ix) + 1 + n_h
+            fx = ['F:1:a:1:%d:CB*1' % 0x7a2184, 'F:16:a:1:%d:CB*1' % 0x735e3c, 'F:2d:a:1:%d:CB*1' % 0x7a2020,
+                  'F:39:a:1:%d:CB*1' % 0x7a2020, 'F:50:a:1:%d:CB*1' % 0x7a2070, 'F:58:r:1:%d:CB*1' % quad,   # was horiz
+                  'F:5e:r:1:%d:CB*1' % quad, 'F:63:a:1:%d:CB*1' % (struct.unpack('<I', old[1:])[0] - PREF),
+                  'F:68:r:1:%d:CB*1' % (site + 5)]
+            if n_h == 0:   # HudLayout.res builder: per-view top/bottom/left/right conditions from the runtime helper
+                # push esi; call H_HUDCOND; add esp,4; test eax,eax; jnz CB+quad (load .res); push "ss_verticalsplit"; jmp site+5
+                assert cli.mem[0x1e17c4:0x1e17ca] == bytes.fromhex('56e8c6f6ffff'), 'AddCondition 0x101e0e90 call'
+                fx = ['F:2:r:1:0:H_HUDCOND*1', 'F:d:r:1:%d:CB*1' % quad,
+                      'F:12:a:1:%d:CB*1' % (struct.unpack('<I', old[1:])[0] - PREF), 'F:17:r:1:%d:CB*1' % (site + 5)]
+                lines.append('TRAMP %d client.dll 56e80000000083c40485c00f850000000068' '00000000' 'e900000000 %s' % (t_h, ' '.join(fx)))
+            else:
+                lines.append('TRAMP %d client.dll %s %s' % (t_h, (code + old[:1] + bytes(4) + b'\xe9' + bytes(4)).hex(), ' '.join(fx)))
+            W('client.dll', site, old, [1], bytes.fromhex('e900000000'), ['F:1:r:1:0:T%d*1' % t_h])
+        # SHADOWRELIST (P1.2+, section 17; a vanilla fault that 3-4 views make common): CVisibleShadowList::EnumShadow
+        # 0x100cc360 lists a shadow once per frame (m_nRenderFrame, ClientShadow_t +0x9c; its only reader). When the
+        # first view to list it is one whose slot bit is clear (a player's own shadow in the own view),
+        # DrawRenderToTextureShadow 0x100d0b70 returns at 0x100d0bbc without rendering, and no later view lists it
+        # again: the other players see a stale texture. Trampoline: on that early return, m_nRenderFrame = -1 (its
+        # CreateShadow init value 0x100d4544), so the next view lists it again.
+        s_sh = 0xd0bb5
+        assert cli.mem[s_sh:s_sh + 13] == bytes.fromhex('85bc96a80000000f848e000000'), 'shadow relist site'
+        assert cli.mem[0xcc3e6:0xcc3ec] == bytes.fromhex('8b969c000000') and cli.mem[0xd4544:0xd454e] == bytes.fromhex('c7869c000000ffffffff')
+        t_s = len(tramp_ix) + 4
+        lines.append('TRAMP %d client.dll 85bc96a80000000f8500000000c7869c000000ffffffffe900000000 F:9:r:1:%d:CB*1 F:18:r:1:%d:CB*1'
+                     % (t_s, 0xd0bc2, 0xd0c50))
+        W('client.dll', s_sh, bytes.fromhex('85bc96a8000000'), [], bytes.fromhex('e900000000cccc'), ['F:1:r:1:0:T%d*1' % t_s])
+    # CONNECT (FINAL only, docs/phase2i-patchspec.md section 16): SendConnectPacket 0x100563a0 serialises each split
+    # slot's ConVar list into a 1200-byte bf_write; the Steam cert follows. 0x101920f0 selects slot k>0 ConVars by
+    # IsFlagSet(0x40200) (an OR test), so every FCVAR_SS_ADDED clone (~300 bytes per slot) is sent. With 4 users the
+    # buffer overflows before the cert length and the server rejects "STEAM certificate length error! 0/2048"
+    # (P4 run 1). Mask 0x40200 -> 0x200: slot k>0 sends only USERINFO clones, as slot 0 does (clones keep USERINFO:
+    # vstdlib 0x10001f50 flags & ~0x8000 | 0x40000). Disables only: non-USERINFO clones are no longer sent (all 4
+    # callers of 0x101920f0: connect 0x1005654f and the userinfo updates 0x10093257, 0x101856b0, 0x101959dd).
+    if stage == 'FINAL':
+        eng_mask = 0x192130
+        assert eng.mem[eng_mask - 0x0a:eng_mask + 10] == bytes.fromhex(
+            'c785ecfdffff00800000c785f0fdffff00020400'), 'connect userinfo mask'   # mov [ebp-0x214],0x8000; mov [ebp-0x210],0x40200
+        assert eng.mem.count(bytes.fromhex('c785f0fdffff00020400')) == 1
+        W('engine.dll', eng_mask + 6, bytes.fromhex('00020400'), [], bytes.fromhex('00020000'))
+        # SS_MAP (FINAL only, docs/phase3-local-coop-lobby.md section 9): ss_map 0x10197610 passes the engine max-players
+        # global [0x1042ffc0] (1 in this build, so unpatched ss_map always does a plain connect) to
+        # `connect_splitscreen localhost:%d %d`. Read sv_rcon_banpenalty's int value instead (ConVar 0x10673478, flags
+        # 0x80000 FCVAR_RELEASE so the console/menu can set it, m_nValue 0x106734a8; ss_voice_hearpartner has flags 0 and
+        # is hidden from the console in this build, menu test p4_menu1): the menu sets it to 2/3/4;
+        # 0/1 falls through to plain connect (the following cmp eax,1 / jle). Absolute engine address: EB + RVA, because
+        # W replacement bytes are copied raw (only expected bytes get the load delta).
+        s_ssm = 0x18edb8
+        assert eng.mem[s_ssm - 6:s_ssm + 10] == bytes.fromhex('807d14007424a1c0ff421083f8017e1a'), 'ss_map max-players read'
+        assert eng.mem.count(bytes.fromhex('807d14007424a1c0ff421083f8017e1a')) == 1   # 'a1c0ff4210' alone occurs 7 times
+        assert eng.mem[0x33f892 - 40:0x33f892 + 5].endswith(bytes.fromhex('6800000800683c2d35106840ca3710b978346710')) and eng.mem[0x37ca40:0x37ca53] == b'sv_rcon_banpenalty\x00'   # ConVar ctor: name, flags 0x80000
+        W('engine.dll', s_ssm, bytes.fromhex('a1c0ff4210'), [1], bytes.fromhex('a100000000'), ['F:1:a:1:%d:EB*1' % 0x6734a8])
+        # ...and drop `je` at 0x1018edb6 (cmp byte [ebp+0x14],0): in the PC build its split-screen flag is always 0
+        # (helper 0x10195550 clears bits 8|2; host-state +0x329 has no writer), so the patched read was never reached
+        # (menu run p4_menu2). Callers of 0x1018ea70: 0x1019eed3, 0x101a030a (local starts only). Carrier 0/1 = plain
+        # connect as before. shortcut: the carrier keeps its value, so a later `map` in the same process also joins N.
+        W('engine.dll', s_ssm - 2, bytes.fromhex('7424'), [], bytes.fromhex('9090'))
+        # PADJOIN (FINAL only, docs/phase3-local-coop-lobby.md section 12, step 1 = observe): engine Key_Event 0x101a3020
+        # sends every pad button (XInput 0x72..0x131, Steam Input 0x132..0x2a1) through `push esi(code); call 0x101a2470
+        # (code -> slot); add esp,4` at 0x101a308a, then 0x101a2ee0(slot, code, down, ev) dispatches it (menu and game).
+        # Trampoline: push ebx(ev); push esi(code); call H_PAD; add esp,8; test eax,eax; jl EB+0x1a30a4 (Key_Event's
+        # epilogue pop edi/esi/ebx/ebp; ret: same stack as at 0x1a3093, so the event is dropped); jmp EB+0x1a3093
+        # (mov edi,eax). H_PAD returns the stock slot, or -1 for a guest pad's event while the local co-op lobby is up.
+        s_pad = 0x1a308a
+        assert eng.mem[s_pad:s_pad + 11] == bytes.fromhex('56e8e0f3ffff83c4048bf8') and eng.mem[0x1a3024:0x1a302e] == bytes.fromhex('8b5d08833b01568b7308')
+        assert eng.mem[0x1a30a4:0x1a30a9] == bytes.fromhex('5f5e5b5dc3'), 'Key_Event epilogue'
+        t_pad = len(tramp_ix) + 5                                                  # after LAYOUT, HUDCOND x3, SHADOWRELIST
+        lines.append('TRAMP %d engine.dll 5356e80000000083c40885c00f8c00000000e900000000 F:3:r:1:0:H_PAD*1 F:e:r:1:%d:EB*1 F:13:r:1:%d:EB*1'
+                     % (t_pad, 0x1a30a4, 0x1a3093))
+        W('engine.dll', s_pad, bytes.fromhex('56e8e0f3ffff83c404'), [], bytes.fromhex('e90000000090909090'), ['F:1:r:1:0:T%d*1' % t_pad])
     # counters: index = CTR_BASE addend / 4 of the entry's trampoline
     cap2 = {}
     for e in ents:

@@ -202,3 +202,40 @@ Any other combination is refused (`refused_reason 5`).
 - `selftest.exe` plus `check_p11_selftest.py` for both specs;
 - `--trap-test` (exit `0xDEAD4005`);
 - `--layout-test` (T layout tiles 5 window sizes exactly).
+
+## Runtime as of phase 3 (2026-12-02)
+
+Exports:
+- `@helper_set_active_slot@12`
+- `g_l4d2_4p_status`
+- `helper_layout3`, `helper_m6_alloc`, `helper_sv_setupvis`, `helper_vf345`
+- `helper_pad_slot` (H_PAD), `helper_hudcond` (H_HUDCOND)
+- `g_pad_joined`, `g_pad_avatar` (read by selftest)
+- `g_test_lobby_up` (selftest build only)
+
+Spec fixup symbols added: `EB` (engine.dll base), `H_PAD`, `H_HUDCOND`. `check_p11_selftest.py` and `p11_launcher.py` know all three.
+
+Stage FINAL only:
+- **Console command `l4d2_4p_lobby`.** Flags 0xa0000. It is created through engine's ConCommand constructor (0x10282ab0) on the first active-slot call once the cvar accessor exists. It:
+  - creates an offline matchmaking session for mode `localcoop`;
+  - opens gameui window 9 (GameLobby) on it;
+  - sets `Members/numSlots` to 4.
+  Every gameui and matchmaking function it calls is byte-checked first; on any mismatch it logs `LOBBY refused`.
+- **Lobby sync.** Members/machine0 is rebuilt in pad order. Guests get made-up xuids `0x14c344400+pad`. numPlayers stays at least 2; with no guest, player1 has xuid 0 so the stock handler does not switch to the settings screen. The rows redraw through the lobby's own add, remove and redraw functions. The joined count goes into the `ss_map` carrier.
+- **Session vtable copy.** Only for that session object, and data only:
+  - Command +0xc handles Game::Avatar (one survivor per player: the host's pick moves a guest to random) and Game::Ready (the host's "yes" forwards "Start");
+  - destroy +0x14 logs its callers.
+- **GameSettings guard.** While the lobby is up, every GameSettings window (vtable gameui 0x10174604) gets its session-owner flag (+0x2f4) cleared. It runs on host pad events, at session Commands and syncs, and on about every 64th active-slot call.
+- **H_PAD.** The trampoline at engine 0x101a308a calls it for every pad button event. While the lobby is up, events from pads 1–3 return -1, so the event is dropped. In that case:
+  - any press joins;
+  - B (button 1) leaves;
+  - d-pad right/left, or left-stick X (with a 300 ms guard), cycles the survivor, skipping taken ones.
+  Pad 0 is never swallowed.
+
+All stages:
+- `helper_hudcond`. HudLayout.res conditions per view; see `docs/phase2n-splitscreen-layout.md`.
+- The client.dll unload notification clears `g_cli` under an SRW lock that the 1 s sampler thread holds while it runs.
+
+Offline self-test additions: `--pad-test` (join, leave, swallow, release, double-click, lobby closed, host never swallowed, unique survivors).
+
+Live verification is the lobby runs; their results are in `docs/phase3-local-coop-lobby.md`.

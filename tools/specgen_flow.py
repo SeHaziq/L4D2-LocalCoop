@@ -247,6 +247,8 @@ class Analysis:
     def __init__(self, fn, ctx):
         self.fn, self.ctx = fn, ctx
         self.acc, self.fail, self.esc, self.pcalls, self.notes, self.thisargs, self.uesc = [], [], [], [], [], [], []
+        self.spush = []          # (push site) of a plain slot value: record only (run 10 vcall/argument sweep)
+        self.sregs = []          # (call site, direct target, reg) of a plain slot value in a register (run 17)
         self.app = {}            # site id -> value seen at the bias point
         self.run()
 
@@ -289,6 +291,8 @@ class Analysis:
         self.st_in = st_in
         # analysis results are collected only in a final, stable pass
         self.acc, self.fail, self.esc, self.pcalls, self.notes, self.thisargs, self.uesc = [], [], [], [], [], [], []
+        self.spush = []          # (push site) of a plain slot value: record only (run 10 vcall/argument sweep)
+        self.sregs = []          # (call site, direct target, reg) of a plain slot value in a register (run 17)
         self.final = True
         for a in sorted(fn.ins):
             if a in st_in:
@@ -484,6 +488,8 @@ class Analysis:
             return self.setr(st, dreg, ad[1], a)
         if m == 'push':
             v = self.load(i, st, d0)
+            if record and isL(v) and v[1] == 1 and v[2] == 0 and v[3] == 0 and not v[4]:
+                self.spush.append(a)
             sp = st[0]['esp']
             if not (isinstance(sp, tuple) and sp[0] == 'SP' and sp[2] is not None):
                 if record and slotty(v):        # cannot follow the stack slot: treat as an argument escape
@@ -640,6 +646,11 @@ class Analysis:
                     self.escape(i, r[n], f'passed in {n}')
             if tgt:
                 self.thisargs.append((tgt, r['ecx']))
+            if tgt:
+                for n in ('eax', 'ecx', 'edx', 'ebx', 'esi', 'edi'):
+                    v = r.get(n)
+                    if isL(v) and v[1] == 1 and v[2] == 0 and v[3] == 0 and not v[4]:
+                        self.sregs.append((a, tgt, n))
         ret = None
         if tgt in self.ctx.get('const_ret', {}):
             ret = L(const=frozenset([self.ctx['const_ret'][tgt]]), org=[a])

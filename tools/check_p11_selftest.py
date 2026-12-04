@@ -18,7 +18,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 GAME = r'D:/L4D2-4P-testbed/Left 4 Dead 2'
 FILES = {'engine.dll': 'bin/engine.dll', 'server.dll': 'left4dead2/bin/server.dll', 'client.dll': 'left4dead2/bin/client.dll'}
 PREF = 0x10000000
-BASESYM = {'CB': 'client.dll', 'SB': 'server.dll'}
+BASESYM = {'CB': 'client.dll', 'SB': 'server.dll', 'EB': 'engine.dll'}
 
 
 def load_spec(path):
@@ -53,7 +53,7 @@ def load_manifest(path):
 def sym_value(t, M):
     if t in BASESYM:
         return M['base'][BASESYM[t]]
-    if t in ('SA', 'CT', 'H_SV', 'H_V345', 'H_SLOT', 'H_M6', 'H_LAYOUT3'):
+    if t in ('SA', 'CT', 'H_SV', 'H_V345', 'H_SLOT', 'H_M6', 'H_LAYOUT3', 'H_PAD', 'H_HUDCOND'):
         return M['sym'][t]
     if t[0] == 'T':
         return M['T'][int(t[1:])][0]
@@ -175,7 +175,7 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
             for ins in md.disasm(got, addr):
                 if (ins.mnemonic.startswith("j") or ins.mnemonic == "call") and ins.op_str.startswith("0x"):
                     tgt = int(ins.op_str, 16)
-                    helper = tgt in (M['sym']['H_SV'], M['sym']['H_V345'], M['sym'].get('H_LAYOUT3'))
+                    helper = tgt in (M['sym']['H_SV'], M['sym']['H_V345'], M['sym'].get('H_LAYOUT3'), M['sym'].get('H_PAD'), M['sym'].get('H_HUDCOND'))
                     if not (addr <= tgt < addr + len(got) or lo <= tgt < hi or (helper and ins.mnemonic == 'call')):
                         problems.append('trampoline %d: %s %s leaves trampoline and module' % (i, ins.mnemonic, ins.op_str))
             if sum(len(x.bytes) for x in md.disasm(got, addr)) != len(got):
@@ -278,7 +278,23 @@ def check(W, T, S, M, dumps, js, expect_unpatched=False, log=print, stage='P1.1'
             nj += 1
         log('JSON-direct: %d entries/immediates, %d own trampolines, %d M1 bias sites' % (nj, nt, nbias))
         # active-slot tripwire (not in the JSON): exactly one engine write, CSplitScreen vtable +0x18 -> helper
+        # (+ FINAL only: the CONNECT userinfo mask 0x10192136 0x40200 -> 0x200, export_patch_spec.py; checked here)
         ew = [w for w in W if w['mod'] == 'engine.dll']
+        cw = [w for w in ew if w['rva'] == 0x192136]
+        if cw and 'engine.dll' in imgs:
+            if imgs['engine.dll'][1][0x192136:0x19213a] != bytes.fromhex('00020000'):
+                problems.append('connect mask: engine 0x10192136 not 00020000')
+            log('connect mask: engine 0x10192136 -> 0x200')
+        # FINAL only: ss_map reads sv_rcon_banpenalty's value (engine RVA 0x6734a8) instead of max players
+        mw = [w for w in ew if w['rva'] in (0x18edb6, 0x18edb8)]
+        if mw and 'engine.dll' in imgs and imgs['engine.dll'][1][0x18edb6:0x18edb8] != b'\x90\x90':
+            problems.append('ss_map: engine 0x1018edb6 je not nopped')
+        if mw and 'engine.dll' in imgs:
+            base, dump = imgs['engine.dll']
+            if dump[0x18edb8:0x18edbd] != b'\xa1' + struct.pack('<I', (base + 0x6734a8) & 0xffffffff):
+                problems.append('ss_map: engine 0x1018edb8 not mov eax,[EB+0x6734a8]')
+            log('ss_map: engine 0x1018edb8 -> mov eax,[%08x]' % (base + 0x6734a8))
+        ew = [w for w in ew if w not in cw and w not in mw and w['rva'] != 0x1a308a]   # PADJOIN site: trampoline checks above
         if 'engine.dll' in imgs:
             base, dump = imgs['engine.dll']
             got = struct.unpack_from('<I', dump, 0x3673bc + 0x18)[0]

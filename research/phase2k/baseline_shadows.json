@@ -1,0 +1,501 @@
+{
+ "started": "2026-12-02 00:38:53",
+ "mode": "baseline",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.1,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   1.9,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.0,
+   "entry stop server.dll: OK"
+  ],
+  [
+   11.5,
+   "netcon on 172.19.192.1"
+  ],
+  [
+   37.3,
+   "1 player on c1m1_hotel"
+  ],
+  [
+   115.3,
+   "2 local players"
+  ],
+  [
+   416.6,
+   "2 players on c1m2_streets"
+  ],
+  [
+   704.6,
+   "session complete"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 10 (fast)"
+  ]
+ },
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "load_order": [
+  [
+   "engine.dll",
+   0.08,
+   false
+  ],
+  [
+   "client.dll",
+   1.77,
+   false
+  ],
+  [
+   "server.dll",
+   1.9,
+   false
+  ]
+ ],
+ "scenario": {
+  "host": "172.19.192.1",
+  "sv_lan": [],
+  "ss_splitmode": [
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!"
+  ],
+  "1p": {
+   "humans": 1,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 0, 0, 0 )",
+    "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 31 40 spawning 30000 loopback",
+    "#end"
+   ]
+  },
+  "connect_tries": [
+   {
+    "target": "localhost",
+    "reply": [
+     "Dropped Player1 from server (Disconnect by user.)",
+     "Sending UDP connect to public IP 127.0.0.1:27015",
+     "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+     "RememberIPAddressForLobby: lobby 0 from address loopback",
+     "CSteam3Client::InitiateConnection: loopback",
+     "Processing Split Screen connection packet.",
+     "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+     "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+     "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+     "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+     "",
+     "Left 4 Dead 2",
+     "Map: c1m1_hotel",
+     "Players: 2 (0 bots) / 4 humans",
+     "Build: 10097",
+     "Server Number: 1",
+     "",
+     "CAsyncWavDataCache:  109 .wavs total 0 bytes, 0.00 % of capacity",
+     "Duplicate sequence 3 in sheet file"
+    ]
+   }
+  ],
+  "connect_target": "localhost",
+  "2p": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:11 52 0 active 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+    "#10 \"Rochelle\" BOT active",
+    "#11 \"Coach\" BOT active",
+    "#end"
+   ]
+  },
+  "changelevel": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m2_streets at ( 541, 5633, 2718 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 05:08 61 0 spawning 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 05:08 0 0 connecting 5000 0.0.0.0:0",
+    "#end"
+   ]
+  },
+  "final": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m2_streets at ( 2443, 5115, 510 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 09:54 40 0 active 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 09:54 0 0 active 5000 0.0.0.0:0",
+    "#16 \"Ellis\" BOT active",
+    "#17 \"Coach\" BOT active",
+    "#18 \"Nick\" BOT active",
+    "#end"
+   ]
+  },
+  "completed": true
+ },
+ "positions": [
+  {
+   "label": "before changelevel",
+   "t": 115.3,
+   "cmd": "getpos",
+   "reply": [
+    "setpos 585.844421 5597.709961 2911.522461;setang -0.000106 165.717453 -0.000104"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 117.8,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 518.000366 5631.930176 2911.722900;setang -0.000106 154.994797 -0.000104"
+   ]
+  },
+  {
+   "label": "after hold",
+   "t": 400.5,
+   "cmd": "getpos",
+   "reply": [
+    "setpos 541.345154 5633.651855 2718.031250;setang 3.810498 2.362669 -0.000104"
+   ]
+  },
+  {
+   "label": "after hold",
+   "t": 403.0,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 541.345154 5633.651855 2718.031250;setang 3.810498 2.362669 -0.000104"
+   ]
+  },
+  {
+   "label": "end",
+   "t": 696.7,
+   "cmd": "getpos",
+   "reply": [
+    "setpos 2443.801758 5115.223633 510.031250;setang 8.737787 -85.279724 -0.000104"
+   ]
+  },
+  {
+   "label": "end",
+   "t": 699.2,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 2443.801758 5115.223633 510.031250;setang 8.737787 -85.279724 -0.000104"
+   ]
+  }
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "unpatched_check": true,
+   "problems": [],
+   "seconds": 0.12,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a070000",
+   "unpatched_check": true,
+   "problems": [],
+   "seconds": 1.88,
+   "check_s": 0.1
+  },
+  "server.dll": {
+   "base": "0x596e0000",
+   "unpatched_check": true,
+   "problems": [],
+   "seconds": 2.02,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x0",
+ "stop_reason": null,
+ "duration_s": 704.6,
+ "console_log": [
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.460070ms",
+  "Initializing Director's script",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel",
+  "players : 0 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#end",
+  "Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)",
+  "Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)",
+  "VSCRIPT: Running anv_mapfixes.nut",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "   VAC secure mode disabled.",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 0, 0, 0 )",
+  "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 31 40 spawning 30000 loopback",
+  "#end",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 1 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.",
+  "Anniversary Demo Mode: Run \"script_execute z_developer_showupdate\" >> \"script ShowUpdate()\".",
+  "NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)",
+  "Initiating Reserved Wanderers",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "Processing Split Screen connection packet.",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 2 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  109 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 311, 5663, 2910 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:07 35 1 spawning 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 00:07 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:11 52 0 active 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+  "#10 \"Rochelle\" BOT active",
+  "#11 \"Coach\" BOT active",
+  "#end",
+  "setpos 585.844421 5597.709961 2911.522461;setang -0.000106 165.717453 -0.000104",
+  "setpos 518.000366 5631.930176 2911.722900;setang -0.000106 154.994797 -0.000104",
+  "Player1 is now idle.",
+  "STEAMAUTH: Client Player1 received failure code 1",
+  "unnamed attacked Rochelle",
+  "setpos 541.345154 5633.651855 2718.031250;setang 3.810498 2.362669 -0.000104",
+  "setpos 541.345154 5633.651855 2718.031250;setang 3.810498 2.362669 -0.000104",
+  "---- Host_Changelevel ----",
+  "CAsyncWavDataCache:  619 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "Executing listen server config file",
+  "VSCRIPT: Running mapspawn.nut",
+  "SCRIPT PERF WARNING --- \"main\" ran long at 1.534983ms",
+  "CSpeechScriptBridge initializing...",
+  "\tHSCRIPT loaded successfully",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.292172ms",
+  "Initializing Director's script",
+  "Map Bug:  spotlight_beam4 has SpotLightWidth 256.000000 > 102.300003, clamping value",
+  "an info_changelevel points to the current map",
+  "ERROR: Tried to create bone follower on invalid bone joint27",
+  "store_doors has Door model (models/props_doors/door_rotate_112.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "store_doors has Door model (models/props_doors/door_rotate_112.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "InstanceAuto10-trafficmessage_script executing script: c1_3_trafficmessage_frequency",
+  "Commentary: Loading commentary data from maps/c1m2_streets_commentary.txt. ",
+  "VSCRIPT: Running anv_mapfixes.nut",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.906378ms",
+  "Initializing Director's script",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m2_streets at ( 541, 5633, 2718 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 05:05 52 0 connecting 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 05:05 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "String Table dictionary for downloadables should be rebuilt, only found 37 of 46 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9711 of 19090 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6727 of 15774 strings in dictionary",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m2_streets at ( 541, 5633, 2718 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 05:08 61 0 spawning 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 05:08 0 0 connecting 5000 0.0.0.0:0",
+  "#end",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m2_streets",
+  "Players: 2 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 2",
+  "",
+  "CAsyncWavDataCache:  619 .wavs total 0 bytes, 0.00 % of capacity",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.",
+  "Anniversary Demo Mode: Run \"script_execute z_developer_showupdate\" >> \"script ShowUpdate()\".",
+  "setpos 2443.801758 5115.223633 510.031250;setang 8.737787 -85.279724 -0.000104",
+  "setpos 2443.801758 5115.223633 510.031250;setang 8.737787 -85.279724 -0.000104",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m2_streets at ( 2443, 5115, 510 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 09:54 40 0 active 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 09:54 0 0 active 5000 0.0.0.0:0",
+  "#16 \"Ellis\" BOT active",
+  "#17 \"Coach\" BOT active",
+  "#18 \"Nick\" BOT active",
+  "#end"
+ ],
+ "runtime_log": null,
+ "guard_after": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 0 changed 11 (fast)"
+  ]
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": true,
+  "two_local_players": true,
+  "no_stop": true,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true
+ },
+ "automated_pass": true,
+ "finished": "2026-12-02 00:50:54"
+}

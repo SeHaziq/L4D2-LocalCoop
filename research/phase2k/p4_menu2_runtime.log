@@ -1,0 +1,1411 @@
+[      0 ms] l4d2_4p P1.x attach (pid 15864)
+[     16 ms] spec: 3 modules, 646 verify records, 1111 writes, 121 trampolines, 90 stores, 1171 fixups, 86 counters, stage FINAL, sha 6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb
+[     16 ms] stage FINAL cap 4, side pages read/write mask 3ff
+[     16 ms] notify loaded: SHELL32.dll at 77300000
+[     16 ms] notify loaded: msvcrt.dll at 756C0000
+[     32 ms] notify loaded: sechost.dll at 75790000
+[     32 ms] notify loaded: RPCRT4.dll at 75BC0000
+[     32 ms] notify loaded: ADVAPI32.dll at 75630000
+[     32 ms] notify loaded: combase.dll at 75820000
+[     47 ms] notify loaded: ole32.dll at 76520000
+[     47 ms] notify loaded: WS2_32.dll at 755C0000
+[     47 ms] notify loaded: WSOCK32.dll at 71B00000
+[     47 ms] notify loaded: steam_api.dll at 69B10000
+[     47 ms] notify loaded: WINMM.dll at 72B40000
+[     47 ms] notify loaded: tier0.dll at 69A90000
+[     47 ms] notify loaded: vstdlib.dll at 69C30000
+[     47 ms] notify loaded: launcher.dll at 71690000
+[     63 ms] notify loaded: psapi.dll at 755B0000
+[     94 ms] notify loaded: OLEAUT32.dll at 767D0000
+[     94 ms] notify loaded: CFGMGR32.dll at 718E0000
+[     94 ms] notify loaded: GameOverlayRenderer.dll at 69900000
+[    110 ms] notify loaded: filesystem_stdio.dll at 698A0000
+[    125 ms] notify loaded: kernel.appcore.dll at 71C90000
+[    125 ms] notify loaded: bcryptPrimitives.dll at 75B40000
+[    125 ms] notify loaded: uxtheme.dll at 71560000
+[    125 ms] notify loaded: WININET.dll at 70DA0000
+[    125 ms] notify loaded: IPHLPAPI.DLL at 72AA0000
+[    141 ms] notify loaded: engine.dll at 5E9A0000
+[    141 ms] engine.dll base 5e9a0000 via notify: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[    141 ms] engine.dll PATCHED: 3 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[    188 ms] notify loaded: inputsystem.dll at 71660000
+[    188 ms] notify loaded: materialsystem.dll at 69760000
+[    188 ms] notify loaded: datacache.dll at 69710000
+[    204 ms] notify loaded: studiorender.dll at 5E540000
+[    204 ms] notify loaded: vphysics.dll at 69550000
+[    204 ms] notify loaded: vscript.dll at 694C0000
+[    204 ms] notify loaded: COMCTL32.dll at 693A0000
+[    204 ms] notify loaded: MSVFW32.dll at 69460000
+[    219 ms] notify loaded: MSACM32.dll at 69440000
+[    219 ms] notify loaded: AVIFIL32.dll at 69490000
+[    219 ms] notify loaded: binkw32.dll at 10000000
+[    219 ms] notify loaded: valve_avi.dll at 69C00000
+[    219 ms] notify loaded: vguimatsurface.dll at 68AE0000
+[    235 ms] notify loaded: SHLWAPI.dll at 75C90000
+[    235 ms] notify loaded: vgui2.dll at 692B0000
+[    235 ms] notify loaded: dwmapi.dll at 72920000
+[    235 ms] notify loaded: VERSION.dll at 72FA0000
+[    235 ms] notify loaded: CRYPT32.dll at 769C0000
+[    235 ms] notify loaded: dxcore.dll at 70800000
+[    250 ms] notify loaded: d3d9.dll at 68550000
+[    250 ms] notify loaded: shaderapidx9.dll at 689E0000
+[    250 ms] notify loaded: nvldumd.dll at 684B0000
+[    266 ms] notify loaded: msasn1.dll at 72900000
+[    266 ms] notify loaded: cryptnet.dll at 68C60000
+[    282 ms] notify loaded: cryptbase.dll at 716C0000
+[    282 ms] notify loaded: wldp.dll at 715F0000
+[    282 ms] notify loaded: drvstore.dll at 68370000
+[    282 ms] notify loaded: devobj.dll at 68340000
+[    297 ms] notify loaded: wintrust.dll at 77280000
+[    297 ms] notify loaded: imagehlp.dll at 76880000
+[    329 ms] notify loaded: CRYPTSP.dll at 710D0000
+[    329 ms] notify loaded: rsaenh.dll at 71090000
+[    329 ms] notify loaded: bcrypt.dll at 716D0000
+[    329 ms] notify loaded: nvgpucomp32.dll at 637D0000
+[    422 ms] notify loaded: POWRPROF.dll at 72700000
+[    422 ms] notify loaded: NvMemMapStorage.dll at 636D0000
+[    422 ms] notify loaded: UMPDC.dll at 71D10000
+[    438 ms] notify loaded: windows.storage.dll at 71FC0000
+[    438 ms] notify loaded: SHCORE.dll at 0D6A0000
+[    454 ms] notify loaded: nvd3dum.dll at 5F580000
+[    563 ms] notify loaded: directxdatabasehelper.dll at 5F520000
+[    563 ms] notify loaded: resourcepolicyclient.dll at 69380000
+[    579 ms] notify loaded: SETUPAPI.dll at 76DB0000
+[    579 ms] notify loaded: tier0_s.dll at 69210000
+[    594 ms] notify loaded: vstdlib_s.dll at 68970000
+[    594 ms] notify loaded: MSWSOCK.dll at 71400000
+[    594 ms] notify loaded: Secur32.dll at 72F90000
+[    594 ms] notify loaded: SSPICLI.DLL at 72B00000
+[    594 ms] notify loaded: steamclient.dll at 5D020000
+[   1032 ms] notify loaded: xinput1_4.dll at 69380000
+[   1047 ms] notify loaded: CoreMessaging.dll at 5CCC0000
+[   1047 ms] PADS xinput users connected mask 0 (user0..3 = 0000)
+[   1047 ms] notify loaded: inputhost.dll at 5CEA0000
+[   1047 ms] notify loaded: crashhandler.dll at 5CDE0000
+[   1079 ms] notify loaded: KBDUS.DLL at 71730000
+[   1094 ms] notify loaded: DINPUT.DLL at 68D70000
+[   1094 ms] notify loaded: HID.DLL at 71730000
+[   1329 ms] notify loaded: stdshader_dbg.dll at 68930000
+[   1344 ms] notify loaded: stdshader_dx9.dll at 5CC00000
+[   1360 ms] notify loaded: USP10.dll at 691F0000
+[   1360 ms] notify loaded: WINSPOOL.DRV at 5B6D0000
+[   1360 ms] notify loaded: COMDLG32.dll at 75CF0000
+[   1360 ms] notify loaded: WINHTTP.dll at 72B80000
+[   1360 ms] notify loaded: USERENV.dll at 72F30000
+[   1360 ms] notify loaded: srvcli.dll at 71D30000
+[   1360 ms] notify loaded: netutils.dll at 72AD0000
+[   1360 ms] notify loaded: iertutil.dll at 71D60000
+[   1375 ms] notify loaded: urlmon.dll at 72760000
+[   1375 ms] notify loaded: dhcpcsvc.DLL at 71A80000
+[   1375 ms] notify loaded: MSIMG32.dll at 713F0000
+[   1375 ms] notify loaded: libcef.dll at 5B760000
+[   1375 ms] notify loaded: chromehtml.dll at 5CB00000
+[   1391 ms] notify loaded: icudt.dll at 15EE0000
+[   1391 ms] notify loaded: GLU32.dll at 5B560000
+[   1391 ms] notify loaded: opengl32.dll at 5B5E0000
+[   1407 ms] notify loaded: NSI.dll at 75AC0000
+[   1407 ms] notify loaded: nlansp_c.dll at 71A50000
+[   1438 ms] notify loaded: clbcatq.dll at 76D20000
+[   1454 ms] notify loaded: wbemcomn.dll at 5B4E0000
+[   1454 ms] notify loaded: wbemprox.dll at 68910000
+[   1469 ms] notify loaded: wbemsvc.dll at 688F0000
+[   1469 ms] notify loaded: fastprox.dll at 5B400000
+[   1485 ms] notify loaded: amsi.dll at 5F4B0000
+[   1485 ms] notify loaded: profapi.dll at 71AB0000
+[   1485 ms] notify loaded: MpOav.dll at 5B370000
+[   1641 ms] notify loaded: unicode.dll at 5F230000
+[   1641 ms] notify loaded: napinsp.dll at 70D80000
+[   1657 ms] notify loaded: DSPARSE.dll at 71930000
+[   1657 ms] notify loaded: DNSAPI.dll at 71940000
+[   1657 ms] notify loaded: winrnr.dll at 70D60000
+[   1657 ms] notify loaded: wshbth.dll at 70D40000
+[   1672 ms] notify loaded: fwpuclnt.dll at 711D0000
+[   1672 ms] notify loaded: rasadhlp.dll at 71720000
+[   1672 ms] notify loaded: MSCTF.dll at 768A0000
+[   1688 ms] notify loaded: textinputframework.dll at 5B260000
+[   1704 ms] notify loaded: wintypes.dll at 712F0000
+[   1704 ms] notify loaded: CoreUIComponents.dll at 5AFC0000
+[   1704 ms] notify loaded: resourcepolicyclient.dll at 5CDC0000
+[   1797 ms] notify loaded: nvspcap.dll at 5AE80000
+[   1813 ms] notify loaded: ntmarta.dll at 71CB0000
+[   1875 ms] notify loaded: gpapi.dll at 717C0000
+[   1922 ms] notify loaded: nvppe.dll at 5AD40000
+[   1985 ms] notify loaded: MMDevApi.dll at 69B60000
+[   1985 ms] notify loaded: AUDIOSES.DLL at 5ABC0000
+[   2000 ms] notify loaded: Windows.UI.dll at 5AAA0000
+[   2032 ms] notify loaded: matchmaking.dll at 5AA10000
+[   2047 ms] notify loaded: client.dll at 5A0A0000
+[   2063 ms] client.dll base 5a0a0000 via notify: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[   2063 ms] client.dll PATCHED: 1105 writes, 119 trampolines (21F60000, 7616 B), 90 stores (82080 B)
+[   2204 ms] notify loaded: server.dll at 59710000
+[   2219 ms] server.dll base 59710000 via notify: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[   2235 ms] server.dll PATCHED: 3 writes, 2 trampolines (22070000, 64 B), 0 stores (0 B)
+[   2329 ms] notify loaded: soundemittersystem.dll at 5CDB0000
+[   2329 ms] notify loaded: scenefilecache.dll at 596F0000
+[   2360 ms] SetActiveSplitScreenPlayerSlot: engine max now 1 (call 1)
+[   2657 ms] SetActiveSplitScreenPlayerSlot: engine max now 4 (call 7)
+[   2672 ms] SLOTCALL slot 1 engine+14a9b2
+[   2672 ms] SLOTCALL slot 2 engine+14a9b2
+[   2672 ms] SLOTCALL slot 3 engine+14a9b2
+[   2672 ms] SLOTCALL slot 1 engine+52474
+[   2672 ms] SLOTCALL slot 2 engine+52474
+[   2672 ms] SLOTCALL slot 3 engine+52474
+[   2704 ms] notify loaded: gameui.dll at 59480000
+[   3063 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   3657 ms] SLOTCALL slot 1 client+1b3c06
+[   3657 ms] SLOTCALL slot 2 client+1b3c06
+[   3657 ms] SLOTCALL slot 3 client+1b3c06
+[   3657 ms] SLOTCALL slot 1 client+228546
+[   3657 ms] SLOTCALL slot 2 client+228546
+[   3657 ms] SLOTCALL slot 3 client+228546
+[   3719 ms] SLOTCALL slot 1 client+a9b66
+[   3719 ms] SLOTCALL slot 2 client+a9b66
+[   3735 ms] SLOTCALL slot 3 client+a9b66
+[   3782 ms] SLOTCALL slot 1 client+a9cd7
+[   3782 ms] SLOTCALL slot 2 client+a9cd7
+[   3782 ms] SLOTCALL slot 3 client+a9cd7
+[   3797 ms] SLOTCALL slot 1 client+24bfd6
+[   3797 ms] SLOTCALL slot 2 client+24bfd6
+[   3797 ms] SLOTCALL slot 3 client+24bfd6
+[   3797 ms] SLOTCALL slot 1 client+a9e67
+[   3797 ms] SLOTCALL slot 2 client+a9e67
+[   3813 ms] SLOTCALL slot 3 client+a9e67
+[   3813 ms] SLOTCALL slot 1 client+1b2293
+[   3813 ms] SLOTCALL slot 2 client+1b2293
+[   3813 ms] SLOTCALL slot 3 client+1b2293
+[   3813 ms] SLOTCALL slot 1 client+9bc86
+[   3813 ms] SLOTCALL slot 2 client+9bc86
+[   3813 ms] SLOTCALL slot 3 client+9bc86
+[   3829 ms] SLOTCALL slot 1 client+2956
+[   3829 ms] SLOTCALL slot 2 client+2956
+[   3829 ms] SLOTCALL slot 3 client+2956
+[   3844 ms] SLOTCALL slot 1 client+825c6
+[   3844 ms] SLOTCALL slot 2 client+825c6
+[   3844 ms] SLOTCALL slot 3 client+825c6
+[   3844 ms] SLOTCALL slot 3 client+8262d
+[   3860 ms] SLOTCALL slot 2 client+8262d
+[   3860 ms] SLOTCALL slot 1 client+8262d
+[   4079 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   4079 ms] RECTS s0 0,0 1280x720 s1 0,0 0x0 s2 0,0 0x0 s3 0,0 0x0
+[   4329 ms] SLOTCALL slot 1 client+aa00b
+[   4360 ms] SLOTCALL slot 2 client+aa00b
+[   4375 ms] SLOTCALL slot 3 client+aa00b
+[   4407 ms] SLOTCALL slot 1 client+aa1d7
+[   4407 ms] SLOTCALL slot 2 client+aa1d7
+[   4407 ms] SLOTCALL slot 3 client+aa1d7
+[   4407 ms] SLOTCALL slot 1 client+134f26
+[   4407 ms] SLOTCALL slot 2 client+134f26
+[   4407 ms] SLOTCALL slot 3 client+134f26
+[   4407 ms] SLOTCALL slot 1 client+1b28c6
+[   4422 ms] SLOTCALL slot 2 client+1b28c6
+[   4422 ms] SLOTCALL slot 3 client+1b28c6
+[   4422 ms] SLOTCALL slot 1 client+aa2e9
+[   4422 ms] SLOTCALL slot 2 client+aa2e9
+[   4422 ms] SLOTCALL slot 3 client+aa2e9
+[   4422 ms] SLOTCALL slot 1 client+1d8ba6
+[   4422 ms] SLOTCALL slot 2 client+1d8ba6
+[   4422 ms] SLOTCALL slot 3 client+1d8ba6
+[   5000 ms] SLOTCALL slot 1 client+c2c13
+[   5016 ms] SLOTCALL slot 2 client+c2c13
+[   5047 ms] SLOTCALL slot 3 client+c2c13
+[   5094 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   5094 ms] SLOTCALL slot 1 client+7f6f3
+[   5110 ms] SLOTCALL slot 2 client+7f6f3
+[   5110 ms] SLOTCALL slot 3 client+7f6f3
+[   5110 ms] SLOTCALL slot 1 client+12fdf6
+[   5110 ms] SLOTCALL slot 2 client+12fdf6
+[   5110 ms] SLOTCALL slot 3 client+12fdf6
+[   5157 ms] notify loaded: mss32.dll at 21C60000
+[   5157 ms] notify loaded: vaudio_miles.dll at 59460000
+[   5157 ms] notify loaded: mssmp3.asi at 26B30000
+[   5157 ms] notify loaded: mssdolby.flt at 21D10000
+[   5157 ms] notify loaded: mssds3d.flt at 26B50000
+[   5172 ms] notify loaded: mssdsp.flt at 26B60000
+[   5172 ms] notify loaded: msseax.flt at 26B80000
+[   5172 ms] notify loaded: msssrs.flt at 26B90000
+[   5188 ms] notify loaded: msdmo.dll at 69BF0000
+[   5188 ms] notify loaded: ResampleDmo.DLL at 59300000
+[   5188 ms] notify loaded: winmmbase.dll at 593B0000
+[   5188 ms] notify loaded: dsound.dll at 593E0000
+[   5204 ms] notify loaded: resourcepolicyclient.dll at 592E0000
+[   5235 ms] notify loaded: avrt.dll at 592D0000
+[   6110 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   7047 ms] SLOTCALL slot 1 client+2e1a7f
+[   7047 ms] SLOTCALL slot 2 client+2e1a7f
+[   7047 ms] SLOTCALL slot 3 client+2e1a7f
+[   7047 ms] SLOTCALL slot 3 client+2d3414
+[   7063 ms] SLOTCALL slot 3 client+2d2745
+[   7063 ms] SLOTCALL slot 3 client+2be963
+[   7063 ms] SLOTCALL slot 2 client+2d3414
+[   7063 ms] SLOTCALL slot 2 client+2d2745
+[   7063 ms] SLOTCALL slot 2 client+2be963
+[   7063 ms] SLOTCALL slot 1 client+2d3414
+[   7063 ms] SLOTCALL slot 1 client+2d2745
+[   7063 ms] SLOTCALL slot 1 client+2be963
+[   7079 ms] SLOTCALL slot 1 client+b196a
+[   7094 ms] SLOTCALL slot 2 client+b196a
+[   7094 ms] SLOTCALL slot 3 client+b196a
+[   7110 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   7172 ms] SLOTCALL slot 3 client+81952
+[   7172 ms] SLOTCALL slot 2 client+81952
+[   7172 ms] SLOTCALL slot 1 client+81952
+[   7204 ms] notify loaded: serverbrowser.dll at 591D0000
+[   8110 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   9125 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  10125 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  11125 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  12125 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  13141 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  14141 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  15141 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  16141 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  17141 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  18157 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  19157 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  20157 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  21157 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  22157 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  23172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  24172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  25172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  26172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  27172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  28172 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  29188 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  30000 ms] SLOTCALL slot 1 client+aa92d
+[  30000 ms] SLOTCALL slot 2 client+aa92d
+[  30000 ms] SLOTCALL slot 3 client+aa92d
+[  30188 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  31188 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  32188 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  33188 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  34047 ms] notify loaded: DXGI.dll at 72950000
+[  34079 ms] notify loaded: dhcpcsvc6.DLL at 71AE0000
+[  34110 ms] notify loaded: Wlanapi.dll at 59150000
+[  34110 ms] notify loaded: MobileNetworking.dll at 59130000
+[  34204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  35032 ms] notify loaded: WINNSI.DLL at 72FB0000
+[  35204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  36204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  37204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  38204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  39204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  40204 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  41219 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  41563 ms] SLOTCALL slot 1 client+aa4ad
+[  41563 ms] SLOTCALL slot 2 client+aa4ad
+[  41563 ms] SLOTCALL slot 3 client+aa4ad
+[  42235 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  43235 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  44079 ms] notify loaded: wdmaud.drv at 590E0000
+[  44094 ms] notify loaded: wdmaud2.drv at 590B0000
+[  44125 ms] notify loaded: msacm32.drv at 590A0000
+[  44141 ms] notify loaded: midimap.dll at 59090000
+[  44204 ms] notify loaded: vaudio_speex.dll at 59060000
+[  44219 ms] SLOTCALL slot 1 client+aae16
+[  44219 ms] SLOTCALL slot 2 client+aae16
+[  44219 ms] SLOTCALL slot 3 client+aae16
+[  44235 ms] SLOTCALL slot 1 client+1e1300
+[  44235 ms] SLOTCALL slot 2 client+1e1300
+[  44235 ms] SLOTCALL slot 3 client+1e1300
+[  44235 ms] SLOTCALL slot 3 client+81cc5
+[  44235 ms] SLOTCALL slot 2 client+81cc5
+[  44235 ms] SLOTCALL slot 1 client+81cc5
+[  44235 ms] SLOTCALL slot 1 client+1fa9f5
+[  44235 ms] SLOTCALL slot 2 client+1fa9f5
+[  44235 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  44250 ms] SLOTCALL slot 3 client+1fa9f5
+[  44266 ms] SLOTCALL slot 1 client+228c35
+[  44282 ms] SLOTCALL slot 1 engine+524b4
+[  44282 ms] SLOTCALL slot 1 client+a993d
+[  44282 ms] SLOTCALL slot 2 client+228c35
+[  44297 ms] SLOTCALL slot 2 engine+524b4
+[  44297 ms] SLOTCALL slot 2 client+a993d
+[  44297 ms] SLOTCALL slot 3 client+228c35
+[  44297 ms] SLOTCALL slot 3 engine+524b4
+[  44297 ms] SLOTCALL slot 3 client+a993d
+[  44313 ms] SLOTCALL slot 1 client+aaf59
+[  44313 ms] SLOTCALL slot 2 client+aaf59
+[  44313 ms] SLOTCALL slot 3 client+aaf59
+[  44313 ms] SLOTCALL slot 1 client+1dd2fa
+[  44313 ms] SLOTCALL slot 2 client+1dd2fa
+[  44329 ms] SLOTCALL slot 3 client+1dd2fa
+[  44516 ms] SLOTCALL slot 1 client+9b9cb
+[  44516 ms] SLOTCALL slot 2 client+9b9cb
+[  44532 ms] SLOTCALL slot 3 client+9b9cb
+[  44547 ms] SLOTCALL slot 1 client+ab0a9
+[  44547 ms] SLOTCALL slot 2 client+ab0a9
+[  44547 ms] SLOTCALL slot 3 client+ab0a9
+[  44610 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 none s2 none s3 none
+[  45157 ms] SLOTCALL slot 1 client+ab20d
+[  45172 ms] SLOTCALL slot 2 client+ab20d
+[  45172 ms] SLOTCALL slot 3 client+ab20d
+[  45250 ms] CPOS s0 view 0.0 0.0 0.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  45641 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 none s2 none s3 none
+[  46250 ms] CPOS s0 view 0.0 0.0 0.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  46641 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 none s2 none s3 none
+[  47250 ms] CPOS s0 view 0.0 0.0 0.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  47704 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 none s2 none s3 none
+[  48250 ms] SLOTCALL slot 1 client+274cbe
+[  48250 ms] SLOTCALL slot 2 client+274cbe
+[  48250 ms] SLOTCALL slot 3 client+274cbe
+[  48250 ms] SLOTCALL slot 3 client+62979
+[  48250 ms] SLOTCALL slot 2 client+62979
+[  48250 ms] SLOTCALL slot 1 client+62979
+[  48266 ms] CPOS s0 view 0.0 0.0 0.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  48719 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  49266 ms] CPOS s0 view 599.0 5710.0 2842.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  49719 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  50266 ms] CPOS s0 view 599.0 5710.0 2842.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  50797 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  51282 ms] CPOS s0 view 2783.7 6783.7 2803.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  51797 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  52282 ms] CPOS s0 view 2779.5 6780.2 2794.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  52829 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  53282 ms] CPOS s0 view 2764.3 6769.0 2782.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  53829 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  54282 ms] CPOS s0 view 2729.3 6745.4 2778.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  54829 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  55297 ms] CPOS s0 view 2660.0 6701.0 2799.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  55844 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  56297 ms] CPOS s0 view 2555.6 6636.5 2847.6 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  56860 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  57297 ms] CPOS s0 view 2411.8 6549.8 2913.6 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  57860 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  58297 ms] CPOS s0 view 2165.5 6403.1 2980.4 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  58891 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  59313 ms] CPOS s0 view 1852.3 6217.3 3020.1 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  59891 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  60313 ms] CPOS s0 view 1510.0 6014.5 3021.4 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  60313 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[  60891 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  61329 ms] CPOS s0 view 1196.0 5828.6 2996.3 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  61922 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  62329 ms] CPOS s0 view 931.6 5672.4 2960.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  62969 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  63329 ms] CPOS s0 view 791.5 5589.5 2936.5 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  64000 ms] POS s0 ent 1 518.0 5631.9 2910.0 s1 none s2 none s3 none
+[  64329 ms] CPOS s0 view 736.4 5588.7 2929.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  65016 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  65329 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  66016 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  66344 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  67016 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  67344 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  68063 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  68344 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  69094 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  69344 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  70110 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  70344 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  71110 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  71360 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  72141 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  72360 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  73141 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  73360 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  74141 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  74360 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  75141 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  75375 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  76157 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  76407 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  77157 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  77454 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  78157 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  78454 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  79157 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  79454 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  80172 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  80469 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  81188 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  81469 ms] CPOS s0 view 518.0 5631.9 2911.7 lp 44ebc700 pred 1 0 0 0 be336667 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  82188 ms] POS s0 ent 1 518.0 5631.9 2911.7 s1 none s2 none s3 none
+[  82469 ms] CPOS s0 view 518.1 5643.4 2912.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  83204 ms] POS s0 ent 1 550.4 5795.3 2910.0 s1 none s2 none s3 none
+[  83485 ms] CPOS s0 view 552.4 5850.2 2911.2 lp 44ebc700 pred 1 0 0 0 3dbf999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  84204 ms] POS s0 ent 1 532.8 5977.5 2948.8 s1 none s2 none s3 none
+[  84485 ms] CPOS s0 view 529.4 5993.1 2964.1 lp 44ebc700 pred 1 0 0 0 3dbf999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  85204 ms] POS s0 ent 1 531.6 6113.2 2998.9 s1 none s2 none s3 none
+[  85485 ms] CPOS s0 view 536.1 6117.0 2999.1 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  86235 ms] POS s0 ent 1 654.1 6116.9 3004.8 s1 none s2 none s3 none
+[  86485 ms] CPOS s0 view 660.6 6134.5 2999.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  87235 ms] POS s0 ent 1 627.8 6119.9 2998.9 s1 none s2 none s3 none
+[  87485 ms] CPOS s0 view 647.7 6078.8 2999.5 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  88235 ms] POS s0 ent 1 748.6 5963.5 2987.6 s1 none s2 none s3 none
+[  88485 ms] CPOS s0 view 750.9 5953.8 2981.5 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  89235 ms] POS s0 ent 1 751.0 5914.0 2985.9 s1 none s2 none s3 none
+[  89500 ms] CPOS s0 view 750.7 5920.7 2986.2 lp 44ebc700 pred 1 0 0 0 3db6cccd s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  90235 ms] POS s0 ent 1 703.6 6014.7 2999.3 s1 none s2 none s3 none
+[  90500 ms] CPOS s0 view 676.9 6001.8 2930.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  91235 ms] POS s0 ent 1 660.3 6007.8 2954.8 s1 none s2 none s3 none
+[  91500 ms] CPOS s0 view 646.4 6007.9 2973.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  92235 ms] POS s0 ent 1 574.0 6040.6 2951.8 s1 none s2 none s3 none
+[  92500 ms] CPOS s0 view 574.0 6053.9 2928.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  93235 ms] POS s0 ent 1 576.4 6083.9 2933.9 s1 none s2 none s3 none
+[  93516 ms] CPOS s0 view 579.9 6072.6 2965.4 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  94235 ms] POS s0 ent 1 597.5 6070.2 3002.0 s1 none s2 none s3 none
+[  94516 ms] CPOS s0 view 622.1 6078.7 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  95235 ms] POS s0 ent 1 636.5 6068.6 2998.9 s1 none s2 none s3 none
+[  95516 ms] CPOS s0 view 670.4 6034.3 3010.6 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  96235 ms] POS s0 ent 1 750.6 5930.5 2986.2 s1 none s2 none s3 none
+[  96516 ms] CPOS s0 view 751.0 5922.8 2985.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  97235 ms] POS s0 ent 1 751.0 5922.8 2985.9 s1 none s2 none s3 none
+[  97516 ms] CPOS s0 view 751.0 5922.8 2985.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  98235 ms] POS s0 ent 1 687.4 5933.2 2917.9 s1 none s2 none s3 none
+[  98516 ms] CPOS s0 view 676.4 5941.1 2948.3 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  99235 ms] POS s0 ent 1 604.4 5954.9 2945.7 s1 none s2 none s3 none
+[  99516 ms] CPOS s0 view 556.5 5956.1 2949.9 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 100235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 100516 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 101235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 101532 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 101532 ms] PADS xinput users connected mask 1 (user0..3 = 1000)
+[ 102235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 102532 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 103235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 103547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 104235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 104547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 105235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 105547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 106235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 106547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 107235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 107547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 108235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 108547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 bdab999a s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 109235 ms] POS s0 ent 1 522.4 5975.6 2926.0 s1 none s2 none s3 none
+[ 109547 ms] CPOS s0 view 522.4 5975.6 2926.0 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 110235 ms] POS s0 ent 1 588.8 5975.8 2960.0 s1 none s2 none s3 none
+[ 110563 ms] CPOS s0 view 624.1 5990.4 2963.3 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 111235 ms] POS s0 ent 1 610.8 6094.5 2998.9 s1 none s2 none s3 none
+[ 111563 ms] CPOS s0 view 610.1 6108.9 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 112235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 112563 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 113235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 113563 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 114235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 114579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 115235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 115579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 116235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 116579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 117235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 117579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 118235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 118579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 119235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 119579 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 120235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 120594 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 120594 ms] PADUSE active seconds in the last minute: user0 15 user1 0 user2 0 user3 0
+[ 121235 ms] POS s0 ent 1 610.1 6108.8 2998.9 s1 none s2 none s3 none
+[ 121594 ms] CPOS s0 view 610.1 6108.8 2998.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 122235 ms] POS s0 ent 1 595.9 6044.5 3019.9 s1 none s2 none s3 none
+[ 122547 ms] SLOTCALL slot 1 client+135566
+[ 122547 ms] SLOTCALL slot 2 client+135566
+[ 122547 ms] SLOTCALL slot 3 client+135566
+[ 122547 ms] SLOTCALL slot 1 client+134d66
+[ 122547 ms] SLOTCALL slot 2 client+134d66
+[ 122547 ms] SLOTCALL slot 3 client+134d66
+[ 122594 ms] CPOS s0 view 581.4 5976.7 3031.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 123235 ms] POS s0 ent 1 555.8 5857.3 2910.8 s1 none s2 none s3 none
+[ 123594 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 124282 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 124610 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 125282 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 125610 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 126282 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 126610 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 127313 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 127610 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 128360 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 128610 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 129360 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 129625 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 130360 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 130625 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 131375 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 131625 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 132157 ms] notify loaded: Oleacc.dll at 6DBD0000
+[ 132391 ms] POS s0 ent 1 553.5 5846.6 2910.8 s1 none s2 none s3 none
+[ 132641 ms] CPOS s0 view 553.5 5846.6 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 133391 ms] POS s0 ent 1 560.5 5891.3 2910.8 s1 none s2 none s3 none
+[ 133641 ms] CPOS s0 view 560.5 5891.3 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 134391 ms] POS s0 ent 1 560.5 5891.3 2910.8 s1 none s2 none s3 none
+[ 134641 ms] CPOS s0 view 560.5 5891.3 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 135391 ms] POS s0 ent 1 560.5 5891.3 2910.8 s1 none s2 none s3 none
+[ 135641 ms] CPOS s0 view 560.5 5891.3 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 136407 ms] POS s0 ent 1 560.5 5891.3 2910.8 s1 none s2 none s3 none
+[ 136641 ms] CPOS s0 view 560.5 5891.3 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 137407 ms] POS s0 ent 1 560.5 5891.3 2910.8 s1 none s2 none s3 none
+[ 137641 ms] CPOS s0 view 560.5 5891.3 2910.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 138438 ms] POS s0 ent 1 582.5 5808.6 2910.8 s1 none s2 none s3 none
+[ 138657 ms] CPOS s0 view 601.8 5793.5 2910.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 139438 ms] POS s0 ent 1 613.1 5797.4 2910.8 s1 none s2 none s3 none
+[ 139657 ms] CPOS s0 view 595.7 5800.2 2911.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 140438 ms] POS s0 ent 1 572.0 5801.3 2910.0 s1 none s2 none s3 none
+[ 140657 ms] CPOS s0 view 589.5 5806.4 2910.7 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 141469 ms] POS s0 ent 1 598.6 5808.3 2910.8 s1 none s2 none s3 none
+[ 141672 ms] CPOS s0 view 619.2 5835.5 2911.9 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 142469 ms] POS s0 ent 1 628.7 5815.1 2910.8 s1 none s2 none s3 none
+[ 142672 ms] CPOS s0 view 659.3 5817.1 2910.9 lp 44ebc700 pred 1 0 0 0 be076667 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 143469 ms] POS s0 ent 1 684.4 5812.4 2909.1 s1 none s2 none s3 none
+[ 143672 ms] CPOS s0 view 684.8 5813.9 2909.4 lp 44ebc700 pred 1 0 0 0 be02cccd s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 144469 ms] POS s0 ent 1 690.6 5841.4 2909.5 s1 none s2 none s3 none
+[ 144672 ms] CPOS s0 view 690.5 5841.3 2909.6 lp 44ebc700 pred 1 0 0 0 bde0cccd s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 145469 ms] POS s0 ent 1 613.1 5893.8 2909.6 s1 none s2 none s3 none
+[ 145672 ms] CPOS s0 view 609.2 5894.2 2911.1 lp 44ebc700 pred 1 0 0 0 bde0cccd s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 146469 ms] POS s0 ent 1 575.3 5953.6 2915.2 s1 none s2 none s3 none
+[ 146672 ms] CPOS s0 view 578.4 5960.9 2915.4 lp 44ebc700 pred 1 0 0 0 3e156667 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 147469 ms] POS s0 ent 1 591.6 6034.7 2940.9 s1 none s2 none s3 none
+[ 147672 ms] CPOS s0 view 592.0 6036.8 2963.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 148469 ms] POS s0 ent 1 629.3 5997.8 3003.3 s1 none s2 none s3 none
+[ 148688 ms] CPOS s0 view 652.1 6003.6 3012.2 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 149485 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 149704 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 150500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 150704 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 151500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 151719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 152500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 152719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 153532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 153719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 154532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 154735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 155532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 155735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 156547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 156735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 157547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 157735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 158563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 158735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 159563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 159735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 160563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 160735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 161563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 161750 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 162563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 162750 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 163563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 163750 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 164563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 164750 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 165610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 165766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 166610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 166766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 167625 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 167766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 168672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 168766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 169688 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 169766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 170735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 170766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 171735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 171782 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 172735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 172782 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 173735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 173782 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 174735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 174782 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 175735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 175782 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 176735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 176797 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 177750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 177797 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 178750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 178797 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 179750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 179797 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 180750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 180797 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 180797 ms] PADUSE active seconds in the last minute: user0 6 user1 0 user2 0 user3 0
+[ 181766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 181813 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 182766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 182813 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 183766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 183813 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 184813 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 184829 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 185860 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 185922 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 186860 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 186938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 187875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 187969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 188875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 188969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 189891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 189969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 190907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 191047 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 191907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 192079 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 192907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 193079 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 193907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 194079 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 194907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 195079 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 195938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 196079 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 196938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 197094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 197938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 198094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 198938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 199094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 199938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 200094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 200954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 201094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 201954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 202110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 202969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 203110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 203985 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 204110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 205016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 205110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 206063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 206110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 207063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 207110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 208110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 208110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 209110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 209125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 210125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 210141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 211125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 211172 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 212141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 212172 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 213141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 213188 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 214141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 214219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 215141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 215250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 216141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 216250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 217141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 217313 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 218157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 218313 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 219157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 219360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 220157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 220375 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 221157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 221391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 222172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 222422 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 223172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 223438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 224172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 224438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 225172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 225438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 226204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 226438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 227204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 227454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 228204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 228469 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 229204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 229469 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 230219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 230516 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 231235 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 231532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 232235 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 232532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 233250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 233532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 234250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 234532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 235250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 235547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 236250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 236547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 237250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 237563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 238250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 238579 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 239266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 239579 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 240266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 240594 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 241266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 241266 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 241625 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 242282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 242625 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 243282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 243641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 244282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 244657 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 245282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 245657 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 246297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 246704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 247313 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 247704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 248329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 248704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 249329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 249704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 250329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 250719 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 251344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 251735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 252344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 252750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 253344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 253766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 254360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 254782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 255360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 255782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 256360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 256782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 257360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 257782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 258360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 258797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 259360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 259797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 260360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 260797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 261360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 261844 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 262375 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 262875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 263391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 263922 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 264391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 264922 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 265391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 265938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 266391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 266938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 267391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 267938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 268391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 268954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 269391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 269954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 270407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 270954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 271407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 271969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 272407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 272969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 273422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 274016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 274422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 275032 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 275422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 276047 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 276422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 277063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 277422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 278079 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 278422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 279079 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 279422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 280125 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 280438 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 281157 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 281438 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 282204 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 282454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 283235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 283454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 284235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 284454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 285250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 285454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 286266 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 286454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 287282 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 287454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 288297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 288454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 289297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 289454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 290297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 290469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 291313 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 291469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 292313 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 292485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 293344 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 293485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 294360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 294485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 295375 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 295485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 296391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 296485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 297391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 297485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 298407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 298485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 299438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 299485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 300454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 300500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 301469 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 301500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 301500 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 302485 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 302516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 303500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 303516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 304500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 304516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 305516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 305532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 306516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 306563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 307516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 307563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 308516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 308594 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 309532 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 309610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 310532 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 310625 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 311641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 311657 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 312657 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 312672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 313672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 313672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 314672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 314672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 315672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 315688 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 316672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 316704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 317672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 317719 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 318672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 318735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 319672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 319750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 320688 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 320750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 321704 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 321782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 322719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 322829 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 323719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 323829 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 324719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 324844 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 325719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 325860 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 326719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 326860 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 327719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 327875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 328735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 328891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 329829 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 329922 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 330829 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 330954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 331829 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 331954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 332844 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 332969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 333860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 334000 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 334860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 335047 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 335860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 336063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 336860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 337094 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 337860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 338094 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 338860 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 339125 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 339875 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 1 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 340172 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 340875 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 341204 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 341875 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 342219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 342891 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 343250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 343907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 344297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 344907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 345313 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 345907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 346329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 346907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 347360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 347907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 348391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 348907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 349422 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 349907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 350454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 350907 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 351500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 351922 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 352500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 352938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 353500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 353938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 354500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 354938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 355500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 355938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 356500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 356938 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 357500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 357954 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 358547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 358954 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 359563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 359954 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 360594 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 360954 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 361641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 361954 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 361954 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 362641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 362969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 363641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 363969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 364641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 364969 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 365641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 365985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 366672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 366985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 367704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 367985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 368704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 368985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 369704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 369985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 370704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 370985 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 371704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 372000 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 372735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 373016 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 373782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 374016 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 374782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 375016 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 375782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 376016 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 376797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 377016 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 377813 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 378032 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 378829 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 379032 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 379875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 380032 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 380891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 381032 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 381907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 382032 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 382922 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 383047 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 383938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 384047 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 384969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 385047 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 386000 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 386047 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 387016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 387063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 388032 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 388063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 389047 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 389063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 390063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 390063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 391063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 391079 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 392063 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 392110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 393094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 393141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 394094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 394141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 395094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 395141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 396094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 396141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 397094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 397141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 398094 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 398157 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 399110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 399204 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 400110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 400219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 401110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 401235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 402110 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 402266 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 403125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 403266 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 404125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 404282 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 405125 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 405282 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 406141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 406329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 407141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 407329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 408141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 408329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 409141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 409360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 410141 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 410360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 411157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 411375 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 412157 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 412422 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 413172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 413454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 414172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 414500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 415172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 415532 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 416172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 416547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 417172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 417610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 418172 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 418641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 419188 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 419657 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 420188 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 420688 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 421188 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 421735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 422188 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 422188 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 422735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 423204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 423766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 424204 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 424766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 425219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 425782 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 426219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 426797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 427219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 427844 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 428219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 428875 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 429219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 429891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 430219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 430938 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 431219 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 431985 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 432235 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 433016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 433235 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 434016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 434250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 435063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 435250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 436063 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 436250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 437110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 437250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 438110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 438250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 439110 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 439250 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 440125 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 440266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 441141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 441266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 442172 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 442266 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 443188 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 443282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 444188 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 444282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 445204 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 445282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 446219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 446282 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 447219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 447297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 448250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 448297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 449297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 449297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 450297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 450329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 451297 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 451360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 452313 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 452375 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 453329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 453391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 454329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 454407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 455329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 455407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 456329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 456407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 457329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 457407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 458329 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 458422 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 459344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 459438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 460344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 460454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 461344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 461454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 462344 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 462469 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 463360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 463500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 464360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 464500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 465360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 465547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 466360 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 466579 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 467375 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 467610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 468375 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 468625 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 469375 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 469672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 470375 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 470704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 471391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 471750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 472391 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 472766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 473407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 473797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 474407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 474797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 475407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 475813 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 476407 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 476844 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 477422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 477891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 478422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 478907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 479422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 479907 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 480422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 480954 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 481422 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 482000 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 482438 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 482438 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 483016 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 483454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 484032 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 484454 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 485047 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 485469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 486047 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 486469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 487094 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 487469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 488125 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 488469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 489125 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 489469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 490141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 490469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 491141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 491469 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 492141 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 492485 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 493172 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 493500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 494188 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 494500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 495219 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 495500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 496235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 496500 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 497235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 497516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 498235 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 498516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 499250 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 499516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 500297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 500516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 501297 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 501516 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 502329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 502532 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 503329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 503547 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 504329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 504547 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 505329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 505563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 506329 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 506563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 507360 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 507563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 508391 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 508563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 509407 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 509563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 510422 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 510563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 511438 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 511563 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 512454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 512579 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 513454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 513594 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 514454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 514594 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 515454 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 515594 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 516469 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 516594 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 517485 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 517594 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 518500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 518610 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 519500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 519610 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 520500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 520610 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 521500 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 521610 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 522547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 522610 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 523547 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 523625 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 524563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 524625 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 525563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 525625 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 526563 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 526625 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 527579 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 527625 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 528594 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 528641 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 529594 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 529641 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 530610 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 530641 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 531641 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 531641 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 532641 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 532672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 533672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 533672 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 534672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 534688 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 535672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 535704 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 536672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 536735 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 537672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 537750 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 538672 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 538766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 539688 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 539766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 540688 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 540766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 541688 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 541766 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 542688 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 542688 ms] PADUSE active seconds in the last minute: user0 3 user1 0 user2 0 user3 0
+[ 542797 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 543719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 543829 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 544719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 544891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 545719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 545891 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 546719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 546922 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 547719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 547969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 548719 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 548969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 549735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 549969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 550735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 550969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 551735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 551969 ms] POS s0 ent 1 647.8 6023.2 2972.8 s1 none s2 none s3 none
+[ 552735 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 44ebc700 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 552875 ms] SLOTCALL slot 1 client+2285d6
+[ 552875 ms] SLOTCALL slot 2 client+2285d6
+[ 552875 ms] SLOTCALL slot 3 client+2285d6
+[ 552891 ms] SLOTCALL slot 1 client+227158
+[ 552891 ms] SLOTCALL slot 2 client+227158
+[ 552891 ms] SLOTCALL slot 3 client+227158
+[ 552891 ms] SLOTCALL slot 1 client+db855
+[ 552891 ms] SLOTCALL slot 2 client+db855
+[ 552891 ms] SLOTCALL slot 3 client+db855
+[ 552907 ms] SLOTCALL slot 1 client+9b896
+[ 552907 ms] SLOTCALL slot 2 client+9b896
+[ 552907 ms] SLOTCALL slot 3 client+9b896
+[ 552907 ms] SLOTCALL slot 1 client+b163d
+[ 552907 ms] SLOTCALL slot 2 client+b163d
+[ 552907 ms] SLOTCALL slot 3 client+b163d
+[ 552907 ms] SLOTCALL slot 1 client+b173d
+[ 552922 ms] SLOTCALL slot 2 client+b173d
+[ 552922 ms] SLOTCALL slot 3 client+b173d
+[ 553750 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 00000000 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 554766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 00000000 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 555766 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 00000000 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 556829 ms] CPOS s0 view 647.8 6023.2 2972.8 lp 00000000 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 557422 ms] SLOTCALL slot 1 client+b2465
+[ 557422 ms] SLOTCALL slot 2 client+b2465
+[ 557422 ms] SLOTCALL slot 3 client+b2465
+[ 557438 ms] SLOTCALL slot 1 client+b2607
+[ 557438 ms] SLOTCALL slot 2 client+b2607
+[ 557438 ms] SLOTCALL slot 3 client+b2607
+[ 557438 ms] SLOTCALL slot 1 client+81831
+[ 557438 ms] SLOTCALL slot 2 client+81831
+[ 557438 ms] SLOTCALL slot 3 client+81831
+[ 557454 ms] SLOTCALL slot 1 client+b27d8
+[ 557454 ms] SLOTCALL slot 2 client+b27d8
+[ 557454 ms] SLOTCALL slot 3 client+b27d8
+[ 557454 ms] SLOTCALL slot 1 client+1b29d6
+[ 557454 ms] SLOTCALL slot 2 client+1b29d6
+[ 557454 ms] SLOTCALL slot 3 client+1b29d6
+[ 557469 ms] SLOTCALL slot 1 client+1b2a26
+[ 557469 ms] SLOTCALL slot 2 client+1b2a26
+[ 557469 ms] SLOTCALL slot 3 client+1b2a26

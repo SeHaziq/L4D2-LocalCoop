@@ -1221,3 +1221,504 @@ No M7 guard touches the instructor or locator code.
 **Not examined (H).**
 - `CHudHintDisplay` / `CHudHintKeyDisplay`: server `HintText` messages, not the instructor.
 - Per-slot keys in `game_instructor_counts.txt`.
+
+### 14.9 Pre-P4 closeout: slot-as-argument sweep and C_ColorCorrection per-slot storage (2026-12-01)
+
+**Sweep method (analysis only, then asserted).** The M4 solver follows a slot only into direct callees. It drops a plain slot index in two cases: when the slot is passed to an indirect call, and when it is passed to a direct call through a push it can no longer track (aligned frames with untracked `esp`).
+- `specgen_flow.Analysis` now records every push of a plain slot value (`spush`, record only, no behaviour change).
+- The generator matches each push to the next call. Every slot argument that the solver does not propagate must appear in `SLOT_CALLS`, a table of `(caller, call site, argument)` to a disposition. Report key: `p12_slot_call_sweep`. There are **69** such sites.
+- Receivers were resolved by vtable slot and receiver object:
+  - `0x106e2f04` = `&g_Input`;
+  - `0x107a2580` = `view` (CViewRender);
+  - `0x10736268` = the message dispatcher;
+  - `0x10735e3c` = the engine.
+- Each resolved callee was re-analysed with the slot as a parameter, which is the analysis pass done for this sweep.
+- Slot values stored as members (CHud `+0xa0`, CBase3dView `+0xe0`, HUD panels `+0x458`, scoreboard `+0x240`) were re-run with their loads treated as slot values, across each class family. No new slot-indexed access was found.
+
+| Disposition | Sites |
+|---|---|
+| Proven: callee has no slot-indexed access, or only bit tests / owner compares / M1 / M2 / COVERED / SplitScreenConVarRef `m_Info[4]` / CONST_RETURN / import format args / vgui | 49 |
+| Proven by design, partly (H): engine API (engine is 4-slot native; CSplitScreen checks the bound `0x1042ffc0`; vf `0x18` = TRIPWIRE; vf `0x26c` key path not traced) | 11 |
+| Proven by design, partly (H): renderable vf `0x84` `0x10022d30` (receiver inferred) | 2 |
+| Guarded (M7): rumble G-series, precipitation G9/G10 | 5 |
+| Fixed earlier (run 7): CPrediction vf23 | 1 |
+| **Fixed (run 10):** CPrediction vf22 `0x1017cac0` | 1 |
+
+**Transitive fixpoint (analysis only).** A second solver pass ran with the resolved callees as slot-parameter functions and the push recording on. Argument indices counted `sub esp,N` stack copies as well as pushes; the only index difference is the external rumble call. That pass found 6 more sites; all are proven:
+
+| Site | Callee | Result |
+|---|---|---|
+| `0x1004da70` | entity vf `0x20c` (`0x10043420`, `0x102275d0`: no access; `0x10068130`: CBitVec bit test) | proven |
+| `0x10135940` ×2 | `g_Input` vf `0x50` / vf `0xcc` `0x10135200` | no access |
+| `0x1017c5f0` | `g_Input` vf `0x20` `0x10131510` | per-user M1/M2 |
+| `0x1017c800` | CPrediction vf21 `0x1017bda0` | already in `SLOT_PARAMS` |
+| `0x1017cac0` | engine vf `0x7c` | debug text; the slot is a format argument |
+
+A third pass, with those callees added, found nothing new, so the fixpoint is reached. Only the base-level `SLOT_CALLS` set (69) is asserted in the generator. The transitive sites need slot parameters that the generator does not carry: adding them to `SLOT_PARAMS` would re-solve the CPrediction functions that the hand-made M4P trampolines already cover. They are documented here instead.
+
+**Also asserted:** the classifier's GUARD_FADE function set is exactly {`0x1006dbc0`, `0x1006dd20`}.
+
+**Counters.** In P1.2, CTR[71] and CTR[72] (G3/G4) now stay 0 by design; a ud2 there means slot ≥ cap. Their generic probe text ("hits only with slot 2") is stale for P1.2.
+
+**The vf22 fix.** `0x1017cac0` keeps the `cl_showerror` overlay line counter as `int[2]` at `0x10782a38` (read `0x1017ce64`, write `0x1017ceb1`). For slot 2 it wrote `0x10782a40`, the first dword of the static object built at `0x10504b5b`. The fix is STORE 85 `PRED_SHOWERROR_LINE` (P1.2 only): copy 8 bytes into a 16-byte store, with both references rewritten (merged_v2 `relocate_object`, `p1_group` M2S).
+
+**Message context.** `weapon_pickup` sends `context = slot` (`0x1030bec0`). Its two readers, `0x10299dd0` and `0x102ce410`, only compare it with their own panel slot.
+
+**C_ColorCorrection (replaces the M7.G3/G4 skip in P1.2).**
+- **Members.** The object is `0x790` bytes, built only by the factory `0x1006db70` and not subclassed. Its per-slot arrays are:
+  - `+0x764` b[2]
+  - `+0x768` f[2]
+  - `+0x770` b[2]
+  - `+0x774` f[2]
+  - `+0x77c` f[2]
+  - `+0x784` f[2]
+- **Users of those arrays:**
+  - the ctor `0x1006da50` zeroes them in a 2-trip loop;
+  - `0x1006dbc0` sets the fade; it is called from TerrorClientMode;
+  - `0x1006dd20` computes the active slot's weight for every CC entity.
+- **CC manager per view.** CViewRender::RenderView vf6 `0x101d6d80` calls `CColorCorrectionMgr::UpdateColorCorrection` `0x100db4f0` once per view, under that view's slot. It runs: reset `0x100db490` → entities `0x1006dd20` (local player = `0x100634e0(-1)`) → volumes `0x1006e290` → commit `0x100db3c0`. The shared weight list at `0x106d2a74` is therefore rebuilt for each view.
+- **Run-11 symptom.** With G4 skipping slot 2, view 3 got reset weights plus volumes only, with no CC entities.
+- **Fix (P1.2/FINAL bytes; P1.1 unchanged).** The six arrays move to a 4-element block appended at `+0x790`. The object becomes `0x7d8` bytes.
+
+  | Field | New offset |
+  |---|---|
+  | b0 | `+0x790` |
+  | f0 | `+0x794` |
+  | b1 | `+0x7a4` |
+  | f1 | `+0x7a8` |
+  | f2 | `+0x7b8` |
+  | f3 | `+0x7c8` |
+
+  - **M4C (26):** in-place displacement rewrites, same instruction lengths, no trampolines: 12 in `0x1006dbc0`, 7 in `0x1006dd20`, and 7 in the ctor (two `lea`, loop count 2 → 4, four disp8 relative offsets).
+  - **M6C (1):** factory `push 0x790` → `0x7d8`.
+  - **M7.G3 / G4 (P1.2 build):** `cmp eax,2` → `cmp eax,3`. Slots below the cap now run, and slot ≥ cap traps (ud2). P1.1 keeps the skip.
+- **Asserted:**
+  - one ctor call;
+  - the C_ColorCorrection vtable methods touch only the non-slot members `+0x760/+0x762/+0x763/+0x78c` in this window, with the `this` adjustment applied (`0x1006d9a0` is the `+8` sub-object, so its `+0x784` is entity `+0x78c`);
+  - per-function rewrite counts of 12 and 7;
+  - the ctor loop bytes.
+- **C_ColorCorrectionVolume** (`0x1006e290`, `0x1006e1d0`, vf137/139 touch). Each volume keeps a single shared fade state (`+0x644` enter time, `+0x64c` exit time, `+0x65c` weight, `+0x650` enabled). That state is updated from the active slot's player on every view. This is the shipped 2-player design, not a 2-element array, so it is **(a)** for storage. With players in different volumes, the shared fade can flip between views. Native 2-player has the same behaviour; it is not fixed here. Its `+0x764` is the volume's own CC handle, a different class, and it is not touched.
+- **FINAL gaps** (none of these is exported yet):
+  - STORE 85, like STORE 84 / M4L / M4P, is P1.2-only;
+  - G3/G4 FINAL bytes still skip slots ≥ 2, so a FINAL build must use bound 4;
+  - M4C / M6C already carry FINAL bytes.
+
+**Exports.** SPEC `b9a77382…0ae5`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical to `68dd1cbc` |
+| P1.2 | 843 | 105 | 86 | includes the runtime-owned LAYOUT block (T104, `1b35f6`, `1b2d83`) and TRIPWIRE, both unchanged |
+
+**Self-tests (offline):** `selftest_p11_run10fix` and `selftest_p12_run10fix` both pass with 0 problems. `specgen_selftest` OK.
+
+### 14.10 Player 3 FOV on the 1280×360 strip (report only, 2026-12-01)
+
+- **Profiles.** `CSplitScreenLetterBox::Init` `0x101b23e0` reads `scripts/splitscreen_config.txt` (pak01). It has three profiles:
+
+  | Profile | `aspect` | `fov` | Viewmodel FOVs (survivor / hunter / tank / boomer / smoker) |
+  |---|---|---|---|
+  | nonwidescreen | 8:3 | 80 | 46 / 38 / 40 / 46 / 46 |
+  | `widescreen_horizontal_split` | 32:9 | 75 | 35 / 30 / 35 / 45 / 50 |
+  | `widescreen_vertical_split` | 8:9 | 110 | 58 / 75 / 75 / 50 / 62 |
+
+- **Global ConVars.** `0x101b3710` writes the chosen profile's `fov` and viewmodel FOVs into the global ConVars `cl_fov` and `cl_viewmodelfov{survivor,hunter,tank,boomer,smoker}`. These are shared by every player.
+- **Profile choice.** `GetSettings` `0x101b2d70` picks the profile. After the LAYOUT letterbox patch (`1b2d83`), 3 players take the default path: no pillarbox, `cl_fov` 90, viewmodel FOVs 50.
+- **Per-view FOV.** `SetUpView` `0x101bb820` computes each view's aspect as engine vf `0x188(w, h)` from the full view rect, before the pillarbox `0x101b2ed0`. It then applies Hor+: `fov' = 2·atan(tan(fov/2) · aspect · 0.75)`.
+
+| View | Rect | `cl_fov` | Horizontal / vertical FOV |
+|---|---|---|---|
+| Native 2P top/bottom | 1280×360 | 75 | 127.9° / 59.8° |
+| **3P, P3 strip** | 1280×360 | 90 | **138.9° / 73.7°** |
+| 3P, P1 / P2 | 640×360 | 90 | 106.3° / 73.7° (same as 1P 16:9) |
+| Native 2P side by side | 640×720 | 110 | 87.2° / 94.0° |
+
+- **Finding.** Slot 2 gets Hor+ from its own rect. Because the 3P path uses `cl_fov` 90 instead of the horizontal profile's 75, P3 is about 11° wider horizontally and 14° taller than a native 2P strip. The viewmodel FOV is 50 instead of 35.
+- **Minimal change (not applied).** In `SetUpView`, after the aspect is computed (`0x101bba22`), apply an offset only when **3 players are active** (`[0x106deb38+0x64] == 3`, the field the LAYOUT `1b2d83` patch tests) **and** the view's rect aspect is at least about 3.0 (the P3 strip). The offset is `(75 − 90)` on `view.fov` and the per-class viewmodel delta (survivor `35 − 50`) on `fovViewmodel`, before Hor+. Gating on aspect alone would also hit native 2P top/bottom (`cl_fov` already 75, which would become 60) and a 1P 32:9 ultrawide. P1/P2 keep 90. `cl_fov` is shared, so the choice cannot be made per view in `GetSettings`.
+
+### 14.11 M7 guard gaps of player 3: rumble fixed; soundscape and precipitation still guarded (2026-12-01)
+
+**Rumble (G5–G8): fixed, P1.2.**
+
+- **Layout.** The rumble manager is the static object `0x10730218`, `0x2d50` bytes, with no vtable. The static initializer `0x104fc9b0` calls its ctor `0x10095090`. Its per-player state:
+  - 3 channels × `0x14` at `this + slot*0x3c` (`+0..+0x78`);
+  - the scale `float` at `this + 0x2d44 + slot*4` (`0x10732f5c`).
+- **Why it can't grow in place.** In between sits an effect table (`+0x78/+0xf0/+0x168`, indexed by effect, not slot, `0x10094b30`), plus other members (`+0x2d40`, `+0x2d4c`).
+- **Start state.**
+  - The ctor writes only zeros to the channel blocks (2-trip loop `0x100950b0`).
+  - It never writes the scale.
+  - The object is `.bss`, so zeroed store elements 2–3 match elements 0–1 at start (asserted).
+- **Fix.**
+  - **STORE 86 `RUMBLE_CHANNELS`:** `0x78` → `0xf0`, with 6 absolute references rewritten (`[eax+0x10730224/38/4c]`).
+  - **STORE 87 `RUMBLE_SCALE`:** 8 → `0x10`, with 4 references rewritten (`[esi*4+0x10732f5c]`).
+  - **M4R (11 trampolines):** every this-relative channel-block or scale address form in `0x100948a0`, `0x100948e0`, `0x10094ac0`, `0x10094c80` and `0x10094eb0`. Each replaces `this` with the store base, and runs ud2 unless `this == 0x10730218`. Flags are preserved with `pushfd/popfd` where they are live.
+  - **G5–G8 (the only slot entry points):** in P1.2 they run slot < cap and trap slot ≥ cap. P1.1 keeps the skip.
+  - The `mov ecx, 0x10730218` sites (`0x10094e4b`, `0x10095084`, `0x104fc9b1`) keep the original object for the non-slot members.
+- **Asserted.**
+  - The reference sets of both ranges.
+  - The callers of every method, so `this` is always the manager.
+  - Completeness: in the five methods, every based, scaled-index address form is a listed site.
+  - The ctor loop bytes.
+  - No ctor write to the scale.
+- **Engine side.** The client calls inputsystem `SetRumble(left, right, userId = slot, …)` (vf `0x5c`, `0x10094daf`). inputsystem `0x10004c80` bounds `userId ≤ 15`, then vibrates `connected_controllers[userId]` through Steam Input (vf `0x78`). Slot 2 is therefore the third connected controller. That ordering matching player 3's pad is **(H)**.
+
+**Soundscape (G1, G2, G11–G14): kept guarded.**
+- **Layout.** C_SoundscapeSystem is the static `0x10733778`, with per-slot blocks of `0xa8` at `+0x30` (2 of them; members follow). It has 101 slot-derived accesses in 9 functions, many through loop-carried pointers (5 of them NONLINEAR in `0x1009c6f0`).
+- **Fix needed.** A relocated copy of the whole object (all object references rewritten) with a 4-element block, every per-slot access rewritten, and per-element construction for slots 2–3: the blocks hold CUtlVectors and sound GUIDs.
+- **Why not now.** The NONLINEAR accesses cannot be mapped by the per-access method used for CC and rumble without a dataflow proof for each, which is not done.
+- **Disabled for player 3:** ambient soundscapes (DSP and looping ambients). Players 1–2 are unaffected.
+
+**Precipitation (G9, G10): kept guarded.**
+- **Layout.** CClient_Precipitation (`0x760` bytes, 2 allocation sites `0x101f0d1f` / `0x101f0f94`) has per-viewer members from `+0x6a4` to the end:
+  - `0x28`-byte particle state ×2 at `+0x6a4`;
+  - three list-node pairs (`0xc`) at `+0x704/+0x71c/+0x734`, linked into other objects' lists (`0x100325e0`, owner `+0x3a0`);
+  - floats at `+0x74c..+0x758`;
+  - `byte[2]` at `+0x75c`.
+- **Extent.** About 110 accesses, most through a pointer `this + slot*0x28 / *0xc` held across large functions (`0x101ed780`, `0x101f2430`).
+- **Start state.** The ctor `0x101f0270` gives element 1 unrolled non-zero constants (`xmm0`/`xmm1`) and list heads. The dtor `0x101ef7e0` unlinks each element's nodes.
+- **Fix needed.** A CC-style block at `+0x760` (allocation `0x760` → `0x760 + 4·0x60`) with every access rewritten. The ctor values and node setup must be replicated for elements 2–3, and the dtor must unlink 4 elements. A missed pointer form would leave a node of a freed entity linked into another list.
+- **Why not now.** It needs the solver-guided rewrite list (each access's address value) and an INIT trampoline for elements 2–3. It is not proven this pass.
+- **Disabled for player 3:** rain and snow particles (the `func_precipitation` render and simulation loops). Players 1–2 are unaffected.
+
+**Exports.** SPEC `3bd7de01…ed80`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical |
+| P1.2 | 864 | 116 | 88 | adds 2 STORE, 10 reference W, 11 M4R W/TRAMP; G5–G8 P1.2 bytes |
+
+- **LAYOUT.** Its trampoline index is now T115 (written by the exporter); the block itself is unchanged.
+- **Self-tests (offline):** `selftest_p11_run11fix` and `selftest_p12_run11fix` both pass with 0 problems.
+- **FINAL gaps.** STORE 86/87 and M4R are P1.2-only, and the FINAL bytes of G5–G8 still skip. A FINAL export must stage them.
+
+### 14.12 Precipitation per-viewer storage for player 3; soundscape still guarded (2026-12-01)
+
+**Precipitation (G9, G10): fixed, P1.2.**
+
+- **Layout.** CClient_Precipitation is `0x760` bytes. It is allocated only at `0x101f0d1f` and `0x101f0f94` (`push 0x760; call 0x10042ac0`), and `0x10042ac0` zero-fills the allocation. Its ctor is `0x101f0270`, its dtor `0x101ef7e0`, and it is not subclassed: the vtables are written only by the ctor and dtor. The per-viewer `[2]` arrays move to 4-element arrays appended at `+0x760`. The object becomes `0x8b8` bytes.
+
+  | Array | Old | Stride | New (4 elements) |
+  |---|---|---|---|
+  | particle state | `+0x6a4` | `0x28` | `+0x764` |
+  | list node A {prev, next, owner} | `+0x704` | `0xc` | `+0x804` |
+  | list node B | `+0x71c` | `0xc` | `+0x834` |
+  | list node C | `+0x734` | `0xc` | `+0x864` |
+  | float pair | `+0x74c` | `8` | `+0x894` |
+  | byte | `+0x75c` | `1` | `+0x8b4` |
+
+  `+0x6f4..+0x703` and `+0x75e` are per-object members and stay where they are. The particle array starts at `0x764`, not `0x760`, for one reason: the particle byte `+0x14` is reached as `lea r,[s+s*4+0xd7]; [this+r*8]`. The new byte offset `0x778` is divisible by 8, so `0xd7` becomes `0xef` exactly.
+- **Users.** The users are found by a closure: every CClient_Precipitation vtable method (this-adjusted), plus every direct call made with `ecx = this`, 345 functions in all. Of those, only these 7 use an array displacement (asserted):
+  - `0x101ed780` (simulate, G9);
+  - `0x101f2430` (render, G10);
+  - `0x101f05e0`, `0x101f0670` and `0x101f0840`;
+  - the ctor and the dtor.
+
+  The users of the object list `0x107a7e28` (`0x101eec20`, `0x101ee9c0`, `0x101f1e00`) touch no array member (asserted). The list nodes are linked into the owner entity's `+0x3a0` list. They are plain `{prev, next, owner}` records, the same kind CS_NODES already moves.
+- **Rewrite list (M4X, 187 in-place writes, same lengths, no trampolines).**
+  - **161 found from solver values.** These sites come from the M4 solver's address value of every memory operand, `lea` and `add imm` in the users. `0x101f0670` and `0x101f0840` get the slot as parameter 0: their only callers push the slot, at `0x101f2cf9` and `0x101f2d4f`. Each of the 161 has the value `this + k·slot + T`, where the instruction itself adds the constant T. The displacement becomes `new(T)`.
+  - **45 pointer-relative accesses and node escapes keep their displacement.** Each is asserted to have its base formed (by value origin) by a rewritten instruction or by an index `lea`.
+  - **4 index `lea`s** (`0xd7` → `0xef`). Each is asserted to have a single use and a dead register after it.
+  - **Ctor loop.** 12 cross-array disp8 offsets change: `+0x10/14/18` → `+0x28/2c/30` and `+0x28/2c/30` → `+0x58/5c/60`. The byte store moves to `+0x8b4`, and the trip count goes from 2 to 4. The extra unlinks act on zero-filled nodes, so they are no-ops.
+  - **Dtor.** The 4 countdown loops get end pointers at the new array ends and counts 1 → 3.
+  - The operands that the analysis cannot resolve (loop-carried pointers) are exactly the ctor and dtor loop bodies (asserted).
+- **M6X (2 writes).** Both allocations change `push 0x760` → `0x8b8`.
+- **INIT.0x101f0536 (1 trampoline).** It runs after the ctor loop. Elements 2–3 get the ctor constant `[0x1053d150]` at particle `+4/+0xc` and float pair `+0`. These are exactly the element-0/1 `xmm1` stores (asserted: `xmm1` is written once; every other array store is 0).
+- **G9 / G10 in P1.2.** `guard_cap` with `cap_run` uses `cmp eax,3`: a slot below the cap runs, and a slot at or above the cap traps. The compare is signed, so NextValid's −1 still ends the loop. P1.1 bytes are unchanged.
+- **Slot-argument sweep of the newly live helpers.** Once G10 runs, slot 2 reaches `0x101f0670` and `0x101f0840` (slot = arg 0). These are their only slot pushes (asserted):
+  - `0x101f084f` goes to `0x101f05e0`, an M4X user;
+  - `0x101f0823`, `0x101f0ce2`, `0x101f0cee` and `0x101f0cfa` go to `0x1015bab0`.
+
+  `0x1015bab0` stores the slot as the particle's split owner `+0x4e4`. That member is compared at `0x1015bab9` and written only there and at `0x1015c195`. The function then rebuilds the draw mask with the builder loop `0x1015bae0`, which is M3-bounded (run 8). Analysed with the slot as a parameter, it has no slot-indexed access and no further slot argument.
+- **Guard labels.** `reach_skip` is the guarded-call tree seeded only from guards that still skip.
+  - Only functions in `reach_skip` keep the label "under an M7 guard (slot >= 2 disabled)".
+  - A function reached only through a `cap_run` guard (G3–G10) must be in `CAP_RUN_STORAGE` (CC M4C, rumble M4R) or `PR_FUNCS`, or the generator fails.
+  - The newly live G9/G10 callees (`0x101ebc00`, `0x101ebc50`, `0x101ec730`, `0x101f0e90`, `0x101f1e00`, `0x103cfc30..0x103d1690`) have no slot-derived access row.
+- **container_of.** The whole `.text` was scanned for `sub r,base` / `lea r,[r−base]` with any old element base. Every hit is an `ebp`/`esp` frame (asserted), so no code recovers the object from an element or node pointer.
+- **Counters.** In P1.2, the G9/G10 counters (`M7 loop cap G9/G10`) now stay 0; a ud2 there means slot ≥ cap. Their probe text "one hit per loop pass with player 3 present" is stale for P1.2. The run-9 / run-11 G10 counts in `docs/phase2p-pre-p4-closeout.md` are historical.
+- **Report.** `report['p12_precipitation']`. The 98 slot-2 proof rows of these functions now read "CClient_Precipitation per-viewer block (M4X, run 12)". The generator asserts that each of them is in the proof set.
+- **(H) / not checked.**
+  - No datadesc, RecvTable or save/restore table offset was searched for this window. The window holds client-only render and simulation state.
+  - The particle handle at `+0x0` of each element is released by `0x1015d4f0` in the dtor, which now covers 4 elements.
+
+**Soundscape (G1, G2, G11–G14): kept guarded.** No partial implementation. These are the concrete blockers for the next pass:
+- **Layout.** C_SoundscapeSystem `0x10733778` is `0x180` bytes, and its two `0xa8` blocks (`+0x30`, `+0xd8`) are the **end** of the object. The next static object, a ConVar at `0x107338f8` (ctor `0x103d3790` at `0x104fcc15`), follows directly. So the object cannot grow in place: it needs a relocated store of `0x30 + 4·0xa8 = 0x2d0`.
+- **Construction.** The static initializer `0x104fcbe0` runs the ctor `0x1009c1b0` (`mov ecx, 0x10733778`). The ctor writes a vtable `0x10548150` into each block and zeroes the CUtlVector fields `+0x70..+0x94` in a 2-trip loop (`lea edi,[esi+1]`, `dec/jns`). The atexit dtor `0x1051e940` → `0x1009c310` frees each block's CUtlVector memory through g_pMemAlloc in a 2-trip loop (`[ebp-4] = 1`, from `+0x20c` down).
+- **Open question: when does `relocate_object` copy?** The runtime copies `old_size` bytes into the store and zeroes the rest. If that happens after the client's static init:
+  - elements 0–1 are copies whose CUtlVector heap pointers are shared with the old object;
+  - elements 2–3 have no vtable, so the first virtual call through a slot-2 block crashes.
+
+  If it happens before static init, the ctor reference (`0x104fcbe1`) and the loop counts must also be redirected. STORE 85–87 hold PODs only (no vtable, no heap ownership), so they do not answer this.
+- **References.** There are 47 absolute references in 8 places: the static init and atexit stubs, plus `0x1009ac00`, `0x1009b340`, `0x1009b4b0`, `0x1009b970`, `0x1009dbb0` and `0x1009e2d0`. Their targets are `+0`, `+0x1c`, `+0x28`, `+0x30`, `+0xd0` and `+0xd4`. The ones at `+0x180..+0x1ec` (`0x107338f8`, `0x1073391c`, `0x10733940`, `0x10733964`) are the separate ConVar statics, not the object.
+- **NONLINEAR.** `0x1009c6f0` (vf14, G2) has 4 loop-carried block-pointer accesses: `mov ebx,[edx+eax]` at `0x1009c800`, `0x1009c8b0`, `0x1009c970`, and `mov edx,[ecx+eax]` at `0x1009ca23`. Their solver value is `T` with no linear form, so each one needs a hand dataflow proof that `edx`/`ecx` is the block base before it can be redirected. Other functions holding UNKNOWN soundscape accesses: `0x1009cf80` (9), `0x1009cae0` (4), `0x1009bf10` (3), `0x1009d240` (1).
+- **Disabled for player 3:** ambient soundscapes (DSP and looping ambients), as before.
+
+**Exports.** SPEC `da26f1d9…3c29`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical; only the SPEC line changes |
+| P1.2 | 1054 | 117 | 88 | adds M4X 187, M6X 2, INIT 1; G9/G10 P1.2 bytes; LAYOUT and TRIPWIRE kept |
+
+- **Self-tests (offline):** `selftest_p11_run12fix` and `selftest_p12_run12fix` both pass with 0 problems (P1.2: client 1050 + server 3 + engine 1 writes, 117 trampolines, 88 stores). `specgen_selftest` OK. Not live-tested.
+- **FINAL gaps.** M4X, M6X and INIT.0x101f0536 carry FINAL bytes, but the G9/G10 FINAL build still uses bound 2 (as G3/G4 do).
+
+### 14.13 Slot passed in a register: joystick crash (runs 14/16) and sweep (2026-12-02)
+
+**Cause (live capture in run 16, confirmed statically).**
+- **Symptom.** `CCvar::FindVar("joy_variable_frametime")` faulted in vstdlib: the static ConVar at `0x10758e98` had its vtable and `m_pNext` zeroed.
+- **Writers.** CInput joystick helpers `0x1012f900` and `0x1012fb10` compute a pointer into `0x10758e80[2]` (2 × `0xc`), indexed by `max(slot,0)`:
+
+  ```
+  xor eax,eax; test edi,edi; setle al; dec eax; and eax,edi; lea r,[eax+eax*2]; lea r,[r*4+0x10758e80]
+  ```
+
+  At `0x1012f925` and `0x1012fb3e`, `edi` is the slot.
+- **Overflow.** For slot 2 the element is `0x10758e98`, the ConVar.
+- **How the slot arrives.** `0x1012fd00` receives the slot as a stack parameter. It is called from `0x101300d0` and from CInput vf `0xd4` (`0x10135f50`, a virtual callee), and passes the slot on **in `edi`**.
+- **Why the sweeps missed it.** The run-10 sweep covered virtual callees and lost stack pushes. It did not follow register arguments, and the solver only seeds stack parameters.
+- **Why it is intermittent.** The path runs only while a joystick drives that slot.
+
+**Fix (P1.2/FINAL).**
+- **STORE 88 `JOY_SLOT_STATE`:** `0x18` → `0x30`, with both `lea` sites rewritten (`0x1012f928`, `0x1012fb41`). M1 semantics; merged_v2 `p1_group` M2J.
+- **Start state (asserted).** The array is `.bss` (zero) and has no static initializer. Its only writers are the two pointer forms.
+
+**Sweep: slot in a register.**
+- **Method (analysis only).**
+  - For every direct call, each of `eax/ecx/edx/ebx/esi/edi` holding a plain slot value seeds that register as the callee's live-in.
+  - The seeds were combined with the run-10 virtual and untracked-push parameters and re-solved for 6 iterations.
+  - The last iterations only added CRT/library callee-saved pass-throughs (`0x1047…`/`0x1048…`).
+- **Scale.** 437 functions were seeded, giving 286 slot-derived accesses. Classification:
+
+  | Result | Accesses |
+  |---|---|
+  | M1/M2/COVERED | yes |
+  | ENTITY groups, in M4-solved functions (BP_FLASH `0x10067b00`, CS_NODES `0x10226130`, TP_LABEL `0x10257ce0`, TP_NODES `0x1025dce0`) | covered |
+  | Rumble | M4R / guard-dominated |
+  | PRED_SPLIT | M4P |
+  | Precipitation | M4X, plus G9/G10 caps |
+  | Soundscape (`0x1009c0d0`, `0x1009c420`, `0x1009e220`) | dominated by its guards |
+  | `[slot*8 + …]` SplitScreenConVarRef `m_Info[4]` (including `0x10759c60` / `0x10759c84` read by the joystick helpers) | proven |
+  | `g_ScreenSpaceBounds[4]`, the CBitVec bit tests, and the reviewed stack array `0x1001ebd0` | proven |
+  | **The reported array `0x10758e80`** | **fixed (only new defect)** |
+
+- **Invariant.** The solver records register slot arguments of direct calls (`sregs`, record only). The generator asserts that the base-level `(callee, register)` set is unchanged, `REG_SEED_SNAPSHOT = (371, bbce1122bb1bfdf9)`. Report key: `p12_register_slot_seeds`. A changed set means the sweep must be redone.
+- **Limits.** The transitive closure (virtual-callee parameters combined with register seeds) was done in the analysis pass and is documented here. Like `SLOT_CALLS`, it is not re-run by the generator.
+
+**Exports.** SPEC `ff951f2d…d209`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical |
+| P1.2 | 1056 | 117 | 89 | adds 1 STORE, 2 W; LAYOUT kept |
+
+- **Self-tests (offline):** `selftest_p11_run17fix` and `selftest_p12_run17fix` both pass with 0 problems.
+
+## 15. P4: FINAL stage (cap 4), `research/phase2k/patch_spec_p4.txt` (2026-12-02)
+
+**Mechanism.**
+- **Third build.** `gen_patchspec.main()` now builds three times. TRAP_N 3 builds P1.2. TRAP_N 4 builds the default bytes shared by P1.1 and FINAL. TRAP_N 4 with `FINAL_BUILD` builds the FINAL cap-run guards.
+- **Cap-dependent sites** read the build's cap (`TRAP_N`) instead of `STAGE_CAP['P1.2']`, so the 4-build is the FINAL form and the 3-build stays the P1.2 form (P1.2 records unchanged):
+  - the unrolled-initializer INIT, the lazy-init counter (cap−1), TP_LABEL INIT, VR_USERVIEW INIT;
+  - CViewRender INIT `0x101b9e80`, which now copies element 1 to every element 2..cap−1 (matrix store and VR_444 side copies);
+  - the M4P bias trampolines (`cmp slot, cap`);
+  - M4U, which now unlinks the CS_NODES tail nodes of every slot 2..cap−1.
+- **FINAL stage lists.** A post-pass adds FINAL to every entry and merged item that has P1.2. Cap-dependent bytes come from `replacement_by_stage` / `new_by_stage` / `addend_by_stage['FINAL']`, from the 4-build default trampoline, or from `trampoline_by_stage['FINAL']`:
+  - the 9 cap-run guard trampolines G3–G10: run slot < 4, trap slot ≥ 4;
+  - the soundscape guards G1/G2/G11–G14: unchanged, still skip slots ≥ 2 and trap ≥ 4;
+  - M9 server `GetMaxSplitscreenPlayers` returns 4.
+- **Exporter.** Stage `FINAL`:
+  - object and reference counts as in P1.2;
+  - SIDEPAGE for all 10 side-arena pages (slot-2 and slot-3 pages read/write);
+  - the M3 slot-loop bound is `04`;
+  - LAYOUT and TRIPWIRE are emitted unchanged.
+
+**What FINAL contains** (bound 4 throughout):
+- M1/M2 (end pointers and bias at `4×stride`);
+- M3 object counts and slot loops (`cmp r,4`); M3L/M3P/M3S at 4; M3V `0xf`; M3G `04`;
+- M4 (trap ≥ 4); M4P/M4U/M4L/M4R/M4C/M4X; M6/M6P/M6C/M6X; M7; M8; M10; INIT (elements 2–3);
+- the stores LEAF_SPLIT_HI, showerror, rumble 86/87 and joystick 88;
+- LAYOUT (3-player branch only; the native 4-player 2×2 branch `0x101b3567` and the letterbox write `1b2d83` cover 4 players) and TRIPWIRE.
+
+**Invariants re-run at cap 4** (every build runs the full generator):
+- init completeness: `cap_i = 4`, elements 0..3;
+- iterated ≤ initialised: M1 `elements_by_stage` FINAL = 4;
+- the loop scan;
+- the slot-call and register-seed snapshots, which are cap-independent and unchanged.
+
+The `cmd` prefix table `0x106e6f4c` is `{"", "cmd2 ", "cmd3 ", "cmd4 ", NULL}`, so slot 3 reads `"cmd4 "`. The earlier REVIEW note was off by one; cap 4 is fine.
+
+**M8 / server.**
+- The DLL helpers `helper_sv_setupvis` / `helper_vf345` loop `slot = 2 .. split_cap()−1`, so they cover slot 3 at cap 4.
+- `maxplayers` / bot replacement for 4 humans was not re-checked statically. Run 9 status showed "(4 max)" **(H)**.
+
+**Side arena.** In FINAL, slot-3 elements live on the slot-3 pages (now read/write). Only the no-access pages of the P1.2 stage relied on slot-3 trapping; in FINAL the trampolines trap only slot ≥ 4.
+
+**Still not done in FINAL:**
+- soundscape for slots 2–3 (guarded, §14.11–§14.12);
+- the shadow-map limit (one flashlight depth texture per view; vanilla);
+- the P3 FOV proposal (§14.10).
+
+**Exports.**
+
+| Spec | SPEC | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|---|
+| P1.1 | `fca88fa6…64e8` | 693 | 86 | 84 | records identical |
+| P1.2 | `fca88fa6…64e8` | 1056 | 117 | 89 | records identical |
+| FINAL | `fca88fa6…64e8` | 1056 | 117 | 89 | 10 SIDEPAGE |
+
+- **Self-tests (offline):** `selftest_p11_p4`, `selftest_p12_p4` and `selftest_p4_p4` all pass with 0 problems.
+
+## 16. FINAL: connect packet userinfo mask (P4 run 1 rejection) (2026-12-02)
+
+**Symptom (P4 run 1).** The 4-user reconnect was rejected with `STEAM certificate length error! 0/2048`. The 1-user connect and every 3-user reconnect in the P1.2 runs succeeded.
+
+**Cause.**
+- **Confirmed statically:**
+  - `SendConnectPacket` (engine `0x100563a0`) serialises each split slot's ConVar list into a 1200-byte (`0x4b0`) `bf_write`, followed by the SteamID and the Steam certificate.
+  - The writer's overflow flag is sticky. Once a write does not fit, every later write is dropped.
+  - The server's inline `ReadShort` (`0x1013b575`) returns 0 when it reads past the end of the packet.
+  - `0x10133f80` rejects a length of 0.
+- **(H):** that 4 users overflow and 3 do not. This is an estimate from the size budget.
+
+**Per-slot payload.**
+- `0x101920f0` selects the ConVars of slot k>0 with `IsFlagSet(0x40200)`. `IsFlagSet` is an OR test (`0x10282980`).
+- So every `FCVAR_SS_ADDED` clone is sent for that slot: about 16–18 clones, roughly 300 bytes per slot.
+
+**Fix (FINAL only, exporter CONNECT block).**
+- `W engine.dll 192136 00020400 → 00020000`: `mov [ebp-0x210],0x40200` becomes `0x200`.
+- Slot k>0 then sends only the USERINFO clones, the same rule slot 0 uses.
+- Clones keep `FCVAR_USERINFO` (vstdlib `0x10001f50`: `flags & ~0x8000 | 0x40000`).
+- The change only disables sending. Non-USERINFO split clones are no longer sent by any of the 4 callers:
+  - connect `0x1005654f`;
+  - the userinfo updates `0x10093257`, `0x101856b0`, `0x101959dd`.
+- **(H):** the server never needs those clones, because slot 0 never sends non-USERINFO ConVars either.
+
+**Exports.** The SPEC hash is unchanged: the JSON is untouched.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical |
+| P1.2 | 1056 | 117 | 89 | records identical |
+| FINAL | 1057 | 117 | 89 | +1 engine W |
+
+- **Self-test (offline):** `selftest_p4_connect` passes with 0 problems.
+- **Checker.** `check_p11_selftest.py` now accepts and verifies the CONNECT engine write next to the tripwire.
+
+**Not verified:** a live 4-user connect.
+
+## 17. P4 run 2 follow-ups: shadows and HUD layout (2026-12-02)
+
+P4 run 2 (`--players 4`, CONNECT fix) passed: 4 humans, session complete, no exception, no tripwire. The user reported two visual faults.
+
+### 17.1 Shadows frozen / showing several small shadows (fixed, P1.2 + FINAL)
+
+**Cause (confirmed statically).**
+- `C_BaseEntity::CreateShadow` (`0x1004bf80`) builds `m_ShadowBits` (`ent+0x1e4`, `CBitVec<2>`) over the valid slots, then masks it with 3 at `0x1004c053` and `0x1004c0a9`. `CBitVec::Compare` (`0x100452b0`) masks both operands with 3 as well (`0x100452cb`, `0x100452e5`). Bits 2–3 were erased.
+- The bits go to `CClientShadowMgr::CreateShadow` (`0x100d44b0`, `ClientShadow_t +0xa4/+0xa8`).
+- `CVisibleShadowList::EnumShadow` (`0x100cc360`) lists a shadow once per frame, in the first view that sees it (`m_nRenderFrame`, `+0x9c`).
+- `DrawRenderToTextureShadow` (`0x100d0b70`) returns without rendering when the view's slot bit is clear.
+- So a shadow first seen by view 3 or 4 was never re-rendered. Its texture went stale, and its fragment of the 1024×1024 `_rt_Shadows` atlas (LRU) was taken by other shadows: one entity showed several small shadows.
+
+**Fix 1: M3V ×4** (generator). End mask 3 → 7 (P1.2) / `0xf` (FINAL) at the four sites. Invariant: the generator asserts that these, the two run-8 sites and one known false positive are every `and dword [mem],3` in client `.text`.
+
+**Fix 2: SHADOWRELIST** (exporter trampoline at `0x100d0bb5`). This is a vanilla fault that 3–4 views make common: when the first view to list a shadow is one whose slot bit is clear (a player's own shadow in the own view), no later view lists it again. On that early return the trampoline sets `m_nRenderFrame = -1` (its init value), so the next view lists it again. `+0x9c` has one reader (`EnumShadow`).
+
+**Not changed:** the over-budget path `0x100caed0` has the same early return. The flashlight limit (one depth texture per view) is unchanged.
+
+### 17.2 Teammate / bot health bars in the middle (fixed, P1.2 + FINAL)
+
+**Cause (confirmed statically).** Three functions build the HUD `.res` "conditions" (`0x101e1680` for `scripts/HudLayout.res`, `0x102cc8xx`, `0x102e1dxx`). They know only the 2-player shapes: `ss_verticalsplit` → vertical + left/right; otherwise horizontal + (slot 0 ? top : bottom). `HudLayout.res` then places `CHudTeamDisplay` at `ypos c-59` (vertical centre) for horizontal. A 2×2 quadrant has the whole screen's aspect, so the strip layout is wrong there, and slot 0 differed from the others.
+
+**Fix: HUDCOND ×3** (exporter trampolines at `0x101e1724`, `0x102cc8e1`, `0x102e1da5`).
+- Fewer than 3 valid rects (`CBitVec 0x107a2184`) → original code.
+- Otherwise, from the rect table `0x107a2020`: another rect with the same y and w means a quadrant → only `if_split_screen_active`, so the single-player positions apply inside the quadrant (teammate bars at the bottom).
+- Otherwise (the wide strip of the 3-player T) → the horizontal branch.
+- Reads only.
+
+**(H):** `0x107a2184` holds exactly the valid rect bits at layout time; the layout is re-applied when the player count changes.
+
+### 17.3 Exports
+
+SPEC `03444312…1932`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical |
+| P1.2 | 1064 | 121 | 89 | +4 M3V, +3 HUDCOND, +1 SHADOWRELIST |
+| FINAL | 1065 | 121 | 89 | same, plus CONNECT |
+
+- **Self-tests (offline):** `selftest_p11_r3`, `selftest_p12_r3`, `selftest_p4_r3` pass with 0 problems.
+- **Not verified:** a live run with these fixes.
+
+**Still open:** soundscape for slots 2–3 (guarded), the FOV proposal (§14.10), bot take-over when one of 4 humans leaves (not checked).
+
+## 18. P4 run 3 and soundscape for slots 2–3 (2026-12-02)
+
+**P4 run 3** (SPEC `03444312…1932`, `--players 4`): AUTOMATED PASS. The user confirmed that shadows are fixed and the teammate bars sit at the bottom of each quadrant.
+
+### 18.1 Soundscape: guards lifted, whole object relocated (P1.2 + FINAL)
+
+This replaces the "kept guarded" state of §14.11–§14.12.
+
+**Design.** C_SoundscapeSystem (`0x10733778`, `0x180` bytes) ends with its 2 per-slot blocks (`0xa8` at `+0x30`), and a ConVar follows at `0x107338f8`, so it cannot grow in place. STORE 89 `SOUNDSCAPE_SYSTEM` is a store of `0x30 + 4·0xa8 = 0x2d0` bytes. All 39 absolute references to the object are rewritten (targets `+0`, `+0x1c`, `+0x28`, `+0x30`, `+0xd0`, `+0xd4`; all are relocations in code).
+
+**Why no per-access rewrite is needed.** Every block access is either this-relative or `slot·0xa8 + abs`, and both follow the store. This removes the NONLINEAR blocker of §14.12.
+
+**Construction (answers the open question of §14.12).** The runtime patches at map time, before the client's static initializers. The static initializer `0x104fcbe0` therefore runs the ctor `0x1009c1b0` through the rewritten reference and constructs the object in the store. The old `.bss` bytes are all zero in the file (asserted) and are never touched.
+
+**M3N ×6** (counted loops over the blocks → cap):
+
+| Site | Change |
+|---|---|
+| `0x1009c1dd` | ctor: block count−1 |
+| `0x1009c31f`, `0x1009c326` | dtor: block count−1 and end offset `0x30 + n·0xa8 + 0x8c` |
+| `0x1009b953`, `0x1009ba4e`, `0x1009bc9b` | the three ACTIVE_SPLITSCREEN_PLAYER_GUARD loops |
+
+**Guards.** G1, G2 and G11–G14 are now cap-run: they run slot < cap and trap slot ≥ cap. `guard_loop` gained the cap-run bound. The FINAL build now rebuilds 15 cap-run guard trampolines.
+
+**Invariants (asserted).**
+- The reference set: 39 references with the 6 target offsets above.
+- The two references to `0x107338f8` are `mov ecx, imm` (the ConVar's `this`), not end pointers.
+- In the soundscape translation unit (`0x1009ac00..0x1009e600`) the only `cmp r,2` are the three M3N loops and two argc compares (`0x1009e44b`, `0x1009e4e2`).
+- No instruction there indexes a stack array by a register.
+
+**(H):**
+- Callees outside the translation unit hold no 2-wide per-slot state. The slot-2 proof raised no unclassified access, but it only sees slot-derived accesses.
+- The engine plays the looping ambients of slots 2–3 correctly.
+
+### 18.2 Door / render glitch: not found (read-only)
+
+- **Area portals (doors) are merged for all players (confirmed).**
+  - Client: `render->SetAreaState` is called once, for slot 0 only (`0x10069b51`, vanilla).
+  - Server: `ClientSetupVisibility` (`0x100f24a0`) collects the eye origins. Slot 1 is native; slots 2–3 are added by the M8 helper.
+  - Server: `UpdateAreaBits` (`0x1018a440`) merges the area bits of every entry of the player's split-screen vector (`0x1007ac10`), in a counted loop.
+- **(H):** that vector contains slots 2–3.
+- **Flashlight depth pool:** unchanged, 1 per view (`0x100c5a2c`: 8 with `-tools`, else 1). Raising it was not tried. Other players' flashlights casting no shadow is vanilla behaviour.
+- **Flashlight shutdown loop** `0x100d036c`: already bounded by M3.
+- **Next:** a screenshot or a precise description is needed: which view, what the door looks like, and whether it happens while the door moves.
+
+### 18.3 Exports
+
+SPEC `6bd360ed…c7eb`.
+
+| Spec | Writes | Trampolines | Stores | Notes |
+|---|---|---|---|---|
+| P1.1 | 693 | 86 | 84 | records identical |
+| P1.2 | 1109 | 121 | 90 | +1 STORE (39 refs), +6 M3N |
+| FINAL | 1110 | 121 | 90 | same |
+
+- **Self-tests (offline):** `selftest_p11_r4`, `selftest_p12_r4`, `selftest_p4_r4` pass with 0 problems.
+- **Not verified:** a live run with the soundscape change.
+
+### 18.4 P4 run 4 and the bright door (2026-12-02)
+
+**P4 run 4** (SPEC `6bd360ed…c7eb`, soundscape store): AUTOMATED PASS. 4 humans, no exception, no tripwire, and the old-storage monitor stayed clean. Whether players 3–4 hear ambient soundscapes is not yet confirmed by the user.
+
+**Bright door in a dark room** (user screenshots, `c1m1_hotel`; the door and its frame are lit while the room behind is dark, intermittently; a flickering lamp is behind the player). Read-only, cause not found.
+
+- **Checked, correct:**
+  - Both per-view flashlight list builders (`0x100cd220` depth textures, `0x100cd400` flashlights) skip a flashlight whose split-screen owner (`ClientShadow_t +0x10c`) is not the active slot.
+  - The owner is set from the active slot at creation (`0x100d4607`).
+  - The per-slot flashlight manager `0x100ee520` has 4 slots, and its shutdown loop is bounded by M3.
+- **(H) leading explanation: vanilla.** The door and frame are dynamic props, lit by one lighting sample at their origin. That sample follows the flickering (light-style) lamp in the corridor, while the room's lightmaps do not. So the door brightens and dims on its own.
+- **To confirm:** an unpatched 1-player run standing at the same door. If the door flickers there too, it is not the mod.

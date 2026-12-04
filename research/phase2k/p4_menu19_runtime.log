@@ -1,0 +1,1178 @@
+[      0 ms] l4d2_4p P1.x attach (pid 55944)
+[      0 ms] spec: 3 modules, 646 verify records, 1113 writes, 122 trampolines, 90 stores, 1175 fixups, 86 counters, stage FINAL, sha 6bd360edbc4246485a804e9a3bbe77061b561ae4f1f6f6ce34d194dd985fc7eb
+[     16 ms] stage FINAL cap 4, side pages read/write mask 3ff
+[     16 ms] notify loaded: SHELL32.dll at 77300000
+[     31 ms] notify loaded: msvcrt.dll at 756C0000
+[     31 ms] notify loaded: sechost.dll at 75790000
+[     31 ms] notify loaded: RPCRT4.dll at 75BC0000
+[     31 ms] notify loaded: ADVAPI32.dll at 75630000
+[     47 ms] notify loaded: combase.dll at 75820000
+[     47 ms] notify loaded: ole32.dll at 76520000
+[     47 ms] notify loaded: WS2_32.dll at 755C0000
+[     47 ms] notify loaded: WSOCK32.dll at 71B00000
+[     47 ms] notify loaded: steam_api.dll at 69B10000
+[     47 ms] notify loaded: WINMM.dll at 72B40000
+[     47 ms] notify loaded: tier0.dll at 69A90000
+[     47 ms] notify loaded: vstdlib.dll at 69C30000
+[     63 ms] notify loaded: launcher.dll at 71690000
+[     63 ms] notify loaded: psapi.dll at 755B0000
+[     94 ms] notify loaded: OLEAUT32.dll at 767D0000
+[     94 ms] notify loaded: CFGMGR32.dll at 718E0000
+[     94 ms] notify loaded: GameOverlayRenderer.dll at 69900000
+[    125 ms] notify loaded: filesystem_stdio.dll at 698A0000
+[    125 ms] notify loaded: kernel.appcore.dll at 71C90000
+[    141 ms] notify loaded: bcryptPrimitives.dll at 75B40000
+[    141 ms] notify loaded: uxtheme.dll at 71560000
+[    156 ms] notify loaded: WININET.dll at 70DA0000
+[    156 ms] notify loaded: IPHLPAPI.DLL at 72AA0000
+[    156 ms] notify loaded: engine.dll at 5E9A0000
+[    172 ms] engine.dll base 5e9a0000 via notify: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[    172 ms] engine.dll PATCHED: 5 writes, 1 trampolines (013F0000, 32 B), 0 stores (0 B)
+[    219 ms] notify loaded: inputsystem.dll at 71660000
+[    219 ms] notify loaded: materialsystem.dll at 69760000
+[    234 ms] notify loaded: datacache.dll at 69710000
+[    234 ms] notify loaded: studiorender.dll at 5E540000
+[    234 ms] notify loaded: vphysics.dll at 69550000
+[    234 ms] notify loaded: vscript.dll at 694C0000
+[    250 ms] notify loaded: COMCTL32.dll at 693A0000
+[    250 ms] notify loaded: MSVFW32.dll at 69440000
+[    250 ms] notify loaded: MSACM32.dll at 69470000
+[    250 ms] notify loaded: AVIFIL32.dll at 69490000
+[    250 ms] notify loaded: binkw32.dll at 10000000
+[    250 ms] notify loaded: valve_avi.dll at 69C00000
+[    266 ms] notify loaded: vguimatsurface.dll at 68AE0000
+[    266 ms] notify loaded: SHLWAPI.dll at 75C90000
+[    266 ms] notify loaded: vgui2.dll at 692B0000
+[    281 ms] notify loaded: dwmapi.dll at 72920000
+[    281 ms] notify loaded: VERSION.dll at 72FA0000
+[    281 ms] notify loaded: CRYPT32.dll at 769C0000
+[    281 ms] notify loaded: dxcore.dll at 70800000
+[    281 ms] notify loaded: d3d9.dll at 68550000
+[    297 ms] notify loaded: shaderapidx9.dll at 689E0000
+[    297 ms] notify loaded: nvldumd.dll at 684B0000
+[    313 ms] notify loaded: msasn1.dll at 72900000
+[    313 ms] notify loaded: cryptnet.dll at 68C60000
+[    328 ms] notify loaded: cryptbase.dll at 716C0000
+[    328 ms] notify loaded: wldp.dll at 715F0000
+[    344 ms] notify loaded: drvstore.dll at 68370000
+[    344 ms] notify loaded: devobj.dll at 68340000
+[    359 ms] notify loaded: wintrust.dll at 77280000
+[    375 ms] notify loaded: imagehlp.dll at 76880000
+[    391 ms] notify loaded: CRYPTSP.dll at 710D0000
+[    406 ms] notify loaded: rsaenh.dll at 71090000
+[    406 ms] notify loaded: bcrypt.dll at 716D0000
+[    422 ms] notify loaded: nvgpucomp32.dll at 637D0000
+[    547 ms] notify loaded: POWRPROF.dll at 72700000
+[    547 ms] notify loaded: NvMemMapStorage.dll at 636D0000
+[    547 ms] notify loaded: UMPDC.dll at 71D10000
+[    563 ms] notify loaded: windows.storage.dll at 71FC0000
+[    563 ms] notify loaded: SHCORE.dll at 0DD20000
+[    594 ms] notify loaded: nvd3dum.dll at 5F580000
+[    750 ms] notify loaded: directxdatabasehelper.dll at 5F520000
+[    750 ms] notify loaded: resourcepolicyclient.dll at 69380000
+[    766 ms] notify loaded: SETUPAPI.dll at 76DB0000
+[    766 ms] notify loaded: tier0_s.dll at 69210000
+[    766 ms] notify loaded: vstdlib_s.dll at 68970000
+[    766 ms] notify loaded: MSWSOCK.dll at 71400000
+[    781 ms] notify loaded: Secur32.dll at 72F90000
+[    781 ms] notify loaded: SSPICLI.DLL at 72B00000
+[    781 ms] notify loaded: steamclient.dll at 5D020000
+[   1344 ms] notify loaded: xinput1_4.dll at 69380000
+[   1344 ms] notify loaded: CoreMessaging.dll at 5CCC0000
+[   1344 ms] notify loaded: inputhost.dll at 5CEA0000
+[   1344 ms] PADS xinput users connected mask 1 (user0..3 = 1000)
+[   1438 ms] notify loaded: crashhandler.dll at 5CDE0000
+[   1516 ms] notify loaded: KBDUS.DLL at 71730000
+[   1516 ms] notify loaded: clbcatq.dll at 76D20000
+[   1531 ms] notify loaded: deviceaccess.dll at 68930000
+[   1578 ms] notify loaded: stdshader_dbg.dll at 688F0000
+[   1578 ms] notify loaded: stdshader_dx9.dll at 5CC00000
+[   1625 ms] notify loaded: USP10.dll at 691F0000
+[   1625 ms] notify loaded: WINSPOOL.DRV at 5B6D0000
+[   1625 ms] notify loaded: COMDLG32.dll at 75CF0000
+[   1641 ms] notify loaded: WINHTTP.dll at 72B80000
+[   1641 ms] notify loaded: USERENV.dll at 72F30000
+[   1641 ms] notify loaded: srvcli.dll at 71D30000
+[   1641 ms] notify loaded: netutils.dll at 72AD0000
+[   1641 ms] notify loaded: iertutil.dll at 71D60000
+[   1641 ms] notify loaded: urlmon.dll at 72760000
+[   1641 ms] notify loaded: dhcpcsvc.DLL at 71A80000
+[   1641 ms] notify loaded: MSIMG32.dll at 71730000
+[   1656 ms] notify loaded: libcef.dll at 5B760000
+[   1656 ms] notify loaded: chromehtml.dll at 5CB00000
+[   1672 ms] notify loaded: icudt.dll at 16690000
+[   1688 ms] notify loaded: GLU32.dll at 5B560000
+[   1688 ms] notify loaded: opengl32.dll at 5B5E0000
+[   1703 ms] notify loaded: NSI.dll at 75AC0000
+[   1703 ms] notify loaded: nlansp_c.dll at 71A50000
+[   1750 ms] notify loaded: wbemcomn.dll at 5B4E0000
+[   1750 ms] notify loaded: wbemprox.dll at 68D80000
+[   1766 ms] notify loaded: wbemsvc.dll at 5F4B0000
+[   1781 ms] notify loaded: fastprox.dll at 5B400000
+[   1813 ms] notify loaded: amsi.dll at 5F230000
+[   1813 ms] notify loaded: profapi.dll at 71AB0000
+[   1813 ms] notify loaded: MpOav.dll at 5B370000
+[   2141 ms] notify loaded: unicode.dll at 5CDC0000
+[   2141 ms] notify loaded: napinsp.dll at 70D80000
+[   2156 ms] notify loaded: DSPARSE.dll at 71930000
+[   2156 ms] notify loaded: DNSAPI.dll at 71940000
+[   2156 ms] notify loaded: winrnr.dll at 70D60000
+[   2172 ms] notify loaded: wshbth.dll at 70D40000
+[   2172 ms] notify loaded: fwpuclnt.dll at 711D0000
+[   2188 ms] notify loaded: rasadhlp.dll at 71720000
+[   2188 ms] notify loaded: MSCTF.dll at 768A0000
+[   2219 ms] notify loaded: textinputframework.dll at 5B260000
+[   2234 ms] notify loaded: wintypes.dll at 712F0000
+[   2234 ms] notify loaded: CoreUIComponents.dll at 5AFC0000
+[   2266 ms] notify loaded: Oleacc.dll at 5AF60000
+[   2281 ms] notify loaded: resourcepolicyclient.dll at 5AF40000
+[   2500 ms] notify loaded: nvspcap.dll at 5AE20000
+[   2531 ms] notify loaded: ntmarta.dll at 71CB0000
+[   2625 ms] notify loaded: gpapi.dll at 717C0000
+[   2703 ms] notify loaded: nvppe.dll at 5ACE0000
+[   2828 ms] notify loaded: MMDevApi.dll at 69B60000
+[   2844 ms] notify loaded: AUDIOSES.DLL at 5AB60000
+[   2859 ms] notify loaded: Windows.UI.dll at 5AA40000
+[   2875 ms] notify loaded: matchmaking.dll at 5A9B0000
+[   2891 ms] notify loaded: client.dll at 5A040000
+[   2922 ms] client.dll base 5a040000 via notify: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[   2938 ms] client.dll PATCHED: 1105 writes, 119 trampolines (22340000, 7616 B), 90 stores (82080 B)
+[   3156 ms] notify loaded: server.dll at 596B0000
+[   3188 ms] server.dll base 596b0000 via notify: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[   3188 ms] server.dll PATCHED: 3 writes, 2 trampolines (224F0000, 64 B), 0 stores (0 B)
+[   3344 ms] notify loaded: soundemittersystem.dll at 59680000
+[   3344 ms] notify loaded: scenefilecache.dll at 59660000
+[   3375 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   3594 ms] LOBBY command l4d2_4p_lobby registered
+[   3609 ms] SetActiveSplitScreenPlayerSlot: engine max now 1 (call 1)
+[   4172 ms] SetActiveSplitScreenPlayerSlot: engine max now 4 (call 7)
+[   4188 ms] SLOTCALL slot 1 engine+14a9b2
+[   4188 ms] SLOTCALL slot 2 engine+14a9b2
+[   4188 ms] SLOTCALL slot 3 engine+14a9b2
+[   4188 ms] SLOTCALL slot 1 engine+52474
+[   4188 ms] SLOTCALL slot 2 engine+52474
+[   4188 ms] SLOTCALL slot 3 engine+52474
+[   4250 ms] notify loaded: gameui.dll at 593F0000
+[   4391 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   5406 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   6031 ms] SLOTCALL slot 1 client+1b3c06
+[   6047 ms] SLOTCALL slot 2 client+1b3c06
+[   6047 ms] SLOTCALL slot 3 client+1b3c06
+[   6047 ms] SLOTCALL slot 1 client+228546
+[   6047 ms] SLOTCALL slot 2 client+228546
+[   6047 ms] SLOTCALL slot 3 client+228546
+[   6125 ms] SLOTCALL slot 1 client+a9b66
+[   6125 ms] SLOTCALL slot 2 client+a9b66
+[   6141 ms] SLOTCALL slot 3 client+a9b66
+[   6188 ms] SLOTCALL slot 1 client+a9cd7
+[   6188 ms] SLOTCALL slot 2 client+a9cd7
+[   6188 ms] SLOTCALL slot 3 client+a9cd7
+[   6188 ms] SLOTCALL slot 1 client+24bfd6
+[   6203 ms] SLOTCALL slot 2 client+24bfd6
+[   6203 ms] SLOTCALL slot 3 client+24bfd6
+[   6203 ms] SLOTCALL slot 1 client+a9e67
+[   6203 ms] SLOTCALL slot 2 client+a9e67
+[   6203 ms] SLOTCALL slot 3 client+a9e67
+[   6219 ms] SLOTCALL slot 1 client+1b2293
+[   6219 ms] SLOTCALL slot 2 client+1b2293
+[   6219 ms] SLOTCALL slot 3 client+1b2293
+[   6219 ms] SLOTCALL slot 1 client+9bc86
+[   6219 ms] SLOTCALL slot 2 client+9bc86
+[   6219 ms] SLOTCALL slot 3 client+9bc86
+[   6328 ms] SLOTCALL slot 1 client+2956
+[   6328 ms] SLOTCALL slot 2 client+2956
+[   6328 ms] SLOTCALL slot 3 client+2956
+[   6328 ms] SLOTCALL slot 1 client+825c6
+[   6344 ms] SLOTCALL slot 2 client+825c6
+[   6344 ms] SLOTCALL slot 3 client+825c6
+[   6344 ms] SLOTCALL slot 3 client+8262d
+[   6359 ms] SLOTCALL slot 2 client+8262d
+[   6359 ms] SLOTCALL slot 1 client+8262d
+[   6422 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   6422 ms] RECTS s0 0,0 1280x720 s1 0,0 0x0 s2 0,0 0x0 s3 0,0 0x0
+[   7047 ms] SLOTCALL slot 1 client+aa00b
+[   7063 ms] SLOTCALL slot 2 client+aa00b
+[   7094 ms] SLOTCALL slot 3 client+aa00b
+[   7125 ms] SLOTCALL slot 1 client+aa1d7
+[   7125 ms] SLOTCALL slot 2 client+aa1d7
+[   7125 ms] SLOTCALL slot 3 client+aa1d7
+[   7125 ms] SLOTCALL slot 1 client+134f26
+[   7125 ms] SLOTCALL slot 2 client+134f26
+[   7125 ms] SLOTCALL slot 3 client+134f26
+[   7141 ms] SLOTCALL slot 1 client+1b28c6
+[   7141 ms] SLOTCALL slot 2 client+1b28c6
+[   7141 ms] SLOTCALL slot 3 client+1b28c6
+[   7141 ms] SLOTCALL slot 1 client+aa2e9
+[   7141 ms] SLOTCALL slot 2 client+aa2e9
+[   7141 ms] SLOTCALL slot 3 client+aa2e9
+[   7141 ms] SLOTCALL slot 1 client+1d8ba6
+[   7156 ms] SLOTCALL slot 2 client+1d8ba6
+[   7156 ms] SLOTCALL slot 3 client+1d8ba6
+[   7422 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   7953 ms] SLOTCALL slot 1 client+c2c13
+[   7984 ms] SLOTCALL slot 2 client+c2c13
+[   8016 ms] SLOTCALL slot 3 client+c2c13
+[   8094 ms] SLOTCALL slot 1 client+7f6f3
+[   8094 ms] SLOTCALL slot 2 client+7f6f3
+[   8094 ms] SLOTCALL slot 3 client+7f6f3
+[   8109 ms] SLOTCALL slot 1 client+12fdf6
+[   8109 ms] SLOTCALL slot 2 client+12fdf6
+[   8109 ms] SLOTCALL slot 3 client+12fdf6
+[   8156 ms] notify loaded: mss32.dll at 220E0000
+[   8156 ms] notify loaded: vaudio_miles.dll at 593D0000
+[   8203 ms] notify loaded: mssmp3.asi at 26FB0000
+[   8219 ms] notify loaded: mssdolby.flt at 26FD0000
+[   8250 ms] notify loaded: mssds3d.flt at 26FE0000
+[   8281 ms] notify loaded: mssdsp.flt at 26FF0000
+[   8328 ms] notify loaded: msseax.flt at 27010000
+[   8344 ms] notify loaded: msssrs.flt at 27020000
+[   8359 ms] notify loaded: msdmo.dll at 713F0000
+[   8359 ms] notify loaded: ResampleDmo.DLL at 59270000
+[   8375 ms] notify loaded: winmmbase.dll at 59320000
+[   8375 ms] notify loaded: dsound.dll at 59350000
+[   8406 ms] notify loaded: resourcepolicyclient.dll at 59250000
+[   8438 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[   8469 ms] notify loaded: avrt.dll at 69BF0000
+[   9438 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  10453 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  10891 ms] SLOTCALL slot 1 client+2e1a7f
+[  10891 ms] SLOTCALL slot 2 client+2e1a7f
+[  10891 ms] SLOTCALL slot 3 client+2e1a7f
+[  10906 ms] SLOTCALL slot 3 client+2d3414
+[  10906 ms] SLOTCALL slot 3 client+2d2745
+[  10906 ms] SLOTCALL slot 3 client+2be963
+[  10906 ms] SLOTCALL slot 2 client+2d3414
+[  10906 ms] SLOTCALL slot 2 client+2d2745
+[  10906 ms] SLOTCALL slot 2 client+2be963
+[  10906 ms] SLOTCALL slot 1 client+2d3414
+[  10906 ms] SLOTCALL slot 1 client+2d2745
+[  10906 ms] SLOTCALL slot 1 client+2be963
+[  10938 ms] SLOTCALL slot 1 client+b196a
+[  10953 ms] SLOTCALL slot 2 client+b196a
+[  10953 ms] SLOTCALL slot 3 client+b196a
+[  11063 ms] SLOTCALL slot 3 client+81952
+[  11063 ms] SLOTCALL slot 2 client+81952
+[  11063 ms] SLOTCALL slot 1 client+81952
+[  11109 ms] notify loaded: serverbrowser.dll at 59150000
+[  11453 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  12453 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  13469 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  14469 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  15469 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  16469 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  17469 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  18484 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  18578 ms] PADEVT code 92 slot 1 type 0
+[  19484 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  19875 ms] PADEVT code 105 slot 0 type 0
+[  19891 ms] PADEVT code 111 slot 1 type 0
+[  20484 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  21016 ms] PADEVT code f2 slot 0 type 0
+[  21016 ms] PADEVT code 111 slot 1 type 0
+[  21234 ms] PADEVT code f2 slot 0 type 0
+[  21234 ms] PADEVT code 111 slot 1 type 0
+[  21422 ms] PADEVT code f2 slot 0 type 0
+[  21422 ms] PADEVT code 111 slot 1 type 0
+[  21500 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  21594 ms] PADEVT code f2 slot 0 type 0
+[  21609 ms] PADEVT code 111 slot 1 type 0
+[  21750 ms] PADEVT code f2 slot 0 type 0
+[  21766 ms] PADEVT code 111 slot 1 type 0
+[  22109 ms] PADEVT code 92 slot 1 type 0
+[  22500 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  22953 ms] PADEVT code f4 slot 0 type 0
+[  22953 ms] PADEVT code 110 slot 1 type 0
+[  23141 ms] PADEVT code f4 slot 0 type 0
+[  23141 ms] PADEVT code 110 slot 1 type 0
+[  23281 ms] PADEVT code 72 slot 0 type 0
+[  23297 ms] PADEVT code 92 slot 1 type 0
+[  23375 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA1923C
+[  23375 ms] LOBBY after CreateSession: session 0537C8B8 settings 03771C50 panel 03B74900
+[  23391 ms] LOBBY session 0537C8B8: Command hooked (orig 5A9D5840)
+[  23422 ms] LOBBY OpenWindow(9 GameLobby) -> 053F4E00
+[  23422 ms] LOBBY sync: joined mask 0, 1 players (lobby 053F4E00)
+[  23438 ms] LOBBY windows after sync: 9=053F4E00 2c=087BF800
+[  23438 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA1923C
+[  23469 ms] LOBBY windows at session destroy: 9=053F4E00 2c=087BF800
+[  23469 ms] LOBBY session destroyed callers: matchmaking.dll+1beb7 l4d2_4p.dll+38f5 ?+0
+[  23484 ms] LOBBY after CreateSession: session 0537C048 settings 037AA430 panel 03B74900
+[  23484 ms] LOBBY session 0537C048: Command hooked (orig 5A9D5840)
+[  23500 ms] LOBBY OpenWindow(9 GameLobby) -> 053F5500
+[  23500 ms] LOBBY sync: joined mask 0, 1 players (lobby 053F5500)
+[  23500 ms] LOBBY windows after sync: 9=053F5500 2c=087BF800
+[  23516 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  24266 ms] PADEVT code f4 slot 0 type 0
+[  24266 ms] PADEVT code 110 slot 1 type 0
+[  24281 ms] PADJOIN pad 1 JOIN (code 110, joined mask 2)
+[  24281 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  24297 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  24531 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  24984 ms] PADEVT code f2 slot 0 type 0
+[  25031 ms] PADEVT code 111 slot 1 type 0
+[  25219 ms] PADEVT code 110 slot 1 type 0
+[  25250 ms] PADEVT code f4 slot 0 type 0
+[  25547 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  25813 ms] PADEVT code f2 slot 0 type 0
+[  25828 ms] PADEVT code 111 slot 1 type 0
+[  26125 ms] PADEVT code f2 slot 0 type 0
+[  26125 ms] PADEVT code 111 slot 1 type 0
+[  26313 ms] PADEVT code f2 slot 0 type 0
+[  26328 ms] PADEVT code 111 slot 1 type 0
+[  26516 ms] PADEVT code 111 slot 1 type 0
+[  26531 ms] PADEVT code f2 slot 0 type 0
+[  26547 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  26844 ms] PADEVT code f3 slot 0 type 0
+[  26844 ms] PADEVT code 10e slot 1 type 0
+[  26844 ms] PADJOIN pad 1 avatar coach
+[  26859 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  26859 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  27375 ms] PADEVT code f3 slot 0 type 0
+[  27375 ms] PADEVT code 10e slot 1 type 0
+[  27375 ms] PADJOIN pad 1 avatar gambler
+[  27375 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  27391 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  27516 ms] PADEVT code 10e slot 1 type 0
+[  27563 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  27578 ms] PADEVT code f3 slot 0 type 0
+[  27875 ms] PADEVT code f5 slot 0 type 0
+[  27875 ms] PADEVT code 10f slot 1 type 0
+[  27875 ms] PADJOIN pad 1 avatar coach
+[  27891 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  27906 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  28406 ms] PADEVT code f3 slot 0 type 0
+[  28406 ms] PADEVT code 10e slot 1 type 0
+[  28406 ms] PADJOIN pad 1 avatar gambler
+[  28422 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  28422 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  28563 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  29109 ms] PADEVT code f2 slot 0 type 0
+[  29125 ms] PADEVT code 111 slot 1 type 0
+[  29578 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  30297 ms] PADEVT code f4 slot 0 type 0
+[  30313 ms] PADEVT code 110 slot 1 type 0
+[  30531 ms] PADEVT code f4 slot 0 type 0
+[  30531 ms] PADEVT code 110 slot 1 type 0
+[  30578 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  31031 ms] PADEVT code f5 slot 0 type 0
+[  31047 ms] PADEVT code 10f slot 1 type 0
+[  31047 ms] PADJOIN pad 1 avatar coach
+[  31063 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  31063 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  31594 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  31594 ms] PADEVT code f2 slot 0 type 0
+[  31594 ms] PADEVT code 111 slot 1 type 0
+[  31828 ms] PADEVT code f2 slot 0 type 0
+[  31828 ms] PADEVT code 111 slot 1 type 0
+[  32047 ms] PADEVT code f2 slot 0 type 0
+[  32047 ms] PADEVT code 111 slot 1 type 0
+[  32594 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  32859 ms] PADEVT code f3 slot 0 type 0
+[  32859 ms] PADEVT code 10e slot 1 type 0
+[  32875 ms] PADJOIN pad 1 avatar gambler
+[  32875 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  32891 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  33578 ms] PADEVT code f3 slot 0 type 0
+[  33609 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  33609 ms] PADEVT code 10e slot 1 type 0
+[  33625 ms] PADJOIN pad 1 avatar mechanic
+[  33641 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  33641 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  34469 ms] PADEVT code f5 slot 0 type 0
+[  34484 ms] PADEVT code 10f slot 1 type 0
+[  34500 ms] PADJOIN pad 1 avatar gambler
+[  34531 ms] LOBBY sync: joined mask 2, 2 players (lobby 053F5C00)
+[  34531 ms] LOBBY windows after sync: 9=053F5C00 2c=087BF800
+[  34609 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  35609 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  36359 ms] PADEVT code 105 slot 0 type 0
+[  36625 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  36672 ms] PADEVT code 105 slot 0 type 0
+[  36922 ms] PADEVT code 102 slot 0 type 0
+[  37375 ms] PADEVT code 102 slot 0 type 0
+[  37625 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  37641 ms] PADEVT code 103 slot 0 type 0
+[  38141 ms] PADEVT code 105 slot 0 type 0
+[  38344 ms] PADEVT code 105 slot 0 type 0
+[  38578 ms] PADEVT code 105 slot 0 type 0
+[  38625 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  38766 ms] PADEVT code 105 slot 0 type 0
+[  39250 ms] PADEVT code 104 slot 0 type 0
+[  39641 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  40609 ms] PADEVT code 102 slot 0 type 0
+[  40641 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  40656 ms] PADEVT code 105 slot 0 type 0
+[  40656 ms] PADEVT code 111 slot 1 type 0
+[  41625 ms] PADEVT code 72 slot 0 type 0
+[  41641 ms] PADEVT code 92 slot 1 type 0
+[  41656 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  42656 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  42719 ms] PADEVT code f2 slot 0 type 0
+[  42734 ms] PADEVT code 111 slot 1 type 0
+[  43094 ms] PADEVT code f2 slot 0 type 0
+[  43109 ms] PADEVT code 111 slot 1 type 0
+[  43328 ms] PADEVT code 111 slot 1 type 0
+[  43375 ms] PADEVT code f2 slot 0 type 0
+[  43656 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  43703 ms] PADEVT code 72 slot 0 type 0
+[  43719 ms] PADEVT code 92 slot 1 type 0
+[  43750 ms] LOBBY session Command Game::Avatar
+[  43750 ms] LOBBY windows at session Command: 9=053F5C00 2c=087BF800
+[  43750 ms] LOBBY session Game::Avatar xuid 0110000148df9f83 producer -> player0
+[  44469 ms] PADEVT code f4 slot 0 type 0
+[  44500 ms] PADEVT code 110 slot 1 type 0
+[  44672 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  44859 ms] PADEVT code f2 slot 0 type 0
+[  44875 ms] PADEVT code 111 slot 1 type 0
+[  45188 ms] PADEVT code 72 slot 0 type 0
+[  45203 ms] PADEVT code 92 slot 1 type 0
+[  45578 ms] PADEVT code f4 slot 0 type 0
+[  45594 ms] PADEVT code 110 slot 1 type 0
+[  45672 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  45984 ms] PADEVT code 72 slot 0 type 0
+[  46000 ms] PADEVT code 92 slot 1 type 0
+[  46016 ms] LOBBY session Command Game::Avatar
+[  46047 ms] LOBBY windows at session Command: 9=053F5C00 2c=087BF800
+[  46063 ms] LOBBY session Game::Avatar xuid 0110000148df9f83 coach -> player0
+[  46672 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  46781 ms] PADEVT code f2 slot 0 type 0
+[  46813 ms] PADEVT code 111 slot 1 type 0
+[  47125 ms] PADEVT code f4 slot 0 type 0
+[  47125 ms] PADEVT code 110 slot 1 type 0
+[  47688 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  47766 ms] PADEVT code f2 slot 0 type 0
+[  47781 ms] PADEVT code 111 slot 1 type 0
+[  48047 ms] PADEVT code f4 slot 0 type 0
+[  48047 ms] PADEVT code 110 slot 1 type 0
+[  48688 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  49688 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  49781 ms] PADEVT code 102 slot 0 type 0
+[  50156 ms] PADEVT code 103 slot 0 type 0
+[  50484 ms] PADEVT code 103 slot 0 type 0
+[  50703 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  50828 ms] PADEVT code 105 slot 0 type 0
+[  51063 ms] PADEVT code 105 slot 0 type 0
+[  51250 ms] PADEVT code 105 slot 0 type 0
+[  51453 ms] PADEVT code 102 slot 0 type 0
+[  51703 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  51938 ms] PADEVT code 103 slot 0 type 0
+[  52391 ms] PADEVT code 105 slot 0 type 0
+[  52719 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  52797 ms] PADEVT code 105 slot 0 type 0
+[  53078 ms] PADEVT code 105 slot 0 type 0
+[  53344 ms] PADEVT code 105 slot 0 type 0
+[  53719 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  54375 ms] PADEVT code 105 slot 0 type 0
+[  54719 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  54766 ms] PADEVT code 104 slot 0 type 0
+[  55734 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  56734 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  57734 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  58563 ms] PADEVT code 104 slot 0 type 0
+[  58750 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  58859 ms] PADEVT code 105 slot 0 type 0
+[  59750 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  60750 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  60766 ms] PADUSE active seconds in the last minute: user0 26 user1 0 user2 0 user3 0
+[  61766 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  62781 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  63781 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  64750 ms] PADEVT code f4 slot 0 type 0
+[  64750 ms] PADEVT code 110 slot 1 type 0
+[  64781 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  64969 ms] PADEVT code f4 slot 0 type 0
+[  64984 ms] PADEVT code 110 slot 1 type 0
+[  65172 ms] PADEVT code 110 slot 1 type 0
+[  65188 ms] PADEVT code f4 slot 0 type 0
+[  65406 ms] PADEVT code f4 slot 0 type 0
+[  65406 ms] PADEVT code 110 slot 1 type 0
+[  65750 ms] PADEVT code 72 slot 0 type 0
+[  65781 ms] PADEVT code 92 slot 1 type 0
+[  65797 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  65797 ms] LOBBY session Command Game::Ready
+[  65813 ms] LOBBY windows at session Command: 9=053F5C00 2c=087BF800
+[  65828 ms] LOBBY session Game::Ready xuid 0110000148df9f83 yes -> player0
+[  65828 ms] LOBBY host ready: forwarding Start (2 players)
+[  66031 ms] LOBBY session Command Game::Ready
+[  66031 ms] LOBBY windows at session Command: 9=053F5C00 2c=087BF800
+[  66031 ms] LOBBY session Game::Ready xuid 000000014c344401 yes -> player1
+[  66047 ms] LOBBY session Command Start
+[  66047 ms] LOBBY windows at session Command: 9=053F5C00 2c=087BF800
+[  66125 ms] SLOTCALL slot 1 client+aa92d
+[  66125 ms] SLOTCALL slot 2 client+aa92d
+[  66141 ms] SLOTCALL slot 3 client+aa92d
+[  66141 ms] LOBBY session Command Game::Ready
+[  66141 ms] LOBBY windows at session Command: 14=031C4C00 2c=087BF800
+[  66141 ms] LOBBY session Game::Ready xuid 0110000148df9f83 no -> player0
+[  66797 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  67813 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  68813 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  69813 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  70828 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  71844 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  72844 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  73875 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  74875 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  75891 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  76891 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  77891 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  78906 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  79359 ms] notify loaded: DXGI.dll at 72950000
+[  79453 ms] notify loaded: dhcpcsvc6.DLL at 71AE0000
+[  79547 ms] notify loaded: Wlanapi.dll at 590D0000
+[  79547 ms] notify loaded: MobileNetworking.dll at 590B0000
+[  79922 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  80094 ms] SLOTCALL slot 1 client+ab849
+[  80219 ms] SLOTCALL slot 1 client+973d30
+[  80219 ms] SLOTCALL slot 1 client+abbed
+[  80219 ms] SLOTCALL slot 1 client+2275ac
+[  80219 ms] SLOTCALL slot 1 client+1e15b5
+[  80219 ms] SLOTCALL slot 1 client+2ce7fa
+[  80219 ms] SLOTCALL slot 1 client+2954f5
+[  80219 ms] SLOTCALL slot 1 client+293e92
+[  80328 ms] SLOTCALL slot 1 client+aa61d
+[  80344 ms] SLOTCALL slot 1 client+9c749
+[  80641 ms] notify loaded: WINNSI.DLL at 72FB0000
+[  80938 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  80938 ms] RECTS s0 0,0 1280x360 s1 0,360 1280x360 s2 0,0 0x0 s3 0,0 0x0
+[  81953 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  82953 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  83953 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  84969 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  85969 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  86969 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  87969 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  88484 ms] SLOTCALL slot 1 client+aa4ad
+[  88500 ms] SLOTCALL slot 2 client+aa4ad
+[  88500 ms] SLOTCALL slot 3 client+aa4ad
+[  89016 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  90016 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  91016 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  92031 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  93047 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  94047 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  95047 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  96063 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  97063 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  98063 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  98109 ms] notify loaded: wdmaud.drv at 59060000
+[  98125 ms] notify loaded: wdmaud2.drv at 59030000
+[  98234 ms] notify loaded: msacm32.drv at 68D70000
+[  98266 ms] notify loaded: midimap.dll at 5CDB0000
+[  98422 ms] notify loaded: vaudio_speex.dll at 59000000
+[  98438 ms] SLOTCALL slot 1 client+aae16
+[  98438 ms] SLOTCALL slot 2 client+aae16
+[  98438 ms] SLOTCALL slot 3 client+aae16
+[  98453 ms] SLOTCALL slot 1 client+1e1300
+[  98453 ms] SLOTCALL slot 2 client+1e1300
+[  98453 ms] SLOTCALL slot 3 client+1e1300
+[  98453 ms] SLOTCALL slot 3 client+81cc5
+[  98453 ms] SLOTCALL slot 2 client+81cc5
+[  98469 ms] SLOTCALL slot 1 client+81cc5
+[  98469 ms] SLOTCALL slot 1 client+1fa9f5
+[  98469 ms] SLOTCALL slot 2 client+1fa9f5
+[  98469 ms] SLOTCALL slot 3 client+1fa9f5
+[  98531 ms] SLOTCALL slot 1 client+228c35
+[  98531 ms] SLOTCALL slot 1 engine+524b4
+[  98547 ms] SLOTCALL slot 1 client+a993d
+[  98563 ms] SLOTCALL slot 2 client+228c35
+[  98563 ms] SLOTCALL slot 2 engine+524b4
+[  98578 ms] SLOTCALL slot 2 client+a993d
+[  98578 ms] SLOTCALL slot 3 client+228c35
+[  98594 ms] SLOTCALL slot 3 engine+524b4
+[  98594 ms] SLOTCALL slot 3 client+a993d
+[  98609 ms] SLOTCALL slot 1 client+aaf59
+[  98609 ms] SLOTCALL slot 2 client+aaf59
+[  98609 ms] SLOTCALL slot 3 client+aaf59
+[  98625 ms] SLOTCALL slot 1 client+48966
+[  98641 ms] SLOTCALL slot 1 client+1dd2fa
+[  98641 ms] SLOTCALL slot 2 client+1dd2fa
+[  98656 ms] SLOTCALL slot 3 client+1dd2fa
+[  99094 ms] CPOS s0 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[  99125 ms] SLOTCALL slot 1 client+9b9cb
+[  99141 ms] SLOTCALL slot 2 client+9b9cb
+[  99141 ms] SLOTCALL slot 3 client+9b9cb
+[  99172 ms] SLOTCALL slot 1 client+ab0a9
+[  99172 ms] SLOTCALL slot 2 client+ab0a9
+[  99172 ms] SLOTCALL slot 2 client+abc48
+[  99172 ms] SLOTCALL slot 3 client+ab0a9
+[  99188 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 585.9 5597.7 2862.0 s2 none s3 none
+[  99203 ms] SLOTCALL slot 1 engine+5242d
+[  99438 ms] SLOTCALL slot 1 client+687d0
+[ 100094 ms] CPOS s0 view 0.0 0.0 0.0 lp 4b1fb780 pred 0 0 0 0 0 s1 view 0.0 0.0 0.0 lp 4383af50 pred 0 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 100281 ms] SLOTCALL slot 1 client+4c006
+[ 100344 ms] SLOTCALL slot 1 client+ab20d
+[ 100344 ms] SLOTCALL slot 2 client+ab20d
+[ 100344 ms] SLOTCALL slot 3 client+ab20d
+[ 100359 ms] SLOTCALL slot 1 client+ab4ab
+[ 100375 ms] SLOTCALL slot 1 client+17b8c8
+[ 100391 ms] SLOTCALL slot 1 client+2d3ab3
+[ 100391 ms] SLOTCALL slot 1 client+2c7e56
+[ 100406 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 585.9 5597.7 2862.0 s2 none s3 none
+[ 101109 ms] CPOS s0 view 0.0 0.0 0.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 101406 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 585.9 5597.7 2862.0 s2 none s3 none
+[ 102125 ms] CPOS s0 view 0.0 0.0 0.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 102406 ms] POS s0 ent 1 556.1 5504.9 2862.0 s1 585.9 5597.7 2862.0 s2 none s3 none
+[ 103141 ms] CPOS s0 view 0.0 0.0 0.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 0.0 0.0 0.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 103453 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 103469 ms] SLOTCALL slot 1 client+274cbe
+[ 103484 ms] SLOTCALL slot 2 client+274cbe
+[ 103484 ms] SLOTCALL slot 3 client+274cbe
+[ 103500 ms] SLOTCALL slot 3 client+62979
+[ 103516 ms] SLOTCALL slot 2 client+62979
+[ 103516 ms] SLOTCALL slot 1 client+62979
+[ 103531 ms] SLOTCALL slot 1 client+2292bc
+[ 103625 ms] SLOTCALL slot 1 client+67ac3
+[ 103703 ms] SLOTCALL slot 1 client+4e324
+[ 103719 ms] SLOTCALL slot 1 client+259902
+[ 103719 ms] SLOTCALL slot 1 client+643c1
+[ 103734 ms] SLOTCALL slot 1 client+21a76
+[ 103734 ms] SLOTCALL slot 1 client+1bb049
+[ 103750 ms] SLOTCALL slot 1 client+69c3a
+[ 103844 ms] SLOTCALL slot 1 client+41259
+[ 103844 ms] SLOTCALL slot 1 client+25ccb6
+[ 103844 ms] SLOTCALL slot 1 client+2255ca
+[ 103844 ms] SLOTCALL slot 1 client+225ad1
+[ 103844 ms] SLOTCALL slot 1 client+1f2576
+[ 103859 ms] SLOTCALL slot 1 client+25dde6
+[ 103859 ms] SLOTCALL slot 1 client+25edb9
+[ 103859 ms] SLOTCALL slot 1 client+26057c
+[ 103859 ms] SLOTCALL slot 1 client+26066f
+[ 103859 ms] SLOTCALL slot 1 client+69244
+[ 103859 ms] SLOTCALL slot 1 client+289615
+[ 103859 ms] SLOTCALL slot 1 client+2d5269
+[ 103875 ms] SLOTCALL slot 1 client+1bb9d9
+[ 103969 ms] SLOTCALL slot 1 client+227158
+[ 103969 ms] SLOTCALL slot 2 client+227158
+[ 103969 ms] SLOTCALL slot 3 client+227158
+[ 104156 ms] CPOS s0 view 599.0 5710.0 2842.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 599.0 5710.0 2842.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 104484 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 105156 ms] CPOS s0 view 599.0 5710.0 2842.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 599.0 5710.0 2842.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 105484 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 106172 ms] CPOS s0 view 599.0 5710.0 2842.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 599.0 5710.0 2842.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 106703 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 107172 ms] CPOS s0 view 2783.9 6784.0 2803.9 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2783.9 6784.0 2803.9 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 107719 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 108172 ms] CPOS s0 view 2782.2 6782.4 2799.4 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2782.2 6782.4 2799.4 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 108719 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 109188 ms] CPOS s0 view 2772.5 6774.9 2787.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2772.5 6774.9 2787.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 109766 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 110188 ms] CPOS s0 view 2746.3 6756.7 2778.0 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2746.3 6756.7 2778.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 110781 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 111203 ms] CPOS s0 view 2693.3 6722.1 2787.4 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2693.3 6722.1 2787.4 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 111781 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 112234 ms] CPOS s0 view 2598.1 6662.6 2827.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2598.1 6662.6 2827.1 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 112813 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 113250 ms] CPOS s0 view 2465.8 6582.2 2890.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2465.8 6582.2 2890.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 113813 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 114250 ms] CPOS s0 view 2272.3 6466.6 2956.7 lp 4b1fb780 pred 1 0 0 0 0 s1 view 2272.3 6466.6 2956.7 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 114844 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 115250 ms] CPOS s0 view 1976.0 6290.6 3009.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 1976.0 6290.6 3009.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 115875 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 116250 ms] CPOS s0 view 1643.1 6093.3 3025.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 1643.1 6093.3 3025.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 116891 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 117266 ms] CPOS s0 view 1304.0 5892.5 3007.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 1304.0 5892.5 3007.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 117906 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 118266 ms] CPOS s0 view 1021.6 5725.6 2974.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 1021.6 5725.6 2974.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 118922 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 119266 ms] CPOS s0 view 827.3 5610.7 2943.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 827.3 5610.7 2943.1 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 119938 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 120281 ms] CPOS s0 view 776.2 5580.6 2933.5 lp 4b1fb780 pred 1 0 0 0 0 s1 view 776.2 5580.8 2933.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 120938 ms] POS s0 ent 1 556.1 5504.9 2910.0 s1 585.9 5597.7 2910.0 s2 none s3 none
+[ 121281 ms] CPOS s0 view 556.1 5504.9 2897.5 lp 4b1fb780 pred 1 0 0 0 0 s1 view 585.9 5597.7 2897.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 121281 ms] PADUSE active seconds in the last minute: user0 3 user1 0 user2 0 user3 0
+[ 121938 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 585.9 5597.7 2911.5 s2 none s3 none
+[ 122297 ms] PADEVT code 108 slot 0 type 0
+[ 122313 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 585.9 5597.7 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 122688 ms] PADEVT code 102 slot 0 type 0
+[ 122688 ms] PADEVT code 104 slot 0 type 0
+[ 122953 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 625.3 5617.7 2910.0 s2 none s3 none
+[ 123172 ms] PADEVT code 103 slot 0 type 0
+[ 123297 ms] PADEVT code 109 slot 0 type 0
+[ 123313 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 648.5 5637.1 2910.1 lp 4383af50 pred 1 0 0 0 be8b0000 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 123375 ms] PADEVT code 104 slot 0 type 0
+[ 123656 ms] PADEVT code 102 slot 0 type 0
+[ 123969 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 711.1 5610.9 2910.1 s2 none s3 none
+[ 124016 ms] PADEVT code 76 slot 0 type 0
+[ 124313 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 716.3 5642.5 2900.2 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 124484 ms] PADEVT code 76 slot 0 type 0
+[ 124531 ms] PADEVT code 105 slot 0 type 0
+[ 124766 ms] PADEVT code 105 slot 0 type 0
+[ 124969 ms] PADEVT code 72 slot 0 type 0
+[ 124969 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 698.3 5709.6 2910.0 s2 none s3 none
+[ 125141 ms] SLOTCALL slot 1 client+259ab0
+[ 125297 ms] PADEVT code 109 slot 0 type 0
+[ 125313 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 674.6 5769.3 2950.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 125406 ms] PADEVT code 104 slot 0 type 0
+[ 125609 ms] PADEVT code 103 slot 0 type 0
+[ 125813 ms] PADEVT code 105 slot 0 type 0
+[ 126000 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 689.7 5806.3 2909.3 s2 none s3 none
+[ 126313 ms] PADEVT code 72 slot 0 type 0
+[ 126328 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 684.6 5744.4 2910.9 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 126453 ms] PADEVT code 103 slot 0 type 0
+[ 126797 ms] PADEVT code 108 slot 0 type 0
+[ 127031 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 654.2 5589.4 2910.0 s2 none s3 none
+[ 127250 ms] PADEVT code 102 slot 0 type 0
+[ 127328 ms] PADEVT code 10a slot 0 type 0
+[ 127328 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 650.3 5572.5 2910.0 lp 4383af50 pred 1 0 0 0 be630000 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 127516 ms] PADEVT code 105 slot 0 type 0
+[ 127797 ms] PADEVT code 10b slot 0 type 0
+[ 128031 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 632.8 5709.9 2910.0 s2 none s3 none
+[ 128328 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 641.2 5767.6 2910.3 lp 4383af50 pred 1 0 0 0 bdfa6667 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 128422 ms] PADEVT code 109 slot 0 type 0
+[ 128578 ms] PADEVT code 104 slot 0 type 0
+[ 128688 ms] PADEVT code 103 slot 0 type 0
+[ 128984 ms] PADEVT code 10a slot 0 type 0
+[ 129031 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 717.6 5785.6 2910.8 s2 none s3 none
+[ 129344 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 712.9 5729.9 2910.7 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 129438 ms] PADEVT code 73 slot 0 type 0
+[ 129828 ms] PADEVT code 73 slot 0 type 0
+[ 130031 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 674.8 5570.8 2910.0 s2 none s3 none
+[ 130234 ms] PADEVT code 72 slot 0 type 0
+[ 130344 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 663.3 5517.1 2935.6 lp 4383af50 pred 1 0 0 0 be38999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 130422 ms] PADEVT code 102 slot 0 type 0
+[ 130656 ms] PADEVT code 108 slot 0 type 0
+[ 130828 ms] PADEVT code 10b slot 0 type 0
+[ 131047 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 649.9 5482.3 2910.2 s2 none s3 none
+[ 131125 ms] PADEVT code 105 slot 0 type 0
+[ 131313 ms] PADEVT code 106 slot 0 type 0
+[ 131344 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 635.7 5523.7 2910.0 lp 4383af50 pred 1 0 0 0 bdd5999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 131406 ms] PADEVT code 103 slot 0 type 0
+[ 131719 ms] PADEVT code 104 slot 0 type 0
+[ 131750 ms] PADEVT code 102 slot 0 type 0
+[ 131766 ms] PADEVT code 10a slot 0 type 0
+[ 132063 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 610.5 5542.2 2909.8 s2 none s3 none
+[ 132375 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 620.5 5592.3 2909.8 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 133063 ms] POS s0 ent 1 556.1 5504.9 2910.2 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 133391 ms] CPOS s0 view 556.1 5504.9 2910.2 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 134063 ms] POS s0 ent 1 563.9 5487.5 2910.4 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 134391 ms] CPOS s0 view 567.3 5509.2 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 135063 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 135391 ms] CPOS s0 view 567.5 5510.5 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 136063 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 136391 ms] CPOS s0 view 567.5 5510.5 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 137078 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 137391 ms] CPOS s0 view 567.5 5510.5 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 138094 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 138406 ms] CPOS s0 view 567.5 5510.5 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 139094 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 139406 ms] CPOS s0 view 567.5 5510.5 2910.1 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 140094 ms] POS s0 ent 1 567.5 5510.5 2910.1 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 140406 ms] CPOS s0 view 571.0 5505.7 2909.8 lp 4b1fb780 pred 1 0 0 0 0 s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 141094 ms] POS s0 ent 1 613.1 5484.9 2909.9 s1 624.4 5609.0 2910.0 s2 none s3 none
+[ 141422 ms] CPOS s0 view 613.1 5484.9 2909.9 lp 4b1fb780 pred 1 0 0 0 3e52999a s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 141938 ms] PADEVT code 79 slot 0 type 0
+[ 141938 ms] PADEVT code 14d slot 0 type 0
+[ 141938 ms] SLOTCALL slot 1 client+135566
+[ 141938 ms] SLOTCALL slot 2 client+135566
+[ 141953 ms] SLOTCALL slot 3 client+135566
+[ 141969 ms] SLOTCALL slot 1 client+134d66
+[ 141969 ms] SLOTCALL slot 2 client+134d66
+[ 141969 ms] SLOTCALL slot 3 client+134d66
+[ 142438 ms] CPOS s0 view 613.1 5484.9 2909.9 lp 4b1fb780 pred 0 d 0 0 3e52999a s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 0 d 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 143219 ms] PADEVT code 104 slot 0 type 0
+[ 143344 ms] PADEVT code 72 slot 0 type 0
+[ 143375 ms] SLOTCALL slot 1 client+2d6613
+[ 143438 ms] CPOS s0 view 613.1 5484.9 2909.9 lp 4b1fb780 pred 1 2a 0 0 3e52999a s1 view 624.4 5609.0 2910.0 lp 4383af50 pred 1 2a 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 143469 ms] POS s0 ent 1 613.1 5484.9 2909.9 s1 624.4 5609.0 2848.0 s2 none s3 none
+[ 144453 ms] CPOS s0 view 613.1 5484.9 2932.1 lp 4b1fb780 pred 1 0 0 0 3e52999a s1 view 645.4 5655.8 2935.8 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 144469 ms] POS s0 ent 1 613.1 5484.9 2940.4 s1 624.4 5609.0 2848.0 s2 none s3 none
+[ 144984 ms] SLOTCALL slot 1 client+fa213
+[ 145453 ms] CPOS s0 view 613.1 5484.9 2909.9 lp 4b1fb780 pred 1 0 0 0 3e52999a s1 view 633.6 5681.2 2962.5 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 145469 ms] POS s0 ent 1 613.1 5484.9 2909.9 s1 624.4 5609.0 2848.0 s2 none s3 none
+[ 146453 ms] CPOS s0 view 528.7 5508.8 2911.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 628.8 5680.3 2964.1 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 146484 ms] POS s0 ent 1 525.7 5515.3 2910.1 s1 624.4 5609.0 2848.0 s2 none s3 none
+[ 147453 ms] CPOS s0 view 509.4 5500.7 2910.0 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 627.8 5680.1 2964.8 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 147484 ms] POS s0 ent 1 509.4 5500.7 2910.0 s1 619.4 5619.9 2848.0 s2 none s3 none
+[ 148469 ms] CPOS s0 view 468.6 5499.5 2911.5 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 613.0 5754.5 2937.8 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 148484 ms] POS s0 ent 1 476.3 5500.0 2909.9 s1 485.6 5730.5 2848.0 s2 none s3 none
+[ 149469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 520.4 5768.8 2966.7 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 149484 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 462.0 5732.6 2848.0 s2 none s3 none
+[ 149641 ms] PADEVT code 107 slot 0 type 0
+[ 150469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 464.6 5729.5 2910.0 lp 4383af50 pred 1 0 0 0 3e55999a s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 150484 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 464.6 5729.5 2910.0 s2 none s3 none
+[ 150500 ms] PADEVT code 109 slot 0 type 0
+[ 150703 ms] PADEVT code 103 slot 0 type 0
+[ 150797 ms] PADEVT code 104 slot 0 type 0
+[ 151359 ms] PADEVT code 105 slot 0 type 0
+[ 151469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 531.2 5789.2 2910.3 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 151500 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 529.3 5786.5 2910.0 s2 none s3 none
+[ 151625 ms] PADEVT code 103 slot 0 type 0
+[ 152484 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 527.4 5711.9 2910.0 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 152516 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 527.4 5711.9 2910.0 s2 none s3 none
+[ 153203 ms] PADEVT code 76 slot 0 type 0
+[ 153484 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 527.4 5711.9 2898.9 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 153516 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 527.4 5711.9 2895.0 s2 none s3 none
+[ 153641 ms] PADEVT code 76 slot 0 type 0
+[ 153656 ms] PADEVT code 105 slot 0 type 0
+[ 154016 ms] PADEVT code 103 slot 0 type 0
+[ 154500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 550.9 5612.9 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 154516 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 555.1 5606.7 2911.7 s2 none s3 none
+[ 155500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 155531 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 156500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 156547 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 157500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 157531 ms] PADEVT code 79 slot 0 type 0
+[ 157531 ms] PADEVT code 14d slot 0 type 0
+[ 157547 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 158516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 159516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 159922 ms] PADEVT code 73 slot 0 type 0
+[ 159984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 160516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 160984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 161516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 161984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 162531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 162984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 163531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 163984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 164531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 164984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 165531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 165984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 166547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e52cccd s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 166984 ms] POS s0 ent 1 442.4 5517.8 2910.9 s1 565.5 5591.2 2911.5 s2 none s3 none
+[ 167547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 168547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 169547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 170547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 171547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 172563 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 173563 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 174578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 175578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 176578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 177578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 178578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 4b1fb780 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 4383af50 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 179156 ms] LOBBY windows at session destroy: 2c=087BF800
+[ 179156 ms] LOBBY session destroyed callers: matchmaking.dll+1beb7 gameui.dll+57592 gameui.dll+56fa0 gameui.dll+d2b37 vgui2.dll+1c4ea vgui2.dll+1c914 engine.dll+221308 engine.dll+d37c4 engine.dll+18e628 engine.dll+190f2e
+[ 179156 ms] SLOTCALL slot 1 client+2285d6
+[ 179172 ms] SLOTCALL slot 2 client+2285d6
+[ 179172 ms] SLOTCALL slot 3 client+2285d6
+[ 179172 ms] SLOTCALL slot 1 client+db855
+[ 179172 ms] SLOTCALL slot 2 client+db855
+[ 179172 ms] SLOTCALL slot 3 client+db855
+[ 179172 ms] SLOTCALL slot 1 client+9b896
+[ 179188 ms] SLOTCALL slot 2 client+9b896
+[ 179188 ms] SLOTCALL slot 3 client+9b896
+[ 179188 ms] SLOTCALL slot 1 client+b163d
+[ 179188 ms] SLOTCALL slot 2 client+b163d
+[ 179188 ms] SLOTCALL slot 3 client+b163d
+[ 179188 ms] SLOTCALL slot 1 client+b173d
+[ 179188 ms] SLOTCALL slot 2 client+b173d
+[ 179188 ms] SLOTCALL slot 3 client+b173d
+[ 179203 ms] SLOTCALL slot 1 client+ab5eb
+[ 179219 ms] SLOTCALL slot 1 client+ab8ad
+[ 179578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 179594 ms] RECTS s0 0,0 1280x720 s1 0,360 1280x360 s2 0,0 0x0 s3 0,0 0x0
+[ 180594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 181875 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 181969 ms] PADUSE active seconds in the last minute: user0 16 user1 0 user2 0 user3 0
+[ 182984 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 184000 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 185000 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 186000 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 187000 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 188016 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 189016 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 190016 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 191016 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 192031 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 193047 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 194047 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 195047 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 196063 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 197063 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 198063 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 199063 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 200078 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 201078 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 202078 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 203094 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 204094 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 205109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 206109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 207109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 208109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 209109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 210109 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 211125 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 212125 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 213141 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 213563 ms] PADEVT code f4 slot 0 type 0
+[ 213563 ms] PADEVT code 110 slot 1 type 0
+[ 213625 ms] PADEVT code 10e slot 1 type 0
+[ 213813 ms] PADEVT code f2 slot 0 type 0
+[ 213813 ms] PADEVT code 111 slot 1 type 0
+[ 213844 ms] PADEVT code 10e slot 1 type 0
+[ 214141 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 214156 ms] PADEVT code 72 slot 0 type 0
+[ 214156 ms] PADEVT code 92 slot 1 type 0
+[ 214641 ms] PADEVT code 73 slot 0 type 0
+[ 214641 ms] PADEVT code 93 slot 1 type 0
+[ 214844 ms] PADEVT code f5 slot 0 type 0
+[ 214844 ms] PADEVT code 10f slot 1 type 0
+[ 215141 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 215188 ms] PADEVT code 72 slot 0 type 0
+[ 215219 ms] PADEVT code 92 slot 1 type 0
+[ 215828 ms] PADEVT code 72 slot 0 type 0
+[ 215828 ms] PADEVT code 92 slot 1 type 0
+[ 216156 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 216156 ms] PADEVT code f4 slot 0 type 0
+[ 216156 ms] PADEVT code 110 slot 1 type 0
+[ 216453 ms] PADEVT code f2 slot 0 type 0
+[ 216469 ms] PADEVT code 111 slot 1 type 0
+[ 216766 ms] PADEVT code 72 slot 0 type 0
+[ 216766 ms] PADEVT code 92 slot 1 type 0
+[ 217156 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 218156 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 218469 ms] PADEVT code 111 slot 1 type 0
+[ 218484 ms] PADEVT code f2 slot 0 type 0
+[ 218656 ms] PADEVT code 111 slot 1 type 0
+[ 218656 ms] PADEVT code f2 slot 0 type 0
+[ 218828 ms] PADEVT code f2 slot 0 type 0
+[ 218828 ms] PADEVT code 111 slot 1 type 0
+[ 219031 ms] PADEVT code f2 slot 0 type 0
+[ 219031 ms] PADEVT code 111 slot 1 type 0
+[ 219156 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 219234 ms] PADEVT code f2 slot 0 type 0
+[ 219234 ms] PADEVT code 111 slot 1 type 0
+[ 219469 ms] PADEVT code 72 slot 0 type 0
+[ 219484 ms] PADEVT code 92 slot 1 type 0
+[ 220078 ms] PADEVT code f2 slot 0 type 0
+[ 220078 ms] PADEVT code 111 slot 1 type 0
+[ 220172 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 220313 ms] PADEVT code 111 slot 1 type 0
+[ 220328 ms] PADEVT code f2 slot 0 type 0
+[ 220484 ms] PADEVT code f2 slot 0 type 0
+[ 220500 ms] PADEVT code 111 slot 1 type 0
+[ 220672 ms] PADEVT code f2 slot 0 type 0
+[ 220672 ms] PADEVT code 111 slot 1 type 0
+[ 220859 ms] PADEVT code f2 slot 0 type 0
+[ 220859 ms] PADEVT code 111 slot 1 type 0
+[ 221047 ms] PADEVT code f2 slot 0 type 0
+[ 221047 ms] PADEVT code 111 slot 1 type 0
+[ 221172 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 221297 ms] PADEVT code f2 slot 0 type 0
+[ 221297 ms] PADEVT code 111 slot 1 type 0
+[ 221719 ms] PADEVT code f3 slot 0 type 0
+[ 221719 ms] PADEVT code 10e slot 1 type 0
+[ 222109 ms] PADEVT code f5 slot 0 type 0
+[ 222109 ms] PADEVT code 10f slot 1 type 0
+[ 222172 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 222172 ms] PADEVT code 111 slot 1 type 0
+[ 223188 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 224203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 224859 ms] PADEVT code f4 slot 0 type 0
+[ 224859 ms] PADEVT code 110 slot 1 type 0
+[ 225203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 225516 ms] PADEVT code f2 slot 0 type 0
+[ 225531 ms] PADEVT code 111 slot 1 type 0
+[ 225859 ms] PADEVT code f4 slot 0 type 0
+[ 225859 ms] PADEVT code 110 slot 1 type 0
+[ 226203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 226406 ms] PADEVT code f4 slot 0 type 0
+[ 226406 ms] PADEVT code 110 slot 1 type 0
+[ 226609 ms] PADEVT code 72 slot 0 type 0
+[ 226609 ms] PADEVT code 92 slot 1 type 0
+[ 226625 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA1923C
+[ 226625 ms] LOBBY after CreateSession: session 06380150 settings 05F00720 panel 03B74900
+[ 226625 ms] LOBBY session 06380150: Command hooked (orig 5A9D5840)
+[ 226625 ms] LOBBY OpenWindow(9 GameLobby) -> 06217800
+[ 226625 ms] LOBBY sync: joined mask 0, 1 players (lobby 06217800)
+[ 226625 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 226625 ms] LOBBY CreateSession(network offline, mode localcoop) framework 5AA1923C
+[ 226625 ms] LOBBY windows at session destroy: 9=06217800 2c=087BF800
+[ 226641 ms] LOBBY session destroyed callers: matchmaking.dll+1beb7 l4d2_4p.dll+38f5 ?+0
+[ 226641 ms] LOBBY after CreateSession: session 06BF6B38 settings 06536850 panel 03B74900
+[ 226641 ms] LOBBY session 06BF6B38: Command hooked (orig 5A9D5840)
+[ 226641 ms] LOBBY OpenWindow(9 GameLobby) -> 06FF7100
+[ 226641 ms] LOBBY sync: joined mask 0, 1 players (lobby 06FF7100)
+[ 226641 ms] LOBBY windows after sync: 9=06FF7100 2c=087BF800
+[ 227203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 227281 ms] PADEVT code f2 slot 0 type 0
+[ 227281 ms] PADEVT code 111 slot 1 type 0
+[ 227297 ms] PADJOIN pad 1 JOIN (code 111, joined mask 2)
+[ 227297 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 227297 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 227563 ms] PADEVT code f2 slot 0 type 0
+[ 227563 ms] PADEVT code 111 slot 1 type 0
+[ 227984 ms] PADEVT code f2 slot 0 type 0
+[ 227984 ms] PADEVT code 111 slot 1 type 0
+[ 228203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 228344 ms] PADEVT code f3 slot 0 type 0
+[ 228359 ms] PADEVT code 10e slot 1 type 0
+[ 228359 ms] PADJOIN pad 1 avatar coach
+[ 228359 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 228359 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 229203 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 230219 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 230281 ms] PADEVT code 104 slot 0 type 0
+[ 230672 ms] PADEVT code 105 slot 0 type 0
+[ 231047 ms] PADEVT code 103 slot 0 type 0
+[ 231219 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 231453 ms] PADEVT code 105 slot 0 type 0
+[ 231641 ms] PADEVT code 105 slot 0 type 0
+[ 231828 ms] PADEVT code 105 slot 0 type 0
+[ 232031 ms] PADEVT code 105 slot 0 type 0
+[ 232219 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 232500 ms] PADEVT code 72 slot 0 type 0
+[ 233203 ms] PADEVT code 105 slot 0 type 0
+[ 233234 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 233625 ms] PADEVT code 72 slot 0 type 0
+[ 233641 ms] LOBBY session Command Game::Avatar
+[ 233641 ms] LOBBY windows at session Command: 9=06217800 2c=087BF800
+[ 233641 ms] LOBBY session Game::Avatar xuid 0110000148df9f83 mechanic -> player0
+[ 234234 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 235234 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 235563 ms] PADEVT code f5 slot 0 type 0
+[ 235563 ms] PADEVT code 10f slot 1 type 0
+[ 235563 ms] PADJOIN pad 1 avatar random
+[ 235578 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 235578 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 235922 ms] PADEVT code f5 slot 0 type 0
+[ 235922 ms] PADEVT code 10f slot 1 type 0
+[ 235922 ms] PADJOIN pad 1 avatar producer
+[ 235922 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 235922 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 236219 ms] PADEVT code f5 slot 0 type 0
+[ 236219 ms] PADEVT code 10f slot 1 type 0
+[ 236234 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 236422 ms] PADEVT code f5 slot 0 type 0
+[ 236422 ms] PADEVT code 10f slot 1 type 0
+[ 236438 ms] PADJOIN pad 1 avatar gambler
+[ 236438 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 236438 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 236859 ms] PADEVT code f5 slot 0 type 0
+[ 236859 ms] PADEVT code 10f slot 1 type 0
+[ 236859 ms] PADJOIN pad 1 avatar coach
+[ 236859 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 236859 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 237172 ms] PADEVT code f5 slot 0 type 0
+[ 237172 ms] PADEVT code 10f slot 1 type 0
+[ 237172 ms] PADJOIN pad 1 avatar random
+[ 237172 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 237172 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 237250 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 237359 ms] PADEVT code f5 slot 0 type 0
+[ 237359 ms] PADEVT code 10f slot 1 type 0
+[ 237547 ms] PADEVT code f5 slot 0 type 0
+[ 237547 ms] PADEVT code 10f slot 1 type 0
+[ 237547 ms] PADJOIN pad 1 avatar producer
+[ 237547 ms] LOBBY sync: joined mask 2, 2 players (lobby 06217800)
+[ 237547 ms] LOBBY windows after sync: 9=06217800 2c=087BF800
+[ 238250 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 239250 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 240250 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 241250 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 242266 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 242266 ms] PADUSE active seconds in the last minute: user0 18 user1 0 user2 0 user3 0
+[ 243281 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 244281 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 245281 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 246281 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 247281 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 248297 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 249297 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 250297 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 251297 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 252313 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 253328 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 254328 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 255328 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 256328 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 257344 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 258344 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 259344 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 260344 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 261344 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 262359 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 263359 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 264375 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 265375 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 266375 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 267375 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 268391 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 269391 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 270391 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 271391 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 272391 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 273406 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 274422 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 275422 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 276422 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 277422 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 278422 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 279438 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 280438 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 281438 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 282438 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 283453 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 284453 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 285469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 286469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 287469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 288469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 289469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 290469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 291469 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 292484 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 293484 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 294500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 295500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 296500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 297500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 298500 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 299516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 300516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 301516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 302516 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 302516 ms] PADUSE active seconds in the last minute: user0 0 user1 0 user2 0 user3 0
+[ 303531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 304531 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 305547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 306547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 307547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 308547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 309547 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 310563 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 311563 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 312563 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 313578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 314578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 315578 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 316594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 317594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 318594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 319594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 320594 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 321609 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 322609 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 323625 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 324625 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 325625 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 325625 ms] LOBBY windows at session destroy: 9=06217800 2c=087BF800
+[ 325625 ms] LOBBY session destroyed callers: matchmaking.dll+1beb7 gameui.dll+4ca08 gameui.dll+ecc0 gameui.dll+d71d5 gameui.dll+d2a0d vgui2.dll+1eb98 gameui.dll+cabf2 gameui.dll+cf025 gameui.dll+d71d5 gameui.dll+d2a0d
+[ 326625 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 327594 ms] SLOTCALL slot 1 client+b2465
+[ 327594 ms] SLOTCALL slot 2 client+b2465
+[ 327594 ms] SLOTCALL slot 3 client+b2465
+[ 327594 ms] SLOTCALL slot 1 client+b2607
+[ 327594 ms] SLOTCALL slot 2 client+b2607
+[ 327609 ms] SLOTCALL slot 3 client+b2607
+[ 327609 ms] SLOTCALL slot 1 client+81831
+[ 327609 ms] SLOTCALL slot 2 client+81831
+[ 327609 ms] SLOTCALL slot 3 client+81831
+[ 327609 ms] SLOTCALL slot 1 client+b27d8
+[ 327609 ms] SLOTCALL slot 2 client+b27d8
+[ 327609 ms] SLOTCALL slot 3 client+b27d8
+[ 327625 ms] SLOTCALL slot 1 client+1b29d6
+[ 327625 ms] SLOTCALL slot 2 client+1b29d6
+[ 327625 ms] SLOTCALL slot 3 client+1b29d6
+[ 327625 ms] SLOTCALL slot 1 client+1b2a26
+[ 327625 ms] SLOTCALL slot 2 client+1b2a26
+[ 327625 ms] SLOTCALL slot 3 client+1b2a26
+[ 327625 ms] CPOS s0 view 442.4 5517.8 2910.9 lp 00000000 pred 1 0 0 0 3e0a3333 s1 view 565.5 5591.2 2911.5 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0 s3 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0
+[ 327750 ms] notify unloaded: client.dll, client sampling stopped
+[ 328063 ms] detach

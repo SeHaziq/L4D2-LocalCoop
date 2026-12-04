@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Project\L4D2-Split Screen\tools\p11_launcher.py", line 580, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\User\Desktop\Project\L4D2-Split Screen\tools\p11_launcher.py", line 576, in main
+    Session(a.mode, a).run(a.out)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\User\Desktop\Project\L4D2-Split Screen\tools\p11_launcher.py", line 396, in run
+    assert ok_o, 'original install differs from snapshot - aborting'
+           ^^^^
+AssertionError: original install differs from snapshot - aborting

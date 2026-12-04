@@ -1,6 +1,6 @@
 # L4D2 native 4-player split-screen — project status and index
 
-Last updated: **2026-11-29**. Game build **2.2.4.3 / exe 10097**. All runtime tests run on the **testbed copy** `D:\L4D2-4P-testbed\Left 4 Dead 2`, offline (Steam in offline mode, `-insecure`, local listen server, `sv_lan 1`). The original install is never written: it is verified before and after each run.
+Last updated: **2026-12-02**. Game build **2.2.4.3 / exe 10097**. All runtime tests run on the **testbed copy** `D:\L4D2-4P-testbed\Left 4 Dead 2`, offline (Steam in offline mode, `-insecure`, local listen server, `sv_lan 1`). The original install is never written: it is verified before and after each run.
 
 ## Where things stand
 
@@ -9,7 +9,8 @@ Last updated: **2026-11-29**. Game build **2.2.4.3 / exe 10097**. All runtime te
 | P1.0 | — | Verify-only runtime. Passed (`docs/phase2j-p10-build.md`) |
 | P1.1 | 2 (cap 2) | **Works** (run 7, 2026-11-26). The full storage move leaves 2-player play unchanged; HUD regression fixed (`docs/phase2l-p11-hud-regression.md`) |
 | P1.2 | 3 (cap 3) | **Works in play** (runs 9–11, 2026-11-28). The engine and server have 3 independent players. Each player is controlled separately (`in_forceuser 0/1/2`) and sees the full world, zombies, viewmodel and HUD. The 3-player T layout fills the window. Map changes work. The automated session passes (0 exceptions, no tripwire, `HeapValidate` clean). Open items: see below |
-| P4 / FINAL | 4 (cap 4) | Not started. The spec carries `FINAL` bytes for most staged items, but they are not exported or tested |
+| P4 / FINAL | 4 (cap 4) | **Plays from the menu** (2026-12-02; `docs/phase2q-p4-plan.md`). FINAL spec with the connect-packet fix. The Local Co-op lobby (`docs/phase3-local-coop-lobby.md`) starts 2 and 3 players live (p4_menu15/16). The HUD teammate strip is per view (p4_menu22, 2 players). 3/4-player HUD and idle players are not re-checked with the latest build |
+| Phase 3 lobby | 2–4 | Menu row `#l4d2_4p_lobby`. Offline session plus the stock lobby window. Any input on a guest pad joins; B leaves; the stick or d-pad picks a unique survivor; the host's Start starts the game. Mixing native XInput and Steam Input pads collides at joystick 0 (upstream) |
 
 **P1.2 against plan §4.5** (`docs/phase2f-prototype1-plan.md`):
 
@@ -31,7 +32,9 @@ Last updated: **2026-11-29**. Game build **2.2.4.3 / exe 10097**. All runtime te
 4. **Controllers:** not all pads were detected; Steam Input with Steam offline is unconfirmed.
 5. Player 3's wide bottom view: its field of view has not been reviewed in detail.
 6. (Corrected: loop `0x101b37cd` is already staged in P1.2.)
-7. Window size is fixed at 1280×720 in the launcher; 1920×1080 has not been run live.
+7. Window size: launcher `--width` / `--height` added (default 1280×720); 1920×1080 not run live yet.
+
+Close-out work for these items: `docs/phase2p-pre-p4-closeout.md`. Criterion 7 is explained there, and it shows player 3 is still missing soundscape, colour correction, rumble and rain (M7 guards).
 
 ## Components
 
@@ -63,10 +66,10 @@ toolchain\py-venv\Scripts\python.exe tools\p11_launcher.py p12 research\phase2k\
 
 ## Safety and rollback
 
-- **Original install:** verified before and after every run against snapshot `original_slim_2026-11-26b`. A run aborts if it differs.
+- **Original install:** verified before and after every run against snapshot `original_slim_2026-12-02`. A run aborts if it differs.
 - **Steam Cloud config:** the testbed shares `userdata/<steamid>/550` with the real install. After each run the launcher restores those files from the snapshot, but only when they are the only difference. It first copies the changed files to `backup/steamcloud_after_<run>_<time>/`.
 - **Testbed:** its game binaries must match the fingerprint; other testbed files may change.
-- **Manual rollback** of the real install's files kept in the snapshot archive: `toolchain\py-venv\Scripts\python.exe tools\install_guard.py restore original_slim_2026-11-26b "D:\SteamLibrary\steamapps\common\Left 4 Dead 2"` (asks y/N).
+- **Manual rollback** of the real install's files kept in the snapshot archive: `toolchain\py-venv\Scripts\python.exe tools\install_guard.py restore original_slim_2026-12-02 "D:\SteamLibrary\steamapps\common\Left 4 Dead 2"` (asks y/N).
 - No game binary is ever modified on disk; all patches are in memory, in the testbed process only.
 
 ## Document index
@@ -87,3 +90,6 @@ toolchain\py-venv\Scripts\python.exe tools\p11_launcher.py p12 research\phase2k\
 | `phase2m-p12-plan.md` | P1.2 plan and runs 1–11 |
 | `phase2n-splitscreen-layout.md` | Viewport layout, letterbox root cause |
 | `phase2o-visual-glitch.md` | Lighting / visual glitch investigation (read-only) |
+| `phase2q-p4-plan.md` | P4 (4 players) plan and status |
+| `phase2p-pre-p4-closeout.md` | Pre-P4 close-out: counters explained, controllers, feature gaps |
+| `phase3-local-coop-lobby.md` | Phase 3: Local Co-op menu and lobby (offline session + stock lobby window, guest-pad join, characters); §12.8: what "offline" means here (Steam client and overlay are in the test process and supply controller input) |

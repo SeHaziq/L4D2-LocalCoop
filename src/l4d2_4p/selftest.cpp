@@ -81,5 +81,43 @@ int wmain(int argc, wchar_t **argv) {
         printf("layout test %s\n", bad ? "FAILED" : "PASS");
         return bad ? 4 : 0;
     }
+    if (argc > 4 && !wcscmp(argv[4], L"--pad-test")) {
+        // helper_pad_slot returns the engine's own slot (0x101a2470, pure arithmetic) unless the lobby is up and the
+        // event is from a guest pad (1..3): then -1 (swallowed). In the lobby: any press joins; B (button 1) leaves;
+        // d-pad right/left (POV 0xf2+4k+1/+3) only cycle the avatar; releases change nothing. Pad 0 is never swallowed.
+        auto pad = (int(__cdecl *)(int, const int *))GetProcAddress(rt, "helper_pad_slot");
+        auto joined = (volatile uint32_t *)GetProcAddress(rt, "g_pad_joined");
+        auto up = (volatile int *)GetProcAddress(rt, "g_test_lobby_up");
+        if (!pad || !joined || !up) { printf("pad test: exports missing\n"); return 5; }
+        const int P = 0, R = 1; int bad = 0;
+        auto ev = [&](int code, int type) { int e[3] = {type, 0, code}; return pad(code, e); };
+        auto B = [](int k, int n) { return 0x72 + 32 * k + n; };
+        auto POV = [](int k, int d) { return 0xf2 + 4 * k + d; };
+        struct { int lobby, code, type, slot; uint32_t want; } seq[] = {
+            {0, B(1, 0), P, 1, 0},                                         // lobby down: stock slot, no join
+            {1, B(0, 0), P, 0, 0},                                         // host pad: stock slot, never joins
+            {1, B(1, 0), P, -1, 2},                                        // pad 1 A -> join, swallowed
+            {1, B(1, 0), R, -1, 2},                                        // release: swallowed only
+            {1, POV(1, 1), P, -1, 2},                                      // d-pad right: avatar, still joined
+            {1, 0x102 + 12 * 1, P, -1, 2},                                 // stick +X: avatar (or repeat guard), joined
+            {1, 0x103 + 12 * 1, P, -1, 2},                                 // stick -X: same
+            {1, B(1, 1), P, -1, 0},                                        // B -> leave
+            {1, POV(3, 3), P, -1, 8},                                      // pad 3 d-pad left (not joined) -> join
+            {1, B(3, 1), 2, -1, 8},                                        // double-click repeat: no leave
+            {0, B(3, 1), P, 3, 8},                                         // lobby closed: stock slot, unchanged
+        };
+        for (auto &s : seq) {
+            *up = s.lobby; int got = ev(s.code, s.type);
+            if (got != s.slot || *joined != s.want) { printf("  code %x type %d: slot %d (want %d) mask %x (want %x)\n", s.code, s.type, got, s.slot, *joined, s.want); ++bad; }
+        }
+        // unique survivors: pad 1 rejoins holding its pick (coach = 1); pad 3 stepping right from random must skip it
+        auto av = (volatile uint32_t *)GetProcAddress(rt, "g_pad_avatar");
+        *up = 1; ev(B(1, 0), P);
+        uint32_t a1 = av ? av[1] : 99; ev(POV(3, 1), P);
+        uint32_t a3 = av ? av[3] : 99;
+        if (!av || a1 != 1 || a3 != 2) { printf("  unique: pad1 %u (want 1) pad3 %u (want 2)\n", a1, a3); ++bad; }
+        printf("pad test %s\n", bad ? "FAILED" : "PASS");
+        return bad ? 6 : 0;
+    }
     return 0;
 }

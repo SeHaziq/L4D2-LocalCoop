@@ -1,0 +1,18 @@
+[   0.1] entry stop engine.dll: OK
+[   1.9] entry stop client.dll: OK
+[   2.0] entry stop server.dll: OK
+[  11.5] netcon on 172.19.192.1
+[  37.3] 1 player on c1m1_hotel
+[ 115.3] 2 local players
+[ 416.6] 2 players on c1m2_streets
+[ 704.6] session complete
+entry_checks                   True
+session_completed              True
+two_local_players              True
+no_stop                        True
+no_unlisted_fatal_exception    True
+original_unchanged             True
+testbed_binaries_unchanged     True
+exit_by_launcher               True
+AUTOMATED PASS (baseline); report research/phase2k/baseline_shadows.json
+testbed changes: ['CHANGED install/left4dead2/demoheader.tmp', 'CHANGED install/left4dead2/modelsounds.cache', 'CHANGED install/left4dead2/save/game_instructor_counts.txt', 'CHANGED userdata550:<steamid>/remote/cfg/config.cfg', 'CHANGED userdata550:<steamid>/remotecache.vdf', 'verify testbed_2026-11-20: added 81 removed 0 changed 11 (fast)']

@@ -1,0 +1,12 @@
+[      0 ms] l4d2_4p P1.x attach (pid 50048) SELFTEST BUILD
+[      0 ms] spec: 3 modules, 646 verify records, 1056 writes, 117 trampolines, 89 stores, 1098 fixups, 86 counters, stage FINAL, sha fca88fa6935c94a26b43ba676da062f57e9b234290ff1ca653b6ad21787e64e8
+[     16 ms] stage FINAL cap 4, side pages read/write mask 3ff
+[     16 ms] engine.dll base 69420000 via attach: ident ok text ok (21eb7400df55a6d9) imm 0/0 ref 0/0 end 0/0
+[     16 ms] engine.dll PATCHED: 1 writes, 0 trampolines (00000000, 0 B), 0 stores (0 B)
+[     32 ms] server.dll base 5e750000 via attach: ident ok text ok (feb188e1a801e0c4) imm 1/1 ref 0/0 end 0/0
+[     47 ms] server.dll PATCHED: 3 writes, 2 trampolines (01120000, 64 B), 0 stores (0 B)
+[     63 ms] client.dll base 5dde0000 via attach: ident ok text ok (43c2cc819c03d816) imm 77/77 ref 559/559 end 9/9
+[     63 ms] client.dll PATCHED: 1052 writes, 115 trampolines (01150000, 7248 B), 89 stores (81360 B)
+[     79 ms] notify loaded: msvcrt.dll at 756C0000
+[     79 ms] notify loaded: kernel.appcore.dll at 71C90000
+[     79 ms] detach

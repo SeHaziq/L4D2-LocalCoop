@@ -14,7 +14,7 @@ immediates; M6 factory sizes; M7 guards; M8 server visibility hooks; M9 server c
 
 Usage: python gen_patchspec.py [--game <L4D2 install or testbed root>]
 """
-import bisect, collections, hashlib, itertools, json, math, os, struct, sys, time
+import bisect, collections, re, hashlib, itertools, json, math, os, struct, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import capstone
 from capstone import x86 as X
@@ -34,6 +34,7 @@ PREF = 0x10000000
 
 # ------------------------------------------------------------------------------------------------ inputs
 # Slot parameters (stack argument index) that are not discovered by call-site propagation (evidence: phase2g).
+REG_SEED_SNAPSHOT = (371, 'bbce1122bb1bfdf9')   # run 17: (count, sha256[:16]) of the base-level register slot seeds (see build)
 SLOT_PARAMS = {
     0x10094dc0: {0}, 0x10094e20: {0}, 0x10094a70: {0}, 0x10094c80: {0}, 0x10094eb0: {0},   # rumble (S3)
     0x1025dce0: {0},                                                                       # TP nodes (S7)
@@ -77,6 +78,7 @@ REVIEW_FUNCS = {
     0x10133a00: 'same as 0x10131470 (CInput per-user block, this not proven)',
 }
 TRAP_N = 4   # trampolines trap a slot >= TRAP_N; main() builds the spec with 4 (P1.1/FINAL) and 3 (P1.2)
+FINAL_BUILD = False   # P4: third build (TRAP_N 4) whose cap_run guards run slots < 4 -> trampoline_by_stage['FINAL']
 
 # P1.2 (cap 3): slot-2 accesses read by hand. at -> (instruction text, confidence, reason). Each is asserted against
 # the instruction at `at`; any slot-derived access that is neither auto-proven nor listed is a generator problem.
@@ -124,33 +126,37 @@ COVERED_FUNCS = {
 # M7 guards: entry guards return early when the active slot >= 2 (S13); G2 iterates First/NextValid, so it is a
 # per-iteration skip instead (an active-slot test would not stop its loop from reaching slot 2).
 GUARDS = [
-    dict(id='G1', fn=0x1009e2d0, kind='entry', ret=0, what='soundscape per-player update (cdecl void)'),
-    dict(id='G2', fn=0x1009c6f0, kind='loop', at=0x1009c749, skip_to=0x1009caa8, slot_reg='esi',
+    dict(id='G1', fn=0x1009e2d0, kind='entry', ret=0, cap_run=True, what='soundscape per-player update (cdecl void)'),
+    dict(id='G2', fn=0x1009c6f0, kind='loop', cap_run=True, at=0x1009c749, skip_to=0x1009caa8, slot_reg='esi',
          what='C_SoundscapeSystem::vf14 per-slot loop body (First/NextValid loop, ACTIVE_SPLITSCREEN_PLAYER_GUARD '
               'constructed at 0x1009c744 and destroyed at 0x1009caa8)'),
-    dict(id='G3', fn=0x1006dbc0, kind='entry', ret=8, what='observed-target fade set (ret 8, result unused)'),
-    dict(id='G4', fn=0x1006dd20, kind='entry', ret=0, what='observed-target fade list update (cdecl, aligned frame)'),
+    dict(id='G3', fn=0x1006dbc0, kind='entry', ret=8, cap_run=True,
+         what='C_ColorCorrection per-slot fade set 0x1006dbc0 (ret 8, result unused)'),
+    dict(id='G4', fn=0x1006dd20, kind='entry', ret=0, cap_run=True,
+         what='C_ColorCorrection per-slot weight update of every CC entity 0x1006dd20 (cdecl, aligned frame)'),
     # rumble manager (0x10730218): the M4 proof fails - 0x100948e0/0x100948a0 return slot-derived channel pointers
     # to 0x10094eb0 (a returned pointer cannot be redirected by a per-access patch). P1 disables rumble for
     # players 3-4 at every slot-parameter entry point (callers: 0x100b15c5 loop, 0x100c4205, 0x101c0e5e,
     # 0x10095088 <- 0x10095070 public wrapper; internals 0x100948a0/0x100948e0/0x10094ac0/0x10094b30/0x10094c80
     # are only called from these).
-    dict(id='G5', fn=0x10094dc0, kind='param', arg=0, ret=0, what='rumble stop(slot) (cdecl)'),
-    dict(id='G6', fn=0x10094e20, kind='param', arg=0, ret=0, what='rumble stop/fade(slot) (cdecl, calls 0x10094c80)'),
-    dict(id='G7', fn=0x10094a70, kind='param', arg=0, ret=0, what='rumble set scale(slot, f) (cdecl)'),
-    dict(id='G8', fn=0x10094eb0, kind='param', arg=0, ret=0x10, what='rumble start(slot, ...) (thiscall, ret 0x10)'),
+    dict(id='G5', fn=0x10094dc0, kind='param', arg=0, ret=0, cap_run=True, what='rumble stop(slot) (cdecl)'),
+    dict(id='G6', fn=0x10094e20, kind='param', arg=0, ret=0, cap_run=True, what='rumble stop/fade(slot) (cdecl, calls 0x10094c80)'),
+    dict(id='G7', fn=0x10094a70, kind='param', arg=0, ret=0, cap_run=True, what='rumble set scale(slot, f) (cdecl)'),
+    dict(id='G8', fn=0x10094eb0, kind='param', arg=0, ret=0x10, cap_run=True,
+         what='rumble start(slot, ...) (thiscall, ret 0x10)'),
     # loop caps (B4, B7): after every `call 0x101b2bf0` (NextValidSplitScreenSlot) in the function, a result >= 2 is
     # replaced by -1, the loop's end value. FirstValid (0x101b2ac0) is constant 0. Slots are visited in ascending
     # order, so this skips exactly the iterations for slots >= 2; the ACTIVE_SPLITSCREEN_PLAYER_GUARD inside each
     # loop is constructed/destroyed per iteration, so ending early keeps it balanced.
-    dict(id='G9', fn=0x101ed780, kind='cap', what='CClient_Precipitation 0x101ed780 per-viewer loop: no precipitation '
+    # run 12: G9/G10 run slot < cap in P1.2 (per-viewer block M4X/M6X/INIT, docs 14.12) and trap slot >= cap
+    dict(id='G9', fn=0x101ed780, kind='cap', cap_run=True, what='CClient_Precipitation 0x101ed780 per-viewer loop: no precipitation '
          'simulation for players 3-4 (B4)'),
-    dict(id='G10', fn=0x101f2430, kind='cap', what='CClient_Precipitation 0x101f2430 per-viewer loops (2): no '
+    dict(id='G10', fn=0x101f2430, kind='cap', cap_run=True, what='CClient_Precipitation 0x101f2430 per-viewer loops (2): no '
          'precipitation particles for players 3-4 (B4)'),
-    dict(id='G11', fn=0x1009b5b0, kind='cap', what='soundscape 0x1009b5b0 per-slot loop: players 3-4 skipped (B7)'),
-    dict(id='G12', fn=0x1009dfa0, kind='cap', what='soundscape 0x1009dfa0 per-slot loop: players 3-4 skipped (B7)'),
-    dict(id='G13', fn=0x1009e2f0, kind='cap', what='soundscape 0x1009e2f0 per-slot loop: players 3-4 skipped (B7)'),
-    dict(id='G14', fn=0x1009e3f0, kind='cap', what='soundscape 0x1009e3f0 per-slot loop: players 3-4 skipped (B7)'),
+    dict(id='G11', fn=0x1009b5b0, kind='cap', cap_run=True, what='soundscape 0x1009b5b0 per-slot loop: players 3-4 skipped (B7)'),
+    dict(id='G12', fn=0x1009dfa0, kind='cap', cap_run=True, what='soundscape 0x1009dfa0 per-slot loop: players 3-4 skipped (B7)'),
+    dict(id='G13', fn=0x1009e2f0, kind='cap', cap_run=True, what='soundscape 0x1009e2f0 per-slot loop: players 3-4 skipped (B7)'),
+    dict(id='G14', fn=0x1009e3f0, kind='cap', cap_run=True, what='soundscape 0x1009e3f0 per-slot loop: players 3-4 skipped (B7)'),
     # P1.2: CFPSPanel::Paint 0x101b0e40 (cl_showfps / cl_showpos / prof csv) keeps Vector[2] stack arrays at
     # [ebp+slot*0xc-0x1b8] and [ebp+slot*0xc-0x50]; slot 2 would overwrite other locals. Disables: the
     # per-player position/angle lines of this debug overlay for players 3-4.
@@ -917,7 +923,9 @@ def guard_entry(mod, fn, g, ctr, win):
     asm.raw(b'\xff\x90\xf8\x01\x00\x00', ('call', 'dword ptr [eax + 0x1f8]'))
     asm.raw(A.enc_pop('edx'), ('pop', 'edx'))
     asm.raw(A.enc_pop('ecx'), ('pop', 'ecx'))
-    asm.cmp_imm('eax', 2)
+    # run 10: a cap_run guard (G3/G4, C_ColorCorrection with per-slot storage M4C) runs every slot < cap in the
+    # P1.2 build and only traps slot >= cap; P1.1 keeps the skip of slots >= 2 (its bytes unchanged).
+    asm.cmp_imm('eax', TRAP_N if (g.get('cap_run') and (TRAP_N == 3 or FINAL_BUILD)) else 2)
     asm.jcc('l', 'cont')
     asm.cmp_imm('eax', TRAP_N)
     asm.jcc('ge', 'trap')
@@ -938,7 +946,8 @@ def guard_param(mod, fn, g, ctr, win):
         raise RuntimeError(f"guard {g['id']}: {why}")
     asm = A.Asm(mod.mb)
     d = 4 + 4 * g['arg']
-    asm.raw(bytes([0x83, 0x7c, 0x24, d, 2]), ('cmp', f'dword ptr [esp + {A.h(d)}], 2'))
+    run_ = TRAP_N if (g.get('cap_run') and (TRAP_N == 3 or FINAL_BUILD)) else 2     # run 11: rumble (M4R stores) runs slot < cap
+    asm.raw(bytes([0x83, 0x7c, 0x24, d, run_]), ('cmp', f'dword ptr [esp + {A.h(d)}], {run_}'))
     asm.jcc('l', 'cont')
     asm.raw(bytes([0x83, 0x7c, 0x24, d, TRAP_N]), ('cmp', f'dword ptr [esp + {A.h(d)}], {TRAP_N}'))
     asm.jcc('ge', 'trap')
@@ -951,15 +960,16 @@ def guard_param(mod, fn, g, ctr, win):
     return w, asm
 
 
-def guard_cap(mod, fn, site, ctr, win):
-    """After `call NextValid` at `site`: if eax >= 2 then eax = -1 (end of the slot loop)."""
+def guard_cap(mod, fn, site, ctr, win, g=None):
+    """After `call NextValid` at `site`: if eax >= 2 then eax = -1 (end of the slot loop). A cap_run guard (run 12,
+    G9/G10) in the P1.2 build ends the loop only at slot >= cap, where it traps (signed: -1 still continues)."""
     at = site + fn.ins[site].size
     w, why = win.take(fn, at)
     if w is None:
         raise RuntimeError(f'cap {h(site)}: {why}')
     assert not fn.flags_live(at), f'cap {h(site)}: flags live after the call'
     asm = A.Asm(mod.mb)
-    asm.cmp_imm('eax', 2)
+    asm.cmp_imm('eax', TRAP_N if (g and g.get('cap_run') and (TRAP_N == 3 or FINAL_BUILD)) else 2)
     asm.jcc('l', 'cont')
     asm.cmp_imm('eax', TRAP_N)
     asm.jcc('ge', 'trap')
@@ -981,7 +991,7 @@ def guard_loop(mod, fn, g, ctr, win):
     live = fn.flags_live(g['at'])
     assert not live, 'G2: flags live at the loop-skip point'
     r = g['slot_reg']
-    asm.cmp_imm(r, 2)
+    asm.cmp_imm(r, TRAP_N if (g.get('cap_run') and (TRAP_N == 3 or FINAL_BUILD)) else 2)   # P4 run 3: soundscape store
     asm.jcc('l', 'cont')
     asm.cmp_imm(r, TRAP_N)
     asm.jcc('ge', 'trap')
@@ -1144,6 +1154,109 @@ def build():
     solver = Solver(cl, m1_ranges, calls)
     t0 = time.time()
     base = solver.scan()
+    # ---- run 10: slot values passed as call arguments the solver does not follow: indirect (virtual / interface)
+    # calls, and direct calls whose stack argument it lost (untracked esp). Every such (caller, call site, argument)
+    # must be in SLOT_CALLS with a disposition (docs 14.9: resolved receivers, callees re-analysed with the slot
+    # parameter, engine / external interfaces).
+    SLOT_CALLS = {   # (caller, call site, argument): disposition (run 10 sweep, docs 14.9)
+        (0x10022880, 0x10022a4c, 0): 'C_BaseViewModel vf 0x380 0x10023350: no slot-indexed access',
+        (0x100640a0, 0x1006412d, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x10068750, 0x1006878f, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x1006ade0, 0x1006ae6a, 0): 'C_BaseViewModel vf 0x380 0x10023350: no slot-indexed access',
+        (0x10094ac0, 0x10094ae0, 1): 'tier0 Msg/Warning import: format argument',
+        (0x10094c80, 0x10094daf, 0): 'inputsystem (external, MAX_JOYSTICKS 4); rumble functions are M7-guarded',
+        (0x10094dc0, 0x10094dd8, 1): 'tier0 Msg/Warning import: format argument',
+        (0x10094dc0, 0x10094e19, 0): 'inputsystem (external, MAX_JOYSTICKS 4); rumble functions are M7-guarded',
+        (0x10094e20, 0x10094e69, 1): 'tier0 Msg/Warning import: format argument',
+        (0x10094e20, 0x10094eaa, 0): 'inputsystem (external, MAX_JOYSTICKS 4); rumble functions are M7-guarded',
+        (0x10094eb0, 0x10094ed2, 1): 'tier0 Msg/Warning import: format argument',
+        (0x10094eb0, 0x10094fed, 1): 'tier0 Msg/Warning import: format argument',
+        (0x1009b4b0, 0x1009b4f5, 1): 'tier0 Msg/Warning import: format argument',
+        (0x1009e3f0, 0x1009e4c4, 1): 'tier0 Msg/Warning import: format argument',
+        (0x100aa9e0, 0x100aaa41, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x100b0950, 0x100b0a38, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x100b2d30, 0x100b2d78, 0): 'message dispatcher 0x10736268 listeners vf0 (0x102cbf40/0x102e5ec0/0x102e6030): no slot-indexed access',
+        (0x100b2d30, 0x100b2e36, 0): 'message dispatcher 0x10736268 listeners vf0 (0x102cbf40/0x102e5ec0/0x102e6030): no slot-indexed access',
+        (0x100b4810, 0x100b4a60, 1): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x100d0e90, 0x100d110a, 0): 'bit test CBitVec (slot >> 5)',
+        (0x100d0e90, 0x100d1122, 0): 'bit test CBitVec (slot >> 5)',
+        (0x100d3d70, 0x100d3dee, 0): 'ShouldDrawForSplitScreenUser vf 0xa4: bit test / owner compare',
+        (0x101300d0, 0x10130347, 0): 'COVERED (CInput per-user block)',
+        (0x101300d0, 0x10130393, 0): 'COVERED (CInput per-user block)',
+        (0x101300d0, 0x101303bb, 0): 'COVERED (CInput per-user block)',
+        (0x10131570, 0x10131ca5, 0): 'M1 0x10757740 (CHud[4])',
+        (0x10131570, 0x10131cbc, 0): 'M1 0x10757740 (CHud[4])',
+        (0x10133720, 0x10133775, 0): 'SplitScreenConVarRef m_Info[4] (B3)',
+        (0x10133720, 0x1013379c, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x10133f60, 0x101341da, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x101341f0, 0x1013466b, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x10151180, 0x101511e7, 0): 'ShouldDrawForSplitScreenUser vf 0xa4: bit test / owner compare',
+        (0x101540f0, 0x1015412d, 0): 'CViewRender vf12 0x101ba210 (SLOT_PARAMS)',
+        (0x1017adf0, 0x1017ae62, 1): 'tier0 Msg/Warning import: format argument',
+        (0x1017b780, 0x1017b8dd, 0): 'CPrediction vf23 0x1017c800: M4P.0x1017c4a3 / M4P.0x1017c6a4 (run 7)',
+        (0x1017bb40, 0x1017bcad, 0): 'CPrediction vf22 0x1017cac0: cl_showerror int[2] 0x10782a38 -> P1.2 store of 4 (run 10)',
+        (0x101b3710, 0x101b378f, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x101baff0, 0x101bb1e3, 1): 'CONST_RETURN M2 frustum set',
+        (0x101bb820, 0x101bbc8c, 0): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x101ded00, 0x101ded72, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x101e0ad0, 0x101e0b08, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x101e1680, 0x101e16ab, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x101e4680, 0x101e46b4, 0): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x101ed780, 0x101ed8f7, 0): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x101f2430, 0x101f2cf9, 0): 'CClient_Precipitation 0x101f0670: per-viewer block M4X (run 12; G9/G10 cap-trap)',
+        (0x101f2430, 0x101f2d4f, 0): 'CClient_Precipitation 0x101f0840: per-viewer block M4X (run 12; G9/G10 cap-trap)',
+        (0x10252df0, 0x10252ef6, 0): 'vgui (external)',
+        (0x10259790, 0x10259a98, 0): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x10259790, 0x10259b4b, 0): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x1025dd80, 0x1025e0fe, 0): 'not a slot index here (draw-mask builder arg)',
+        (0x1025dd80, 0x1025ec4a, 0): 'not a slot index here (draw-mask builder arg)',
+        (0x1025ed60, 0x1025f0ff, 0): 'not a slot index here (draw-mask builder arg)',
+        (0x1025ed60, 0x1025f2b8, 0): 'not a slot index here (draw-mask builder arg)',
+        (0x1027c1a0, 0x1027c2b7, 3): 'snprintf argument',
+        (0x10285cd0, 0x10285cfc, 0): 'CViewRender vf12 0x101ba210 (SLOT_PARAMS)',
+        (0x10288f40, 0x10288ff8, 0): 'C_BaseViewModel vf 0x380 0x10023350: no slot-indexed access',
+        (0x102893c0, 0x10289431, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x10290390, 0x102903f3, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x10290390, 0x1029044b, 2): 'renderable vf 0x84 0x10022d30 (attachment by name): no slot-indexed access',
+        (0x10290390, 0x10290465, 2): 'renderable vf 0x84 0x10022d30 (attachment by name): no slot-indexed access',
+        (0x10290640, 0x102906a0, 0): 'g_Input (M2, 4 users) vf 0x50/0x78/0xc4/0xd4: per-user block + SplitScreenConVarRef m_Info[4]',
+        (0x102b1600, 0x102b1b71, 1): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x102b1600, 0x102b1bae, 1): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x102b1600, 0x102b1bf0, 1): 'engine API: engine is 4-slot native (CSplitScreen bounds vs 0x1042ffc0; vf 0x18 = TRIPWIRE)',
+        (0x102d9350, 0x102d943a, 0): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x102e6040, 0x102e618c, 0): 'CTakeoverBar listener vf0: no slot-indexed access',
+        (0x102f8f40, 0x102f907e, 5): 'no slot-indexed access (run-10 solver pass with this parameter)',
+        (0x102f8f40, 0x102f90a7, 1): 'weapon vf 0x62c 0x102f8ec0: no slot-indexed access',
+        (0x1030bec0, 0x1030bf7b, 1): 'IGameEvent SetInt("context", slot): readers 0x10299dd0 / 0x102ce410 only compare it with their own slot',
+    }
+    slot_calls = {}
+    for f_, an_ in base.items():
+        if isinstance(an_, tuple):
+            continue
+        A_ = sorted(an_.fn.ins)
+        for ps_ in an_.spush:
+            later_ = 0
+            for a_ in A_[A_.index(ps_) + 1:A_.index(ps_) + 40]:
+                j_ = an_.fn.ins[a_]
+                if j_.mnemonic == 'call':
+                    t_ = j_.operands[0].imm & 0xffffffff if j_.operands[0].type == X.X86_OP_IMM else None
+                    if t_ is None or later_ not in solver.params.get(t_, set()):
+                        slot_calls[(f_, a_, later_)] = t_
+                    break
+                if j_.mnemonic == 'push':
+                    later_ += 1
+                if j_.mnemonic in ('ret', 'jmp'):
+                    break
+    assert set(slot_calls) == set(SLOT_CALLS), sorted((h(a_), h(b_), c_) for a_, b_, c_ in set(slot_calls) ^ set(SLOT_CALLS))
+    report['p12_slot_call_sweep'] = {'%s/%s/arg%d' % (h(a_), h(b_), c_): v_ for (a_, b_, c_), v_ in SLOT_CALLS.items()}
+    # ---- run 17: slot values passed to direct callees in REGISTERS (the solver seeds only stack parameters). The
+    # sweep (docs 14.13: these seeds + the run-10 virtual / untracked-push parameters, re-solved to a fixpoint)
+    # found one defect, 0x1012f900 / 0x1012fb10 `lea r,[max(edi,0)*12 + 0x10758e80]` (fixed below). This snapshot
+    # of the base-level (callee, register) seeds must not change without a new sweep.
+    reg_seeds = sorted({(t_, n_) for an_ in base.values() if not isinstance(an_, tuple) for _, t_, n_ in an_.sregs})
+    reg_hash = hashlib.sha256(repr(reg_seeds).encode()).hexdigest()[:16]
+    assert (len(reg_seeds), reg_hash) == REG_SEED_SNAPSHOT, (len(reg_seeds), reg_hash)
+    report['p12_register_slot_seeds'] = ['%s:%s' % (h(t_), n_) for t_, n_ in reg_seeds]
     print(f'scan: {len(base)} functions analysed in {time.time() - t0:.1f}s')
     classified = collections.Counter()
     m4_funcs, guard_funcs, unknown = [], collections.defaultdict(list), []
@@ -1383,7 +1496,7 @@ def build():
             assert not others, (g['id'], 'engine First/NextValid used directly', others)
             for k, site in enumerate(sites):
                 ctr = em.ctr(f"M7 loop cap {g['id']} {h(site)}")
-                w, asm = guard_cap(cl, fn, site, ctr, win_c)
+                w, asm = guard_cap(cl, fn, site, ctr, win_c, g)
                 code, fixups, labels = asm.assemble()
                 va = w[0].address
                 n = sum(i.size for i in w)
@@ -1414,28 +1527,33 @@ def build():
     # guard coverage: a function is "under a guard" when it is a guard, or it is not address-taken (no reloc /
     # vtable reference) and every direct caller is under a guard (call-graph dominance, fixpoint). For a guard of
     # kind 'loop' only the function itself counts (its loop body is guarded, not its callees' other callers).
+    def guard_reach(gset):
+        reach, work = set(), list(gset)
+        while work:                               # all direct-call descendants of the guards
+            f = work.pop()
+            if f in reach:
+                continue
+            reach.add(f)
+            try:
+                fn = cl.func(f)
+            except Exception:
+                continue
+            for a_, i in fn.ins.items():
+                if i.mnemonic == 'call' and i.operands[0].type == X.X86_OP_IMM:
+                    work.append(i.operands[0].imm & 0xffffffff)
+        changed = True
+        while changed:                            # greatest fixpoint: drop anything with an unguarded way in
+            changed = False
+            for t in sorted(reach - gset):
+                callers = {cl.im.func_of(c) for c in calls.get(t, [])}
+                if cl.rel.refs(t, t + 1) or cl.classes(t) or not callers or not callers <= reach:
+                    reach.discard(t)
+                    changed = True
+        return reach
     gset = {g['fn'] for g in GUARDS}
-    reach, work = set(), list(gset)
-    while work:                                   # all direct-call descendants of the guards
-        f = work.pop()
-        if f in reach:
-            continue
-        reach.add(f)
-        try:
-            fn = cl.func(f)
-        except Exception:
-            continue
-        for a_, i in fn.ins.items():
-            if i.mnemonic == 'call' and i.operands[0].type == X.X86_OP_IMM:
-                work.append(i.operands[0].imm & 0xffffffff)
-    changed = True
-    while changed:                                # greatest fixpoint: drop anything with an unguarded way in
-        changed = False
-        for t in sorted(reach - gset):
-            callers = {cl.im.func_of(c) for c in calls.get(t, [])}
-            if cl.rel.refs(t, t + 1) or cl.classes(t) or not callers or not callers <= reach:
-                reach.discard(t)
-                changed = True
+    reach = guard_reach(gset)
+    # run 12: functions reached only through cap_run guards (G3-G10) run slot 2 in P1.2: they are not "disabled"
+    reach_skip = guard_reach({g['fn'] for g in GUARDS if not g.get('cap_run')})
     report['guarded_functions'] = sorted(h(x) for x in reach)
     gcov = {}
     for gname, lst in guard_funcs.items():
@@ -1443,6 +1561,9 @@ def build():
         for x in gcov[gname]:
             if not x['under_guard']:
                 report['open'].append(dict(what='guard-group access outside the direct-call tree of the guards', **x))
+    # run 10: the C_ColorCorrection per-slot block (M4C) is rewritten only in 0x1006dbc0 / 0x1006dd20 (+ ctor):
+    # no other function may index the GUARD_FADE members by slot
+    assert {x['fn'] for x in gcov.get('GUARD_FADE', [])} == {'0x1006dbc0', '0x1006dd20'}, gcov.get('GUARD_FADE')
 
     # ---- coverage review of slot-derived accesses that are neither M1/M2, M4, M5-covered nor guarded
     review = collections.OrderedDict()
@@ -1533,10 +1654,11 @@ def build():
     # ---- M9 server cap for P1.2
     va = 0x100eec40
     assert sv.bytes_at(va, 6) == bytes.fromhex('b802000000c3')
-    em.add('M9', sv, va, 6, raw=bytes.fromhex('b803000000c3'), tid='M9.cap3', stage=['P1.2'],
+    em.add('M9', sv, va, 6, raw=bytes.fromhex('b803000000c3'), tid='M9.cap3', stage=['P1.2', 'FINAL'],
            depends=['M1', 'M2', 'M3', 'M3S', 'M4', 'M5', 'M6', 'M7', 'M8'],
-           note='GetMaxSplitscreenPlayers 2 -> 3 (P1.2 only). v2 entry 2->4 is not used.',
-           probe='engine reports 3 split users')
+           note='GetMaxSplitscreenPlayers 2 -> 3 (P1.2), 4 (FINAL). v2 entry 2->4 is not used.',
+           probe='engine reports 3 (P1.2) / 4 (FINAL) split users')
+    em.entries[-1]['replacement_by_stage'] = {'P1.2': 'b803000000c3', 'FINAL': 'b804000000c3'}
 
     # ---- P1.2 prerequisites (stage P1.2/FINAL only; P1.1 bytes are unchanged)
     def p12_raw(group, va_, old, new, tid, note, by_stage=None):
@@ -1588,16 +1710,18 @@ def build():
     asm = A.Asm(cl.mb)
     asm.copy(w[0], cl.relocs_in(w[0].address, w[0].size))         # cmp esi, 0x18
     asm.copy(w[1], cl.relocs_in(w[1].address, w[1].size))         # jl loop (widened, back into the function)
-    asm.raw(b'\xbe\0\0\0\0', ('mov', 'esi, SYM'), [A.fx(1, 'abs32', [['STORE:0x107a2680', 1]], 0x40)])
-    asm.raw(b'\xbf\0\0\0\0', ('mov', 'edi, SYM'), [A.fx(1, 'abs32', [['STORE:0x107a2680', 1]], 0x80)])
-    asm.raw(b'\xb9\x10\0\0\0', ('mov', 'ecx, 0x10'))
-    asm.raw(b'\xf3\xa5', ('rep movsd', 'dword ptr es:[edi], dword ptr [esi]'))
     g444 = M.group_by_name('VR_444')
-    asm.raw(b'\xbe\0\0\0\0', ('mov', 'esi, SYM'),
-            [A.fx(1, 'abs32', [[cl.mb, 1]], g444['va'] - PREF + g444['lo'] + g444['S'])])
-    asm.raw(b'\xbf\0\0\0\0', ('mov', 'edi, SYM'), [A.fx(1, 'abs32', [['SIDE_ARENA', 1]], al['VR_444']['side_off'])])
-    asm.raw(b'\xb9\x06\0\0\0', ('mov', 'ecx, 6'))
-    asm.raw(b'\xf3\xa5', ('rep movsd', 'dword ptr es:[edi], dword ptr [esi]'))
+    for k_ in range(2, TRAP_N):                                   # P4: every element 2..cap-1 (FINAL: 2 and 3)
+        asm.raw(b'\xbe\0\0\0\0', ('mov', 'esi, SYM'), [A.fx(1, 'abs32', [['STORE:0x107a2680', 1]], 0x40)])
+        asm.raw(b'\xbf\0\0\0\0', ('mov', 'edi, SYM'), [A.fx(1, 'abs32', [['STORE:0x107a2680', 1]], 0x40 * k_)])
+        asm.raw(b'\xb9\x10\0\0\0', ('mov', 'ecx, 0x10'))
+        asm.raw(b'\xf3\xa5', ('rep movsd', 'dword ptr es:[edi], dword ptr [esi]'))
+        asm.raw(b'\xbe\0\0\0\0', ('mov', 'esi, SYM'),
+                [A.fx(1, 'abs32', [[cl.mb, 1]], g444['va'] - PREF + g444['lo'] + g444['S'])])
+        asm.raw(b'\xbf\0\0\0\0', ('mov', 'edi, SYM'),
+                [A.fx(1, 'abs32', [['SIDE_ARENA', 1]], al['VR_444']['side_off'] + (k_ - 2) * g444['S'])])
+        asm.raw(b'\xb9\x06\0\0\0', ('mov', 'ecx, 6'))
+        asm.raw(b'\xf3\xa5', ('rep movsd', 'dword ptr es:[edi], dword ptr [esi]'))
     asm.jmp(([[cl.mb, 1]], 0x101ba068 - PREF))
     code, fixups, labels = asm.assemble()
     n = sum(i.size for i in w)
@@ -1637,7 +1761,7 @@ def build():
                                                      for f, l in unrolled.items()},
                                     problems=[list(map(str, p_)) for p_ in probs_i],
                                     fixed=['INIT.0x10506520', 'INIT.0x10507a60', 'INIT.0x101c81a0'])
-    cap_i = STAGE_CAP['P1.2']
+    cap_i = TRAP_N            # P4: the build's cap (3 = P1.2 build, 4 = P1.1-default / FINAL)
 
     def eax_free_after(fn_, a_):
         """eax is written before it is read on the straight-line run from a_ (the trampoline may clobber it)."""
@@ -1764,7 +1888,7 @@ def build():
     w, why = win_c.take(ft, EPI)
     assert w is not None and sum(i.size for i in w) == 5, why
     asm = A.Asm(cl.mb)
-    for k in range(2, STAGE_CAP['P1.2']):
+    for k in range(2, TRAP_N):
         el = tpl['tail'] + (k - 2) * tpl['stride']
         for f_, v_ in sorted(consts.items()):
             d_ = el + f_
@@ -1824,7 +1948,7 @@ def build():
     w, why = win_c.take(fu, UVE)
     assert w is not None and sum(i.size for i in w) == 5, why
     asm = A.Asm(cl.mb)
-    for k in range(2, STAGE_CAP['P1.2']):
+    for k in range(2, TRAP_N):
         for f_, (v_, sz_) in sorted(uv_c.items()):
             d_ = al['VR_USERVIEW']['side_off'] + (k - 2) * G_s['VR_USERVIEW']['stride'] + f_
             if sz_ == 'byte':
@@ -1876,7 +2000,7 @@ def build():
         asm = A.Asm(cl.mb)
         asm.cmp_imm(slot_reg, 2)
         asm.jcc('l', 'low')
-        asm.cmp_imm(slot_reg, STAGE_CAP['P1.2'])
+        asm.cmp_imm(slot_reg, TRAP_N)
         asm.jcc('ge', 'trap')
         for b_, exp_ in high_parts:
             asm.raw(b_, exp_)
@@ -1933,7 +2057,7 @@ def build():
     #   routine the ctor uses (0x100325e0: thiscall list head, arg node, ret 4), then clear the owner.
     g_cn = G_t['CS_NODES']
     assert (g_cn['lo'], g_cn['tail']) == (0x19dc, 0x2980)
-    tail_nodes = [g_cn['tail'], g_cn['tail'] + 0x18]               # slot 2: array A, array B
+    tail_nodes = [g_cn['tail'] + d_ + (k_ - 2) * 0xc for k_ in range(2, TRAP_N) for d_ in (0, 0x18)]  # A, B per slot
     assert cl.bytes_at(0x1022724d, 5).hex() == 'bf01000000' and cl.bytes_at(0x10227244, 3).hex() == '4f79bb' and \
         cl.bytes_at(0x10227294, 3).hex() == '4f79bb' and cl.bytes_at(0x10227247, 6).hex() == '8d86f4190000' and \
         cl.bytes_at(0x102271f7, 6).hex() == '8d860c1a0000'
@@ -1990,7 +2114,7 @@ def build():
             asm.pushfd()
         asm.cmp_imm(slot_reg, 2)
         asm.jcc('l', 'low')
-        asm.cmp_imm(slot_reg, STAGE_CAP['P1.2'])
+        asm.cmp_imm(slot_reg, TRAP_N)
         asm.jcc('ge', 'trap')
         asm.cmp_imm(this_reg, 0, fix=([[cl.mb, 1]], G_PRED - PREF))
         asm.jcc('ne', 'trap')
@@ -2195,6 +2319,30 @@ def build():
         p12_raw('M3V', va_, '83a66001000003', '83a66001000007', 'M3V.' + h(va_),
                 'CBitVec end mask on ent+0x160 (split visibility bits) 3 -> cap bits (keeps bit 2)',
                 by_stage={'P1.2': '83a66001000007', 'FINAL': '83a6600100000f'})
+    # P4 run 2 (shadows of zombies/players frozen or showing other shadows' atlas content in views 3-4):
+    # C_BaseEntity::CreateShadow 0x1004bf80 builds m_ShadowBits (ent+0x1e4, CBitVec<2>) over the valid slots, then
+    # masks it with 3 (0x1004c053, 0x1004c0a9, and CBitVec::Compare 0x100452b0 on both operands): bits 2-3 are
+    # erased. The bits go to CClientShadowMgr::CreateShadow 0x100d44b0 (ClientShadow_t +0xa4/+0xa8).
+    # CVisibleShadowList::EnumShadow 0x100cc360 lists a shadow once per frame (m_nRenderFrame +0x9c), in the first
+    # view that sees it; DrawRenderToTextureShadow 0x100d0b70 returns early when the view's slot bit is clear.
+    # So a shadow first seen by view 3/4 was never re-rendered: stale texture, and its atlas fragment (1024x1024
+    # _rt_Shadows, LRU) is taken by other shadows. M3V x4: end mask 3 -> cap bits. Compare covers 1 byte (bits 0-7).
+    for va_, old_ in ((0x1004c053, '83a3e401000003'), (0x1004c0a9, '832603'), (0x100452cb, '832103'), (0x100452e5, '832703')):
+        p12_raw('M3V', va_, old_, old_[:-2] + '07', 'M3V.' + h(va_),
+                'CBitVec end mask on m_ShadowBits ent+0x1e4 (shadow split bits) 3 -> cap bits',
+                by_stage={'P1.2': old_[:-2] + '07', 'FINAL': old_[:-2] + '0f'})
+    # invariant: these 6 are every `and dword ptr [mem], 3` (CBitVec<2> end mask, memory form) in client.dll .text
+    # (0x10380900 is the tail of `jae rel32` at 0x103808ff, not an instruction)
+    _t0, _tn = cl.im.text
+    _tx = cl.bytes_at(_t0, _tn)
+    _md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+    _m3 = set()
+    for _m in re.finditer(rb'(?s)\x83(?:[\x20-\x23\x26\x27]|[\x60-\x63\x65-\x67].|\x64\x24.|[\xa0-\xa3\xa5-\xa7].{4}|\x25.{4}|\xa4\x24.{4})\x03', _tx):
+        _i = next(_md.disasm(_tx[_m.start():_m.start() + 12], _t0 + _m.start()), None)
+        if _i is not None and _i.mnemonic == 'and' and _i.size == len(_m.group(0)) and _i.op_str.startswith('dword') \
+                and 'ebp -' not in _i.op_str and 'esp' not in _i.op_str:
+            _m3.add(_i.address)
+    assert _m3 == {0x1003429e, 0x100464d6, 0x1004c053, 0x1004c0a9, 0x100452cb, 0x100452e5, 0x10380900}, sorted(map(h, _m3))
     merged.append(dict(kind='relocate_object', module='client.dll', lo=h(LT), name='LEAF_SPLIT_HI', old_size='0x0',
                        new_size='0x10000', align=16, ref_sites=[], stage=['P1.2'], p1_group='M2Z',
                        p1_note='zero table, no copy and no reference rewrite: split draw mask bits 2-3 per '
@@ -2221,6 +2369,522 @@ def build():
                 'CLocatorPanel[slot] accessor %s: active-slot bound `cmp eax,2; jae` -> cap' % h(f_),
                 by_stage={'P1.2': '83f803', 'FINAL': '83f804'})
 
+    # ---- P1.2 run 10 (a): CPrediction vf22 0x1017cac0 (cl_showerror >= 1 overlay) keeps a per-slot line counter
+    # int[2] at 0x10782a38 (`[esi*4 + 0x10782a38]`, read 0x1017ce64 / write 0x1017ceb1, esi = slot parameter of
+    # the vf22 call 0x1017bcad). Slot 2 wrote 0x10782a40, the first dword of the static object built at 0x10504b5b.
+    # Fix: a P1.2-only store of 4 ints for it (merged_v2 relocate_object, M1 semantics: copy 8 bytes, zero the rest).
+    SHOWERR = 0x10782a38
+    assert sorted((s_, t_) for s_, t_, k_ in cl.rel.refs(SHOWERR, SHOWERR + 8)) == [(0x1017ce67, SHOWERR), (0x1017ceb4, SHOWERR)]
+    assert cl.bytes_at(0x1017ce64, 7).hex() == '8b0cb5382a7810' and cl.bytes_at(0x1017ceb1, 7).hex() == '890cb5382a7810'
+    assert cl.bytes_at(0x10504b5a, 5).hex() == 'b9402a7810'                 # 0x10782a40 = next object (its ctor)
+    merged.append(dict(kind='relocate_object', module='client.dll', lo=h(SHOWERR), name='PRED_SHOWERROR_LINE',
+                       old_size='0x8', new_size='0x10', align=4, stage=['P1.2'], p1_group='M2S',
+                       ref_sites=[dict(site=h(0x1017ce67), target=h(SHOWERR)), dict(site=h(0x1017ceb4), target=h(SHOWERR))],
+                       p1_note='CPrediction cl_showerror overlay line counter int[2] -> 4 (run 10 sweep)'))
+    # ---- P1.2 run 10 (b): C_ColorCorrection per-slot members (docs 14.9). Six [2] arrays: +0x764 b, +0x768 f,
+    # +0x770 b, +0x774 f, +0x77c f, +0x784 f (0x790-byte object, factory 0x1006db70 `push 0x790`). Users: the ctor
+    # 0x1006da50 (zeroes them in a 2-trip loop), 0x1006dbc0 (fade set, from TerrorClientMode) and 0x1006dd20 (weight
+    # update of every CC entity for the active slot, called by CColorCorrectionMgr::UpdateColorCorrection 0x100db4f0
+    # from CViewRender::RenderView vf6 0x101d6d80: reset -> entities -> volumes -> commit, once per view). Until now
+    # M7.G3/G4 skipped slot 2, so view 3 got no CC-entity weights. Fix: the arrays move to a 4-element block appended
+    # at +0x790 (object 0x7d8): every access is rewritten in place (same lengths, no trampolines), the ctor loop
+    # runs 4, the factory allocates 0x7d8, and G3/G4 run slot < cap (trap >= cap) in P1.2.
+    CC_T = 0x790
+    CC_ARR = [(0x764, 1, 0x00), (0x768, 4, 0x04), (0x770, 1, 0x14), (0x774, 4, 0x18), (0x77c, 4, 0x28), (0x784, 4, 0x38)]
+    CC_NEW = CC_T + 0x48
+
+    def cc_new(d_):
+        return next((CC_T + nb_ + (d_ - b_) for b_, sz_, nb_ in CC_ARR if b_ <= d_ < b_ + 2 * sz_), None)
+    # C_ColorCorrection is constructed only by its factory and not subclassed; its vtable methods touch only the
+    # non-slot members +0x760/+0x762/+0x763/+0x78c in this window (this-adjusted for the sub-vtables)
+    assert cl.bytes_at(0x1006db74, 5).hex() == '6890070000' and cl.im.dis(0x1006db87, 5)[0].op_str == h(0x1006da50)
+    t0_, tn_ = cl.im.text
+    txt_ = cl.bytes_at(t0_, tn_)
+    assert [t0_ + k_ for k_ in range(tn_ - 5) if txt_[k_] in (0xe8, 0xe9) and
+            t0_ + k_ + 5 + struct.unpack_from('<i', txt_, k_ + 1)[0] == 0x1006da50] == [0x1006db87]
+    for v_, (nm_, fs_) in cl.im.vtables().items():
+        if nm_ != 'C_ColorCorrection':
+            continue
+        o_ = cl.im.u32(cl.im.u32(v_ - 4) + 4)
+        for f_ in fs_:
+            try:
+                fz_ = cl.func(f_)
+            except Exception:
+                continue
+            for i_ in fz_.ins.values():
+                for op_ in i_.operands:
+                    if op_.type == X.X86_OP_MEM and op_.mem.base and 0x760 <= op_.mem.disp + o_ < 0x790:
+                        assert op_.mem.disp + o_ in (0x760, 0x762, 0x763, 0x78c), (h(f_), h(i_.address), i_.op_str)
+    cc_w = []
+    for f_ in (0x1006dbc0, 0x1006dd20):
+        for a_, i_ in sorted(cl.func(f_).ins.items()):
+            for op_ in i_.operands:
+                if op_.type != X.X86_OP_MEM or cc_new(op_.mem.disp) is None:
+                    continue
+                regs_ = {i_.reg_name(op_.mem.base) if op_.mem.base else None,
+                         i_.reg_name(op_.mem.index) if op_.mem.index else None}
+                assert 'esi' in regs_ and i_.disp_size == 4, (h(a_), i_.op_str)
+                nb_ = bytearray(i_.bytes)
+                nb_[i_.disp_offset:i_.disp_offset + 4] = struct.pack('<I', cc_new(op_.mem.disp))
+                cc_w.append((a_, i_.bytes.hex(), nb_.hex(), i_.op_str))
+    assert [len([x for x in cc_w if f_ <= x[0] < f_ + 0x160]) for f_ in (0x1006dbc0, 0x1006dd20)] == [12, 7], cc_w
+    # ctor 0x1006da50: `lea ecx,[esi+0x770]; lea eax,[esi+0x774]; lea edi,[edx+2]` then per element
+    # [ecx-0xc]=b0, [ecx]=b1, [eax-0xc]=f0, [eax]=f1, [eax+8]=f2, [eax+0x10]=f3 (ecx += 1, eax += 4)
+    CC_CTOR = [(0x1006dad2, '8d8e70070000', '8d8e' + struct.pack('<I', CC_T + 0x14).hex()),
+               (0x1006dad8, '8d8674070000', '8d86' + struct.pack('<I', CC_T + 0x18).hex()),
+               (0x1006dade, '8d7a02', '8d7a04'),                                     # 4 elements (all storage)
+               (0x1006dae1, '8851f4', '8851ec'),                                     # b0 = b1 - 0x14
+               (0x1006dae4, 'f30f1140f4', 'f30f1140ec'),                             # f0 = f1 - 0x14
+               (0x1006daef, 'f30f114008', 'f30f114010'),                             # f2 = f1 + 0x10
+               (0x1006daf4, 'f30f114010', 'f30f114020')]                             # f3 = f1 + 0x20
+    assert cl.bytes_at(0x1006dae9, 2).hex() == '8811' and cl.bytes_at(0x1006daeb, 4).hex() == 'f30f1100'
+    assert cl.bytes_at(0x1006dafc, 4).hex() == '414f75e1'                            # inc ecx; dec edi; jne
+    for a_, old_, new_ in CC_CTOR:
+        p12_raw('M4C', a_, old_, new_, 'M4C.' + h(a_), 'C_ColorCorrection ctor 0x1006da50: per-slot arrays -> 4-element '
+                'block at +0x790 (zeroed for slots 0..3)', by_stage={'P1.2': new_, 'FINAL': new_})
+    for a_, old_, new_, t_ in cc_w:
+        p12_raw('M4C', a_, old_, new_, 'M4C.' + h(a_), 'C_ColorCorrection per-slot member `%s` -> +0x790 block' % t_,
+                by_stage={'P1.2': new_, 'FINAL': new_})
+    p12_raw('M6C', 0x1006db74, '6890070000', '68' + struct.pack('<I', CC_NEW).hex(), 'M6C.0x1006db74',
+            'C_ColorCorrection factory: allocate 0x7d8 (+0x48 per-slot block of 4)',
+            by_stage={'P1.2': '68' + struct.pack('<I', CC_NEW).hex(), 'FINAL': '68' + struct.pack('<I', CC_NEW).hex()})
+
+    # ---- P1.2 run 11: rumble per-player state (docs 14.11). The rumble manager (static 0x10730218, no vtable, no
+    # ctor: .bss) keeps per player 3 channels x 0x14 at this + slot*0x3c (+0x0..0x78) and a scale float at
+    # this + 0x2d44 + slot*4 (0x10732f5c); between them an effect table (this+0x78/0xf0/0x168, indexed by effect, not
+    # slot, 0x10094b30) and other members, so the object cannot grow in place. M7 G5-G8 skipped slots >= 2.
+    # Fix (P1.2): the channel blocks and the scale get stores of 4 (RB 0xf0, RS 0x10; M1 semantics: copy, zero the
+    # rest); the 10 absolute references are rewritten (ref sites) and every this-relative block / scale address form
+    # (11, M4R) is a trampoline that replaces `this` by the store base (ud2 unless this == 0x10730218); G5-G8 (the
+    # only slot entry points) run slot < cap and trap slot >= cap.
+    RMB, RMS = 0x10730218, 0x10732f5c
+    assert not any(cl.bytes_at(RMB, 0x2d4c))                                # .bss: zero at load, no static ctor
+    rb_refs = sorted(s_ for s_, t_, k_ in cl.rel.refs(RMB, RMB + 0x78) if t_ != RMB)
+    assert rb_refs == [0x10094df7, 0x10094dfe, 0x10094e05, 0x10094e88, 0x10094e8f, 0x10094e96], list(map(h, rb_refs))
+    # `mov ecx, this` only (two callers + the static initializer 0x104fc9b0 -> ctor 0x10095090)
+    assert sorted(s_ for s_, t_, k_ in cl.rel.refs(RMB, RMB + 1)) == [0x10094e4b, 0x10095084, 0x104fc9b1]
+    rs_refs = sorted(s_ for s_, t_, k_ in cl.rel.refs(RMS, RMS + 8))
+    assert rs_refs == [0x10094aa0, 0x10094aaf, 0x10094e0f, 0x10094ea0], list(map(h, rs_refs))
+    for site_ in [0x10094e4b, 0x10095084, 0x104fc9b1]:
+        assert cl.bytes_at(site_ - 1, 5).hex() == 'b9' + struct.pack('<I', RMB).hex()
+    # the ctor gives the channel blocks only zeros (2-trip loop at 0x100950b0, eax = this+8 by 0x3c) and never writes
+    # the scale (+0x2d44/+0x2d48): zeroed store elements 2-3 equal elements 0-1 at start
+    assert cl.bytes_at(0x104fc9b5, 5)[0] == 0xe9 and cl.im.dis(0x104fc9b5, 5)[0].op_str == h(0x10095090)
+    assert cl.bytes_at(0x100950a6, 0x25).hex() == ('8d46088d4b018d64240033d2c6400400891088501889501488502c895028'
+                                                   '83c03c2bcb75e5')    # lea eax,[esi+8]; ecx=2; zero 6 fields; dec
+    assert not any(op_.type == X.X86_OP_MEM and op_.mem.disp in (0x2d44, 0x2d48)
+                   for i_ in cl.func(0x10095090).ins.values() for op_ in i_.operands)
+    merged.append(dict(kind='relocate_object', module='client.dll', lo=h(RMB), name='RUMBLE_CHANNELS', old_size='0x78',
+                       new_size='0xf0', align=4, stage=['P1.2'], p1_group='M2R',
+                       ref_sites=[dict(site=h(x_), target=h(cl.im.u32(x_))) for x_ in rb_refs],
+                       p1_note='rumble manager per-player channels 2 x 0x3c -> 4 (run 11); `mov ecx, this` stays'))
+    merged.append(dict(kind='relocate_object', module='client.dll', lo=h(RMS), name='RUMBLE_SCALE', old_size='0x8',
+                       new_size='0x10', align=4, stage=['P1.2'], p1_group='M2R',
+                       ref_sites=[dict(site=h(x_), target=h(RMS)) for x_ in rs_refs],
+                       p1_note='rumble manager per-player scale float[2] (this+0x2d44) -> 4 (run 11)'))
+    STORE_SAMPLE.update({RMB, RMS})
+    # the manager's methods: this == RMB at every entry (callers: 0x10094e20 / 0x10095070 load it, the rest are
+    # reached only from those)
+    for tgt_, callers_ in ((0x10094c80, [0x10094e4f]), (0x10094eb0, [0x10095088]), (0x100948a0, [0x10094f5a, 0x10094f70, 0x10094f8e]),
+                           (0x100948e0, [0x10094fc3]), (0x10094ac0, [0x10094f14]), (0x10094b30, [0x10094cc8])):
+        got_ = [t0_ + k_ for k_ in range(tn_ - 5) if txt_[k_] in (0xe8, 0xe9) and
+                t0_ + k_ + 5 + struct.unpack_from('<i', txt_, k_ + 1)[0] == tgt_]
+        assert got_ == callers_, (h(tgt_), list(map(h, got_)))
+    RM_SITES = {   # site: (function, store, origin of the per-player array in the object)
+        0x100948b0: (0x100948a0, RMB, 0), 0x100948f4: (0x100948e0, RMB, 0), 0x10094921: (0x100948e0, RMB, 0),
+        0x10094993: (0x100948e0, RMB, 0), 0x10094998: (0x100948e0, RMB, 0), 0x10094af0: (0x10094ac0, RMB, 0),
+        0x10094af5: (0x10094ac0, RMB, 0), 0x10094ca8: (0x10094c80, RMB, 0), 0x10094cf7: (0x10094c80, RMS, 0x2d44),
+        0x10094ee5: (0x10094eb0, RMB, 0), 0x10094ef4: (0x10094eb0, RMS, 0x2d44)}
+    # completeness: in these functions every memory operand / lea with a based, scaled-index address is one of the
+    # sites (0x10094b30's effect-table forms are slot-free and excluded by function)
+    for f_ in sorted({v_[0] for v_ in RM_SITES.values()}):
+        fz_ = cl.func(f_)
+        based_ = sorted(a_ for a_, i_ in fz_.ins.items() for op_ in i_.operands
+                        if op_.type == X.X86_OP_MEM and op_.mem.base and op_.mem.index and
+                        i_.reg_name(op_.mem.base) not in ('esp', 'ebp') and
+                        op_.mem.base != op_.mem.index)              # `lea r,[r+r*k]` is index arithmetic
+        assert set(based_) == {a_ for a_, v_ in RM_SITES.items() if v_[0] == f_}, (h(f_), list(map(h, based_)))
+
+    def rm_tramp(va_):
+        f_, store_, origin_ = RM_SITES[va_]
+        fz_ = cl.func(f_)
+        w_, why_ = win_c.take(fz_, va_)
+        assert w_ is not None, (h(va_), why_)
+        i_ = w_[0]
+        op_ = next(o_ for o_ in i_.operands if o_.type == X.X86_OP_MEM)
+        base_, idx_ = i_.reg_name(op_.mem.base), i_.reg_name(op_.mem.index)
+        assert base_ in ('ecx', 'edi', 'ebx') and op_.mem.scale == 4 and not any('esp' in x_.op_str for x_ in w_)
+        b_ = bytearray(i_.bytes)
+        mo_ = 3 if b_[0] == 0xf3 else 1                                     # movss f3 0f 1x / lea 8d / 80 / f6
+        sib_ = mo_ + 1
+        assert b_[mo_] & 7 == 4 and (b_[sib_] & 7) in (1, 3, 7), i_.bytes.hex()   # SIB, base ecx/ebx/edi
+        rest_ = b_[sib_ + 1 + (i_.disp_size if i_.disp_size else 0):]
+        nb_ = bytes(b_[:mo_]) + bytes([(b_[mo_] & 0x38) | 4, (b_[sib_] & 0xf8) | 5]) + b'\0\0\0\0' + bytes(rest_)
+        mem_txt_ = '[%s*4 + SYM]' % idx_
+        txt_new_ = re.sub(r'\[[^\]]*\]', mem_txt_, i_.op_str)
+        flags_ = bool(fz_.flags_live(va_))
+        asm = A.Asm(cl.mb)
+        if flags_:
+            asm.pushfd()
+        asm.cmp_imm(base_, 0, fix=([[cl.mb, 1]], RMB - PREF))
+        asm.jcc('ne', 'trap')
+        if flags_:
+            asm.popfd()
+        asm.raw(nb_, (i_.mnemonic, txt_new_), [A.fx(mo_ + 2, 'abs32', [['STORE:' + h(store_), 1]], op_.mem.disp - origin_)])
+        for x_ in w_[1:]:
+            asm.copy(x_, cl.relocs_in(x_.address, x_.size))
+        n_ = sum(x_.size for x_ in w_)
+        asm.jmp(([[cl.mb, 1]], va_ + n_ - PREF))
+        asm.label('trap')
+        asm.raw(b'\x0f\x0b', ('ud2', ''))
+        code_, fix_, lab_ = asm.assemble()
+        win_c.reserve(va_, va_ + n_, 'M4R ' + h(va_))
+        em.add('M4R', cl, va_, n_, tramp=(asm, code_, fix_, lab_), tid='M4R.' + h(va_), stage=['P1.2'], depends=['M7'],
+               note='rumble %s `%s %s` -> store %s (this == 0x10730218 checked)' % (
+                   'channel block' if store_ == RMB else 'scale', i_.mnemonic, i_.op_str, h(store_)),
+               probe='slot-2 rumble state in the %s store' % ('channel' if store_ == RMB else 'scale'))
+    for va_ in sorted(RM_SITES):
+        rm_tramp(va_)
+
+    # ---- P1.2 run 12: CClient_Precipitation per-viewer members (docs 14.12). The object (0x760 bytes, allocated
+    # only at 0x101f0d1f / 0x101f0f94 by `push 0x760; call 0x10042ac0` (zero-filling), ctor 0x101f0270, dtor
+    # 0x101ef7e0, not subclassed) keeps six [2] arrays: particle state 0x28 at +0x6a4, list nodes 0xc at
+    # +0x704/+0x71c/+0x734 ({prev, next, owner}; linked into the owner entity's +0x3a0 list), float pairs 8 at +0x74c
+    # and bytes at +0x75c (+0x6f4..+0x703 and +0x75e are per-object members). M7 G9/G10 skipped slots >= 2. Fix (as
+    # M4C): the arrays move to 4-element arrays appended at +0x760 (object 0x8b8); every access is rewritten in place
+    # (M4X: same lengths, no trampolines), picked from the M4 solver's address value of each access (an access whose
+    # address is this + k*slot + T with the window constant added by that instruction); pointer-relative accesses keep
+    # their displacement and are checked against the rewritten instruction that formed their base (value origin).
+    # The particle byte +0x14 is reached as `lea r,[s+s*4+0xd7]; [this+r*8]`: its new array base 0x764 keeps
+    # (base + 0x14) % 8 == 0 so 0xd7 -> 0xef stays exact. The ctor's node/byte loop and the dtor's four unlink /
+    # release loops run 4; INIT writes the ctor's non-zero element constants into elements 2-3; G9/G10 run slot < cap.
+    PR_ARR = [(0x6a4, 0x28, 0x764), (0x704, 0xc, 0x804), (0x71c, 0xc, 0x834), (0x734, 0xc, 0x864), (0x74c, 8, 0x894),
+              (0x75c, 1, 0x8b4)]
+    PR_OLD, PR_NEW = 0x760, 0x8b8
+    assert all(a_[2] + 4 * a_[1] <= b_[2] for a_, b_ in zip(PR_ARR, PR_ARR[1:])) and PR_ARR[-1][2] + 4 <= PR_NEW
+    assert PR_ARR[0][2] >= PR_OLD and (PR_ARR[0][2] + 0x14) % 8 == 0 and PR_NEW % 8 == 0
+
+    def pr_arr(d_):
+        return next((x_ for x_ in PR_ARR if x_[0] <= d_ < x_[0] + 2 * x_[1]), None)
+
+    def pr_map(d_):
+        x_ = pr_arr(d_)
+        return d_ if x_ is None else x_[2] + d_ - x_[0]
+    # allocation / class facts
+    PR_CTOR, PR_DTOR = 0x101f0270, 0x101ef7e0
+    for a_ in (0x101f0d1f, 0x101f0f94):
+        assert cl.bytes_at(a_, 5).hex() == '6860070000' and cl.im.dis(a_ + 5, 5)[0].op_str == h(ALLOC), h(a_)
+    assert [t0_ + k_ for k_ in range(tn_ - 5) if txt_[k_] in (0xe8, 0xe9) and
+            t0_ + k_ + 5 + struct.unpack_from('<i', txt_, k_ + 1)[0] == PR_CTOR] == [0x101f0d32, 0x101f0fa7]
+    assert cl.bytes_at(0x10042ad7, 0xb).hex() == '578bf06a0056e8cec04300'   # push n; push 0; push p; call memset 0x1047ebb0
+    assert sorted(s_ for v_ in (0x10593da4, 0x10593cec, 0x10593cb4, 0x10593ca0)
+                  for s_, t_, c_ in cl.rel.refs(v_, v_ + 1) if c_) == \
+        [0x101ef7f9, 0x101ef800, 0x101ef807, 0x101ef80e, 0x101f0280, 0x101f0287, 0x101f028e, 0x101f0295]  # ctor + dtor only
+    # every function that touches the object: the class methods (each vtable, this-adjusted) and the closure of their
+    # direct calls with ecx = this; only the users below may use an array displacement
+    PR_USERS = {0x101ed780: {0}, 0x101f2430: set(), 0x101f05e0: {0}, 0x101f0670: {0}, 0x101f0840: {0},
+                PR_CTOR: set(), PR_DTOR: set()}     # slot params of 0x101f0670 / 0x101f0840: `push edi` (slot) at
+    #                                                 0x101f2cf9 / 0x101f2d4f is the solver's untracked-push sweep site
+    pr_work = [(f_, cl.im.u32(cl.im.u32(v_ - 4) + 4)) for v_, (nm_, fs_) in cl.im.vtables().items()
+               if nm_ == 'CClient_Precipitation' for f_ in fs_] + [(f_, 0) for f_ in PR_USERS]
+    pr_seen, pr_hits = set(), collections.defaultdict(list)
+    while pr_work:
+        f_, o_ = pr_work.pop()
+        if (f_, o_) in pr_seen:
+            continue
+        pr_seen.add((f_, o_))
+        fz_ = cl.func(f_)
+        for a_, i_ in fz_.ins.items():
+            for op_ in i_.operands:
+                d_ = (op_.mem.disp + o_ if op_.type == X.X86_OP_MEM and op_.mem.base else
+                      (op_.imm & 0xffffffff) + o_ if op_.type == X.X86_OP_IMM and i_.mnemonic in ('add', 'sub') else None)
+                if d_ is not None and (pr_arr(d_) or d_ == 0x6f4 and i_.mnemonic == 'lea'):
+                    pr_hits[f_].append(a_)
+        if o_:
+            continue
+        for tgt_, v_ in F.Analysis(fz_, solver.ctx(f_, [])).thisargs:
+            if F.isL(v_) and v_[1:5] == (0, 1, 0, ()) and v_[5] == frozenset([0]):
+                pr_work.append((tgt_, 0))
+    assert set(pr_hits) == set(PR_USERS), sorted(map(h, pr_hits))
+    # the users of the object list 0x107a7e28 (simulate-all 0x101eec20, list remove 0x101ee9c0) take no array member
+    assert sorted({cl.im.func_of(s_) for s_, t_, c_ in cl.rel.refs(0x107a7e28, 0x107a7e2c)}) == \
+        [0x101eec20, 0x101ef7e0, 0x101f0270, 0x101f1e00, 0x1050d0b8]     # + the list's static init/atexit stubs
+    for f_ in (0x101eec20, 0x101ee9c0, 0x101f1e00):
+        assert not any(op_.type == X.X86_OP_MEM and op_.mem.base and pr_arr(op_.mem.disp)
+                       for i_ in cl.func(f_).ins.values() for op_ in i_.operands), h(f_)
+    # the rewrite list, from the solver's address value of every memory operand / lea / add imm in the users
+    pr_rw, pr_unk, pr_ok, pr_esc, pr_rel = {}, [], set(), set(), []
+    for f_, sp_ in PR_USERS.items():
+        fz_ = cl.func(f_)
+        an_ = F.Analysis(fz_, dict(solver.ctx(f_, []), slot_params=set(solver.params.get(f_, ())) | sp_))
+        for a_ in sorted(fz_.ins):
+            i_, st_ = fz_.ins[a_], an_.st_in.get(a_)
+            if st_ is None:
+                continue
+            cands_ = []
+            for op_ in i_.operands:
+                if op_.type == X.X86_OP_MEM and (op_.mem.base or op_.mem.index) and not op_.mem.segment:
+                    ad_ = an_.addr(i_, st_, op_.mem)
+                    cands_.append(('mem', ad_[1] if ad_ and ad_[0] == 'LIN' else None, F.s32(op_.mem.disp), op_))
+            if i_.mnemonic in ('add', 'sub') and i_.operands[0].type == X.X86_OP_REG and \
+                    i_.operands[1].type == X.X86_OP_IMM:
+                v_ = an_.rd(i_, st_, i_.operands[0].reg)
+                k_ = F.s32(i_.operands[1].imm) * (1 if i_.mnemonic == 'add' else -1)
+                cands_.append(('imm', F.ladd(v_, F.L(const=frozenset([k_]))) if F.isL(v_) else None, k_, None))
+            if i_.mnemonic == 'push' and i_.operands[0].type == X.X86_OP_REG:
+                v_ = an_.rd(i_, st_, i_.operands[0].reg)
+                if F.isL(v_) and v_[2] == 1 and v_[5] and len(v_[5]) == 1 and pr_arr(next(iter(v_[5]))):
+                    pr_rel.append((a_, f_, tuple(v_[6])))            # node pointer escapes to the unlink 0x100325e0
+                    pr_esc.add(a_)
+                    nx_ = a_ + i_.size
+                    while nx_ in fz_.ins and fz_.ins[nx_].mnemonic != 'call':
+                        nx_ += fz_.ins[nx_].size
+                    pr_esc.add(nx_)
+            for kind_, v_, d_, op_ in cands_:
+                if not (F.isL(v_) and v_[2] == 1 and v_[3] == 0):
+                    continue
+                if v_[5] is None or len(v_[5]) != 1:
+                    pr_unk.append(a_)
+                    continue
+                T_ = next(iter(v_[5]))
+                C0_ = T_ - d_
+                nd_ = pr_map(T_) - pr_map(C0_)
+                if nd_ != d_:
+                    assert C0_ == 0 and pr_arr(T_) and (i_.disp_size == 4 if kind_ == 'mem' else i_.imm_size == 4), \
+                        (h(a_), i_.op_str)
+                    nb_ = bytearray(i_.bytes)
+                    off_ = i_.disp_offset if kind_ == 'mem' else i_.imm_offset
+                    nb_[off_:off_ + 4] = struct.pack('<I', nd_)
+                    pr_rw[a_] = (f_, i_.bytes.hex(), nb_.hex(), '%s %s' % (i_.mnemonic, i_.op_str))
+                    pr_ok.add(a_)
+                elif pr_arr(C0_) and kind_ == 'mem' and i_.mnemonic != 'lea':
+                    pr_rel.append((a_, f_, tuple(sorted(
+                        o2_ for r_ in (op_.mem.base, op_.mem.index) if r_
+                        for n_ in [F.reg_of(i_, r_)] if F.isL(st_[0][n_]) and st_[0][n_][5] != frozenset([0])
+                        for o2_ in st_[0][n_][6]))))
+                    pr_ok.add(a_)
+    # the particle byte +0x14 through a scaled index: `lea r,[s+s*4+0xd7]` (r used once, by [this+r*8])
+    PR_IDX = {0x101ed8e1: 0x101ed8e9, 0x101edc2b: 0x101edc32, 0x101edcda: 0x101edce1, 0x101edd02: 0x101edd11}
+    fz_ = cl.func(0x101ed780)
+    for l_, u_ in PR_IDX.items():
+        i_ = fz_.ins[l_]
+        assert i_.mnemonic == 'lea' and i_.disp_size == 4 and i_.operands[1].mem.disp == 0xd7 and \
+            i_.operands[1].mem.scale == 4, (h(l_), i_.op_str)
+        r_ = i_.reg_name(i_.operands[0].reg)
+        u2_ = fz_.ins[u_]
+        assert u2_.operands[0].mem.scale == 8 and u2_.reg_name(u2_.operands[0].mem.index) == r_ and \
+            regs_dead(fz_, u_ + u2_.size, {r_}), h(u_)
+        assert all(r_ not in fz_.ins[x_].op_str for x_ in fz_.ins if l_ < x_ < u_), h(l_)
+        nb_ = bytearray(i_.bytes)
+        nb_[i_.disp_offset:i_.disp_offset + 4] = struct.pack('<I', (pr_map(0x6a4 + 0x14) - 0) // 8)
+        assert (pr_map(0x6b8)) == 8 * ((pr_map(0x6b8)) // 8)
+        pr_rw[l_] = (0x101ed780, i_.bytes.hex(), nb_.hex(), 'lea %s (particle byte +0x14 / 8)' % i_.op_str)
+    # no other scaled constant reaches the window: every lea / disp whose value x 2/4/8 lands in an array is listed
+    for f_ in PR_USERS:
+        for a_, i_ in cl.func(f_).ins.items():
+            for op_ in i_.operands:
+                if op_.type == X.X86_OP_MEM and op_.mem.index and op_.mem.scale > 1 and a_ not in pr_rw:
+                    assert not any(pr_arr(op_.mem.disp * s_) for s_ in (2, 4, 8) if op_.mem.disp > 0x20), h(a_)
+    # ctor 0x101f0270 node/byte loop (eax = this + 0x70c + i*0xc, i = [ebp-4] in ecx): the cross-array offsets of the
+    # other two node arrays (+0x18 / +0x30) become +0x30 / +0x60; the byte store and the trip count 2 -> 4 (the
+    # 4-trip unlink of zero-filled nodes is a no-op, like elements 0-1)
+    PR_CTOR_LOOP = {0x101f0498: 0x18, 0x101f049f: 0x14, 0x101f04a2: 0x10, 0x101f04b3: 0x14, 0x101f04d2: 0x14,
+                    0x101f04d7: 0x18, 0x101f04da: 0x30, 0x101f04e1: 0x2c, 0x101f04e4: 0x28, 0x101f04f5: 0x2c,
+                    0x101f0514: 0x2c, 0x101f0519: 0x30}
+    fz_ = cl.func(PR_CTOR)
+    for a_, d_ in PR_CTOR_LOOP.items():
+        i_ = fz_.ins[a_]
+        mo_ = next(op_ for op_ in i_.operands if op_.type == X.X86_OP_MEM)
+        assert i_.disp_size == 1 and mo_.mem.disp == d_ and i_.reg_name(mo_.mem.base) == 'eax' and not mo_.mem.index,             (h(a_), i_.op_str)
+        nd_ = pr_map(0x70c + d_) - pr_map(0x70c)
+        assert 0 < nd_ < 0x80 and pr_arr(0x70c + d_)[0] != 0x704
+        nb_ = bytearray(i_.bytes)
+        nb_[i_.disp_offset] = nd_
+        pr_rw[a_] = (PR_CTOR, i_.bytes.hex(), nb_.hex(), '%s %s (ctor loop, cross-array)' % (i_.mnemonic, i_.op_str))
+    assert cl.bytes_at(0x101f051f, 7).hex() == '889c0e5c070000' and cl.bytes_at(0x101f052d, 3).hex() == '83f902'
+    assert cl.bytes_at(0x101f0526, 0xa).hex() == '4183c00c894dfc83f902' and cl.bytes_at(0x101f0530, 2).hex() == '0f8c'
+    pr_rw[0x101f051f] = (PR_CTOR, '889c0e5c070000', '889c0e' + struct.pack('<I', pr_map(0x75c)).hex(), 'byte[i] (ctor loop)')
+    pr_rw[0x101f052d] = (PR_CTOR, '83f902', '83f904', 'ctor loop: 2 -> 4 elements (all storage)')
+    # every other loop-carried (unknown-offset) this-relative operand in the ctor loop is intra-node (-8/-4/0) or a
+    # listed cross-array one
+    PR_CTOR_LOOP_ALL = set(PR_CTOR_LOOP) | {0x101f0454, 0x101f045a, 0x101f0461, 0x101f0466, 0x101f046d, 0x101f0475,
+                                           0x101f0480, 0x101f0490, 0x101f0493, 0x101f0496, 0x101f04a9, 0x101f04ad,
+                                           0x101f04c3, 0x101f04d5, 0x101f04eb, 0x101f04ef, 0x101f0505, 0x101f0517,
+                                           0x101f051f, 0x101f0527}
+    # dtor 0x101ef7e0: four countdown loops from an end pointer (`lea r,[edi+end]; mov c,1; ...; dec c; jns`):
+    # end -> new array end (4 elements), count 1 -> 3
+    PR_DTOR_LOOPS = [(0x101ef83c, 0x734, 0x101ef842), (0x101ef88c, 0x71c, 0x101ef892), (0x101ef8dc, 0x704, 0x101ef8e2),
+                     (0x101ef92c, 0x6a4, 0x101ef932)]
+    fz_ = cl.func(PR_DTOR)
+    for l_, base_, c_ in PR_DTOR_LOOPS:
+        x_ = pr_arr(base_)
+        i_ = fz_.ins[l_]
+        assert i_.mnemonic == 'lea' and i_.operands[1].mem.disp == base_ + 2 * x_[1] and i_.disp_size == 4, h(l_)
+        assert cl.bytes_at(c_, 5)[1:].hex() == '01000000' and cl.bytes_at(c_, 1)[0] in (0xbe, 0xbf), h(c_)
+        nb_ = bytearray(i_.bytes)
+        nb_[i_.disp_offset:i_.disp_offset + 4] = struct.pack('<I', x_[2] + 4 * x_[1])
+        pr_rw.pop(l_, None)                    # replaces the value-based entry (an end pointer is not an element)
+        pr_rw[l_] = (PR_DTOR, i_.bytes.hex(), nb_.hex(), 'dtor loop end pointer -> 4 elements')
+        pr_rw[c_] = (PR_DTOR, cl.bytes_at(c_, 5).hex(), cl.bytes_at(c_, 1).hex() + '03000000', 'dtor loop count 2 -> 4')
+    assert [fz_.ins[a_].op_str for a_ in (0x101ef84a, 0x101ef89a, 0x101ef8ea, 0x101ef93a)] == \
+        ['eax, 0xc', 'eax, 0xc', 'eax, 0xc', 'esi, 0x28']
+    PR_DTOR_LOOP_ALL = {a_ for a_ in fz_.ins if 0x101ef847 <= a_ < 0x101ef949}     # the four loop bodies
+    # the unknown-offset operands are exactly those of the two hand-checked loop sets
+    assert set(pr_unk) <= PR_CTOR_LOOP_ALL | PR_DTOR_LOOP_ALL, sorted(map(h, set(pr_unk) - PR_CTOR_LOOP_ALL -
+                                                                        PR_DTOR_LOOP_ALL))
+    # every pointer-relative access / node escape has its base formed by a rewritten instruction or an index lea
+    for a_, f_, orgs_ in pr_rel:
+        assert orgs_ and all(o_ in pr_rw or o_ in PR_IDX for o_ in orgs_), (h(a_), orgs_)
+    # ctor start state: the element constants are xmm1 = [0x1053d150] at particle +4/+0xc and pair +0 of elements 0-1
+    # (xmm1 is written once); every other array store is ebx (0) or xmm0 (0 until 0x101f03fb, no array store after)
+    fz_ = cl.func(PR_CTOR)
+    x1w_ = [a_ for a_, i_ in fz_.ins.items() if i_.op_str.startswith('xmm1,')]
+    assert x1w_ == [0x101f02b8] and fz_.ins[0x101f02b8].op_str == 'xmm1, dword ptr [0x1053d150]'
+    assert cl.relset.is_reloc(0x101f02bc) and not (cl.im.text[0] <= 0x1053d150 < cl.im.text[0] + cl.im.text[1])
+    x1s_ = sorted(fz_.ins[a_].operands[0].mem.disp for a_ in fz_.ins
+                  if fz_.ins[a_].op_str.endswith(', xmm1') and fz_.ins[a_].operands[0].type == X.X86_OP_MEM)
+    assert x1s_ == [0x6a8, 0x6b0, 0x6d0, 0x6d8, 0x74c, 0x754], list(map(h, x1s_))
+    assert fz_.ins[0x101f0299].op_str == 'xmm0, xmm0' and fz_.ins[0x101f03fb].op_str.startswith('xmm0,')
+    for a_, i_ in fz_.ins.items():
+        if i_.mnemonic in ('mov', 'movss') and i_.operands[0].type == X.X86_OP_MEM and \
+                pr_arr(i_.operands[0].mem.disp) and i_.reg_name(i_.operands[0].mem.base) == 'esi':
+            src_ = i_.op_str.split(', ')[-1]
+            assert src_ in ('ebx', 'bl', 'xmm1') or (src_ == 'xmm0' and a_ < 0x101f03fb), (h(a_), i_.op_str)
+    assert not any(fz_.ins[a_].op_str.startswith(('ebx,', 'bl,', 'esi,')) for a_ in fz_.ins if 0x101f02a6 < a_ < 0x101f0536)
+    for a_, (f_, old_, new_, t_) in sorted(pr_rw.items()):
+        p12_raw('M4X', a_, old_, new_, 'M4X.' + h(a_), 'CClient_Precipitation per-viewer arrays -> 4-element block at '
+                '+0x760: `%s`' % t_, by_stage={'P1.2': new_, 'FINAL': new_})
+    for a_ in (0x101f0d1f, 0x101f0f94):
+        p12_raw('M6X', a_, '6860070000', '68' + struct.pack('<I', PR_NEW).hex(), 'M6X.' + h(a_),
+                'CClient_Precipitation allocation 0x760 -> 0x8b8 (4-element per-viewer block)',
+                by_stage={'P1.2': '68' + struct.pack('<I', PR_NEW).hex(), 'FINAL': '68' + struct.pack('<I', PR_NEW).hex()})
+    # INIT: after the ctor loop (0x101f0536 `mov eax,[0x107a7e34]`: eax/flags dead, esi = this) elements 2-3 get the
+    # xmm1 constant at particle +4/+0xc and pair +0 (all other fields are zero from the allocation, as for 0-1)
+    PR_INIT = 0x101f0536
+    assert cl.bytes_at(PR_INIT, 5).hex() == 'a1347e7a10'
+    w_, why_ = win_c.take(fz_, PR_INIT)
+    assert w_ is not None and sum(i_.size for i_ in w_) == 5, why_
+    an_ = F.Analysis(fz_, solver.ctx(PR_CTOR, []))
+    assert an_.st_in[PR_INIT][0]['esi'][:6] == F.L(this=1)[:6]
+    asm = A.Asm(cl.mb)
+    asm.raw(b'\xa1\0\0\0\0', ('mov', 'eax, dword ptr [SYM]'), [A.fx(1, 'abs32', [[cl.mb, 1]], 0x1053d150 - PREF)])
+    for k_ in (2, 3):
+        for d_ in (PR_ARR[0][2] + k_ * 0x28 + 4, PR_ARR[0][2] + k_ * 0x28 + 0xc, PR_ARR[4][2] + k_ * 8):
+            asm.raw(b'\x89\x86' + struct.pack('<I', d_), ('mov', 'dword ptr [esi + %s], eax' % A.h(d_)))
+    for i_ in w_:
+        asm.copy(i_, cl.relocs_in(i_.address, i_.size))
+    asm.jmp(([[cl.mb, 1]], PR_INIT + 5 - PREF))
+    code_, fix_, lab_ = asm.assemble()
+    win_c.reserve(PR_INIT, PR_INIT + 5, 'INIT CClient_Precipitation elements 2-3')
+    em.add('INIT', cl, PR_INIT, 5, tramp=(asm, code_, fix_, lab_), tid='INIT.0x101f0536', stage=['P1.2', 'FINAL'],
+           note='CClient_Precipitation ctor: per-viewer elements 2-3 get the ctor constant [0x1053d150] at particle '
+                '+4/+0xc and float pair +0 (elements 0-1 get it from 0x101f0315..0x101f042f); other fields zero',
+           probe='[obj+0x7bc] == [obj+0x768] after construction')
+    PR_FUNCS = set(PR_USERS)
+    CAP_RUN_STORAGE = {0x1006dbc0: 'C_ColorCorrection per-slot block (M4C, run 10)',
+                       0x1006dd20: 'C_ColorCorrection per-slot block (M4C, run 10)'}
+    CAP_RUN_STORAGE.update({f_: 'rumble per-player stores (STORE 86/87 + M4R, run 11)' for f_ in
+                            (0x100948a0, 0x100948e0, 0x10094a70, 0x10094ac0, 0x10094b30, 0x10094c80, 0x10094dc0,
+                             0x10094e20, 0x10094eb0)})
+    # run 12 slot-argument sweep of 0x101f0670 / 0x101f0840 (slot = arg 0, live for slot 2 once G10 runs it): every
+    # slot push goes to 0x101f05e0 (M4X user) or 0x1015bab0, which stores the slot as the particle's split owner
+    # +0x4e4 (compared at 0x1015bab9, written only there and at 0x1015c195) and rebuilds the draw mask with the
+    # M3-bounded builder loop 0x1015bae0 (run 8 vis_heads); it has no slot-indexed access and passes the slot on to
+    # nothing (vf 0xa4 = ShouldDrawForSplitScreenUser: owner compare, as SLOT_CALLS 0x10151180)
+    PR_SLOT_CALLS = {0x101f0823: 0x1015bab0, 0x101f084f: 0x101f05e0, 0x101f0ce2: 0x1015bab0, 0x101f0cee: 0x1015bab0,
+                     0x101f0cfa: 0x1015bab0}
+    got_ = {}
+    for f_ in (0x101f0670, 0x101f0840):
+        an_ = F.Analysis(cl.func(f_), dict(solver.ctx(f_, []), slot_params={0}))
+        assert not an_.fail and not an_.esc and len(an_.spush) == len(an_.pcalls), h(f_)
+        got_.update({s_: c_ for c_, k_, s_ in an_.pcalls if k_ == 0})
+    assert got_ == PR_SLOT_CALLS, {h(k_): h(v_) for k_, v_ in got_.items()}
+    an_ = F.Analysis(cl.func(0x1015bab0), dict(solver.ctx(0x1015bab0, []), slot_params={0}))
+    assert not an_.acc and not an_.esc and not an_.pcalls and not an_.spush and not an_.fail
+    assert cl.bytes_at(0x1015bab9, 6).hex() == '3b83e4040000' and cl.bytes_at(0x1015bac1, 6).hex() == '8983e4040000'
+    assert cl.bytes_at(0x1015baf9, 3).hex() == '83fe02'      # builder loop bound (M3, P1.2: 3)
+    # no code recovers the object from an element / node pointer (`sub r,base` / `lea r,[r-base]` off a non-frame
+    # register, for any old element base)
+    PR_BASES = {x_[0] + k_ * x_[1] for x_ in PR_ARR for k_ in (0, 1)}
+    for b_ in sorted(PR_BASES):                   # whole .text, every encoding that ends in the imm32 / disp32
+        for pat_ in (struct.pack('<I', b_), struct.pack('<i', -b_)):
+            k_ = txt_.find(pat_)
+            while k_ >= 0:
+                for back_ in (1, 2, 3):
+                    try:
+                        i_ = cl.im.dis(t0_ + k_ - back_, 15)[0]
+                    except Exception:
+                        continue
+                    if i_.address + i_.size != t0_ + k_ + 4:
+                        continue
+                    if i_.mnemonic == 'sub' and i_.operands[1].type == X.X86_OP_IMM and                             (i_.operands[1].imm & 0xffffffff) == b_:
+                        assert i_.reg_name(i_.operands[0].reg) in ('esp', 'ebp'), ('container_of?', h(i_.address))
+                    if i_.mnemonic == 'lea' and F.s32(i_.operands[1].mem.disp) == -b_ and i_.operands[1].mem.base:
+                        assert i_.reg_name(i_.operands[1].mem.base) in ('esp', 'ebp'), ('container_of?', h(i_.address))
+                k_ = txt_.find(pat_, k_ + 1)
+    PR_ACC_OK = pr_ok | set(pr_rw) | set(PR_IDX.values()) | pr_esc
+    report['p12_precipitation'] = dict(
+        layout={h(o_): dict(stride=h(s_), new=h(n_)) for o_, s_, n_ in PR_ARR}, size=[h(PR_OLD), h(PR_NEW)],
+        rewrites=len(pr_rw), funcs=sorted({h(f_) for f_, _ in pr_seen}),
+        users=sorted(map(h, PR_USERS)), pointer_relative=len(pr_rel), loop_carried=sorted(map(h, pr_unk)))
+
+    # ---- P1.2 run 17 (live crash, runs 14/16): CInput joystick state 0x1012f900 / 0x1012fb10 (called from
+    # 0x1012fd00 with the slot in edi; 0x1012fd00 is reached from 0x101300d0 and CInput vf 0xd4 0x10135f50) index a
+    # per-slot {...} 0xc array 0x10758e80[2] by max(slot, 0): `xor eax,eax; test edi,edi; setle al; dec eax;
+    # and eax,edi; lea r,[eax+eax*2]; lea r,[r*4 + 0x10758e80]`. Slot 2 hit 0x10758e98 = the static ConVar
+    # joy_variable_frametime (vtable / m_pNext zeroed -> CCvar::FindVar AV in vstdlib). Fix: a store of 4 (M1
+    # semantics; .bss, no writer but the two pointer forms, no static init).
+    JOY = 0x10758e80
+    assert sorted(s_ for s_, t_, k_ in cl.rel.refs(JOY - 0x10, JOY + 0x18) if JOY <= t_ < JOY + 0x18) == [0x1012f928, 0x1012fb41]
+    assert cl.bytes_at(0x1012f925, 7).hex() == '8d0485808e7510' and cl.bytes_at(0x1012fb3e, 7).hex() == '8d0c8d808e7510'
+    assert not any(cl.bytes_at(JOY, 0x18))
+    assert cl.bytes_at(0x10500b9c, 5).hex() == 'b9988e7510'                 # 0x10758e98 = joy_variable_frametime ctor
+    merged.append(dict(kind='relocate_object', module='client.dll', lo=h(JOY), name='JOY_SLOT_STATE', old_size='0x18',
+                       new_size='0x30', align=4, stage=['P1.2', 'FINAL'], p1_group='M2J',
+                       ref_sites=[dict(site=h(0x1012f928), target=h(JOY)), dict(site=h(0x1012fb41), target=h(JOY))],
+                       p1_note='CInput joystick per-slot state 2 x 0xc -> 4 (run 17: slot 2 overwrote ConVar '
+                               'joy_variable_frametime 0x10758e98)'))
+
+    # ---- P4 run 3: C_SoundscapeSystem for slots 2-3 (was guard-disabled, sections 14.11-14.12). The static object
+    # 0x10733778 (0x180) ends with its 2 per-slot blocks (0xa8 at +0x30); the ConVar 0x107338f8 follows, so it cannot
+    # grow in place. Whole-object relocation: a store of 0x30 + 4*0xa8 with every absolute reference rewritten
+    # (all 39 are relocations in code; targets +0, +0x1c, +0x28, +0x30, +0xd0, +0xd4). The runtime patches at map
+    # time, before the static initializer 0x104fcbe0 runs the ctor 0x1009c1b0 through the rewritten reference, so the
+    # object is constructed in the store. Every block access is this-relative or `slot*0xa8 + abs` (rewritten), so
+    # no per-access rewrite is needed; the .bss object is all zero in the file (asserted) and is never touched.
+    # M3N x6: the counted loops over the blocks -> cap (ctor count-1, dtor count-1 and its end offset, and the three
+    # ACTIVE_SPLITSCREEN_PLAYER_GUARD loops 0x1009b953 / 0x1009ba4e / 0x1009bc9b). G1/G2/G11-G14 become cap_run.
+    SND, SND_OLD, SND_NEW = 0x10733778, 0x180, 0x30 + 4 * 0xa8
+    snd_refs = sorted((s_, t_) for s_, t_, k_ in cl.rel.refs(SND, SND + SND_OLD + 1) if SND <= t_ < SND + SND_OLD)
+    assert len(snd_refs) == 39 and {t_ - SND for _, t_ in snd_refs} == {0, 0x1c, 0x28, 0x30, 0xd0, 0xd4}, len(snd_refs)
+    assert all(cl.im.in_text(s_) for s_, _ in snd_refs) and not any(cl.bytes_at(SND, SND_OLD))
+    assert sorted(s_ for s_, t_, k_ in cl.rel.refs(SND + SND_OLD, SND + SND_OLD + 1) if t_ == SND + SND_OLD) == \
+        [0x104fcc17, 0x1051e8f1] and cl.bytes_at(0x104fcc16, 1) == b'\xb9' and cl.bytes_at(0x1051e8f0, 1) == b'\xb9'  # ConVar this, not an end pointer
+    merged.append(dict(kind='relocate_object', module='client.dll', lo=h(SND), name='SOUNDSCAPE_SYSTEM',
+                       old_size=h(SND_OLD), new_size=h(SND_NEW), align=16, stage=['P1.2', 'FINAL'], p1_group='M2N',
+                       ref_sites=[dict(site=h(s_), target=h(t_)) for s_, t_ in snd_refs],
+                       p1_note='C_SoundscapeSystem whole object, per-slot blocks 2 x 0xa8 -> 4 (constructed in the '
+                               'store by the static initializer)'))
+    for va_, old_, n3_, n4_, note_ in (
+            (0x1009c1dd, '8d7e01', '8d7e02', '8d7e03', 'ctor 0x1009c1b0: block count-1 (vtable + CUtlVector zeroing)'),
+            (0x1009c31f, 'c745fc01000000', 'c745fc02000000', 'c745fc03000000', 'dtor 0x1009c310: block count-1'),
+            (0x1009c326, '8db30c020000', '8db3b4020000', '8db35c030000', 'dtor: end offset 0x30 + n*0xa8 + 0x8c'),
+            (0x1009b953, '83fb02', '83fb03', '83fb04', '0x1009b850 per-slot loop (stop sounds / purge)'),
+            (0x1009ba4e, '83f802', '83f803', '83f804', '0x1009b980 per-slot loop'),
+            (0x1009bc9b, '83fe02', '83fe03', '83fe04', '0x1009bc40 per-slot loop (Init)')):
+        p12_raw('M3N', va_, old_, n3_, 'M3N.' + h(va_), 'C_SoundscapeSystem ' + note_, by_stage={'P1.2': n3_, 'FINAL': n4_})
+    # invariants: no other small-immediate slot bound and no stack array indexed by a register in the soundscape TU
+    snd_fns = [f_ for f_ in cl.starts if 0x1009ac00 <= f_ < 0x1009e600]
+    snd_cmp = set()
+    for f_ in snd_fns:
+        for a_, i_ in cl.func(f_).ins.items():
+            if i_.mnemonic == 'cmp' and i_.op_str.endswith(', 2') and not i_.op_str.startswith(('byte', 'dword', 'word')):
+                snd_cmp.add(a_)
+            assert not re.search(r'\[e[bs]p [-+] 0x[0-9a-f]+ \+ e..(\*\d)?\]|\[e[bs]p \+ e..\*\d [-+]', i_.op_str), (h(a_), i_.op_str)
+    assert snd_cmp - {0x1009e44b, 0x1009e4e2} == {0x1009b953, 0x1009ba4e, 0x1009bc9b}, sorted(map(h, snd_cmp))  # e44b/e4e2: argc
+    snd_fns = sorted(set(snd_fns) | {g_['fn'] for g_ in GUARDS if 0x1009ac00 <= g_['fn'] < 0x1009e600})
+    CAP_RUN_STORAGE.update({f_: 'C_SoundscapeSystem relocated whole (STORE SOUNDSCAPE_SYSTEM, P4 run 3)' for f_ in snd_fns})
+
     # a fifth inlined NextValidSplitScreenSlot (found by the loop scan): 0x101b3a50 `lea eax,[esi+1]; cmp eax,2;
     # jge` at 0x101b3aff, loop compare 0x101b3b1f in v2 M3 (v2 attributed it to 0x101b3710, so the M3S second-compare
     # check did not look here). Staged P1.2/FINAL only: the P1.1 bytes stay those of run 7.
@@ -2235,7 +2899,7 @@ def build():
         _SI_MEMO['loops'] = SL.scan(cl, ents_)
     all_loops = _SI_MEMO['loops']
     patched_w = [(int(e['va'], 16), int(e['va'], 16) + e['len']) for e in em.entries
-                 if e['module'] == 'client.dll' and e['group'] in ('M3P', 'INIT', 'M3S', 'M3L', 'M4P')]
+                 if e['module'] == 'client.dll' and e['group'] in ('M3P', 'INIT', 'M3S', 'M3L', 'M4P', 'M4X', 'M3N')]
     covered_ = lambda i: i is not None and (SI.covers(i, bound_i) or any(a_ < i.address + i.size and i.address < b_
                                                                           for a_, b_ in patched_w))
     # run 8 invariants. (a) every 2-trip loop that calls vf 0xa4 (ShouldDrawForSplitScreenUser) is one of the 5
@@ -2322,8 +2986,6 @@ def build():
     slot_strides = {int(t_, 16) for e in v2['entries'] if e['kind'] == 'redirect_range' for t_ in e['strides']
                     if int(t_, 16) >= 0x10} | {0xcc, 0xa8, 0x140, 0x4c}
     REVIEWED_2 = {
-        ('0x1009c310', '0x1009c330'): '(C) C_SoundscapeSystem ctor: its 2 per-slot blocks (stride 0xa8, mid-object, '
-                                      'not redirected by design: SPLIT_GATED_OBJECT; players 3-4 disabled by M7)',
         ('0x102635f0', '0x10263680'): '(H) stride 0x4c = C_Infected wound data (2 wounds), phase2b false positive',
         ('0x10317360', '0x103173f1'): '(H) stride 0x4c = C_Infected wound data (2 wounds), phase2b false positive',
         ('0x103176c0', '0x10317742'): '(H) stride 0x4c = C_Infected wound data (2 wounds), phase2b false positive',
@@ -2413,7 +3075,7 @@ def build():
     # every 2-iteration loop touching per-slot storage is classified: its bound is redirected (M3/M3S/M3P/M3L/INIT/
     # END/bias), or it is a v2 code_site loop kept at 2 by design (soundscape B7, flashlight: open for P1.2)
     assert sorted((x['fn'], x['head']) for x in per_slot) == sorted([
-        ('0x1009b970', '0x1009b870'), ('0x1009bc40', '0x1009bc60'), ('0x1009c300', '0x1009b870'),
+        # (P4 run 3: the soundscape loops 0x1009b870 / 0x1009bc60 / 0x1009c330 are now M3N-bounded)
         ('0x1025be90', '0x1025c560'), ('0x102270e0', '0x10227202'), ('0x102270e0', '0x10227252'),
         # C_TerrorPlayer dtor: unlink TP_NODES of slots 1, 0 (v2 code_sites 0x1025f7bd / 0x1025f812). Redundant: the
         # staged M4.loop 0x1025f671 runs 0x1025dce0(slot) for every slot < cap first, which unlinks the same nodes
@@ -2753,8 +3415,14 @@ def build():
         pos_ = [int(v, 16) for v in (cls_ or {}).get('pos', []) if isinstance(v, str)]
         if kind_ == 'UNKNOWN' and pos_ and any(all(r[0] <= v < r[1] for v in pos_) for r in KNOWN_OK_ABS):
             return 'auto', 'already 4 wide (KNOWN_OK_ABS)'
-        if fva_ in reach:
+        if fva_ in PR_FUNCS:      # run 12: G9/G10 run slot 2; every access of these functions is in the M4X proof
+            assert at_ in PR_ACC_OK, (h(fva_), h(at_), insn_)
+            return 'auto', 'CClient_Precipitation per-viewer block (M4X, run 12)'
+        if fva_ in reach_skip:
             return 'auto', 'under an M7 guard (slot >= 2 disabled)'
+        if fva_ in reach:         # run 12: live for slot 2 in P1.2 through a cap_run guard: per-slot storage only
+            assert fva_ in CAP_RUN_STORAGE, (h(fva_), h(at_), insn_)
+            return 'auto', CAP_RUN_STORAGE[fva_]
         if fva_ in FIRSTVALID_ONLY:
             return 'auto', FIRSTVALID_ONLY[fva_]
         if kind_ == 'NONLINEAR' and bitvec(fva_, at_):
@@ -2911,6 +3579,15 @@ def build():
         e.pop('_asm', None)
     counts = collections.Counter(e['group'] for e in em.entries)
     m4_kinds = collections.Counter(e['id'].split('.')[1] for e in em.entries if e['group'] == 'M4')
+    # ---- P4: FINAL (cap 4) = every P1.2 item at bound 4. Cap-dependent bytes: replacement_by_stage['FINAL'] /
+    # new_by_stage['FINAL'] / addend_by_stage['FINAL'], the 4-build default trampoline (trap >= 4, INIT for 2..3) and
+    # trampoline_by_stage['FINAL'] from the FINAL build (cap_run guards run slots < 4). Soundscape guards still skip.
+    for e_ in em.entries:
+        if 'P1.2' in e_['stage'] and 'FINAL' not in e_['stage']:
+            e_['stage'] = list(e_['stage']) + ['FINAL']
+    for x_ in merged:
+        if 'P1.2' in x_['stage'] and 'FINAL' not in x_['stage']:
+            x_['stage'] = list(x_['stage']) + ['FINAL']
     merged_counts = collections.Counter(e['p1_group'] for e in merged if e['stage'] != ['NONE'])
     spec = dict(
         status='PROPOSED - NOT APPLIED. Static spec for review; the runtime DLL applies nothing without approval '
@@ -2967,11 +3644,26 @@ def main():
     """Two builds that differ only in the trampoline trap bound: 3 for P1.2 (a slot >= the cap traps), 4 for P1.1
     (bytes kept as verified by P1.1 run 7) and FINAL. Every trampoline whose code differs gets
     trampoline_by_stage['P1.2'] = the TRAP_N = 3 build (round-tripped by that build's own verification)."""
-    global TRAP_N
+    global TRAP_N, FINAL_BUILD
     TRAP_N = 3
     s3, r3, p3 = build()
+    TRAP_N, FINAL_BUILD = 4, True                 # P4: FINAL build (cap_run guards run slots < 4)
+    s4, r4, p4 = build()
+    FINAL_BUILD = False
     TRAP_N = 4
     spec, report, problems = build()
+    t4 = {e['id']: e for e in s4['entries']}
+    assert sorted(t4) == sorted(e['id'] for e in spec['entries']), 'the FINAL build emits different entries'
+    nfin = 0
+    for e in spec['entries']:
+        x = t4[e['id']]
+        assert (x['va'], x['len'], x['expected'], x['replacement'], x['stage']) == \
+            (e['va'], e['len'], e['expected'], e['replacement'], e['stage']), e['id']
+        if e.get('trampoline') and x['trampoline'] != e['trampoline']:
+            assert 'FINAL' in e['stage'] and e['group'] == 'M7', e['id']      # only the cap_run guards differ
+            e.setdefault('trampoline_by_stage', {})['FINAL'] = x['trampoline']
+            nfin += 1
+    assert s4['counters'] == spec['counters'] and not p4, p4
     t3 = {e['id']: e for e in s3['entries']}
     assert sorted(t3) == sorted(e['id'] for e in spec['entries']), 'the two builds emit different entries'
     nst = 0
@@ -2979,11 +3671,14 @@ def main():
         x = t3[e['id']]
         assert (x['va'], x['len'], x['expected'], x['replacement'], x['stage']) ==             (e['va'], e['len'], e['expected'], e['replacement'], e['stage']), e['id']
         if e.get('trampoline') and x['trampoline'] != e['trampoline'] and 'P1.2' in e['stage']:
-            e['trampoline_by_stage'] = {'P1.2': x['trampoline']}
+            e.setdefault('trampoline_by_stage', {})['P1.2'] = x['trampoline']
             nst += 1
     assert s3['counters'] == spec['counters']
     spec['verification']['p12_trap_build'] = dict(trap=3, trampolines_rebuilt=nst, problems=p3,
                                                   round_trips=s3['verification']['trampolines_round_tripped'])
+    spec['verification']['final_build'] = dict(trap=4, cap_run_guards_rebuilt=nfin, problems=p4,
+                                               round_trips=s4['verification']['trampolines_round_tripped'])
+    print('FINAL build: cap_run guard trampolines', nfin, 'problems', len(p4))
     problems = problems + ['P1.2 trap build: ' + q for q in p3]
     spec['verification']['problems'] = problems
     report['problems'] = problems

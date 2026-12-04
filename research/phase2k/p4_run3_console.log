@@ -1,0 +1,402 @@
+Parent cvar in server.dll not allowed (spit_scaling_min_scale)
+Game supporting (4) split screen players
+maxplayers set to 18
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Couldn't find custom font file 'resource/marlett.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-BoldOblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/DejaVuSans-Oblique.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Regular.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationSans-Bold.ttf'
+Couldn't find custom font file 'resource/linux_fonts/LiberationMono-Regular.ttf'
+Steam config directory: D:\L4D2-4P-testbed\Left 4 Dead 2\left4dead2.exe\platform\config
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+Duplicate sequence 3 in sheet file
+Unknown command "chet_debug_idle"
+Can't use cheat cvar nav_show_area_info in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar rr_thenany_score_slop in multiplayer, unless the server has sv_cheats set to 1.
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+CAsyncWavDataCache:  0 .wavs total 0 bytes, 0.00 % of capacity
+NET_GetBindAddresses found 192.168.x.x: 'Intel(R) Ethernet Connection (17) I219-V'
+NET_GetBindAddresses found 172.19.192.1: 'Hyper-V Virtual Ethernet Adapter'
+NET_GetBindAddresses found 169.254.83.107: 'Tailscale Tunnel'
+Opened Steam Socket NS_SERVER ( virtual port 27015 ) : listen socket handle( 65567 )
+Opened Steam Socket NS_CLIENT ( virtual port 27005 ) : listen socket handle( 32 )
+Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL
+Network console: IP 172.19.192.1 port 27999
+Unable to enumerate user's subscribed files!
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background02.bik )
+Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.
+l4d2_4p 
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+---- Host_NewGame ----
+CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity
+Host_NewGame on map c1m1_hotel
+Executing listen server config file
+VSCRIPT: Running mapspawn.nut
+SCRIPT PERF WARNING --- "main" ran long at 1.661362ms
+CSpeechScriptBridge initializing...
+	HSCRIPT loaded successfully
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.697641ms
+Initializing Director's script
+Couldn't find any entities named fire13_timer, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_clip, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_smoke, which point_template fire13_template is specifying.
+Couldn't find any entities named fire13_fog_volume, which point_template fire13_template is specifying.
+Couldn't find any entities named fire14_timer, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_clip, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_smoke, which point_template fire14_template is specifying.
+Couldn't find any entities named fire14_fog_volume, which point_template fire14_template is specifying.
+Couldn't find any entities named fire15_timer, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_clip, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_smoke, which point_template fire15_template is specifying.
+Couldn't find any entities named fire15_fog_volume, which point_template fire15_template is specifying.
+Couldn't find any entities named fire16_timer, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_clip, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_smoke, which point_template fire16_template is specifying.
+Couldn't find any entities named fire16_fog_volume, which point_template fire16_template is specifying.
+Couldn't find any entities named sound, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire03-sound, which point_template fire03-template is specifying.
+Couldn't find any entities named fire04-sound, which point_template fire04-template is specifying.
+Couldn't find any entities named fire10-sound, which point_template fire10-template is specifying.
+Couldn't find any entities named fire27-sound, which point_template fire27-template is specifying.
+Couldn't find any entities named fire28-sound, which point_template fire28-template is specifying.
+Couldn't find any entities named fire_ballroom_02-sound, which point_template fire_ballroom_02-template is specifying.
+Couldn't find any entities named fire_ballroom_01-sound, which point_template fire_ballroom_01-template is specifying.
+Couldn't find any entities named fire_ballroom_03-sound, which point_template fire_ballroom_03-template is specifying.
+Couldn't find any entities named fire_ballroom_04-sound, which point_template fire_ballroom_04-template is specifying.
+Couldn't find any entities named fire_ballroom_05-sound, which point_template fire_ballroom_05-template is specifying.
+Couldn't find any entities named fire_ballroom_06-sound, which point_template fire_ballroom_06-template is specifying.
+Couldn't find any entities named fire_ballroom_07-particles, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point1, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point3, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point5, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-point6, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-hurt, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_07-sound, which point_template fire_ballroom_07-template is specifying.
+Couldn't find any entities named fire_ballroom_08-sound, which point_template fire_ballroom_08-template is specifying.
+Couldn't find any entities named fire_ballroom_09-sound, which point_template fire_ballroom_09-template is specifying.
+Couldn't find any entities named fire_ballroom_10-sound, which point_template fire_ballroom_10-template is specifying.
+Couldn't find any entities named fire_ballroom_11-sound, which point_template fire_ballroom_11-template is specifying.
+Couldn't find any entities named inferno02-sound, which point_template inferno02-template is specifying.
+prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+Commentary: Loading commentary data from maps/c1m1_hotel_commentary.txt. 
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.359197ms
+Initializing Director's script
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m1_hotel
+players : 0 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#end
+Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)
+Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)
+Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)
+Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)
+Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)
+VSCRIPT: Running anv_mapfixes.nut
+Sending UDP connect to public IP 127.0.0.1:27015
+Server using '<none>' lobbies, requiring pw no, lobby id 0
+RememberIPAddressForLobby: lobby 0 from address loopback
+CSteam3Client::InitiateConnection: loopback
+String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary
+   VAC secure mode disabled.
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m1_hotel at ( 0, 0, 0 )
+players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  2 1 "Player1" STEAM_1:1:<steamid> 00:02 31 50 spawning 30000 loopback
+#end
+
+Left 4 Dead 2
+Map: c1m1_hotel
+Players: 1 (0 bots) / 4 humans
+Build: 10097
+Server Number: 1
+
+CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity
+No pure server whitelist. sv_pure = 0
+Redownloading all lightmaps
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)
+Initiating Reserved Wanderers
+Achievements disabled: Steam not running.
+Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE
+Dropped Player1 from server (Disconnect by user.)
+Sending UDP connect to public IP 127.0.0.1:27015
+BinkOpen( d:\l4d2-4p-testbed\left 4 dead 2\left4dead2\media\l4d2_background02.bik )
+Server using '<none>' lobbies, requiring pw no, lobby id 0
+RememberIPAddressForLobby: lobby 0 from address loopback
+CSteam3Client::InitiateConnection: loopback
+Processing Split Screen connection packet.
+Processing Split Screen connection packet.
+Processing Split Screen connection packet.
+String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!
+
+Left 4 Dead 2
+Map: c1m1_hotel
+Players: 4 (0 bots) / 4 humans
+Build: 10097
+Server Number: 1
+
+CAsyncWavDataCache:  99 .wavs total 0 bytes, 0.00 % of capacity
+Duplicate sequence 3 in sheet file
+No pure server whitelist. sv_pure = 0
+Redownloading all lightmaps
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m1_hotel at ( 518, 5631, 2911 )
+players : 4 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  7 1 "Player1" STEAM_1:1:<steamid> 00:07 33 2 spawning 30000 loopback
+#  8 2 "unnamed" BOT 00:07 0 0 connecting 5000 0.0.0.0:0
+#  9 3 "(1)unnamed" BOT 00:07 0 0 connecting 5000 0.0.0.0:0
+# 10 4 "(2)unnamed" BOT 00:07 0 0 connecting 5000 0.0.0.0:0
+#end
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+Achievements disabled: Steam not running.
+Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m1_hotel at ( 498, 5618, 2910 )
+players : 4 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  7 1 "Player1" STEAM_1:1:<steamid> 00:10 47 0 active 30000 loopback
+#  8 2 "unnamed" BOT 00:10 0 0 active 5000 0.0.0.0:0
+#  9 3 "(1)unnamed" BOT 00:10 0 0 active 5000 0.0.0.0:0
+# 10 4 "(2)unnamed" BOT 00:10 0 0 active 5000 0.0.0.0:0
+#end
+setpos 498.793030 5618.446289 2910.781250;setang -0.000106 154.994797 -0.000104
+setpos 578.950500 5627.214844 2912.497070;setang -0.000197 165.717484 -0.000099
+setpos 521.790039 5657.252930 2910.781250;setang -0.000106 154.994797 -0.000104
+setpos 584.746338 5639.002441 2909.009033;setang -0.000113 165.717453 -0.000103
+Server cvar 'sv_cheats' changed to 1
+unnamed is now idle.
+(1)unnamed is now idle.
+Player1 is now idle.
+Sound Device:   Direct Sound
+  Channels:     2
+  Samples:      32768
+  Bits/Sample:  16
+  Rate:         44100
+total_channels: 128
+  64: timeleft(0.304036) looped(0) @#music\mob\mallgerms1a.wav sc:13408 igp:0 zv:0 cs:1 dry:1 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  65: timeleft(1.000000) looped(1) ambient\atmosphere\crucial_quiet_cellblock_amb.wav sc:11025 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  66: timeleft(0.190544) looped(0) player\survivor\hit\rifle_swing_hit_infected11.wav sc:8403 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  67: timeleft(1.000000) looped(1) ambient\atmosphere\crucial_quiet_cellblock_amb.wav sc:11025 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  68: timeleft(0.219252) looped(0) physics\plastic\plastic_box_impact_hard3.wav sc:9669 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  69: timeleft(0.022948) looped(0) physics\plastic\plastic_barrel_impact_hard4.wav sc:506 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  70: timeleft(1.000000) looped(1) @#music\zombat\slayer\lectric\slayer_01a.wav sc:44100 igp:0 zv:1 cs:1 dry:1 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  71: timeleft(0.052404) looped(0) physics\metal\metal_solid_impact_soft1.wav sc:2311 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  72: timeleft(1.000000) looped(1) @#music\zombat\horde\drums7b.wav sc:44100 igp:0 zv:0 cs:1 dry:1 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  73: timeleft(0.106190) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:4683 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  74: timeleft(0.117506) looped(0) physics\body\body_medium_impact_soft2.wav sc:2591 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  75: timeleft(0.042653) looped(0) physics\plastic\plastic_box_impact_hard3.wav sc:1881 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  76: timeleft(0.927256) looped(0) ambient\random_amb_sfx\wood_floor_squeak01.wav sc:20446 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  77: timeleft(0.398005) looped(0) animation\timeddebris_fall_02.wav sc:8776 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  78: timeleft(1.000000) looped(1) @#music\zombat\danger\banjo\banjo_01b_01.wav sc:44100 igp:0 zv:0 cs:1 dry:1 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  79: timeleft(1.906848) looped(0) ambient\random_amb_sfx\dist_explosion_02.wav sc:42046 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  80: timeleft(0.780748) looped(0) player\survivor\hit\rifle_swing_hit_infected8.wav sc:34431 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  81: timeleft(0.091995) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:4057 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  82: timeleft(0.380113) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:16763 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  83: timeleft(0.203878) looped(0) physics\metal\metal_solid_impact_soft2.wav sc:8991 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  84: timeleft(0.001633) looped(0) physics\metal\metal_solid_impact_soft1.wav sc:72 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  85: timeleft(0.530113) looped(0) physics\body\body_medium_impact_soft7.wav sc:11689 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  86: timeleft(0.410113) looped(0) physics\body\body_medium_impact_soft7.wav sc:9043 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  87: timeleft(1.928027) looped(0) ambient\random_amb_sfx\wood_debris_01.wav sc:42513 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  88: timeleft(0.398005) looped(0) animation\timeddebris_fall_02.wav sc:8776 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  89: timeleft(0.414603) looped(0) physics\metal\metal_solid_impact_soft2.wav sc:18284 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  90: timeleft(0.398005) looped(0) animation\timeddebris_fall_02.wav sc:8776 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  91: timeleft(0.398005) looped(0) animation\timeddebris_fall_02.wav sc:8776 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  92: timeleft(0.055011) looped(0) physics\metal\metal_solid_impact_hard4.wav sc:2426 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  93: timeleft(0.183424) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:8089 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  94: timeleft(0.076508) looped(0) physics\plastic\plastic_barrel_impact_hard1.wav sc:1687 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  95: timeleft(0.013605) looped(0) weapons\hegrenade\beep.wav sc:600 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  96: timeleft(0.106259) looped(0) weapons\hegrenade\beep.wav sc:4686 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:1 fs:1 hm:0 ifc:0 ui:0
+  97: timeleft(0.186054) looped(0) )weapons\axe\melee_axe_01.wav sc:8205 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  98: timeleft(0.214331) looped(0) weapons\hegrenade\beep.wav sc:9452 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  99: timeleft(0.415374) looped(0) physics\metal\metal_solid_impact_hard4.wav sc:18318 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  100: timeleft(0.313742) looped(0) weapons\hegrenade\beep.wav sc:13836 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  101: timeleft(0.279932) looped(0) physics\metal\metal_solid_impact_soft1.wav sc:12345 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  102: timeleft(0.500930) looped(0) player\survivor\hit\rifle_swing_hit_infected11.wav sc:22091 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  103: timeleft(0.080567) looped(0) physics\metal\metal_solid_impact_hard1.wav sc:3553 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  104: timeleft(0.505624) looped(0) physics\body\body_medium_impact_soft5.wav sc:11149 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  105: timeleft(0.123719) looped(0) physics\metal\metal_solid_impact_hard4.wav sc:5456 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  106: timeleft(0.371746) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:16394 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  107: timeleft(0.148073) looped(0) physics\metal\metal_solid_impact_hard4.wav sc:6530 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  108: timeleft(0.139705) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:6161 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  109: timeleft(0.414785) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:18292 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  110: timeleft(0.106961) looped(0) physics\metal\metal_solid_impact_soft2.wav sc:4717 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  111: timeleft(0.245057) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:10807 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  112: timeleft(0.230635) looped(0) player\survivor\hit\rifle_swing_hit_infected11.wav sc:10171 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  113: timeleft(0.541202) looped(0) player\survivor\hit\rifle_swing_hit_infected9.wav sc:23867 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  114: timeleft(0.071224) looped(0) physics\metal\metal_solid_impact_soft1.wav sc:3141 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  115: timeleft(0.338141) looped(0) player\survivor\hit\int\punch_boxing_facehit4.wav sc:14912 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:1 hm:0 ifc:0 ui:0
+  116: timeleft(0.027891) looped(0) physics\plastic\plastic_box_impact_hard1.wav sc:1230 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  117: timeleft(0.448798) looped(0) physics\metal\metal_solid_impact_hard4.wav sc:19792 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  118: timeleft(0.306553) looped(0) physics\metal\metal_solid_impact_soft2.wav sc:13519 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  119: timeleft(0.050930) looped(0) physics\plastic\plastic_box_impact_hard2.wav sc:2246 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  120: timeleft(0.400862) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:17678 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  121: timeleft(0.191315) looped(0) physics\metal\metal_solid_impact_soft1.wav sc:8437 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  122: timeleft(0.456077) looped(0) physics\metal\metal_solid_impact_hard5.wav sc:20113 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  123: timeleft(0.618277) looped(0) physics\body\body_medium_impact_soft2.wav sc:13633 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  124: timeleft(0.368458) looped(0) physics\metal\metal_solid_impact_soft2.wav sc:16249 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  125: timeleft(0.495828) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:21866 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  126: timeleft(0.542404) looped(0) physics\metal\metal_solid_impact_soft3.wav sc:23920 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+  127: timeleft(0.830068) looped(0) physics\body\body_medium_impact_soft1.wav sc:18303 igp:0 zv:0 cs:1 dry:0 spkr:0 sp:0 ds:0 fs:0 hm:0 ifc:0 ui:0
+STEAMAUTH: Client Player1 received failure code 1
+TRUE Anger: 41.91  Processed Anger:  12  Out Anger:   2
+setpos 1768.305176 7333.286133 2526.913086;setang 39.261265 -96.623772 0.316235
+setpos 1673.031250 7456.362793 2528.357910;setang 23.110762 -17.025398 0.000000
+setpos 1695.653076 7448.532715 2581.115234;setang 43.367798 27.377056 0.000000
+setpos 1764.620483 7183.897949 2526.413330;setang 51.201347 -146.059250 -0.000159
+---- Host_Changelevel ----
+CAsyncWavDataCache:  718 .wavs total 0 bytes, 0.00 % of capacity
+Duplicate sequence 3 in sheet file
+Executing listen server config file
+VSCRIPT: Running mapspawn.nut
+CSpeechScriptBridge initializing...
+	HSCRIPT loaded successfully
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.330628ms
+Initializing Director's script
+Map Bug:  spotlight_beam4 has SpotLightWidth 256.000000 > 102.300003, clamping value
+an info_changelevel points to the current map
+ERROR: Tried to create bone follower on invalid bone joint27
+store_doors has Door model (models/props_doors/door_rotate_112.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+store_doors has Door model (models/props_doors/door_rotate_112.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file
+InstanceAuto10-trafficmessage_script executing script: c1_3_trafficmessage_frequency
+Commentary: Loading commentary data from maps/c1m2_streets_commentary.txt. 
+VSCRIPT: Running anv_mapfixes.nut
+SCRIPT PERF WARNING --- "ScriptMode_Init" ran long at 2.601270ms
+Initializing Director's script
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m2_streets at ( 1706, 6974, 2540 )
+players : 4 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  7 1 "Player1" STEAM_1:1:<steamid> 03:34 33 0 connecting 30000 loopback
+#  8 2 "unnamed" BOT 03:34 0 0 connecting 5000 0.0.0.0:0
+#  9 3 "(1)unnamed" BOT 03:34 0 0 connecting 5000 0.0.0.0:0
+# 10 4 "(2)unnamed" BOT 03:34 0 0 connecting 5000 0.0.0.0:0
+#end
+String Table dictionary for downloadables should be rebuilt, only found 37 of 46 strings in dictionary
+String Table dictionary for soundprecache should be rebuilt, only found 9711 of 19090 strings in dictionary
+String Table dictionary for Scenes should be rebuilt, only found 6727 of 15774 strings in dictionary
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m2_streets at ( 1706, 6974, 2540 )
+players : 4 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  7 1 "Player1" STEAM_1:1:<steamid> 03:37 40 0 spawning 30000 loopback
+#  8 2 "unnamed" BOT 03:37 0 0 connecting 5000 0.0.0.0:0
+#  9 3 "(1)unnamed" BOT 03:37 0 0 connecting 5000 0.0.0.0:0
+# 10 4 "(2)unnamed" BOT 03:37 0 0 connecting 5000 0.0.0.0:0
+#end
+
+Left 4 Dead 2
+Map: c1m2_streets
+Players: 4 (0 bots) / 4 humans
+Build: 10097
+Server Number: 2
+
+CAsyncWavDataCache:  718 .wavs total 0 bytes, 0.00 % of capacity
+No pure server whitelist. sv_pure = 0
+Redownloading all lightmaps
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+#Cstrike_TitlesTXT_Game_connected
+Receiving uncompressed update from server
+Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.
+Anniversary Demo Mode: Run "script_execute z_developer_showupdate" >> "script ShowUpdate()".
+unnamed is now idle.
+(1)unnamed is now idle.
+setpos 2313.907959 4121.492188 578.265381;setang 16.838808 -148.710464 -0.000105
+setpos 2193.771240 3922.464600 606.202942;setang 19.921865 99.902382 0.000000
+setpos 2196.035889 4357.626953 567.990417;setang 10.429683 -82.031158 0.000000
+setpos 2313.907959 4121.492188 578.265381;setang 16.838808 -148.710464 -0.000105
+hostname: Left 4 Dead 2
+version : 2.2.4.3 10097 insecure  
+udp/ip  : 172.19.192.1:27015 [ public n/a ]
+os      : Windows Listen
+map     : c1m2_streets at ( 2313, 4121, 578 )
+players : 4 humans, 0 bots (4 max) (not hibernating) (unreserved)
+
+# userid name uniqueid connected ping loss state rate adr
+#  7 1 "Player1" STEAM_1:1:<steamid> 06:48 44 0 active 30000 loopback
+#  8 2 "unnamed" BOT 06:48 0 0 active 5000 0.0.0.0:0
+#  9 3 "(1)unnamed" BOT 06:48 0 0 active 5000 0.0.0.0:0
+# 10 4 "(2)unnamed" BOT 06:48 0 0 active 5000 0.0.0.0:0
+#28 "Coach" BOT active
+#29 "Nick" BOT active
+#32 "Jockey" BOT active
+#27 "Rochelle" BOT active
+#31 "Boomer" BOT active
+#end

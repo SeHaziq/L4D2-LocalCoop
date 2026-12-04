@@ -1,0 +1,647 @@
+{
+ "started": "2026-12-02 01:00:24",
+ "mode": "p12",
+ "exe": "D:\\L4D2-4P-testbed\\Left 4 Dead 2",
+ "offline": "testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)",
+ "errors": [],
+ "events": [
+  [
+   0.0,
+   "runtime DLL loaded at 0x718c0000"
+  ],
+  [
+   0.2,
+   "entry stop engine.dll: OK"
+  ],
+  [
+   2.0,
+   "entry stop client.dll: OK"
+  ],
+  [
+   2.1,
+   "entry stop server.dll: OK"
+  ],
+  [
+   11.1,
+   "netcon on 172.19.192.1"
+  ],
+  [
+   37.2,
+   "1 player on c1m1_hotel"
+  ],
+  [
+   100.4,
+   "counter 40 = 4 (cap-2 expected)"
+  ],
+  [
+   100.4,
+   "counter 50 = 4 (cap-2 expected)"
+  ],
+  [
+   115.5,
+   "2 local players"
+  ],
+  [
+   204.6,
+   "counter 50 = 5 (cap-2 expected)"
+  ],
+  [
+   206.6,
+   "counter 40 = 10 (cap-2 expected)"
+  ],
+  [
+   206.6,
+   "counter 50 = 11 (cap-2 expected)"
+  ],
+  [
+   222.3,
+   "scenario failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+  ]
+ ],
+ "exceptions": [],
+ "guard_before": {
+  "original_clean": true,
+  "original": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 1 changed 10 (fast)"
+  ]
+ },
+ "dll_sha256": "c711dae82fc49b86f527a28940c12116c2ab0f36713f6e07d6e9d33c4ecb8be1",
+ "spec_sha256": "b205c0982991403761387d8ec71acc6cbd5ecf064f6c15e01797368378544eaf",
+ "launch_args": [
+  "-insecure",
+  "-novid",
+  "-console",
+  "-condebug",
+  "-windowed",
+  "-w",
+  "1280",
+  "-h",
+  "720",
+  "-netconport",
+  "27999",
+  "-netconpassword",
+  "<random>"
+ ],
+ "native_bp": true,
+ "inject": {
+  "ok": true,
+  "at_s": 0.01,
+  "err": 0
+ },
+ "load_order": [
+  [
+   "engine.dll",
+   0.14,
+   true
+  ],
+  [
+   "client.dll",
+   1.87,
+   true
+  ],
+  [
+   "server.dll",
+   2.04,
+   true
+  ]
+ ],
+ "set_active_slot": {
+  "calls": 4451979,
+  "negative": 0,
+  "first_ms": 2141,
+  "max_changes": [
+   [
+    2141,
+    1
+   ],
+   [
+    2438,
+    3
+   ]
+  ]
+ },
+ "heap": {
+  "checks": 21,
+  "bad": 0
+ },
+ "m6_alloc": {
+  "players": 10,
+  "witch": 0
+ },
+ "m8": {
+  "sv_calls": 3907,
+  "sv_found2": 0,
+  "sv_added2": 0,
+  "v345_calls": 3907,
+  "v345_found2": 0,
+  "v345_added2": 0
+ },
+ "slot_pairs": 148,
+ "counters": {
+  "40": 10,
+  "50": 11
+ },
+ "scenario": {
+  "host": "172.19.192.1",
+  "sv_lan": [],
+  "ss_splitmode": [
+   "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!"
+  ],
+  "1p": {
+   "humans": 1,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 0, 0, 0 )",
+    "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 44 54 spawning 30000 loopback",
+    "#end"
+   ]
+  },
+  "connect_tries": [
+   {
+    "target": "localhost",
+    "reply": [
+     "Dropped Player1 from server (Disconnect by user.)",
+     "Sending UDP connect to public IP 127.0.0.1:27015",
+     "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+     "RememberIPAddressForLobby: lobby 0 from address loopback",
+     "CSteam3Client::InitiateConnection: loopback",
+     "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+     "Processing Split Screen connection packet.",
+     "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+     "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+     "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary"
+    ]
+   }
+  ],
+  "connect_target": "localhost",
+  "2p": {
+   "humans": 2,
+   "status": [
+    "hostname: Left 4 Dead 2",
+    "version : 2.2.4.3 10097 insecure  ",
+    "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+    "os      : Windows Listen",
+    "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+    "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+    "",
+    "# userid name uniqueid connected ping loss state rate adr",
+    "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:11 57 0 active 30000 loopback",
+    "#  8 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+    "#10 \"Rochelle\" BOT active",
+    "#11 \"Coach\" BOT active",
+    "#end"
+   ]
+  },
+  "failed": "ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it"
+ },
+ "positions": [
+  {
+   "label": "before changelevel",
+   "t": 115.5,
+   "cmd": "getpos",
+   "reply": [
+    "setpos 585.844421 5597.709961 2911.522461;setang -0.000106 165.717453 -0.000104"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 118.0,
+   "cmd": "cmd2 getpos",
+   "reply": [
+    "setpos 518.000366 5631.930176 2911.722900;setang -0.000106 154.994797 -0.000104"
+   ]
+  },
+  {
+   "label": "before changelevel",
+   "t": 120.5,
+   "cmd": "cmd3 getpos",
+   "reply": [
+    "setpos 0.000000 0.000000 0.000000;setang 0.000000 0.000000 0.000000"
+   ]
+  },
+  {
+   "label": "after hold",
+   "cmd": "getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd2 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  },
+  {
+   "label": "after hold",
+   "cmd": "cmd3 getpos",
+   "error": "[WinError 10061] No connection could be made because the target machine actively refused it"
+  }
+ ],
+ "entries": {
+  "engine.dll": {
+   "base": "0x5e9a0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 1,
+    "side_arena": "0x1490000",
+    "spec_sha": "ff951f2dcc36ceacbc6830efcf648a35b2b43e0a66b282cb82cfb21aa934d209"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 0.2,
+   "check_s": 0.0
+  },
+  "client.dll": {
+   "base": "0x5a070000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 5,
+    "side_arena": "0x1490000",
+    "spec_sha": "ff951f2dcc36ceacbc6830efcf648a35b2b43e0a66b282cb82cfb21aa934d209"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.02,
+   "check_s": 0.1
+  },
+  "server.dll": {
+   "base": "0x596e0000",
+   "dll_status": {
+    "active": 1,
+    "refused": 0,
+    "stage": 12,
+    "selftest_build": 0,
+    "seen": 1,
+    "via": 1,
+    "ident": 1,
+    "text": 1,
+    "imm_bad": 0,
+    "ref_bad": 0,
+    "end_bad": 0,
+    "patched_mask": 7,
+    "side_arena": "0x1490000",
+    "spec_sha": "ff951f2dcc36ceacbc6830efcf648a35b2b43e0a66b282cb82cfb21aa934d209"
+   },
+   "status_ok": true,
+   "byte_check": true,
+   "problems": [],
+   "seconds": 2.15,
+   "check_s": 0.1
+  }
+ },
+ "exit_code": "0x0",
+ "stop_reason": null,
+ "duration_s": 213.2,
+ "console_log": [
+  "Network: IP 172.19.192.1, mode MP, dedicated No, ports 27015 SV / 27005 CL",
+  "Network console: IP 172.19.192.1 port 27999",
+  "Unable to enumerate user's subscribed files!",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Can't use cheat cvar fog_start in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_end in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_startskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_endskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_color in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar fog_colorskybox in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "Can't use cheat cvar r_farz in multiplayer, unless the server has sv_cheats set to 1.",
+  "l4d2_4p ",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "---- Host_NewGame ----",
+  "CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity",
+  "Host_NewGame on map c1m1_hotel",
+  "Executing listen server config file",
+  "VSCRIPT: Running mapspawn.nut",
+  "SCRIPT PERF WARNING --- \"main\" ran long at 3.363005ms",
+  "CSpeechScriptBridge initializing...",
+  "\tHSCRIPT loaded successfully",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 3.263360ms",
+  "Initializing Director's script",
+  "Couldn't find any entities named fire13_timer, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_clip, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_smoke, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire13_fog_volume, which point_template fire13_template is specifying.",
+  "Couldn't find any entities named fire14_timer, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_clip, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_smoke, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire14_fog_volume, which point_template fire14_template is specifying.",
+  "Couldn't find any entities named fire15_timer, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_clip, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_smoke, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire15_fog_volume, which point_template fire15_template is specifying.",
+  "Couldn't find any entities named fire16_timer, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_clip, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_smoke, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named fire16_fog_volume, which point_template fire16_template is specifying.",
+  "Couldn't find any entities named sound, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire03-sound, which point_template fire03-template is specifying.",
+  "Couldn't find any entities named fire04-sound, which point_template fire04-template is specifying.",
+  "Couldn't find any entities named fire10-sound, which point_template fire10-template is specifying.",
+  "Couldn't find any entities named fire27-sound, which point_template fire27-template is specifying.",
+  "Couldn't find any entities named fire28-sound, which point_template fire28-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_02-sound, which point_template fire_ballroom_02-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_01-sound, which point_template fire_ballroom_01-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_03-sound, which point_template fire_ballroom_03-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_04-sound, which point_template fire_ballroom_04-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_05-sound, which point_template fire_ballroom_05-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_06-sound, which point_template fire_ballroom_06-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-particles, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point1, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point3, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point5, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-point6, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-hurt, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_07-sound, which point_template fire_ballroom_07-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_08-sound, which point_template fire_ballroom_08-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_09-sound, which point_template fire_ballroom_09-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_10-sound, which point_template fire_ballroom_10-template is specifying.",
+  "Couldn't find any entities named fire_ballroom_11-sound, which point_template fire_ballroom_11-template is specifying.",
+  "Couldn't find any entities named inferno02-sound, which point_template inferno02-template is specifying.",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "prop_door_rotating has Door model (models/props_downtown/metal_door_112_dm03_01.mdl) with no door_options! Verify that SKIN is valid, and has a corresponding options block in the model QC file",
+  "Commentary: Loading commentary data from maps/c1m1_hotel_commentary.txt. ",
+  "SCRIPT PERF WARNING --- \"ScriptMode_Init\" ran long at 2.200680ms",
+  "Initializing Director's script",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel",
+  "players : 0 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#end",
+  "Invalid counterterrorist spawnpoint at (1735.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1698.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1750.6,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1762.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1699.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1742.4,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1693.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2608.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2539.3,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2560.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2514.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2440.0,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1859.7,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1797.5,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (1772.1,1184.0,1184.0)",
+  "Invalid counterterrorist spawnpoint at (2144.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (2072.0,2656.0,2656.0)",
+  "Invalid counterterrorist spawnpoint at (908.8,2817.0,2817.0)",
+  "Invalid counterterrorist spawnpoint at (2303.4,2816.0,2816.0)",
+  "VSCRIPT: Running anv_mapfixes.nut",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "   VAC secure mode disabled.",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 0, 0, 0 )",
+  "players : 1 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  2 1 \"Player1\" STEAM_1:1:<steamid> 00:03 44 54 spawning 30000 loopback",
+  "#end",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 1 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  1 .wavs total 0 bytes, 0.00 % of capacity",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Anniversary Map Fixes: Restart with Launch Option -dev to reveal verbose entity debug dumps.",
+  "Anniversary Demo Mode: Run \"script_execute z_developer_showupdate\" >> \"script ShowUpdate()\".",
+  "NextBot tickrate changed from 0 (0.000ms) to 3 (0.100ms)",
+  "Initiating Reserved Wanderers",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "Dropped Player1 from server (Disconnect by user.)",
+  "Sending UDP connect to public IP 127.0.0.1:27015",
+  "Server using '<none>' lobbies, requiring pw no, lobby id 0",
+  "RememberIPAddressForLobby: lobby 0 from address loopback",
+  "CSteam3Client::InitiateConnection: loopback",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Processing Split Screen connection packet.",
+  "String Table dictionary for downloadables should be rebuilt, only found 75 of 89 strings in dictionary",
+  "String Table dictionary for soundprecache should be rebuilt, only found 9712 of 19091 strings in dictionary",
+  "String Table dictionary for Scenes should be rebuilt, only found 6728 of 15775 strings in dictionary",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "",
+  "Left 4 Dead 2",
+  "Map: c1m1_hotel",
+  "Players: 2 (0 bots) / 4 humans",
+  "Build: 10097",
+  "Server Number: 1",
+  "",
+  "CAsyncWavDataCache:  122 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "No pure server whitelist. sv_pure = 0",
+  "Redownloading all lightmaps",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "#Cstrike_TitlesTXT_Game_connected",
+  "Receiving uncompressed update from server",
+  "Achievements disabled: Steam not running.",
+  "Achievements disabled, ignoring achievement progress for GLOBAL_GNOME_ALONE",
+  "hostname: Left 4 Dead 2",
+  "version : 2.2.4.3 10097 insecure  ",
+  "udp/ip  : 172.19.192.1:27015 [ public n/a ]",
+  "os      : Windows Listen",
+  "map     : c1m1_hotel at ( 585, 5597, 2911 )",
+  "players : 2 humans, 0 bots (4 max) (not hibernating) (unreserved)",
+  "",
+  "# userid name uniqueid connected ping loss state rate adr",
+  "#  7 1 \"Player1\" STEAM_1:1:<steamid> 00:11 57 0 active 30000 loopback",
+  "#  8 2 \"unnamed\" BOT 00:11 0 0 active 5000 0.0.0.0:0",
+  "#10 \"Rochelle\" BOT active",
+  "#11 \"Coach\" BOT active",
+  "#end",
+  "setpos 585.844421 5597.709961 2911.522461;setang -0.000106 165.717453 -0.000104",
+  "setpos 518.000366 5631.930176 2911.722900;setang -0.000106 154.994797 -0.000104",
+  "setpos 0.000000 0.000000 0.000000;setang 0.000000 0.000000 0.000000",
+  "Steam API did not return glyph image for origin 0",
+  "Steam API did not return glyph image for origin 0",
+  "Player1 is now idle.",
+  "STEAMAUTH: Client Player1 received failure code 1",
+  "UpdateSystemLevel: ConVar mat_queue_mode controlled by gpu_level/cpu_level must not be marked as FCVAR_ARCHIVE or FCVAR_CHEAT!",
+  "CAsyncWavDataCache:  365 .wavs total 0 bytes, 0.00 % of capacity",
+  "Duplicate sequence 3 in sheet file",
+  "BinkOpen( d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\media\\l4d2_background04.bik )",
+  "Dropped Player1 from server (Server shutting down)",
+  "Host_WriteConfiguration: Wrote cfg/config.cfg",
+  "CAsyncWavDataCache:  365 .wavs total 0 bytes, 0.00 % of capacity",
+  "Unable to remove d:\\l4d2-4p-testbed\\left 4 dead 2\\left4dead2\\textwindow_temp.html!",
+  "Shutdown function ShutdownMixerControls() not in list!!!"
+ ],
+ "runtime_log": [
+  "[ 188485 ms] POS s0 ent 1 805.8 5563.6 2656.0 s1 588.5 5607.9 2718.0 s2 none",
+  "[ 189454 ms] CPOS s0 view 824.2 5646.6 2754.6 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 483.0 5618.9 2717.6 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 189485 ms] POS s0 ent 1 811.0 5563.6 2656.0 s1 493.6 5620.2 2718.0 s2 none",
+  "[ 190469 ms] CPOS s0 view 800.5 5650.6 2750.7 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 565.7 5633.9 2719.5 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 190485 ms] POS s0 ent 1 791.2 5572.8 2656.0 s1 554.8 5632.8 2718.0 s2 none",
+  "[ 191469 ms] CPOS s0 view 756.9 5703.0 2720.5 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 523.2 5632.8 2717.6 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 191485 ms] POS s0 ent 1 737.2 5687.2 2656.0 s1 534.4 5634.9 2718.0 s2 none",
+  "[ 192485 ms] POS s0 ent 1 719.6 5664.1 2656.0 s1 470.4 5612.2 2718.0 s2 none",
+  "[ 192532 ms] CPOS s0 view 708.1 5703.0 2728.8 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 466.6 5613.1 2718.2 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 193485 ms] POS s0 ent 1 693.6 5657.0 2656.0 s1 588.1 5614.0 2718.0 s2 none",
+  "[ 193547 ms] CPOS s0 view 678.4 5703.0 2732.8 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 594.0 5614.1 2719.4 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 194110 ms] SLOTCALL slot 1 client+2f9004",
+  "[ 194485 ms] POS s0 ent 1 783.9 5628.3 2656.0 s1 801.7 5590.8 2718.0 s2 none",
+  "[ 194594 ms] CPOS s0 view 739.3 5697.4 2745.0 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 809.2 5579.0 2717.5 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 195485 ms] POS s0 ent 1 775.9 5464.4 2656.0 s1 672.5 5571.4 2715.3 s2 none",
+  "[ 195594 ms] CPOS s0 view 795.4 5531.5 2759.0 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 667.4 5568.0 2711.1 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 196485 ms] POS s0 ent 1 787.7 5346.7 2656.0 s1 589.3 5572.4 2718.0 s2 none",
+  "[ 196641 ms] CPOS s0 view 839.8 5287.3 2757.7 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 565.5 5580.2 2717.2 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 197485 ms] POS s0 ent 1 891.8 5278.5 2656.0 s1 408.6 5611.9 2718.0 s2 none",
+  "[ 197641 ms] CPOS s0 view 820.3 5237.8 2756.3 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 408.6 5612.3 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 198485 ms] POS s0 ent 1 857.3 5279.9 2656.0 s1 540.4 5630.0 2718.0 s2 none",
+  "[ 198672 ms] CPOS s0 view 773.6 5281.9 2756.9 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 548.4 5630.6 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 199485 ms] POS s0 ent 1 851.2 5460.7 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 199688 ms] CPOS s0 view 759.3 5464.8 2739.6 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 200485 ms] POS s0 ent 1 768.1 5580.5 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 200719 ms] CPOS s0 view 754.2 5575.6 2716.7 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 201485 ms] POS s0 ent 1 719.6 5688.4 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 201782 ms] CPOS s0 view 671.3 5634.5 2738.5 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 202485 ms] POS s0 ent 1 719.6 5667.8 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 202782 ms] CPOS s0 view 643.3 5621.6 2746.3 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 203485 ms] POS s0 ent 1 719.6 5662.3 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 203782 ms] CPOS s0 view 638.9 5696.5 2745.9 lp 44b8bbf0 pred 1 1 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 1 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 204219 ms] SLOTCALL slot 1 client+260ff6",
+  "[ 204485 ms] POS s0 ent 1 719.6 5662.3 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 204782 ms] CPOS s0 view 704.7 5703.0 2725.4 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 205485 ms] POS s0 ent 1 719.6 5662.3 2656.0 s1 522.7 5630.4 2718.0 s2 none",
+  "[ 205782 ms] CPOS s0 view 708.2 5703.0 2724.8 lp 44b8bbf0 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 575aaf70 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 206422 ms] SLOTCALL slot 1 client+ab5eb",
+  "[ 206454 ms] SLOTCALL slot 1 client+ab8ad",
+  "[ 206797 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 206797 ms] RECTS s0 0,0 1280x720 s1 0,360 1280x360 s2 0,0 0x0 s3 0,0 0x0",
+  "[ 207797 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 208891 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 209907 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 210907 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 211907 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 212813 ms] SLOTCALL slot 1 client+b2465",
+  "[ 212813 ms] SLOTCALL slot 2 client+b2465",
+  "[ 212813 ms] SLOTCALL slot 1 client+b2607",
+  "[ 212813 ms] SLOTCALL slot 2 client+b2607",
+  "[ 212813 ms] SLOTCALL slot 1 client+81831",
+  "[ 212813 ms] SLOTCALL slot 2 client+81831",
+  "[ 212813 ms] SLOTCALL slot 1 client+b27d8",
+  "[ 212829 ms] SLOTCALL slot 2 client+b27d8",
+  "[ 212829 ms] SLOTCALL slot 1 client+1b29d6",
+  "[ 212829 ms] SLOTCALL slot 2 client+1b29d6",
+  "[ 212829 ms] SLOTCALL slot 1 client+1b2a26",
+  "[ 212829 ms] SLOTCALL slot 2 client+1b2a26",
+  "[ 212922 ms] CPOS s0 view 708.8 5703.0 2724.8 lp 00000000 pred 1 0 0 0 0 s1 view 522.7 5630.4 2718.0 lp 00000000 pred 1 0 0 0 0 s2 view 0.0 0.0 0.0 lp 00000000 pred 0 0 0 0 0",
+  "[ 213204 ms] detach"
+ ],
+ "guard_after": {
+  "original_clean": false,
+  "original": [
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 2 (fast)"
+  ],
+  "testbed_clean": false,
+  "testbed": [
+   "CHANGED install/debug.log",
+   "CHANGED install/left4dead2/cfg/config.cfg",
+   "CHANGED install/left4dead2/cfg/video.txt",
+   "CHANGED install/left4dead2/console.log",
+   "CHANGED install/left4dead2/demoheader.tmp",
+   "CHANGED install/left4dead2/modelsounds.cache",
+   "CHANGED install/left4dead2/save/game_instructor_counts.txt",
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf",
+   "verify testbed_2026-11-20: added 81 removed 0 changed 11 (fast)"
+  ]
+ },
+ "cloud_restore": {
+  "diffs": [
+   "CHANGED userdata550:<steamid>/remote/cfg/config.cfg",
+   "CHANGED userdata550:<steamid>/remotecache.vdf"
+  ],
+  "done": true,
+  "backup": "backup\\steamcloud_after_p12_run18_2p_20261202_010414",
+  "restore_out": [
+   "  userdata550:<steamid>/remote/cfg/config.cfg",
+   "  userdata550:<steamid>/remotecache.vdf",
+   "cannot restore (not in tar, large files):",
+   "added since snapshot (left in place, listed only):",
+   "restore these files? [y/N] restored userdata550:<steamid>/remote/cfg/config.cfg",
+   "restored userdata550:<steamid>/remotecache.vdf"
+  ],
+  "verify_after": [
+   "verify original_slim_2026-12-01: added 0 removed 0 changed 0 (fast)"
+  ],
+  "clean": true
+ },
+ "criteria": {
+  "entry_checks": true,
+  "session_completed": false,
+  "two_local_players": false,
+  "no_stop": true,
+  "no_unlisted_fatal_exception": true,
+  "original_unchanged": true,
+  "testbed_binaries_unchanged": true,
+  "exit_by_launcher": true,
+  "inject": true,
+  "no_tripwire": true
+ },
+ "automated_pass": false,
+ "finished": "2026-12-02 01:05:11"
+}

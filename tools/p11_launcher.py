@@ -35,10 +35,11 @@ import check_p11_selftest as C
 import netcon
 
 ROOT, TESTBED, ORIGINAL = P.ROOT, P.TESTBED, P.ORIGINAL
+D.GAME = TESTBED   # ModuleCheck (entry RVAs, clean images) must read the testbed files; the original install can be updated by Steam (2026-11-29)
 DLL = os.path.join(ROOT, 'build', 'l4d2_4p.dll')
-SPECS = {m: os.path.join(ROOT, 'research', 'phase2k', 'patch_spec_%s.txt' % m) for m in ('p11', 'p12')}
+SPECS = {m: os.path.join(ROOT, 'research', 'phase2k', 'patch_spec_%s.txt' % m) for m in ('p11', 'p12', 'p4')}
 SPEC = SPECS['p11']                                              # baseline: only for the unpatched byte checks
-ORIG_SNAPSHOT = 'original_slim_2026-11-26b'  # re-taken 2026-11-26 20:2x after the user opened the real game at 19:17 (4 config files; no binary changed)
+ORIG_SNAPSHOT = 'original_slim_2026-12-02'   # re-taken 2026-12-02 after the user ran the real game via Steam at 17:25 (config.cfg changed, addonlist.txt removed; user approved new baseline). Before: original_slim_2026-12-01
 k32 = P.k32
 k32.TerminateProcess.argtypes = [W.HANDLE, W.UINT]
 # status v4 offsets (static_assert in src/l4d2_4p/l4d2_4p.cpp); v3 tripwire fields, v4 cap / max history / heap checks
@@ -64,8 +65,9 @@ def u32(b, o):
 class Session:
     def __init__(self, mode, args):
         self.mode, self.args = mode, args
-        self.patched = mode in ('p11', 'p12')
-        self.cap = 3 if mode == 'p12' else 2
+        self.patched = mode in ('p11', 'p12', 'p4')
+        self.cap = {'p12': 3, 'p4': 4}.get(mode, 2)
+        self.stage_name = {'p12': 'P1.2', 'p4': 'FINAL'}.get(mode, 'P1.1')
         self.spec = SPECS.get(mode, SPEC)
         self.rep = dict(started=time.strftime('%Y-%m-%d %H:%M:%S'), mode=mode, exe=TESTBED,
                         offline='testbed exe started directly with -insecure; local listen server only (map / connect_splitscreen localhost)')
@@ -125,7 +127,7 @@ class Session:
                   patched_mask=u32(st, OFF['patched']), side_arena=hex(u32(st, OFF['side'])), spec_sha=st[OFF['sha']:OFF['sha'] + 64].decode())
         r['dll_status'] = ds
         want_patch = name in ('client.dll', 'server.dll', 'engine.dll')   # engine: the active-slot tripwire
-        ok = (ds['active'] == 1 and ds['stage'] == (12 if self.mode == 'p12' else 11) and ds['selftest_build'] == 0 and ds['seen'] and ds['via'] == 1 and
+        ok = (ds['active'] == 1 and ds['stage'] == {'p12': 12, 'p4': 14}.get(self.mode, 11) and ds['selftest_build'] == 0 and ds['seen'] and ds['via'] == 1 and
               ds['ident'] and ds['text'] and not (ds['imm_bad'] or ds['ref_bad'] or ds['end_bad']) and
               (not want_patch or ds['patched_mask'] >> D.SLOT[name] & 1) and
               (name != 'engine.dll' or u32(st, OFF['slot_hooked']) == 1))
@@ -137,10 +139,12 @@ class Session:
                                  H_SV=self.dll_base + self.h_rva['helper_sv_setupvis'], H_V345=self.dll_base + self.h_rva['helper_vf345'],
                                  H_SLOT=self.dll_base + self.h_rva['@helper_set_active_slot@12'],
                                  H_M6=self.dll_base + self.h_rva['helper_m6_alloc'],
-                                 H_LAYOUT3=self.dll_base + self.h_rva['helper_layout3'])
+                                 H_LAYOUT3=self.dll_base + self.h_rva['helper_layout3'],
+                                 H_PAD=self.dll_base + self.h_rva['helper_pad_slot'],
+                                 H_HUDCOND=self.dll_base + self.h_rva['helper_hudcond'])
             self.place(name, base, img)
             probs = C.check([w for w in self.W if w['mod'] == name], {i: t for i, t in self.T.items() if t['mod'] == name},
-                            self.S, self.M, {name: (base, img)}, self.js, False, log=lambda s: None, stage='P1.2' if self.mode == 'p12' else 'P1.1')
+                            self.S, self.M, {name: (base, img)}, self.js, False, log=lambda s: None, stage=self.stage_name)
             self.snapshot(name, base)
         r.update(byte_check=not probs, problems=probs[:20])
         return r, bool(ok) and not probs
@@ -184,7 +188,36 @@ class Session:
             b = bytes(c); eip, ebp, esp = (struct.unpack_from('<I', b, o)[0] for o in (0xb8, 0xb4, 0xc4))
             words = struct.unpack('<16I', D.read_mem(self.hp, esp, 64))
             res = lambda v: (lambda m: '%s+%x' % m if m[0] else hex(v))(self.module_of(v))
-            return dict(eip=hex(eip), ebp=hex(ebp), esp=hex(esp), at_esp=[res(v) for v in words])
+            regs = {n: struct.unpack_from('<I', b, o)[0] for n, o in (('eax', 0xb0), ('ecx', 0xac), ('edx', 0xa8), ('ebx', 0xa4),
+                                                                      ('esi', 0xa0), ('edi', 0x9c))}
+            def text(v):                                                  # a short ASCII string at v, if there is one
+                try:
+                    t = D.read_mem(self.hp, v, 48).split(bytes(1))[0]
+                    return t.decode() if len(t) >= 3 and all(32 <= c < 127 for c in t) else None
+                except OSError:
+                    return None
+            frame = []                                                    # ebp chain: up to 8 return addresses
+            fp = ebp
+            for _ in range(8):
+                try:
+                    nfp, ret = struct.unpack('<2I', D.read_mem(self.hp, fp, 8))
+                except OSError:
+                    break
+                frame.append(res(ret))
+                if nfp <= fp:
+                    break
+                fp = nfp
+            strings = {k: t for k, v in list(regs.items()) + [('ebp+%x' % o, w) for o, w in zip(range(8, 24, 4),
+                       struct.unpack('<4I', D.read_mem(self.hp, ebp + 8, 16)))] if (t := text(v))}
+            # CCvar hash walk (run 14): esi = entry {key, ConCommandBase *p}; dump around p and say where p lives
+            entry = None
+            try:
+                key, p = struct.unpack('<2I', D.read_mem(self.hp, regs['esi'], 8))
+                entry = dict(key=hex(key), p=hex(p), p_in=res(p), around_p=D.read_mem(self.hp, p - 0x20, 0x80).hex())
+            except OSError as ex:
+                entry = 'esi not readable: %s' % ex
+            return dict(eip=hex(eip), ebp=hex(ebp), esp=hex(esp), regs={k: hex(v) for k, v in regs.items()}, strings=strings,
+                        frames=frame, at_esp=[res(v) for v in words], esi_entry=entry)
         except Exception as ex:
             return 'stack read failed: %s' % ex
 
@@ -308,7 +341,7 @@ class Session:
         """Exploratory (unverified): per-slot getpos over netcon. Recorded raw; the input/view matrix is judged from these
         replies plus the user's own observation."""
         rows = self.rep.setdefault('positions', [])
-        for cmd in ('getpos', 'cmd2 getpos', 'cmd3 getpos')[:self.cap]:
+        for cmd in ('getpos', 'cmd2 getpos', 'cmd3 getpos', 'cmd4 getpos')[:self.cap]:
             try:
                 rows.append(dict(label=label, t=round(time.time() - self.t0, 1), cmd=cmd, reply=self.nc(cmd, 1).splitlines()[-4:]))
             except OSError as ex:
@@ -333,8 +366,16 @@ class Session:
             # With Steam offline the listen server drops every client after ~90 s ("STEAMAUTH ... failure code 1",
             # "No Steam logon", baseline 2026-11-26). sv_lan 1 = LAN server, no Steam ticket validation (H: avoids it).
             steps['sv_lan'] = self.nc('sv_lan 1', 1).splitlines()[-5:]
+            if self.args.menu_only:                                  # manual check at the main menu: no map, no players
+                self.ev('menu only: staying at the main menu for up to %d s (close the game to end)' % self.args.menu_only)
+                self.hold(self.args.menu_only)
+                steps['menu_only'] = True
+                return
             # native 2-player split choice: 0 = automatic (vertical on widescreen), 1 = horizontal, 2 = vertical
             steps['ss_splitmode'] = self.nc('ss_splitmode %d' % self.args.splitmode, 1).splitlines()[-3:]
+            # gyro / touchpad aiming off for every player (user request 2026-12-02): sc_mouse_sensitivity scales the Steam
+            # Input API's mouse-like camera inputs only; stick aiming (sc_pitch/yaw_sensitivity) is unchanged
+            steps['gyro_off'] = self.nc('sc_mouse_sensitivity 0; sc_mouse_sensitivity2 0; sc_mouse_sensitivity3 0; sc_mouse_sensitivity4 0', 1).splitlines()[-3:]
             self.nc('map c1m1_hotel', 1)
             s = self.wait_for('map c1m1_hotel', lambda s: 'c1m1_hotel' in s and self.humans(s)[0] >= 1, 240)
             steps['1p'] = dict(humans=self.humans(s)[0], status=s.splitlines()[-20:]); self.ev('1 player on c1m1_hotel')
@@ -344,7 +385,7 @@ class Session:
             m = re.search(r'udp/ip\s*:\s*([0-9.]+):(\d+)', s)
             targets = ['localhost', '127.0.0.1:%s' % (m.group(2) if m else '27015')] + (['%s:%s' % m.groups()] if m else [])
             steps['connect_tries'] = []
-            first = self.cap if self.args.direct_3p else 2            # --direct-3p: one reconnect straight to the cap
+            first = self.args.players or (self.cap if self.args.direct_3p else 2)   # --players N / --direct-3p: one reconnect
             for tgt in targets:
                 reply = self.nc('connect_splitscreen %s %d' % (tgt, first), 8)
                 steps['connect_tries'].append(dict(target=tgt, reply=reply.splitlines()[-30:]))
@@ -356,14 +397,14 @@ class Session:
             else:
                 raise TimeoutError('%d local players (all connect_splitscreen targets)' % first)
             steps['2p'] = dict(humans=self.humans(s)[0], status=s.splitlines()[-20:]); self.ev('%d local players' % first)
-            n = self.cap
-            if first == n and n == 3:                                # --direct-3p: no 2-player regression phase
-                steps['3p'] = steps['2p']; steps['direct_3p'] = True
-            elif n == 3:                                             # P1.2: short 2-player regression phase, then 3
+            n = self.args.players or self.cap                            # --players N: stay at N players
+            if first == n and n >= 3:                                # --direct-3p / --players N: no 2-player regression phase
+                steps['%dp' % n] = steps['2p']; steps['direct'] = True
+            elif n >= 3:                                             # P1.2 / P4: short 2-player regression phase, then n
                 self.hold(self.args.hold_2p / 4)
-                steps['3p_reply'] = self.nc('connect_splitscreen %s 3' % steps['connect_target'], 8).splitlines()[-30:]
-                s = self.wait_for('3 local players', lambda s: self.humans(s)[0] >= 3, 180)
-                steps['3p'] = dict(humans=self.humans(s)[0], status=s.splitlines()[-20:]); self.ev('3 local players')
+                steps['%dp_reply' % n] = self.nc('connect_splitscreen %s %d' % (steps['connect_target'], n), 8).splitlines()[-30:]
+                s = self.wait_for('%d local players' % n, lambda s: self.humans(s)[0] >= n, 180)
+                steps['%dp' % n] = dict(humans=self.humans(s)[0], status=s.splitlines()[-20:]); self.ev('%d local players' % n)
             self.positions('before changelevel')
             self.hold(self.args.hold_2p / 2)
             self.positions('after hold')
@@ -409,7 +450,7 @@ class Session:
             C.Clean.get(n)
         llw = P.export_rva(r'C:\Windows\SysWOW64\kernel32.dll', 'LoadLibraryW')
         self.pw = secrets.token_hex(8)
-        argv = ['-insecure', '-novid', '-console', '-condebug', '-windowed', '-w', '1280', '-h', '720', '-netconport', str(D.NETCON_PORT), '-netconpassword', self.pw]
+        argv = ['-insecure', '-novid', '-console', '-condebug', '-windowed', '-w', str(self.args.width), '-h', str(self.args.height), '-netconport', str(D.NETCON_PORT), '-netconpassword', self.pw]
         rep['launch_args'] = [a if a != self.pw else '<random>' for a in argv]
         os.environ['L4D2_4P_SPEC'] = self.spec; os.environ['L4D2_4P_LOG'] = log
         exe = os.path.join(TESTBED, 'left4dead2.exe')
@@ -491,7 +532,7 @@ class Session:
                                  t=round(time.time() - self.t0, 1))
                         if code == 0xC0000005:
                             e['access'] = hex(D.u64(u, 40))
-                        if mod is None and code in FATAL:
+                        if code in FATAL:                                    # every fatal fault: registers, stack, strings
                             e['stack'] = self.stack_of(threads.get(evd.Tid))
                         if len(self.exceptions) < 500:
                             self.exceptions.append(e)
@@ -539,8 +580,10 @@ class Session:
         crit = dict(entry_checks=entry_ok and len(entries) == 3,
                     session_completed=bool(sc.get('completed')),
                     two_local_players=sc.get('2p', {}).get('humans', 0) >= 2 and sc.get('changelevel', {}).get('humans', 0) >= 2,
+                    **({'four_local_players': sc.get('4p', {}).get('humans', 0) >= 4 and sc.get('changelevel', {}).get('humans', 0) >= 4}
+                       if self.mode == 'p4' and self.args.players in (0, 4) else {}),
                     **({'three_local_players': sc.get('3p', {}).get('humans', 0) >= 3 and sc.get('changelevel', {}).get('humans', 0) >= 3}
-                       if self.mode == 'p12' else {}),
+                       if self.mode == 'p12' and self.args.players != 2 else {}),
                     no_stop=self.stop_reason is None,
                     no_unlisted_fatal_exception=not any(int(e['code'], 16) in FATAL and (e['module'] in GAME_MODS or e['module'] is None) and
                                                         (e['code'], e['module'], e['rva']) not in self.benign for e in self.exceptions),
@@ -561,15 +604,19 @@ class Session:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['baseline', 'p11', 'p12'])
+    ap.add_argument('mode', choices=['baseline', 'p11', 'p12', 'p4'])
     ap.add_argument('out')
     ap.add_argument('--hold-1p', type=float, default=60)
     ap.add_argument('--splitmode', type=int, choices=[0, 1, 2], default=1, help='ss_splitmode for 2 players (1 = top/bottom)')
+    ap.add_argument('--width', type=int, default=1280, help='game window width (-w)')
+    ap.add_argument('--height', type=int, default=720, help='game window height (-h)')
+    ap.add_argument('--menu-only', type=int, default=0, metavar='S', help='stay at the main menu for S seconds (manual checks); no session')
+    ap.add_argument('--players', type=int, choices=[2, 3, 4], default=0, help='p12/p4: connect straight to N local players and stay at N')
     ap.add_argument('--direct-3p', action='store_true', help='p12: connect_splitscreen straight to 3 (skip the 2-player phase)')
     ap.add_argument('--hold-2p', type=float, default=360)   # ~8 min total with --hold-1p 60 and map loads
     ap.add_argument('--benign', help='baseline report: its exceptions are the known-benign list')
     a = ap.parse_args()
-    if a.mode in ('p11', 'p12') and not a.benign:
+    if a.mode in ('p11', 'p12', 'p4') and not a.benign:
         print('note: no --benign baseline report; every fatal exception in a game module stops the test')
     Session(a.mode, a).run(a.out)
 

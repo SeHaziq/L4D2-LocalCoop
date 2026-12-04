@@ -117,3 +117,45 @@ Still open:
 - the player-3 field of view on the wide strip, not separately reviewed;
 - 1920×1080 not run live;
 - (corrected 2026-11-29: the `0x101b37cd` loop is already staged in P1.2, `W 1b37cd 83fe02 → 83fe03`).
+
+## HUD per view for 2, 3 and 4 players (2026-12-02)
+
+**User report (p4_menu20, 2 players, top/bottom):** player 1's teammate panels hung across the split line, and player 2 had no teammate panels.
+
+**Cause: stock layout.** In `scripts/HudLayout.res`, `CHudTeamDisplay` has `if_split_screen_horizontal { "ypos" "c-59" }`. Valve places one shared teammate strip at the centre of the whole screen, across the split line. Each view lays out its own HUD, so every view below the top one draws that strip outside its own rect, where it is clipped. The 3-player bottom strip used the same horizontal branch through HUDCOND, so player 3 had the same gap. Quadrants (4 players) already got `if_split_screen_active` only, which is why 4 players looked right.
+
+**Fix:** a change to the HUDCOND trampolines in `tools/export_patch_spec.py`, which applies to the P1.2 and FINAL specs.
+- With 2 or more valid split rects, every view gets only `if_split_screen_active`: the single-player layout inside its own rect.
+- With 1 view, the original code runs.
+- Before the fix, HUDCOND acted only from 3 rects and sent the wide strip to the horizontal branch.
+
+**Untested:**
+- Live 2-, 3- and 4-player views after this change.
+- The 2-player vertical split, where each half is tall and narrow: the single-player layout may crowd it.
+- Idle players: their bot takes over and the player spectates; the HUD should follow the view's own slot.
+
+### Update: per-view teammate strip (2026-12-02, run p4_menu22: the user reports "Look right")
+
+The fix above was not enough. Run p4_menu21 showed why: `CHudTeamDisplay` is positioned in **full-screen** coordinates, and every view draws the same strip at the same place, clipped to its own rect. With the single-player `r73`, the strip showed only in the bottom view, below that view's own-health panel. Each view therefore needs its own full-screen position.
+
+**Runtime:** new helper `H_HUDCOND` = `helper_hudcond(conds)`, in `src/l4d2_4p/l4d2_4p.cpp`.
+- The HudLayout.res condition builder (`0x101e1680`) gets its own HUDCOND trampoline at its `ss_verticalsplit` step (`0x101e1724`): `push esi; call H_HUDCOND`. If the helper returns 1, the trampoline jumps to the `.res` load at `0x101e17cd`; otherwise the original code runs.
+- With 2 or more views, the helper adds conditions through the builder's own AddCondition (`0x101e0e90`):
+  - `if_split_screen_top`, when the view's rect y is 0, or `if_split_screen_bottom`;
+  - `if_split_screen_left` or `_right`, when another view shares the row.
+  `if_split_screen_active` is already set.
+- The other two builders keep active-only for 2 or more views.
+
+**Addon** (lobby session, `build/l4d2_4p_menu.vpk`): carries `scripts/hudlayout.res`, the stock file with only the `CHudTeamDisplay` block replaced:
+- top `ypos c-85`;
+- bottom `ypos r85`;
+- left `xpos 5 wide 300`;
+- right `xpos c5 wide 300`.
+Units are full-screen proportional. The strip is raised about 12 units from stock so it lines up with each view's own-health panel. The stock horizontal/vertical blocks are removed.
+
+**Side effect:** with the addon installed and the runtime not loaded, a stock 2-player split puts the strip at `r73` on the full screen. Remove the addon for unpatched baseline runs.
+
+**Stock behaviour kept:** the strip lists only non-local teammates. Split-screen partners are left out, because each partner sees their own health in their own view.
+
+**Verified live:** 2 players top/bottom (p4_menu22).
+**Not yet verified:** 3 and 4 players with this build, idle players, and the 2-player vertical split.
