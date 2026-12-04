@@ -174,8 +174,17 @@ def build_files(menu, players, hud, team=None):
         'FlmLocalCoopMutations', 'resource/UI/L4D360UI/LocalCoopMutationsFlyout.res').replace('BtnLcCampaign', 'BtnLc_' + MUTATIONS[0])
     cut = menu.rstrip().rfind('}')
     fly, mutf = flyouts()
+    # Top-right notice against resellers: the mod is free; the second line is where to get it.
+    notice = ''.join('\t"%s"\n\t{\n\t\t"ControlName"\t\t\t"Label"\n\t\t"fieldName"\t\t\t\t"%s"\n'
+                     '\t\t"xpos"\t\t\t\t\t"r410"\n\t\t"ypos"\t\t\t\t\t"%d"\n\t\t"wide"\t\t\t\t\t"400"\n'
+                     '\t\t"tall"\t\t\t\t\t"16"\n\t\t"visible"\t\t\t\t"1"\n\t\t"enabled"\t\t\t\t"1"\n'
+                     '\t\t"textAlignment"\t\t\t"east"\n\t\t"Font"\t\t\t\t\t"DefaultMedium"\n'
+                     '\t\t"fgcolor_override"\t\t"%s"\n\t\t"noshortcutsyntax"\t\t"1"\n\t\t"labelText"\t\t\t\t"%s"\n\t}\n'
+                     % (n, n, y, c, t) for n, y, c, t in [
+                         ('LblLcFreeNotice', 12, '224 57 62 255', 'Local Co-op is FREE. If you paid for it, you were scammed.'),
+                         ('LblLcFreeSource', 30, '150 156 166 255', 'Official download: github.com/SeHaziq/L4D2-Local-Coop-Native')])
     return {
-        RES: menu[:cut] + (anchor + decl).replace('\n', '\r\n') + '}\r\n',   # stock file is CRLF
+        RES: menu[:cut] + (anchor + decl + notice).replace('\n', '\r\n') + '}\r\n',   # stock file is CRLF
         FLY: fly, MUT: mutf,
         'modes/localcoop.txt': MODE % ('\t\tsv_rcon_banpenalty %d\n' % players if players else ''),
         HUD: patch_hud(hud),
