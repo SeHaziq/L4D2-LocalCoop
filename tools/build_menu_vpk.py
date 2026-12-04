@@ -96,7 +96,7 @@ def flyout_decl(name, res):
             '\t\t"InitialFocus"\t\t\t"BtnLcCampaign"\n\t\t"ResourceFile"\t\t\t"%s"\n\t}\n' % (name, name, res))
 
 # Teammate strip per split view (main session's H_HUDCOND gives each view if_split_screen_top/_bottom/_left/_right with
-# 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73, then lowered 16 units because the 0.8 panels end 16 units higher (bottom 79 -> 63).
+# 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73, then lowered 24 units because the 0.7 panels end 24 units higher (bottom 79 -> 55).
 HUD = 'scripts/hudlayout.res'
 TEAM_BLOCK = '''	CHudTeamDisplay
 	{
@@ -105,11 +105,11 @@ TEAM_BLOCK = '''	CHudTeamDisplay
 		"enabled" "1"
 		"usetitlesafe"	"1"
 		"xpos"		"5"
-		"ypos"		"r57"
+		"ypos"		"r49"
 		"wide"		"f0"
 		"tall"		"100"
-		"if_split_screen_top"		{ "ypos" "c-69" }
-		"if_split_screen_bottom"	{ "ypos" "r69" }
+		"if_split_screen_top"		{ "ypos" "c-61" }
+		"if_split_screen_bottom"	{ "ypos" "r61" }
 		"if_split_screen_left"		{ "xpos" "5"  "wide" "300" }
 		"if_split_screen_right"		{ "xpos" "c5" "wide" "300" }
 	}'''
@@ -131,11 +131,11 @@ def patch_hud(text):
     assert m and text.count('HudDeathNotice') == 2, 'stock HudDeathNotice changed'
     return text[:m.end()] + DEATH_SPLIT.replace('\n', '\r\n') + text[m.end():]
 
-# Teammate health panels (other survivors and bots, bottom strip) 20 % smaller: every plain number of xpos/ypos/wide/tall
-# times 0.8 in the panel layouts and in the 4-slot team display. Fonts keep their size. Sources: stock VPKs, read-only.
+# Teammate health panels (other survivors and bots, bottom strip) 30 % smaller: every plain number of xpos/ypos/wide/tall
+# times 0.7 in the panel layouts and in the 4-slot team display. Fonts keep their size. Sources: stock VPKs, read-only.
 TEAM_RES = [('update', 'resource/ui/hud/teammatepanel.res'), ('update', 'resource/ui/hud/teammatepanel_incap.res'),
             ('left4dead2', 'resource/ui/hud/teamdisplayhud.res')]
-TEAM_SCALE = 0.8
+TEAM_SCALE = 0.7
 
 def scale_res(text):
     """Scale numeric xpos/ypos/wide/tall values; commented-out lines and r/c/f values are left alone. Text labels keep
@@ -244,7 +244,7 @@ def main():
     for path, t in team.items():                       # same text except the scaled numbers
         o = files[path].decode('latin1'); strip = lambda x: re.sub(r'"-?\d+"', '""', x)
         assert strip(o) == strip(t) and o != t, path
-    assert re.search(r'"TeamPlayer2".*?"xpos"\s+"110"', files[TEAM_RES[2][1]].decode('latin1'), re.S)   # 138 * 0.8
+    assert re.search(r'"TeamPlayer2".*?"xpos"\s+"97"', files[TEAM_RES[2][1]].decode('latin1'), re.S)   # 138 * 0.7
     assert fl.count('name2 Player 2;name3 Player 3;name4 Player 4;l4d2_4p_lobby ') == len(MODES) + len(MUTATIONS)
     print('OK %s  %d bytes, %d files, %d players' % (os.path.normpath(OUT), len(blob), len(files), a.players))
 
