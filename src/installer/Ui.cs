@@ -214,10 +214,14 @@ namespace L4D2LocalCoop
             <Border Background='{StaticResource Surface}' BorderBrush='{StaticResource Line}' BorderThickness='1' CornerRadius='8' Padding='14,12' Margin='0,8,0,0'>
               <StackPanel>
                 <TextBlock TextWrapping='Wrap' Foreground='{StaticResource Muted}' LineHeight='19'>
-                  Local Co-op starts the game with VAC off (<Run Foreground='#E6E8EB' Text='-insecure'/>), so you cannot join
+                  <Run Foreground='#E6E8EB' Text='Local Co-op is a free, non-commercial fan project.'/> It is not affiliated with
+                  or endorsed by Valve, and it is provided as is, without warranty. If you paid for it, you were scammed.
+                </TextBlock>
+                <TextBlock TextWrapping='Wrap' Foreground='{StaticResource Muted}' LineHeight='19' Margin='0,8,0,0'>
+                  It starts the game with VAC off (<Run Foreground='#E6E8EB' Text='-insecure'/>), so you cannot join
                   VAC-secured servers in that session. Playing through Steam as usual is not affected.
                 </TextBlock>
-                <CheckBox x:Name='AgreeBox' Content='I understand' Margin='0,10,0,0'/>
+                <CheckBox x:Name='AgreeBox' Content='I understand and agree' Margin='0,10,0,0'/>
               </StackPanel>
             </Border>
           </StackPanel>
