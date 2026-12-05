@@ -60,6 +60,7 @@ Your game files are never changed. The mod patches the game in memory only, and 
 - **Clean audio.** Every sound plays once, at normal volume. Other split-screen mods can play each sound two or four times over, once per player.
 - **One app does it all.** Setup installs, repairs, uninstalls and launches.
 - **Safe by design.** The mod checks your game build before it patches anything. It refuses any build it doesn't know.
+  **Addon/Mods Compatability.** This mod should work with others addon and mods installed.
 
 <p align="center">
   <img src="docs/assets/layouts.svg" alt="Split layouts for 2, 3 and 4 players" width="80%">
