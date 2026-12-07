@@ -39,7 +39,7 @@ D.GAME = TESTBED   # ModuleCheck (entry RVAs, clean images) must read the testbe
 DLL = os.path.join(ROOT, 'build', 'l4d2_4p.dll')
 SPECS = {m: os.path.join(ROOT, 'research', 'phase2k', 'patch_spec_%s.txt' % m) for m in ('p11', 'p12', 'p4')}
 SPEC = SPECS['p11']                                              # baseline: only for the unpatched byte checks
-ORIG_SNAPSHOT = 'original_slim_2026-12-02'   # re-taken 2026-12-02 after the user ran the real game via Steam at 17:25 (config.cfg changed, addonlist.txt removed; user approved new baseline). Before: original_slim_2026-12-01
+ORIG_SNAPSHOT = 'original_slim_2026-12-07b'   # re-taken 2026-12-07 (user played the real game since; only config, cache and workshop files differed). Before 12-02: re-taken 2026-12-02 after the user ran the real game via Steam at 17:25 (config.cfg changed, addonlist.txt removed; user approved new baseline). Before: original_slim_2026-12-01
 k32 = P.k32
 k32.TerminateProcess.argtypes = [W.HANDLE, W.UINT]
 # status v4 offsets (static_assert in src/l4d2_4p/l4d2_4p.cpp); v3 tripwire fields, v4 cap / max history / heap checks
@@ -449,7 +449,7 @@ class Session:
         for n in D.FILES:                                        # parse the clean images before the clock starts
             C.Clean.get(n)
         llw = P.export_rva(r'C:\Windows\SysWOW64\kernel32.dll', 'LoadLibraryW')
-        self.pw = secrets.token_hex(8)
+        self.pw = os.environ.get('L4D2_NETCON_PW') or secrets.token_hex(8)   # env: lets a second script drive the session
         argv = ['-insecure', '-novid', '-console', '-condebug', '-windowed', '-w', str(self.args.width), '-h', str(self.args.height), '-netconport', str(D.NETCON_PORT), '-netconpassword', self.pw]
         rep['launch_args'] = [a if a != self.pw else '<random>' for a in argv]
         os.environ['L4D2_4P_SPEC'] = self.spec; os.environ['L4D2_4P_LOG'] = log

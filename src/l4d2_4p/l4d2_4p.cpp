@@ -451,12 +451,12 @@ static void note_pair(uint32_t caller, int slot) {
 }
 
 // __fastcall with an unused edx == __thiscall for the caller (this in ecx, callee pops the one stack argument).
-static void lobby_register();
+static void lobby_register(); static void idle_register(); static void pads34_bind();
 static void lobby_guard_settings();
 static uint32_t g_lobby_guard_tick;                          // nonzero once a local co-op lobby opened
 extern "C" __declspec(dllexport) int __fastcall helper_set_active_slot(void *self, void *, int slot) {
     volatile Status &s = g_l4d2_4p_status;
-    lobby_register();                                                  // FINAL: once, after the cvar accessor exists
+    lobby_register(); idle_register(); pads34_bind();                                                  // FINAL: once, after the cvar accessor exists
     if (g_lobby_guard_tick && !(++g_lobby_guard_tick & 63)) lobby_guard_settings();   // ~every 64th call
     int max = *(volatile int *)(g_eng + ENG_MAX_RVA);
     if (!s.slot_calls++) s.slot_first_ms = GetTickCount() - g_t0;
@@ -512,6 +512,7 @@ extern "C" __declspec(dllexport) int __cdecl helper_hudcond(void *conds) {
     for (int k = 0; k < 4; ++k)
         if (k != slot && (valid >> k & 1) && r[k * 5 + 1] == me[1]) {   // another view on the same row
             add(conds, me[0] < r[k * 5] ? "if_split_screen_left" : "if_split_screen_right");
+            add(conds, me[1] == 0 ? "if_split_screen_qtop" : "if_split_screen_qbottom");   // strip above the own-health panel
             break;
         }
     return 1;
@@ -532,15 +533,74 @@ static bool avatar_taken(int idx, int except_pad);
 static void log_windows(const char *when);
 extern "C" __declspec(dllexport) uint32_t g_pad_joined;          // bit k = pad k joined (selftest --pad-test reads it)
 uint32_t g_pad_joined;
+// Start-menu owner lock (docs/phase5b-per-player-controls.md): the stock menu belongs to the player whose START opened
+// it (gameui CGameUI::OnGameUIActivated 0x100872f0 stores the engine's active slot in 0x102046f8 only when the menu
+// was not already up, flag bit 2 of the static CGameUI object 0x101fa118 +8; OnGameUIHidden 0x10086a10 clears both).
+// While it is up, pad events of every other player are swallowed, so only the owner moves through it and closes it.
+// Returns the owner slot, or -1 when no menu is up or this is another gameui.dll build (no lock then).
+// shortcut: pads only; the keyboard and mouse (player 1's) still reach the menu, block them if that becomes a problem.
+static const uint32_t GUI_CGAMEUI_RVA = 0x1fa118, GUI_CGAMEUI_VT_RVA = 0x187a2c, GUI_ACTIVE_SLOT_RVA = 0x2046f8;
+static int menu_owner() {
+    static uint8_t *gui;
+    if (!gui && !(gui = (uint8_t *)GetModuleHandleA("gameui.dll"))) return -1;
+    if (*(uint32_t *)(gui + GUI_CGAMEUI_RVA) != (uint32_t)(uintptr_t)(gui + GUI_CGAMEUI_VT_RVA)) return -1;
+    if (!(gui[GUI_CGAMEUI_RVA + 8] & 2)) return -1;
+    int s = *(volatile int *)(gui + GUI_ACTIVE_SLOT_RVA);
+    return s >= 0 && s <= 3 ? s : -1;
+}
+
+// One pad, two players (user report 2026-12-07, run p4_pad4): with Steam running, a pad that the game reads through
+// the Steam Input API (key codes 0x132+, mapped to joystick k = controller k) is ALSO offered as a virtual XInput pad
+// through Steam's hooks on XInput (entry bytes e9 = jmp to GameOverlayRenderer). The game polls XInput too, so the pad
+// of player 2 came in a second time as XInput user 0 and steered player 1. Live test: XInput answering "not connected"
+// stopped it and the Steam Input pads kept working. So: from the first Steam Input key code on, XInputGetState,
+// XInputGetStateEx (ordinal 100) and XInputGetCapabilities return ERROR_DEVICE_NOT_CONNECTED (1167) in this process.
+// A setup with only XInput pads never sends a Steam Input code and is not touched.
+static bool write_code(uint8_t *dst, const uint8_t *src, uint32_t n);
+static void xinput_block() {
+    static bool done; if (done) return; done = true;
+    int n = 0;
+    static const wchar_t *const dlls[] = {L"xinput1_4.dll", L"xinput1_3.dll", L"xinput9_1_0.dll"};
+    for (const wchar_t *dll : dlls) {
+        HMODULE h = GetModuleHandleW(dll); if (!h) continue;
+        struct { const char *name; uint16_t args; } fn[] = {{"XInputGetState", 2}, {(const char *)100, 2}, {"XInputGetCapabilities", 3}};
+        for (auto &f : fn) {
+            uint8_t *p = (uint8_t *)GetProcAddress(h, f.name); if (!p) continue;
+            uint8_t stub[8] = {0xb8, 0x8f, 0x04, 0x00, 0x00, 0xc2, (uint8_t)(4 * f.args), 0x00};   // mov eax,1167; ret 4*args
+            n += write_code(p, stub, 8);
+        }
+    }
+    logf("XINPUT blocked for this process (Steam Input pad seen): %d entry points", n);
+}
+
 extern "C" __declspec(dllexport) int __cdecl helper_pad_slot(int code, const int *ev) {
     int slot = ((int(__cdecl *)(int))(g_eng + bld().eng_pad2slot))(code);
     bool down = ev[0] != 1;
+    // Most Steam Input events arrive as joystick-mapped codes, not 0x132+, so also ask the game's Steam controller
+    // interface how many controllers it has (client [0x106c49a4]+0x58, vf 0x18 fills a handle list, as 0x1013602a does).
+    if (code >= 0x132 && code <= 0x2a1) xinput_block();
+    else if (g_cli) {
+        static DWORD last; DWORD now = GetTickCount();
+        if (now - last > 500) {
+            last = now;
+            uint8_t *hub = *(uint8_t **)(g_cli + 0x6c49a4); void *sc = hub ? *(void **)(hub + 0x58) : nullptr;
+            uint64_t handles[32];
+            if (sc && ((int(__thiscall *)(void *, uint64_t *))vt(sc)[0x18 / 4])(sc, handles) > 0) xinput_block();
+        }
+    }
     if (down && g_pad_log < 400) { ++g_pad_log; logf("PADEVT code %x slot %d type %d", code, slot, ev[0]); }
     // Local co-op lobby (user rule, p4_menu12): pad 0 + keyboard = host and drive the menu. While the lobby is up, every
     // event of pad 1..3 is swallowed (return -1: the trampoline skips the dispatch) and used here instead: any press
     // joins; once joined, B leaves and d-pad right/left cycles the survivor. Pad k always plays on screen k (no remap).
     int pad = slot;
     if (pad == 0 && lobby_up()) { lobby_guard_settings(); if (down && code == 0x73) log_windows("host B"); }
+    if (!lobby_up() && slot >= 0 && slot <= 3) {
+        int owner = menu_owner();
+        if (owner >= 0 && owner != slot) {
+            if (down && g_pad_log < 400) { ++g_pad_log; logf("MENULOCK pad %d dropped (menu owner %d, code %x)", slot, owner, code); }
+            return -1;
+        }
+    }
     if (pad < 1 || pad > 3 || !lobby_up()) return slot;
     if (!down || ev[0] == 2) return -1;                                // releases and double-click repeats: swallow only
     int n = code - 0x72 - 32 * pad;                                    // XInput button n of this pad (B = 1)
@@ -847,6 +907,142 @@ static void lobby_register() {
     ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + bld().eng_concmd_ctor))(
         g_lobby_cmd, "l4d2_4p_lobby", (void *)&lobby_cmd, "Local co-op lobby: l4d2_4p_lobby [mode], default localcoop.", 0xa0000, nullptr);
     logf("LOBBY command l4d2_4p_lobby registered");
+}
+
+// ---------------------------------------------------------------- Take a Break for the menu's player (gameui.dll, FINAL)
+// The in-game menu's GoIdle (gameui 0x1005eedb) sends plain `go_away_from_keyboard`; in split screen it does not
+// reach the player who used the menu (run p4_startmenu2: player 3's menu idled player 1, player 2's idled nobody),
+// while `cmdN go_away_from_keyboard` idles exactly player N. So the pushed command string (0x1005ef10) is pointed at
+// our command, which re-sends it with the prefix of the menu's last active user (panel +0x284, the pad that
+// clicked; it survives gameui_hide, unlike the owner slot). gameui.dll loads after the lobby command is registered,
+// so this runs lazily. Other gameui.dll build: bytes differ, nothing is changed.
+static uint32_t g_idle_cmd[16]; static bool g_idle_done; static const char g_idle_name[] = "l4d2_4p_idle";
+static const uint32_t GUI_GOIDLE_PUSH_RVA = 0x5ef10, GUI_GOIDLE_STR_RVA = 0x164714, GUI_LASTUSER_OFF = 0x284;
+static bool write_code(uint8_t *dst, const uint8_t *src, uint32_t n);
+static void __cdecl idle_cmd(const void *) {
+    uint8_t *gui = (uint8_t *)GetModuleHandleA("gameui.dll"); int u = 0;
+    if (gui) { uint8_t *panel = *(uint8_t **)(gui + GUI_PANEL_RVA); if (panel) u = *(int *)(panel + GUI_LASTUSER_OFF); }
+    if (u < 0 || u > 3) u = 0;
+    void *ec = g_cli ? *(void **)(g_cli + CLI_ENGINECLIENT_RVA) : nullptr;
+    if (!ec) return;
+    char b[40]; snprintf(b, sizeof b, "cmd%d go_away_from_keyboard", u + 1);
+    ((void(__thiscall *)(void *, const char *))vt(ec)[0x1ac / 4])(ec, b);   // ClientCmd_Unrestricted
+    logf("IDLE %s", b);
+}
+// Keyboard/Mouse options page for guests (user request 2026-12-07): players 2-4 are always on pads, so when the page
+// opens for a slot > 0 the mouse, key-binding, console and gamepad-enable rows are greyed out (the page's own
+// SetControlEnabled(name, bool), vf 0x380, the call it uses for the gamepad rows at 0x10061547). Done by replacing the
+// page's Activate (0x10060c10) in its vtable (0x10178f24) with a wrapper. `joystick` (gamepad enable) is one global
+// setting, so a guest must not switch it off for everyone.
+static const uint32_t GUI_KBM_ACTIVATE_RVA = 0x60c10, GUI_KBM_ACTIVATE_VT_RVA = 0x178f24;
+static uint8_t *g_kbm_gui;
+static void __fastcall kbm_activate(void *self, void *) {
+    ((void(__thiscall *)(void *))(g_kbm_gui + GUI_KBM_ACTIVATE_RVA))(self);
+    // The stock page greys the stick rows while `joystick` is 0. That cvar only gates the XInput stick-look; pads that
+    // come through Steam Input read these settings anyway (client 0x101367xx), and `joystick 1` makes a pad that is
+    // visible on both paths steer two players (run p4_pad3). So the rows are always usable, for every player.
+    static const char *const pad_rows[] = {"SldGamepadHSensitivity", "SldGamepadVSensitivity", "DrpGamepadYInvert",
+                                           "DrpGamepadSwapSticks", "DrpGamepadAutoAim", "DrpGamepadVibration"};
+    for (const char *r : pad_rows) ((void(__thiscall *)(void *, const char *, bool))vt(self)[0x380 / 4])(self, r, true);
+    int slot = *(volatile int *)(g_kbm_gui + GUI_ACTIVE_SLOT_RVA);
+    if (slot < 1 || slot > 3) return;
+    static const char *const rows[] = {"BtnEditBindings", "DrpMouseYInvert", "DrpMouseFilter", "SldMouseSensitivity", "DrpRawMouse",
+                                       "DrpMouseAcceleration", "SldMouseAcceleration", "DrpDeveloperConsole", "DrpGamepadEnable"};
+    for (const char *r : rows) ((void(__thiscall *)(void *, const char *, bool))vt(self)[0x380 / 4])(self, r, false);
+}
+// Done / Back button for guests (user report 2026-12-07): three option pages turn their "Back" command into
+// OnKeyCodePressed(0x73), player 1's B button (gameui 0x10028d9b, 0x1002be75, 0x1006194e). The page ignores a key
+// from a pad other than the last active user (0x10060872), so Done did nothing in a guest's menu. The 12-byte call
+// sequence (mov vt; mov fn,[vt+0x1e4]; push 0x73; call) becomes `push esi; call kbm_back`, which sends the B code of
+// the last active user (0x73 + 32 * user).
+static void __stdcall kbm_back(void *page) {
+    int u = 0; uint8_t *panel = *(uint8_t **)(g_kbm_gui + GUI_PANEL_RVA);
+    if (panel) u = *(int *)(panel + GUI_LASTUSER_OFF);
+    if (u < 0 || u > 3) u = 0;
+    ((void(__thiscall *)(void *, int))vt(page)[0x1e4 / 4])(page, 0x73 + 32 * u);
+}
+static void kbm_back_patch(uint8_t *gui) {
+    static const struct { uint32_t rva; uint8_t old[12]; } sites[] = {
+        {0x28d9b, {0x8b, 0x06, 0x8b, 0x90, 0xe4, 0x01, 0x00, 0x00, 0x6a, 0x73, 0xff, 0xd2}},
+        {0x2be75, {0x8b, 0x06, 0x8b, 0x90, 0xe4, 0x01, 0x00, 0x00, 0x6a, 0x73, 0xff, 0xd2}},
+        {0x6194e, {0x8b, 0x16, 0x8b, 0x82, 0xe4, 0x01, 0x00, 0x00, 0x6a, 0x73, 0xff, 0xd0}}};
+    for (auto &x : sites) if (memcmp(gui + x.rva, x.old, 12)) { logf("KBM Back site %x differs: Done left stock", x.rva); return; }
+    int ok = 0;
+    for (auto &x : sites) {
+        uint8_t b[12] = {0x56, 0xe8, 0, 0, 0, 0, 0x90, 0x90, 0x90, 0x90, 0x90, 0x90};
+        uint32_t rel = (uint32_t)(uintptr_t)&kbm_back - (uint32_t)(uintptr_t)(gui + x.rva + 6); memcpy(b + 2, &rel, 4);
+        ok += write_code(gui + x.rva, b, 12);
+    }
+    logf("KBM Back for the last active user: %d of 3 sites", ok);
+}
+static void kbm_patch(uint8_t *gui) {
+    uint32_t want = (uint32_t)(uintptr_t)(gui + GUI_KBM_ACTIVATE_RVA), mine = (uint32_t)(uintptr_t)&kbm_activate;
+    if (*(uint32_t *)(gui + GUI_KBM_ACTIVATE_VT_RVA) != want || memcmp(gui + GUI_KBM_ACTIVATE_RVA, "\x55\x8b\xec", 3)) {
+        logf("KBM gameui Keyboard/Mouse page differs: guest rows left stock"); return;
+    }
+    g_kbm_gui = gui;
+    kbm_back_patch(gui);
+    logf("KBM guest rows hook: %d", (int)write_code(gui + GUI_KBM_ACTIVATE_VT_RVA, (const uint8_t *)&mine, 4));
+}
+// Pad binds for players 3-4 (user report 2026-12-08: player 3's START did not open the Start menu, while START still
+// voted because the vote panel reads the key itself). Binds are per pad: the stock cfg/360controller.cfg binds pad 1
+// and, with `cmd2`, pad 2; pads 3-4 had none, so their START (key 0xb9 / 0xd9) ran nothing. These are the stock
+// `cmd2 bind` lines, sent for cmd3 and cmd4 once gameui.dll is in (a cfg inside the addon VPK is not found by `exec`,
+// run p4_pad7). The game saves them in config.cfg; the stock game has no players 3-4 to use them.
+static const char *const PAD_BINDS[] = {
+    "bind \"A_BUTTON\" \"+jump;+menuAccept\"",
+    "bind \"B_BUTTON\" \"+reload\"",
+    "bind \"X_BUTTON\" \"+use\"",
+    "bind \"Y_BUTTON\" \"lastinv\"",
+    "bind \"R_TRIGGER\" \"+attack\"",
+    "bind \"L_TRIGGER\" \"+attack2\"",
+    "bind \"R_SHOULDER\" \"+lookspin\"",
+    "bind \"L_SHOULDER\" \"toggle_duck\"",
+    "bind \"STICK1\" \"vocalize smartlook\"",
+    "bind \"STICK2\" \"+zoom\"",
+    "bind \"BACK\" \"togglescores\"",
+    "bind \"START\" \"gameui_activate\"",
+    "bind \"S1_UP\" \"+menuUp\"",
+    "bind \"S1_DOWN\" \"+menuDown\"",
+    "bind \"UP\" \"impulse 100\"",
+    "bind \"LEFT\" \"slot3\"",
+    "bind \"RIGHT\" \"slot4\"",
+    "bind \"DOWN\" \"slot5\""};
+// Called from the active-slot hot path: the client's engine pointer is still null when gameui.dll loads (run p4_pad8),
+// so retry twice a second until it is there, then send once.
+static void pads34_bind() {
+    static bool sent; static DWORD last;
+    if (sent || !g_idle_done) return;
+    DWORD now = GetTickCount(); if (now - last < 500) return;
+    last = now;
+    void *ec = g_cli ? *(void **)(g_cli + CLI_ENGINECLIENT_RVA) : nullptr;
+    if (!ec) return;
+    sent = true;
+    char b[128];
+    for (int n = 3; n <= 4; ++n)
+        for (const char *x : PAD_BINDS) {
+            snprintf(b, sizeof b, "cmd%d %s", n, x);
+            ((void(__thiscall *)(void *, const char *))vt(ec)[0x1ac / 4])(ec, b);   // ClientCmd_Unrestricted
+        }
+    logf("PADS34 binds sent for players 3 and 4 (%d each)", (int)(sizeof PAD_BINDS / sizeof *PAD_BINDS));
+}
+static void idle_register() {
+    if (g_idle_done || !g_lobby_cmd_done) return;
+    static DWORD last; DWORD now = GetTickCount();
+    if (now - last < 250) return;                                      // called from a hot path until gameui.dll is in
+    last = now;
+    uint8_t *gui = (uint8_t *)GetModuleHandleA("gameui.dll");
+    if (!gui) return;
+    g_idle_done = true;
+    kbm_patch(gui);
+    uint8_t exp[5] = {0x68}; uint32_t v = (uint32_t)(uintptr_t)(gui + GUI_GOIDLE_STR_RVA); memcpy(exp + 1, &v, 4);
+    if (memcmp(gui + GUI_GOIDLE_PUSH_RVA, exp, 5) || strcmp((const char *)gui + GUI_GOIDLE_STR_RVA, "go_away_from_keyboard")) {
+        logf("IDLE gameui GoIdle site differs: Take a Break left stock"); return;
+    }
+    ((void *(__thiscall *)(void *, const char *, void *, const char *, int, void *))(g_eng + bld().eng_concmd_ctor))(
+        g_idle_cmd, g_idle_name, (void *)&idle_cmd, "Local co-op: Take a Break for the player who used the menu.", 0xa0000, nullptr);
+    uint32_t n = (uint32_t)(uintptr_t)g_idle_name;
+    logf("IDLE command registered, gameui GoIdle redirected: %d", (int)write_code(gui + GUI_GOIDLE_PUSH_RVA + 1, (const uint8_t *)&n, 4));
 }
 
 // ---------------------------------------------------------------- M6 allocation probe (client.dll, P1.2)

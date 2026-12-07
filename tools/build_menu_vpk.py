@@ -56,6 +56,9 @@ MODE = '''"localcoop"
 # the runtime's lobby command with the mode (DLL whitelist LOBBY_MODES; anything else falls back to localcoop).
 # name2..name4: split-screen copies of `name` (engine ConVar flags 0x10008680 incl. FCVAR_SS 0x8000, default "unnamed",
 # so guests showed as "unnamed (1)"). A ConVar set with several words takes the rest of the command, so no quotes.
+# No `joystick 1` here (tried 2026-12-07, run p4_pad3): it switches on the XInput stick-look for joystick 0, and a pad that
+# Steam Input already delivers as player 2 is often ALSO visible as XInput user 0, so it then steered player 1 too.
+# The options page's gamepad rows are un-greyed by the runtime instead (kbm_activate).
 PRE = ('sv_lan 1;ss_splitmode 1;sc_mouse_sensitivity 0;sc_mouse_sensitivity2 0;sc_mouse_sensitivity3 0;sc_mouse_sensitivity4 0;'
        'name2 Player 2;name3 Player 3;name4 Player 4')
 MODES = [('BtnLcCampaign', '#L4D360UI_Mode_coop', 'localcoop'), ('BtnLcRealism', '#L4D360UI_Mode_realism', 'realism'),
@@ -99,6 +102,9 @@ def flyout_decl(name, res):
             '\t\t"wide"\t\t\t\t\t"0"\n\t\t"tall"\t\t\t\t\t"0"\n\t\t"zpos"\t\t\t\t\t"5"\n'
             '\t\t"InitialFocus"\t\t\t"BtnLcCampaign"\n\t\t"ResourceFile"\t\t\t"%s"\n\t}\n' % (name, name, res))
 
+# 2026-12-07 (user screenshot): with a view beside it (4 players, top row of 3) the strip sat on the view's own health
+# panel once idle local players filled it. H_HUDCOND now also gives if_split_screen_qtop / _qbottom for such views; there
+# the strip goes above the own-health panel (own content tops out near r60, strip is about 56 units tall).
 # Teammate strip per split view (main session's H_HUDCOND gives each view if_split_screen_top/_bottom/_left/_right with
 # 2+ views; docs/phase2n-splitscreen-layout.md). Full-screen proportional units (480 tall), raised ~12 units vs stock r73, then lowered 20 units because the 0.75 panels end 20 units higher (bottom 79 -> 59). Single view uses the split-bottom value r65 too: r53 clipped the names at the screen bottom (port_run1).
 HUD = 'scripts/hudlayout.res'
@@ -116,6 +122,8 @@ TEAM_BLOCK = '''	CHudTeamDisplay
 		"if_split_screen_bottom"	{ "ypos" "r65" }
 		"if_split_screen_left"		{ "xpos" "5"  "wide" "300" }
 		"if_split_screen_right"		{ "xpos" "c5" "wide" "300" }
+		"if_split_screen_qtop"		{ "ypos" "c-112" }
+		"if_split_screen_qbottom"	{ "ypos" "r112" }
 	}'''
 
 # Kill feed ("X killed a Smoker"): stock HudDeathNotice covers the full screen (xpos 0 ypos 0, wide f0 tall 480). HUD
@@ -155,12 +163,33 @@ def scale_res(text):
         out.append(line)
     return '\n'.join(out)
 
+# Vote prompt (run p4_vote2, user report "press UNBOUND for yes"): the PC vote panel prints the key bound to
+# "Vote Yes" / "Vote No". Only F1/F2 are bound, so with a pad active it shows UNBOUND, although CHudVote::KeyInput
+# (client 0x102daa00) already takes pad START (0x79, Steam Input 0x14d) as Yes and BACK (0x78, 0x14c) as No. The two
+# stock PC labels are shrunk to nothing and two fixed labels take their place.
+# shortcut: fixed labels stay visible after the player has voted (the stock ones hide), patch the lookup if that annoys.
+VOTE = 'resource/ui/hud/votehud.res'
+VOTE_TEXT = {'Yes': 'START or F1 = vote YES', 'No': 'BACK or F2 = vote NO'}
+
+def patch_vote(text):
+    """Stock votehud.res -> PC key labels hidden, fixed pad + keyboard labels added (keeps CRLF)."""
+    for k in ('Yes', 'No'):
+        m = re.search(r'\t\t"%sPCLabel"\t\[\$WIN32\]\r\n\t\t\{.*?\r\n\t\t\}\r\n' % k, text, re.S)
+        assert m and text.count('"%sPCLabel"' % k) == 2, 'stock votehud.res changed'
+        old = m.group(0)
+        assert old.count('"wide"') == 2 and '"labelText"\t\t"#L4D_vote_%s_pc_instruction"' % k.lower() in old
+        fixed = (old.replace('"%sPCLabel"' % k, '"Lc%sLabel"' % k)
+                 .replace('"#L4D_vote_%s_pc_instruction"' % k.lower(), '"%s"' % VOTE_TEXT[k]))
+        hidden = re.sub(r'("wide"\t+)"\d+"', r'\1"0"', old)
+        text = text[:m.start()] + hidden + fixed + text[m.end():]
+    return text
+
 def sub(text, pat, repl):
     out, n = re.subn(pat, repl, text)
     assert n == 1, 'stock campaignflyout.res changed: %r matched %d times' % (pat, n)
     return out
 
-def build_files(menu, players, hud, team=None):
+def build_files(menu, players, hud, team=None, vote=None):
     """menu, hud = stock mainmenu.res / hudlayout.res text -> {vpk path: text}"""
     # Main menu: Local Co-op is the FIRST card of the mode carousel (GameModes control BtnGameModes), console style: big
     # picture, the title under it opens the mode flyout. Art = the stock X360 split-screen card vgui/menu_mode_offline_coop
@@ -190,6 +219,7 @@ def build_files(menu, players, hud, team=None):
         FLY: fly, MUT: mutf,
         'modes/localcoop.txt': MODE % ('\t\tsv_rcon_banpenalty %d\n' % players if players else ''),
         HUD: patch_hud(hud),
+        **({VOTE: patch_vote(vote)} if vote else {}),
         **{path: scale_res(t) for path, t in (team or {}).items()},
         'addoninfo.txt': ('"AddonInfo"\n{\n\t"addontitle"\t"L4D2 4P local co-op menu"\n\t"addonversion"\t"0.7"\n'
                           '\t"addonDescription"\t"Adds a LOCAL CO-OP card (split screen, 2 to 4 players) to the main menu carousel."\n}\n'),
@@ -229,7 +259,9 @@ def main():
         for pak, path in TEAM_RES:
             assert vpkls.extract('%s/%s/pak01_dir.vpk' % (TESTBED, pak), path, f), 'stock %s not found' % path
             team[path] = open(f, 'rb').read().decode('latin1')
-    files = {k: v.encode('latin1') for k, v in build_files(camp, a.players, hud, team).items()}
+        assert vpkls.extract(TESTBED + '/update/pak01_dir.vpk', VOTE, f), 'stock votehud.res not found'
+        vote = open(f, 'rb').read().decode('latin1')
+    files = {k: v.encode('latin1') for k, v in build_files(camp, a.players, hud, team, vote).items()}
     blob = vpk1(files)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, 'wb').write(blob)

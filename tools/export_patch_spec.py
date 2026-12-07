@@ -328,6 +328,49 @@ def main(stage, out):
         lines.append('TRAMP %d engine.dll 5356e80000000083c40885c00f8c00000000e900000000 F:3:r:1:0:H_PAD*1 F:e:r:1:%d:EB*1 F:13:r:1:%d:EB*1'
                      % (t_pad, 0x1a30a4, 0x1a3093))
         W('engine.dll', s_pad, bytes.fromhex('56e8e0f3ffff83c404'), [], bytes.fromhex('e90000000090909090'), ['F:1:r:1:0:T%d*1' % t_pad])
+        # FREEZERESET (FINAL only, run p4_hudrepro1 2026-12-07; user report: players 3-4 green/black after a chapter
+        # change): CViewRender::LevelInit 0x101b9e80 (vtable 0x1058ca6c) clears the freeze-frame params {take, until}
+        # (+0x41c, stride 8) for slots 0-1 only (unrolled). The VR_41C side copies of slots 2-3 kept the "until" time
+        # the end-of-map FreezeFrame set (live read: 172.3 for both, 0 for slots 0-1), so after every level change
+        # those views drew the stale freeze-frame texture instead of the world until the new map's clock passed it.
+        # Trampoline at the slot-0 byte store (eax = 0 from 0x101ba0a0): also zero the 0x10-byte VR_41C side group.
+        s_fr = 0x1ba0ae; g41 = s['layout']['side_arena']['groups']['VR_41C']; off41 = int(g41['side_off'], 16)
+        assert g41['size'] == '0x10' and g41['object_range'] == '0x41c-0x42c'
+        assert cli.mem[0x1ba0a0:0x1ba0a2] == bytes.fromhex('33c0'), 'freeze reset: eax = 0'
+        assert cli.mem[s_fr:s_fr + 14] == bytes.fromhex('88861c040000f30f118620040000'), 'freeze reset site'
+        assert cli.dword(0x58ca6c) == PREF + 0x1b9e80, 'CViewRender::LevelInit vtable entry'
+        t_fr = t_pad + 1
+        # mov [esi+0x41c],al; mov [SA+off..+0xc],eax x4; jmp CB+0x1ba0b4
+        lines.append('TRAMP %d client.dll 88861c040000a300000000a300000000a300000000a300000000e900000000 %s F:1b:r:1:%d:CB*1'
+                     % (t_fr, ' '.join('F:%x:a:1:%d:SA*1' % (7 + 5 * k, off41 + 4 * k) for k in range(4)), s_fr + 6))
+        W('client.dll', s_fr, bytes.fromhex('88861c040000'), [], bytes.fromhex('e900000000cc'), ['F:1:r:1:0:T%d*1' % t_fr])
+        # SCINVERT (FINAL only, user report 2026-12-07: "reverse gamepad up-down axis" from the Start menu did nothing).
+        # A pad that comes through the Steam Input API is read by 0x101367xx (JoystickCamera action). It applies
+        # joy_pitchsensitivity / joy_yawsensitivity per slot ([edi*8 + 0x1075e354 / 0x1075e374]) but never joy_inverty;
+        # only the XInput path (0x101305bb) does. Trampoline at the pitch `fchs; fstp [ebp-0x168]` (0x10136a90): negate
+        # once more when that slot's joy_inverty (SplitScreenConVarRef 0x10759d30, entry ptr +4, int value +0x30) is set.
+        # A ref the XInput path has not initialised yet is null and is skipped.
+        s_iv = 0x136a90
+        assert cli.mem[s_iv:s_iv + 16] == bytes.fromhex('d9e0d99d98fefffff30f108598feffff'), 'sc invert site'
+        assert cli.mem[0x1305ba:0x1305c4] == bytes.fromhex('6858505710b9309d7510') and cli.mem[0x575058:0x575064] == b'joy_inverty\x00'
+        assert cli.mem[0x136a78:0x136a7f] == bytes.fromhex('8b14fd54e37510'), 'sc pitch sensitivity ref'
+        t_iv = t_fr + 1
+        # run p4_pad2: with a Steam Input pad the XInput look code never runs, so its lazy init of the joy_inverty
+        # reference (0x101305ac: flag bit 2 at 0x10759d70, then 0x103d4810(ref, "joy_inverty")) never happened and
+        # the first version of this trampoline always saw a null entry. The trampoline now does that init itself.
+        assert cli.mem[0x1305ac:0x1305b4] == bytes.fromhex('8405709d75107515'), 'joy_inverty init flag test'
+        assert cli.mem[0x1305b4:0x1305c9] == bytes.fromhex('0905709d75106858505710b9309d7510e8') + cli.mem[0x1305c5:0x1305c9]
+        assert cli.dword(0x1305c5) + 0x1305c9 & 0xffffffff == 0x3d4810, 'SplitScreenConVarRef init'
+        assert cli.mem[0x3d40f0:0x3d40fb] == bytes.fromhex('33c0813960898810' '0f95c0'), 'ref valid sentinel'
+        # fchs; pushad; test byte [flag],2; jne have; or dword [flag],2; push name; mov ecx,ref; call init;
+        # have: cmp dword [ref],sentinel; je done; mov eax,[edi*8+ref+4]; cmp dword [eax+0x30],0; je done; fchs;
+        # done: popad; fstp [ebp-0x168]; jmp CB+0x136a98
+        lines.append('TRAMP %d client.dll d9e060' 'f6050000000002' '7516' '830d0000000002' '6800000000' 'b900000000' 'e800000000'
+                     '813d0000000000000000' '740f' '8b04fd00000000' '83783000' '7402' 'd9e0' '61' 'd99d98feffff' 'e900000000'
+                     ' F:5:a:1:%d:CB*1 F:e:a:1:%d:CB*1 F:14:a:1:%d:CB*1 F:19:a:1:%d:CB*1 F:1e:r:1:%d:CB*1 F:24:a:1:%d:CB*1'
+                     ' F:28:a:1:%d:CB*1 F:31:a:1:%d:CB*1 F:45:r:1:%d:CB*1'
+                     % (t_iv, 0x759d70, 0x759d70, 0x575058, 0x759d30, 0x3d4810, 0x759d30, 0x888960, 0x759d34, s_iv + 8))
+        W('client.dll', s_iv, bytes.fromhex('d9e0d99d98feffff'), [], bytes.fromhex('e900000000cccccc'), ['F:1:r:1:0:T%d*1' % t_iv])
     # counters: index = CTR_BASE addend / 4 of the entry's trampoline
     cap2 = {}
     for e in ents:

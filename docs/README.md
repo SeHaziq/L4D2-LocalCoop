@@ -66,10 +66,10 @@ toolchain\py-venv\Scripts\python.exe tools\p11_launcher.py p12 research\phase2k\
 
 ## Safety and rollback
 
-- **Original install:** verified before and after every run against snapshot `original_slim_2026-12-02`. A run aborts if it differs.
+- **Original install:** verified before and after every run against snapshot `original_slim_2026-12-07`. A run aborts if it differs.
 - **Steam Cloud config:** the testbed shares `userdata/<steamid>/550` with the real install. After each run the launcher restores those files from the snapshot, but only when they are the only difference. It first copies the changed files to `backup/steamcloud_after_<run>_<time>/`.
 - **Testbed:** its game binaries must match the fingerprint; other testbed files may change.
-- **Manual rollback** of the real install's files kept in the snapshot archive: `toolchain\py-venv\Scripts\python.exe tools\install_guard.py restore original_slim_2026-12-02 "D:\SteamLibrary\steamapps\common\Left 4 Dead 2"` (asks y/N).
+- **Manual rollback** of the real install's files kept in the snapshot archive: `toolchain\py-venv\Scripts\python.exe tools\install_guard.py restore original_slim_2026-12-07 "D:\SteamLibrary\steamapps\common\Left 4 Dead 2"` (asks y/N).
 - No game binary is ever modified on disk; all patches are in memory, in the testbed process only.
 
 ## Document index
@@ -93,3 +93,5 @@ toolchain\py-venv\Scripts\python.exe tools\p11_launcher.py p12 research\phase2k\
 | `phase2q-p4-plan.md` | P4 (4 players) plan and status |
 | `phase2p-pre-p4-closeout.md` | Pre-P4 close-out: counters explained, controllers, feature gaps |
 | `phase3-local-coop-lobby.md` | Phase 3: Local Co-op menu and lobby (offline session + stock lobby window, guest-pad join, characters); §12.8: what "offline" means here (Steam client and overlay are in the test process and supply controller input) |
+| `phase5-freeze-frame-fix.md` | Players 3–4 green/black after a chapter change: cause, FREEZERESET fix, live verification, scripted repro method |
+| `phase5b-per-player-controls.md` | Research: per-player controller settings and binds (exist via `cmdN`), keyboard and mouse (one player only) |
