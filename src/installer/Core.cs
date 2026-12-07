@@ -24,7 +24,7 @@ namespace L4D2LocalCoop
     public static class Core
     {
         public const string AppName = "L4D2 Local Co-op";
-        public const string Version = "0.7.0";
+        public const string Version = "0.8.0";
         public const string ProjectUrl = "https://github.com/SeHaziq/L4D2-LocalCoop";
         public const string Publisher = "L4D2 Local Co-op";
         const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\L4D2LocalCoop";

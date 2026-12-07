@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-Setup.exe-E0393E?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <img alt="Version 0.8.0" src="https://img.shields.io/badge/version-0.7.0-2C313A?style=for-the-badge">
+  <img alt="Version 0.8.0" src="https://img.shields.io/badge/version-0.8.0-2C313A?style=for-the-badge">
   <img alt="Players 1 to 4" src="https://img.shields.io/badge/players-1--4-3BB89A?style=for-the-badge">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4C8DF0?style=for-the-badge">
   <a href="../../stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/SeHaziq/L4D2-LocalCoop?style=for-the-badge&logo=github&color=F2A33A"></a>
