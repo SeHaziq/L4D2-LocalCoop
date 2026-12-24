@@ -35,3 +35,4 @@ w() { cygpath -w "$1"; }
     "$(w src/installer/Program.cs)" "$(w src/installer/Core.cs)" "$(w src/installer/Ui.cs)"
 ls -la build/L4D2LocalCoop.exe build/L4D2LocalCoop-Setup.exe
 cat "$OUT/supported.txt"
+python tools/build_steamdeck.py "$SPEC"

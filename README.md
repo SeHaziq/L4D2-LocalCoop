@@ -88,6 +88,8 @@ Your game files are never changed. The mod patches the game in memory only, and 
 
 Run Setup again at any time to **repair**, **uninstall** or **launch**. You can also uninstall from Windows *Settings › Apps › Installed apps*.
 
+**Steam Deck / SteamOS (experimental, not tested by us):** see the [Steam Deck guide](docs/steam-deck.md).
+
 <p align="center">
   <img src="docs/installer/PageSetup.png" alt="Setup: install page" width="32%">
   <img src="docs/installer/PageManage.png" alt="Setup: manage an existing install" width="32%">
@@ -168,7 +170,7 @@ python tools/build_menu_vpk.py
 bash tools/build_installer.sh
 ```
 
-The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against.
+The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against. It also packs `L4D2LocalCoop-SteamDeck.zip`.
 
 ## FAQ
 
