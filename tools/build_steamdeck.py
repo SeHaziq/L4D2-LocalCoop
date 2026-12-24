@@ -25,5 +25,7 @@ for name, src in {**PAYLOAD, "patch_spec_p4.txt": spec}.items():
 
 with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
     for name, data in files.items():
-        z.writestr("L4D2LocalCoop-SteamDeck/" + name, data)
+        info = zipfile.ZipInfo("L4D2LocalCoop-SteamDeck/" + name)   # fixed 1980 date: same input, same zip
+        info.compress_type = zipfile.ZIP_DEFLATED
+        z.writestr(info, data)
 print(OUT, OUT.stat().st_size)

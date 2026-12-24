@@ -14,7 +14,18 @@ FW=/c/Windows/Microsoft.NET/Framework64/v4.0.30319
 OUT=build/installer
 mkdir -p "$OUT"
 
-$TC/i686-w64-mingw32-clang++ -O2 -static -Wall -mwindows -municode -o build/L4D2LocalCoop.exe src/launcher/launcher.cpp -lbcrypt
+VER=$(sed -n 's/.*const string Version = "\([0-9.]*\)".*/\1/p' src/installer/Core.cs)
+[ -n "$VER" ] || { echo "no Version in src/installer/Core.cs"; exit 1; }
+res() {   # res <file name> <description> <VFT type>: version details as build/<file name>.res.o
+    printf '#define VER_NUM %s,0\n#define VER_STR "%s"\n#define VER_FILE "%s"\n#define VER_DESC "%s"\n#define VER_TYPE %s\n#include "../src/version.rc"\n' \
+        "${VER//./,}" "$VER" "$1" "$2" "$3" > "build/$1.rc"
+    $TC/i686-w64-mingw32-windres "build/$1.rc" -O coff -o "build/$1.res.o"
+}
+# --no-insert-timestamp: the same source gives the same file, so anyone can check a release (docs/antivirus.md)
+res l4d2_4p.dll "L4D2 Local Co-op runtime" 2
+$TC/i686-w64-mingw32-clang++ -O2 -static -Wall -shared -Wl,--no-insert-timestamp -o build/l4d2_4p.dll src/l4d2_4p/l4d2_4p.cpp build/l4d2_4p.dll.res.o
+res L4D2LocalCoop.exe "L4D2 Local Co-op launcher" 1
+$TC/i686-w64-mingw32-clang++ -O2 -static -Wall -mwindows -municode -Wl,--no-insert-timestamp -o build/L4D2LocalCoop.exe src/launcher/launcher.cpp build/L4D2LocalCoop.exe.res.o -lbcrypt
 
 : > "$OUT/supported.txt"
 for f in bin/engine.dll left4dead2/bin/client.dll left4dead2/bin/server.dll; do
@@ -33,6 +44,8 @@ w() { cygpath -w "$1"; }
     -resource:"$(w build/l4d2_4p_menu.vpk)",l4d2_4p_menu.vpk \
     -resource:"$(w $OUT/supported.txt)",supported.txt \
     "$(w src/installer/Program.cs)" "$(w src/installer/Core.cs)" "$(w src/installer/Ui.cs)"
+python tools/fix_build_stamp.py build/L4D2LocalCoop-Setup.exe
 ls -la build/L4D2LocalCoop.exe build/L4D2LocalCoop-Setup.exe
 cat "$OUT/supported.txt"
 python tools/build_steamdeck.py "$SPEC"
+(cd build && sha256sum L4D2LocalCoop-Setup.exe L4D2LocalCoop-SteamDeck.zip L4D2LocalCoop.exe l4d2_4p.dll l4d2_4p_menu.vpk | tee SHA256SUMS.txt)

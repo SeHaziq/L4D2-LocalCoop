@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-Setup.exe-E0393E?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <img alt="Version 0.8.1" src="https://img.shields.io/badge/version-0.8.1-2C313A?style=for-the-badge">
+  <img alt="Version 0.8.2" src="https://img.shields.io/badge/version-0.8.2-2C313A?style=for-the-badge">
   <img alt="Players 1 to 4" src="https://img.shields.io/badge/players-1--4-3BB89A?style=for-the-badge">
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4C8DF0?style=for-the-badge">
   <a href="../../stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/SeHaziq/L4D2-LocalCoop?style=for-the-badge&logo=github&color=F2A33A"></a>
@@ -163,14 +163,12 @@ You need Windows, Git Bash, the [llvm-mingw](https://github.com/mstorsjo/llvm-mi
 
 ```bash
 export GAME="C:/Program Files (x86)/Steam/steamapps/common/Left 4 Dead 2"   # your game folder
-TC=toolchain/llvm-mingw-20261104-ucrt-x86_64/bin
 mkdir -p build
-$TC/i686-w64-mingw32-clang++ -O2 -static -Wall -shared -o build/l4d2_4p.dll src/l4d2_4p/l4d2_4p.cpp
 python tools/build_menu_vpk.py
 bash tools/build_installer.sh
 ```
 
-The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against. It also packs `L4D2LocalCoop-SteamDeck.zip`.
+The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against. It also packs `L4D2LocalCoop-SteamDeck.zip`. The same source and game build give the same files: see [how to check a release](docs/antivirus.md#check-a-download).
 
 ## FAQ
 
@@ -184,6 +182,12 @@ No. A Local Co-op session is an offline game hosted on your PC, for the players 
 <summary><b>Does it work with Steam Remote Play Together?</b></summary>
 
 Not tested. Remote Play Together sends a remote friend's input as a virtual controller, so in theory they could join like a local pad. We haven't tried it.
+</details>
+
+<details>
+<summary><b>My antivirus says it's a virus.</b></summary>
+
+The launcher loads the mod into the game's memory, which some malware also does, so some antivirus programs flag it. Read [why it happens and how to check your download](docs/antivirus.md) before you decide to run it.
 </details>
 
 <details>

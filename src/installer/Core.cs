@@ -11,6 +11,12 @@ using System.Text;
 using System.Text.RegularExpressions;
 using Microsoft.Win32;
 
+[assembly: AssemblyTitle("L4D2 Local Co-op Setup")]
+[assembly: AssemblyProduct("L4D2 Local Co-op")]
+[assembly: AssemblyCompany("SeHaziq (github.com/SeHaziq/L4D2-LocalCoop)")]
+[assembly: AssemblyVersion(L4D2LocalCoop.Core.Version + ".0")]
+[assembly: AssemblyInformationalVersion(L4D2LocalCoop.Core.Version)]
+
 namespace L4D2LocalCoop
 {
     public enum GameState { NotFound, Unsupported, Supported }
@@ -24,7 +30,7 @@ namespace L4D2LocalCoop
     public static class Core
     {
         public const string AppName = "L4D2 Local Co-op";
-        public const string Version = "0.8.1";
+        public const string Version = "0.8.2";
         public const string ProjectUrl = "https://github.com/SeHaziq/L4D2-LocalCoop";
         public const string Publisher = "L4D2 Local Co-op";
         const string UninstallKey = @"Software\Microsoft\Windows\CurrentVersion\Uninstall\L4D2LocalCoop";

@@ -1,2 +1,5 @@
 # bash on Linux cannot run scripts with CRLF line endings
 *.sh text eol=lf
+# Same bytes in every checkout, so everyone builds the same release files
+src/** text=auto eol=lf
+research/phase2k/patch_spec_p4_b*.txt text eol=crlf

@@ -1,0 +1,23 @@
+// Version details of the launcher and the runtime. tools/build_installer.sh passes the defines (version from Core.cs).
+1 VERSIONINFO
+FILEVERSION VER_NUM
+PRODUCTVERSION VER_NUM
+FILETYPE VER_TYPE
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "SeHaziq (github.com/SeHaziq/L4D2-LocalCoop)"
+      VALUE "FileDescription", VER_DESC
+      VALUE "FileVersion", VER_STR
+      VALUE "OriginalFilename", VER_FILE
+      VALUE "ProductName", "L4D2 Local Co-op"
+      VALUE "ProductVersion", VER_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
