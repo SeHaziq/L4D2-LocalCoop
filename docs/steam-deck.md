@@ -10,7 +10,7 @@ The Steam Deck scripts are based on a contribution by [Magicianman13](https://gi
 
 1. In Steam, open Left 4 Dead 2 › **Properties › Compatibility**. Force **Proton Experimental** and let the Windows version of the game download.
 2. Close the game and switch to **Desktop Mode**.
-3. Download **`L4D2LocalCoop-SteamDeck.zip`** from the [latest release](https://github.com/SeHaziq/L4D2-LocalCoop/releases/latest) and extract it.
+3. Download **`L4D2LocalCoop-SteamDeck-<version>.zip`** from the [latest release](https://github.com/SeHaziq/L4D2-LocalCoop/releases/latest) and extract it.
 4. Open Konsole in the extracted folder and run:
 
    ```sh

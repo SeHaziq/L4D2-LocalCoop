@@ -82,7 +82,7 @@ Your game files are never changed. The mod patches the game in memory only, and 
 
 **Requirements:** Windows 10 or 11, Left 4 Dead 2 on Steam (game build **26770911**), and one controller per player.
 
-1. Download **`L4D2LocalCoop-Setup.exe`** from the [latest release](../../releases/latest).
+1. Download **`L4D2LocalCoop-Setup-<version>.exe`** from the [latest release](../../releases/latest).
 2. Run it. It finds your Left 4 Dead 2 folder and checks that the game version is supported.
 3. Tick **I understand** and click **Install**. Then start the game from the **L4D2 Local Co-op** shortcut on your desktop.
 
@@ -153,7 +153,7 @@ Pull requests are welcome too: fixes, testing notes, or support for more modes.
 | **Runtime** (`l4d2_4p.dll`) | Applies the patch list in memory: about 1,100 writes across `engine.dll`, `client.dll` and `server.dll`. These raise the engine's split-screen limit from 2 to 4 and give each player separate state. |
 | **Patch spec** (`patch_spec_p4.txt`) | Lists every patched byte, together with the bytes the runtime expects to find there first. If any of them differ, nothing is patched. |
 | **Menu add-on** (`l4d2_4p_menu.vpk`) | The Local Co-op card, lobby, layouts and HUD. It is removed again when the session ends. |
-| **Setup** (`L4D2LocalCoop-Setup.exe`) | A WPF installer with everything inside it: install, repair, uninstall and launch. |
+| **Setup** (`L4D2LocalCoop-Setup-<version>.exe`) | A WPF installer with everything inside it: install, repair, uninstall and launch. |
 
 The full engineering log is in [`docs/`](docs/README.md): from the first feasibility study to the patch spec, the test procedure, and the port to each new Steam build.
 
@@ -168,7 +168,7 @@ python tools/build_menu_vpk.py
 bash tools/build_installer.sh
 ```
 
-The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against. It also packs `L4D2LocalCoop-SteamDeck.zip`. The same source and game build give the same files: see [how to check a release](docs/antivirus.md#check-a-download).
+The output goes to `build/`, which is not in the repo. `build_installer.sh` hashes the game files and writes them to `supported.txt`, so the package only accepts the build you built it against. It also packs `L4D2LocalCoop-SteamDeck-<version>.zip`. The same source and game build give the same files: see [how to check a release](docs/antivirus.md#check-a-download).
 
 ## FAQ
 

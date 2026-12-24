@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build the player package (branch `installer`): build/L4D2LocalCoop.exe (launcher) and build/L4D2LocalCoop-Setup.exe
+# Build the player package (branch `installer`): build/L4D2LocalCoop.exe (launcher) and build/L4D2LocalCoop-Setup-<version>.exe
 # (WPF installer with the payload embedded). Run from the project root in Git Bash.
 # supported.txt = sha256 of the game files the shipped patch spec is for. The launcher and the installer refuse any other
 # build. Shipped build: Steam buildid 26770911 (SPEC below, ported from the testbed's FINAL spec by tools/port_spec.py);
@@ -45,7 +45,9 @@ w() { cygpath -w "$1"; }
     -resource:"$(w $OUT/supported.txt)",supported.txt \
     "$(w src/installer/Program.cs)" "$(w src/installer/Core.cs)" "$(w src/installer/Ui.cs)"
 python tools/fix_build_stamp.py build/L4D2LocalCoop-Setup.exe
-ls -la build/L4D2LocalCoop.exe build/L4D2LocalCoop-Setup.exe
+SETUP=L4D2LocalCoop-Setup-$VER.exe ZIP=L4D2LocalCoop-SteamDeck-$VER.zip
+mv build/L4D2LocalCoop-Setup.exe "build/$SETUP"
+ls -la build/L4D2LocalCoop.exe "build/$SETUP"
 cat "$OUT/supported.txt"
-python tools/build_steamdeck.py "$SPEC"
-(cd build && sha256sum L4D2LocalCoop-Setup.exe L4D2LocalCoop-SteamDeck.zip L4D2LocalCoop.exe l4d2_4p.dll l4d2_4p_menu.vpk | tee SHA256SUMS.txt)
+python tools/build_steamdeck.py "$SPEC" "build/$ZIP"
+(cd build && sha256sum "$SETUP" "$ZIP" L4D2LocalCoop.exe l4d2_4p.dll l4d2_4p_menu.vpk | tee SHA256SUMS.txt)

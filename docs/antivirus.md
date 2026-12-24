@@ -19,7 +19,7 @@ Some antivirus programs flag Local Co-op. The v0.8.0 Setup was flagged by 26 of 
 Only download from this project's [Releases](https://github.com/SeHaziq/L4D2-LocalCoop/releases) page. GitHub shows a SHA-256 for every file there. Compare it with your copy in PowerShell:
 
 ```powershell
-Get-FileHash .\L4D2LocalCoop-Setup.exe
+Get-FileHash .\L4D2LocalCoop-Setup-*.exe
 ```
 
 From v0.8.2 you can also build the files yourself and get the same SHA-256. Check out the release tag, follow [Build from source](../README.md#build-from-source) with the same toolchain and game build, and compare your `build/SHA256SUMS.txt` with the release. The zip can differ with another Python version, because of its compression; the files inside should still match.
